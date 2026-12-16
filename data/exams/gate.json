@@ -207,6 +207,13 @@
       "source": "Ministry of Education",
       "type": "course",
       "note": "Free online courses, including NPTEL courses with assignments."
+    },
+    {
+      "title": "GATE previous-year papers by branch",
+      "url": "https://byjus.com/gate/previous-year-question-papers/",
+      "source": "BYJU'S",
+      "type": "previous-papers",
+      "note": "Free pages on a coaching site. Some downloads may ask for a free sign-up; papers can be memory-based."
     }
   ],
   "samplePapers": [

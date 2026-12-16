@@ -189,6 +189,34 @@
       "source": "NCERT",
       "type": "pdf",
       "note": "Pick the class and subject, then download each chapter. Good for harder practice than the textbook exercises."
+    },
+    {
+      "title": "Class 11 Physics (India)",
+      "url": "https://www.khanacademy.org/science/in-in-class11th-physics/in-in-11th-physics-units-and-measurement",
+      "source": "Khan Academy",
+      "type": "course",
+      "note": "Free video lessons and exercises, no sign-up needed to watch."
+    },
+    {
+      "title": "Class 11 Physics in Hindi",
+      "url": "https://www.khanacademy.org/science/in-in-class-11-physics-cbse-hindi",
+      "source": "Khan Academy",
+      "type": "course",
+      "note": "Free video lessons and exercises, no sign-up needed to watch."
+    },
+    {
+      "title": "Physics Class 12 (NCERT)",
+      "url": "https://www.khanacademy.org/science/ka-physics-grade-12",
+      "source": "Khan Academy",
+      "type": "course",
+      "note": "Free video lessons and exercises, no sign-up needed to watch."
+    },
+    {
+      "title": "NCERT textbook solutions, Classes 1 to 12",
+      "url": "https://www.vedantu.com/textbook-solutions",
+      "source": "Vedantu",
+      "type": "notes",
+      "note": "Free worked solutions on a coaching site."
     }
   ],
   "questions": [

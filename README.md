@@ -1,4 +1,4 @@
-# MRB
+# Ramanujan
 
 A free study index for India's competitive exams. For each exam it shows the pattern, syllabus,
 subject-wise YouTube playlists, revision notes, official papers and practice questions.

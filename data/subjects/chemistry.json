@@ -193,6 +193,27 @@
       "source": "NCERT",
       "type": "pdf",
       "note": "Pick the class and subject, then download each chapter. Good for harder practice than the textbook exercises."
+    },
+    {
+      "title": "Physical Chemistry Essentials, Class 11",
+      "url": "https://www.khanacademy.org/science/physical-chemistry-essentials",
+      "source": "Khan Academy",
+      "type": "course",
+      "note": "Free video lessons and exercises, no sign-up needed to watch."
+    },
+    {
+      "title": "Exam preparation: Class 11 Chemistry",
+      "url": "https://www.khanacademy.org/science/board-preparation-class-11-chemistry",
+      "source": "Khan Academy",
+      "type": "course",
+      "note": "Free video lessons and exercises, no sign-up needed to watch."
+    },
+    {
+      "title": "NCERT textbook solutions, Classes 1 to 12",
+      "url": "https://www.vedantu.com/textbook-solutions",
+      "source": "Vedantu",
+      "type": "notes",
+      "note": "Free worked solutions on a coaching site."
     }
   ],
   "questions": [

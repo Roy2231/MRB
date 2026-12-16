@@ -124,6 +124,13 @@
       "source": "Ministry of Education",
       "type": "course",
       "note": "Free university courses, useful for revising school-level mathematics and English."
+    },
+    {
+      "title": "XAT previous-year papers with solutions",
+      "url": "https://testbook.com/xat-exam/previous-year-papers",
+      "source": "Testbook",
+      "type": "previous-papers",
+      "note": "Free pages on a coaching site. Some downloads may ask for a free sign-up; papers can be memory-based."
     }
   ],
   "samplePapers": [

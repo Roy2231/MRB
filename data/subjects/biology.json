@@ -189,6 +189,20 @@
       "source": "NCERT",
       "type": "pdf",
       "note": "Pick the class and subject, then download each chapter. Good for harder practice than the textbook exercises."
+    },
+    {
+      "title": "Khan Academy India: free courses for Classes 1 to 12",
+      "url": "https://india.khanacademy.org/",
+      "source": "Khan Academy",
+      "type": "course",
+      "note": "Free video lessons and exercises, no sign-up needed to watch."
+    },
+    {
+      "title": "NCERT textbook solutions, Classes 1 to 12",
+      "url": "https://www.vedantu.com/textbook-solutions",
+      "source": "Vedantu",
+      "type": "notes",
+      "note": "Free worked solutions on a coaching site."
     }
   ],
   "questions": [

@@ -121,6 +121,27 @@
       "source": "Ministry of Education",
       "type": "course",
       "note": "Free courses from Indian universities; useful for brushing up school-level mathematics and English."
+    },
+    {
+      "title": "CAT previous-year papers with solutions, slot-wise",
+      "url": "https://www.pw.live/mba/exams/cat-previous-year-question-paper-with-solution",
+      "source": "Physics Wallah",
+      "type": "previous-papers",
+      "note": "Free pages on a coaching site. Some downloads may ask for a free sign-up; papers can be memory-based."
+    },
+    {
+      "title": "CAT question papers",
+      "url": "https://byjus.com/free-cat-prep/cat-question-papers/",
+      "source": "BYJU'S",
+      "type": "previous-papers",
+      "note": "Free pages on a coaching site. Some downloads may ask for a free sign-up; papers can be memory-based."
+    },
+    {
+      "title": "CAT study material",
+      "url": "https://byjus.com/free-cat-prep/cat-study-material/",
+      "source": "BYJU'S",
+      "type": "notes",
+      "note": "Free pages on a coaching site. Some downloads may ask for a free sign-up; papers can be memory-based."
     }
   ],
   "samplePapers": [

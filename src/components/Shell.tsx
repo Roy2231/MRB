@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
-  BookOpen, ChevronRight, Download, FileText, Home, Info, LayoutGrid, Menu, Moon, PlayCircle, Search, Star, Sun, X,
+  BookOpen, ChevronRight, Download, FileText, HeartHandshake, Home, Info, LayoutGrid, Menu, Moon, PlayCircle, Search, Star, Sun, X,
 } from "lucide-react";
 import { CategoryIcon } from "./icons";
 import { site } from "@/lib/site";
@@ -34,17 +34,21 @@ const mainNav = [
   { href: "/sample-papers/", label: "Sample papers", icon: FileText },
   { href: "/downloads/", label: "Downloads", icon: Download },
   { href: "/saved/", label: "Saved", icon: Star },
+  { href: "/contribute/", label: "Share a resource", icon: HeartHandshake },
   { href: "/about/", label: "About & sources", icon: Info },
 ];
 
 function Logo() {
   return (
     <Link href="/" className="flex items-center gap-2.5" aria-label={`${site.name} home`}>
-      <span className="grid size-7 grid-cols-2 gap-[3px] rounded-lg bg-ink p-[4px]">
-        <span className="rounded-[2px] bg-[var(--lilac)]" />
-        <span className="rounded-[2px] bg-[var(--mint)]" />
-        <span className="rounded-[2px] bg-[var(--sky)]" />
-        <span className="rounded-[2px] bg-[var(--peach)]" />
+      {/* The left side of Ramanujan's 1914 series for 1/π. */}
+      <span
+        aria-hidden
+        className="grid h-8 min-w-9 place-items-center rounded-lg bg-accent px-1.5 font-display text-[15px] font-extrabold leading-none text-accent-ink"
+      >
+        <span>
+          1<span className="mx-px opacity-70">/</span>π
+        </span>
       </span>
       <span className="font-display text-[18px] font-extrabold tracking-tight">{site.name}</span>
     </Link>
@@ -378,9 +382,15 @@ export default function Shell({
               {site.name} links to free material from official bodies and the original publishers. It hosts no
               copyrighted books.
             </p>
-            <Link href="/about/" className="link font-semibold text-ink-2">
-              About & sources
-            </Link>
+            <p className="flex flex-wrap gap-x-4 gap-y-1">
+              <span>Built by {site.author}, in tribute to Srinivasa Ramanujan.</span>
+              <Link href="/contribute/" className="link font-semibold text-ink-2">
+                Share a resource
+              </Link>
+              <Link href="/about/" className="link font-semibold text-ink-2">
+                About & sources
+              </Link>
+            </p>
           </div>
         </footer>
       </div>

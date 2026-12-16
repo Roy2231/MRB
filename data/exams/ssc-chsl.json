@@ -164,6 +164,13 @@
       "source": "IIT Kanpur and Ministry of Education",
       "type": "course",
       "note": "Free government-backed preparation portal with sections for JEE, NEET, SSC, IBPS, RRB, CLAT and CUET."
+    },
+    {
+      "title": "SSC CHSL previous-year papers with solutions",
+      "url": "https://testbook.com/ssc-chsl/previous-year-papers",
+      "source": "Testbook",
+      "type": "previous-papers",
+      "note": "Free pages on a coaching site. Some downloads may ask for a free sign-up; papers can be memory-based."
     }
   ],
   "channels": [

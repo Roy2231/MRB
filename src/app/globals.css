@@ -96,6 +96,7 @@
   --color-edge-strong: var(--edge-strong);
   --color-hover: var(--hover);
   --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
   --color-highlight: var(--highlight);
   --color-cat: var(--cat);
   --color-good: var(--good);
@@ -213,3 +214,13 @@ details[open] .chev { transform: rotate(90deg); }
   html { scroll-behavior: auto; }
   .press, .chev { transition: none; }
 }
+
+/* Form fields */
+.field {
+  width: 100%; min-height: 44px; padding: 10px 12px;
+  border: 1px solid var(--edge-strong); border-radius: 9px;
+  background: var(--surface); color: var(--ink); font-size: 15px;
+}
+.field::placeholder { color: var(--ink-4); }
+.field:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; border-radius: 9px; }
+textarea.field { min-height: 110px; resize: vertical; }

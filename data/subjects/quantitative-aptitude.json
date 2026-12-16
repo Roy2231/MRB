@@ -272,6 +272,13 @@
       "source": "UPSC",
       "type": "previous-papers",
       "note": "The Elementary Mathematics paper is good matric-level practice in arithmetic, algebra, geometry and trigonometry."
+    },
+    {
+      "title": "Khan Academy India: free courses for Classes 1 to 12",
+      "url": "https://india.khanacademy.org/",
+      "source": "Khan Academy",
+      "type": "course",
+      "note": "Free video lessons and exercises, no sign-up needed to watch."
     }
   ],
   "questions": [
