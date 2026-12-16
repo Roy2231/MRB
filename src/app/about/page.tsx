@@ -174,6 +174,33 @@ export default function AboutPage() {
         </div>
       </section>
 
+      <section className="c-butter tint mt-3 rounded-2xl border border-edge p-5 md:p-7" aria-labelledby="founder">
+        <p className="label">Founder&rsquo;s word</p>
+        <h2 id="founder" className="mt-1 text-xl font-extrabold">
+          A note from the founder
+        </h2>
+        <div className="mt-3 space-y-4 text-[16px] leading-relaxed text-ink-2">
+          <p>
+            Hi, I am {site.author}, founder of Ateegnas. I am from Nabarangpur, Odisha. I grew up watching people
+            prepare for these exams without the resources they needed.
+          </p>
+          <p>
+            India has millions of students like them. Any one of them could be the next Ramanujan, Einstein, Tesla,
+            Edison, J. C. Bose, Kalam, Kiran Bedi or Kalpana Chawla, but they lack resources. I built this website
+            for them. Here they can{" "}
+            <Link href="/contribute/" className="link">
+              share resources
+            </Link>{" "}
+            and help each other prepare.
+          </p>
+          <p className="text-[18px] font-bold text-ink">
+            I believe &ldquo;education should be free for everyone&rdquo;. That is the motto of this site.
+          </p>
+          <p>Thank you.</p>
+          <p className="font-bold text-ink">{site.author}</p>
+        </div>
+      </section>
+
       <h2 className="mt-10 text-2xl font-extrabold">How the site works</h2>
       <div className="mt-4 space-y-3">
         {blocks.map((b) => (
