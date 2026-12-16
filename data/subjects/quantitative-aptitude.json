@@ -198,6 +198,22 @@
       "note": "Algebra for SSC advanced maths."
     },
     {
+      "title": "Complete Arithmetic Playlist",
+      "channel": "Career Definer (Kaushik Mohanty)",
+      "channelUrl": "https://www.youtube.com/@CareerDefiner",
+      "playlistId": "PLAr0hfIonl-E4U1e8cDXOk_WyjoYoeslr",
+      "language": "Hinglish",
+      "note": "Chapter-wise arithmetic from the foundation up; a good first playlist for bank-exam quant."
+    },
+    {
+      "title": "Complete Quant For Bank Exams",
+      "channel": "Career Definer (Kaushik Mohanty)",
+      "channelUrl": "https://www.youtube.com/@CareerDefiner",
+      "playlistId": "PLAr0hfIonl-GxRd26o0YHhOb6czgvNN9M",
+      "language": "Hinglish",
+      "note": "Basic-to-advanced quant for the major bank exams, including data interpretation and number series."
+    },
+    {
       "title": "Quantitative Aptitude Tutorials",
       "channel": "CareerRide",
       "channelUrl": "https://www.youtube.com/channel/UCjDHKp8AGNucJmEBMCk0NGg",
@@ -221,6 +237,41 @@
       "source": "NCERT",
       "type": "book",
       "note": "Mathematics textbooks for Classes 8–10 cover the arithmetic, algebra, geometry, mensuration and trigonometry tested in SSC and railway exams."
+    },
+    {
+      "title": "NCERT Mathematics, Class IX (PDF)",
+      "url": "https://ncert.nic.in/textbook.php?iemh1=11-12",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Number systems, polynomials, lines and angles, triangles, circles, Heron's formula, surface areas and volumes, statistics."
+    },
+    {
+      "title": "NIOS Senior Secondary course material (free lesson PDFs)",
+      "url": "https://nios.ac.in/online-course-material/sr-secondary-courses.aspx",
+      "source": "NIOS",
+      "type": "course",
+      "note": "The Mathematics course has lesson-wise PDFs for self-study, useful if school maths needs rebuilding."
+    },
+    {
+      "title": "SSC syllabus page",
+      "url": "https://ssc.gov.in/for-candidates/syllabus",
+      "source": "SSC",
+      "type": "syllabus",
+      "note": "Official list of quantitative aptitude topics for each SSC exam."
+    },
+    {
+      "title": "SSC answer keys and response sheets",
+      "url": "https://ssc.gov.in/home/answer-key",
+      "source": "SSC",
+      "type": "previous-papers",
+      "note": "Question papers with answer keys from recent SSC exams, for timed practice."
+    },
+    {
+      "title": "CDS previous year question papers",
+      "url": "https://www.upsc.gov.in/examinations/previous-question-papers?field_exam_name_value=Combined+Defence+Services+Examination",
+      "source": "UPSC",
+      "type": "previous-papers",
+      "note": "The Elementary Mathematics paper is good matric-level practice in arithmetic, algebra, geometry and trigonometry."
     }
   ],
   "questions": [

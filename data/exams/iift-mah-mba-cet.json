@@ -1,0 +1,159 @@
+{
+  "slug": "iift-mah-mba-cet",
+  "number": 45,
+  "name": "IIFT / MAH MBA CET",
+  "fullName": "IIFT MBA (International Business) Admission and Maharashtra MBA/MMS Common Entrance Test",
+  "category": "management-commerce",
+  "conductingBody": "Indian Institute of Foreign Trade (admission through CAT) and the State Common Entrance Test Cell, Maharashtra (MAH MBA/MMS CET)",
+  "officialSite": "https://cetcell.mahacet.org/",
+  "overview": "Two separate admission routes are covered here. IIFT (Delhi, Kolkata, Kakinada, GIFT City) no longer holds its own entrance test: its MBA (International Business) and MBA (Business Analytics) programmes now shortlist Indian applicants on CAT scores, followed by IIFT's own selection rounds. MAH MBA/MMS CET is the Maharashtra state test for MBA and MMS seats in the state's colleges, including JBIMS, SIMSREE, PUMBA and Welingkar's MMS, with admission through centralised counselling (CAP).",
+  "frequency": "IIFT: one admission cycle a year, applications open around the CAT season; the separate NTA-run IIFT test was last held in December 2022 as reported. MAH MBA CET: once a year, usually in March-April over several days and shifts; in 2026 the CET Cell was reported to have offered a second optional attempt in May.",
+  "mode": "IIFT uses the CAT score (computer-based). MAH MBA CET is an online computer-based test in English.",
+  "eligibility": {
+    "education": "IIFT: bachelor's degree of at least three years with minimum marks as stated in IIFT's admission notice (50% in recent years, relaxed for reserved categories) and a valid CAT score. MAH MBA CET: bachelor's degree of at least three years with 50% aggregate (45% for Maharashtra reserved categories and PwD); final-year students can appear.",
+    "age": "No age limit for either.",
+    "other": "IIFT: foreign nationals and NRIs apply with GMAT. MAH CET: candidates from outside Maharashtra compete for a small All India quota; most seats are for Maharashtra State candidates, with home-university and other-than-home-university splits. JBIMS and others also take a limited number of All India seats through CAT, CMAT and other scores."
+  },
+  "stages": [
+    "IIFT: take CAT and apply separately to IIFT",
+    "IIFT: shortlist on CAT score, then IIFT's selection rounds (writing test, group discussion and/or interview as notified)",
+    "MAH CET: computer-based CET with normalised percentile across shifts",
+    "MAH CET: registration for the Centralised Admission Process (CAP), document verification, merit list",
+    "MAH CET: option form filling and seat allotment over several CAP rounds"
+  ],
+  "pattern": [
+    {
+      "name": "MAH MBA/MMS CET",
+      "sections": "Logical Reasoning (75), Abstract Reasoning (25), Quantitative Aptitude (50), Verbal Ability and Reading Comprehension (50). MCQs with five options. No sectional time limit. Scores are normalised across shifts.",
+      "questions": "200",
+      "marks": "200",
+      "duration": "150 minutes",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "IIFT MBA (IB): CAT score",
+      "sections": "No separate IIFT paper. See the CAT pattern: VARC, DILR and QA with 40 minutes per section. IIFT sets its own CAT cut-offs and selection weights each year.",
+      "duration": "120 minutes (CAT)",
+      "negativeMarking": "As in CAT"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Logical Reasoning (MAH CET)",
+      "subject": "reasoning",
+      "topics": [
+        "Arrangements: linear, circular and matrix",
+        "Puzzles with multiple conditions, games and tournaments",
+        "Blood relations, direction sense, coding-decoding",
+        "Series, analogies and odd one out",
+        "Syllogisms and Venn diagrams",
+        "Statements with assumptions, conclusions and arguments",
+        "Binary logic and logical deductions",
+        "Clocks and calendars",
+        "Input-output",
+        "Critical reasoning: strengthen, weaken, inference"
+      ]
+    },
+    {
+      "section": "Abstract Reasoning (MAH CET)",
+      "subject": "reasoning",
+      "topics": [
+        "Figure series: next figure in a sequence",
+        "Figure analogies",
+        "Odd figure out and classification",
+        "Pattern completion",
+        "Mirror and water images",
+        "Paper folding and cutting"
+      ]
+    },
+    {
+      "section": "Quantitative Aptitude (MAH CET)",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Arithmetic: percentages, profit and loss, simple and compound interest",
+        "Ratio and proportion, averages, mixtures and alligation",
+        "Time, speed and distance; time and work",
+        "Number system: divisibility, remainders, factors, HCF and LCM",
+        "Algebra: linear and quadratic equations, inequalities, functions",
+        "Progressions and series, logarithms, surds and indices",
+        "Geometry: lines, triangles, circles, polygons",
+        "Mensuration and coordinate geometry",
+        "Permutation, combination and probability",
+        "Data interpretation and data sufficiency",
+        "Simplification, approximation and number series"
+      ]
+    },
+    {
+      "section": "Verbal Ability and Reading Comprehension (MAH CET)",
+      "subject": "english",
+      "topics": [
+        "Reading comprehension passages (inference, main idea, tone)",
+        "Para jumbles and sentence rearrangement",
+        "Para summary and odd sentence out",
+        "Sentence completion and fill in the blanks",
+        "Vocabulary in context: synonyms, antonyms, idioms",
+        "Grammar and error spotting",
+        "Critical reasoning on short arguments"
+      ]
+    },
+    {
+      "section": "IIFT: after the CAT shortlist",
+      "subject": "general-awareness",
+      "topics": [
+        "International trade and business news",
+        "Indian economy and foreign trade policy basics",
+        "Current affairs for group discussion and interview",
+        "Essay or writing test on a business or social topic",
+        "Questions on academic background and work experience"
+      ]
+    }
+  ],
+  "subjects": [
+    "reasoning",
+    "quantitative-aptitude",
+    "english",
+    "general-awareness"
+  ],
+  "resources": [
+    {
+      "title": "State CET Cell, Maharashtra",
+      "url": "https://cetcell.mahacet.org/",
+      "source": "State CET Cell, Maharashtra",
+      "type": "official",
+      "note": "Notification, information brochure with syllabus and marking scheme, hall ticket, results and CAP round schedule for MAH MBA/MMS CET."
+    },
+    {
+      "title": "Indian Institute of Foreign Trade",
+      "url": "https://www.iift.ac.in/",
+      "source": "IIFT",
+      "type": "official",
+      "note": "Admission notice for MBA (IB) and MBA (BA), eligibility, CAT-based selection process and fees."
+    },
+    {
+      "title": "CAT official website",
+      "url": "https://iimcat.ac.in/",
+      "source": "IIMs",
+      "type": "official",
+      "note": "CAT registration and official mock; required for IIFT admission."
+    },
+    {
+      "title": "NCERT textbooks (Class 6-12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs. Class 8-10 mathematics covers most of the arithmetic, algebra and geometry tested in MBA entrance quant."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "MAH CET has no negative marking, so answer all 200 questions. Leave 5 minutes at the end to mark anything unattempted.",
+    "200 questions in 150 minutes is 45 seconds each. Logical and abstract reasoning are half the paper, so practise visual reasoning and short puzzles for speed.",
+    "Top Mumbai colleges close at very high percentiles in the state quota, and the All India quota is tighter still. Check the previous year's CAP cut-offs for your category and domicile.",
+    "Keep documents ready for CAP: domicile, category and non-creamy-layer certificates in the Maharashtra format cause most rejections.",
+    "For IIFT, prepare for CAT as usual and apply to IIFT separately before its deadline. Read IIFT's selection criteria for the year, since the weights for CAT, interview and profile are revised.",
+    "For IIFT interviews, know the basics of international trade: balance of payments, exchange rates, WTO, India's main exports and imports and recent trade agreements."
+  ],
+  "lastVerified": "2026-12-16"
+}

@@ -1,0 +1,155 @@
+{
+  "slug": "ailet",
+  "number": 51,
+  "name": "AILET",
+  "fullName": "All India Law Entrance Test",
+  "category": "law-liberal-arts",
+  "conductingBody": "National Law University, Delhi",
+  "officialSite": "https://nationallawuniversitydelhi.in/",
+  "overview": "AILET is National Law University Delhi's own entrance test for its B.A. LL.B. (Hons.), LL.M. and Ph.D. programmes. NLU Delhi does not take students through CLAT, so this is the only route to its small B.A. LL.B. batch, which makes the test very competitive.",
+  "frequency": "Once a year, usually on a Sunday in December for the next academic year. AILET 2027 was reported as scheduled for 13 December 2026; confirm on the NLU Delhi site.",
+  "mode": "Offline (pen and paper, OMR sheet), in English",
+  "eligibility": {
+    "education": "B.A. LL.B. (Hons.): Class 12 (10+2) with at least 45% marks (40% for SC/ST and persons with disabilities, as given in recent notifications); students appearing in Class 12 can apply. LL.M.: LL.B. or equivalent with the minimum percentage given in the notification.",
+    "age": "No upper age limit in recent notifications.",
+    "other": "Seat numbers, reservation (including horizontal reservation) and foreign national/OCI rules are set by NLU Delhi each year; confirm in the current admission notification."
+  },
+  "stages": [
+    "Single written test (AILET)",
+    "Merit list and counselling/seat allotment by NLU Delhi",
+    "Document verification and admission"
+  ],
+  "pattern": [
+    {
+      "name": "AILET B.A. LL.B. (Hons.)",
+      "sections": "Three sections: English Language (50 questions), Current Affairs and General Knowledge (30 questions), Logical Reasoning (70 questions). Logical Reasoning can include questions framed around legal principles, but no prior legal knowledge is required. This split has been used since the 2022 revision; confirm in the current notification.",
+      "questions": "150",
+      "marks": "150",
+      "duration": "2 hours",
+      "negativeMarking": "0.25 mark deducted for each wrong answer"
+    },
+    {
+      "name": "AILET LL.M.",
+      "sections": "Objective paper on English language, legal reasoning and the core LL.B. subjects (Constitutional Law, Jurisprudence, Criminal Law, Contract, Torts, Family Law, Property Law, International Law and others). Recent papers are reported as 100 multiple-choice questions; the exact split varies by notification.",
+      "questions": "100 (as reported for recent years)",
+      "marks": "100",
+      "duration": "2 hours",
+      "negativeMarking": "0.25 mark deducted for each wrong answer (confirm in the notification)"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "English Language",
+      "subject": "english",
+      "topics": [
+        "Reading comprehension",
+        "Vocabulary: synonyms, antonyms, words in context",
+        "Grammar and error spotting",
+        "Fill in the blanks",
+        "Para jumbles and sentence rearrangement",
+        "Idioms and phrases",
+        "Figures of speech"
+      ]
+    },
+    {
+      "section": "Current Affairs and General Knowledge",
+      "subject": "general-awareness",
+      "topics": [
+        "National and international events of the past year",
+        "Legal and constitutional developments",
+        "Awards, appointments, sports",
+        "Economy and government schemes",
+        "Static GK: history, geography, polity",
+        "Science and technology in the news"
+      ]
+    },
+    {
+      "section": "Logical Reasoning",
+      "subject": "reasoning",
+      "topics": [
+        "Critical reasoning: assumptions, inferences, strengthen and weaken",
+        "Syllogisms and logical deductions",
+        "Analogies, series and coding-decoding",
+        "Blood relations and directions",
+        "Puzzles and seating arrangements",
+        "Statement and conclusion, statement and course of action",
+        "Principle-fact style questions on legal reasoning",
+        "Paragraph-based reasoning"
+      ]
+    },
+    {
+      "section": "Legal reasoning within Logical Reasoning",
+      "subject": "legal-aptitude",
+      "topics": [
+        "Applying a stated legal principle to facts",
+        "Basic ideas of contract, tort, criminal and constitutional law",
+        "Legal maxims and terms",
+        "Assertion-reason questions on legal propositions",
+        "No prior legal knowledge is formally required"
+      ]
+    },
+    {
+      "section": "LL.M. paper: law subjects",
+      "subject": "legal-aptitude",
+      "topics": [
+        "Constitutional Law",
+        "Jurisprudence",
+        "Criminal Law",
+        "Law of Contract and Torts",
+        "Family Law and Property Law",
+        "Public International Law",
+        "Administrative Law",
+        "Company Law, Intellectual Property and Environmental Law"
+      ]
+    }
+  ],
+  "subjects": [
+    "reasoning",
+    "english",
+    "general-awareness",
+    "legal-aptitude",
+    "indian-polity"
+  ],
+  "resources": [
+    {
+      "title": "National Law University Delhi",
+      "url": "https://nationallawuniversitydelhi.in/",
+      "source": "NLU Delhi",
+      "type": "official",
+      "note": "Admission notification, application, admit card, results and seat allotment for AILET."
+    },
+    {
+      "title": "India Code: Central and State Acts",
+      "url": "https://www.indiacode.nic.in/",
+      "source": "Legislative Department, Government of India",
+      "type": "official",
+      "note": "Official, up-to-date text of every Central Act (bare acts) with amendments."
+    },
+    {
+      "title": "NCERT textbooks (Classes 1-12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs of all NCERT textbooks."
+    },
+    {
+      "title": "Press Information Bureau",
+      "url": "https://www.pib.gov.in/",
+      "source": "Government of India",
+      "type": "website",
+      "note": "Official press releases; useful for current affairs."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "Logical Reasoning is 70 of 150 questions. Give it the most practice time: critical reasoning, puzzles and principle-based questions, all under a strict clock.",
+    "150 questions in 120 minutes is under 50 seconds a question, faster than CLAT. Practise skipping long puzzles on the first pass and returning to them.",
+    "English is 50 questions and is more grammar and vocabulary heavy than CLAT. Revise grammar rules and build vocabulary in addition to reading practice.",
+    "GK is only 30 questions but includes static GK along with current affairs, so do not rely on news alone.",
+    "Solve earlier AILET papers to get used to the style; papers from before the 2022 pattern change had separate Legal Aptitude and Mathematics sections, so use those sections selectively.",
+    "The B.A. LL.B. intake is small, so the cut-off is high. Aim for accuracy first and use the 0.25 negative marking rule to decide when to leave a question."
+  ],
+  "lastVerified": "2026-12-16"
+}

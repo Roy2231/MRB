@@ -1,0 +1,407 @@
+{
+  "slug": "teaching-research-aptitude",
+  "name": "Teaching & Research Aptitude",
+  "description": "General Paper on Teaching and Research Aptitude (UGC NET Paper 1): teaching and research aptitude, comprehension, communication, reasoning, data interpretation, ICT, environment and the higher education system. The same paper is the model for most State Eligibility Tests (SET/SLET).",
+  "topics": [
+    {
+      "name": "Teaching Aptitude",
+      "points": [
+        "Levels of teaching: memory level (Herbart), understanding level (Morrison), reflective level (Hunt). Reflective is the highest and is problem-centred.",
+        "Bloom's revised cognitive taxonomy, low to high: Remember, Understand, Apply, Analyse, Evaluate, Create. Other domains: affective (Krathwohl) and psychomotor.",
+        "Teacher-centred methods: lecture, demonstration, team teaching. Learner-centred methods: project, discussion, heuristic, problem-solving, flipped classroom.",
+        "Maxims of teaching: known to unknown, simple to complex, concrete to abstract, particular to general, whole to part.",
+        "Formative evaluation happens during instruction to improve learning; summative evaluation comes at the end to grade; diagnostic evaluation finds the causes of learning difficulties.",
+        "Norm-referenced tests compare a learner with the group; criterion-referenced tests compare a learner with a fixed standard.",
+        "Choice Based Credit System (CBCS) lets students pick core, elective and ability-enhancement courses and earn credits.",
+        "Trap: 'micro-teaching' is a scaled-down teacher-training technique (small class, short time, one skill), not a classroom method."
+      ]
+    },
+    {
+      "name": "Research Aptitude",
+      "points": [
+        "Fundamental (basic) research builds theory; applied research solves practical problems; action research solves an immediate local problem and is done by the practitioner.",
+        "Usual steps: identify problem, review literature, frame hypothesis, research design, collect data, analyse, interpret, report.",
+        "Positivism relies on objective, quantitative, deductive methods; post-positivism and interpretivism accept subjective, qualitative, inductive approaches.",
+        "A hypothesis is a tentative, testable statement. Null hypothesis (H0) states no difference or no relationship.",
+        "Type I error: rejecting a true H0 (probability alpha). Type II error: accepting a false H0 (probability beta).",
+        "Probability sampling: simple random, systematic, stratified, cluster. Non-probability: convenience, purposive (judgement), quota, snowball.",
+        "Variables: independent (manipulated), dependent (measured), extraneous or confounding (to be controlled).",
+        "Research ethics: avoid plagiarism, fabrication and falsification; take informed consent. Thesis order: preliminaries, main body, references or bibliography, appendices."
+      ]
+    },
+    {
+      "name": "Comprehension",
+      "points": [
+        "Read the questions first, then the passage; mark names, dates and contrast words such as 'however' and 'although'.",
+        "Answer only from the passage, not from outside knowledge.",
+        "Main-idea questions: the answer covers the whole passage, not one paragraph.",
+        "Inference questions: the answer is implied but must be supported by a line in the passage.",
+        "Eliminate options with extreme words (always, never, only) unless the passage says so.",
+        "Tone words to know: critical, analytical, descriptive, satirical, optimistic, neutral."
+      ]
+    },
+    {
+      "name": "Communication",
+      "points": [
+        "Elements of the process: sender, encoding, message, channel, receiver, decoding, feedback, noise.",
+        "Types: intrapersonal (with self), interpersonal (two people), group, mass communication.",
+        "Verbal communication uses words (oral or written); non-verbal includes kinesics (body language), proxemics (space), haptics (touch), chronemics (time), paralanguage (tone, pitch).",
+        "Barriers: physical (noise, distance), semantic (language, jargon), psychological (attitude, emotion), organisational, cultural.",
+        "Classroom communication is ideally two-way and interactive; feedback makes it effective.",
+        "Formal channels: downward, upward, horizontal, diagonal. Informal channel: grapevine.",
+        "Seven Cs: clear, concise, concrete, correct, coherent, complete, courteous."
+      ]
+    },
+    {
+      "name": "Mathematical Reasoning and Aptitude",
+      "points": [
+        "Number series: check differences, second differences, ratios, squares, cubes and alternate terms.",
+        "Percentage change = (change / original) x 100. Successive changes of a% and b% give a + b + ab/100 %.",
+        "Simple interest = PRT/100. Compound amount = P(1 + R/100)^n.",
+        "Average = sum / number of items. Speed = distance / time; average speed for equal distances = 2xy/(x + y).",
+        "Ratio a:b means a/(a+b) and b/(a+b) shares of the total.",
+        "Work: if A finishes in a days and B in b days, together they take ab/(a + b) days.",
+        "Profit % and loss % are always calculated on cost price unless stated otherwise."
+      ]
+    },
+    {
+      "name": "Logical Reasoning",
+      "points": [
+        "Categorical propositions: A (All S are P), E (No S is P), I (Some S are P), O (Some S are not P).",
+        "Square of opposition: A-O and E-I are contradictories; A-E are contraries (both cannot be true); I-O are sub-contraries (both cannot be false); A-I and E-O are subalterns.",
+        "Deductive arguments move from general to particular and are valid or invalid; inductive arguments move from particular to general and are strong or weak.",
+        "Common fallacies: ad hominem (attacking the person), hasty generalisation, begging the question (circular), slippery slope, appeal to authority.",
+        "Indian logic, six pramanas: pratyaksha (perception), anumana (inference), upamana (comparison), shabda (verbal testimony), arthapatti (implication), anupalabdhi (non-apprehension).",
+        "Nyaya inference has five steps (pratijna, hetu, udaharana, upanaya, nigamana); vyapti is the invariable relation between hetu and sadhya.",
+        "Hetvabhasa means fallacy of inference in Indian logic.",
+        "Venn diagrams: draw all possible cases before choosing 'definitely true' conclusions."
+      ]
+    },
+    {
+      "name": "Data Interpretation",
+      "points": [
+        "Data sources: primary (collected first-hand) and secondary (already published).",
+        "Qualitative data describe attributes; quantitative data are numerical (discrete or continuous).",
+        "Bar chart compares categories; histogram shows a continuous frequency distribution; pie chart shows shares (1% = 3.6 degrees); line graph shows trend.",
+        "Percentage share = part / total x 100. Growth rate = (new - old) / old x 100.",
+        "Mean is affected by extreme values; median is not. Mode is the most frequent value.",
+        "Approximate first, calculate exactly only when options are close.",
+        "Read units and the base year carefully; many errors come from mixing lakh, thousand and per cent."
+      ]
+    },
+    {
+      "name": "Information and Communication Technology",
+      "points": [
+        "Units: 1 byte = 8 bits; 1 KB = 1024 bytes; 1 MB = 1024 KB; 1 GB = 1024 MB; 1 TB = 1024 GB.",
+        "Common full forms: URL (Uniform Resource Locator), HTTP (HyperText Transfer Protocol), HTML (HyperText Markup Language), IP (Internet Protocol), LAN, WAN, ISP.",
+        "RAM is volatile primary memory; ROM is non-volatile. System software (operating systems) differs from application software.",
+        "Indian digital initiatives: SWAYAM (MOOC platform), SWAYAM Prabha (DTH educational channels), National Digital Library, e-PG Pathshala, Shodhganga (theses repository), e-ShodhSindhu (e-journals consortium).",
+        "Synchronous tools need both sides online at the same time (video conference, chat); asynchronous tools do not (e-mail, forum, recorded lecture).",
+        "In e-mail, Cc is visible to all recipients, Bcc is hidden from other recipients.",
+        "Malware types: virus, worm, trojan, ransomware, spyware. Phishing is fraud through fake messages or sites."
+      ]
+    },
+    {
+      "name": "People, Development and Environment",
+      "points": [
+        "Millennium Development Goals: 8 goals, 2000 to 2015. Sustainable Development Goals: 17 goals and 169 targets, 2015 to 2030.",
+        "Key treaties: Montreal Protocol 1987 (ozone-depleting substances), Rio Earth Summit 1992, Kyoto Protocol 1997 (emission targets), Paris Agreement 2015 (limit warming well below 2 degrees C).",
+        "Main greenhouse gases: carbon dioxide, methane, nitrous oxide, fluorinated gases, water vapour.",
+        "Air pollutants: PM2.5, PM10, SO2, NOx, CO, ozone. Acid rain is caused mainly by SO2 and NOx.",
+        "National Action Plan on Climate Change (2008) has eight national missions, including the Solar Mission.",
+        "International Solar Alliance was launched in 2015 by India and France; its headquarters is in Gurugram, Haryana.",
+        "Renewable sources: solar, wind, hydro, biomass, geothermal, tidal. Non-renewable: coal, petroleum, natural gas, nuclear (uranium).",
+        "Environment (Protection) Act 1986 followed the Bhopal gas tragedy of 1984."
+      ]
+    },
+    {
+      "name": "Higher Education System",
+      "points": [
+        "Ancient centres of learning: Takshashila, Nalanda, Vikramshila, Vallabhi.",
+        "Colonial period: Macaulay's Minute 1835, Wood's Despatch 1854, universities at Calcutta, Bombay and Madras 1857, Hunter Commission 1882, Sadler Commission 1917.",
+        "After independence: University Education Commission 1948-49 (Radhakrishnan), Secondary Education Commission 1952-53 (Mudaliar), Education Commission 1964-66 (Kothari).",
+        "National Policy on Education: 1968, 1986 (modified in 1992), and National Education Policy 2020.",
+        "UGC was set up in 1953 and became a statutory body under the UGC Act 1956.",
+        "NAAC (1994, Bengaluru) accredits institutions; NIRF ranks institutions and was launched in 2015; AICTE regulates technical education; NCTE regulates teacher education.",
+        "Types of universities: central, state, deemed-to-be, private. Institutes of National Importance are created by Acts of Parliament.",
+        "NEP 2020 points: multiple entry and exit, Academic Bank of Credits, 5+3+3+4 school structure, target of 50% gross enrolment ratio in higher education by 2035."
+      ]
+    }
+  ],
+  "playlists": [
+    {
+      "title": "UGC NET Teaching Aptitude by Kumar Bharat",
+      "channel": "Kumar Bharat - UGC-NET",
+      "channelUrl": "https://www.youtube.com/@KumarBharat",
+      "playlistId": "PLp2XwX40sXwVVu365F_mxzNe4z4gW8Ig8",
+      "language": "Hinglish",
+      "note": "Unit 1 of Paper 1, taught concept by concept with previous-year questions."
+    },
+    {
+      "title": "UGC NET Research Aptitude by Kumar Bharat",
+      "channel": "Kumar Bharat - UGC-NET",
+      "channelUrl": "https://www.youtube.com/@KumarBharat",
+      "playlistId": "PLp2XwX40sXwU0cdC9g4RMIMp9ikp-B09N",
+      "language": "Hinglish",
+      "note": "Unit 2 of Paper 1: types of research, methods, sampling, ethics."
+    },
+    {
+      "title": "UGC NET Reading Comprehension by Kumar Bharat",
+      "channel": "Kumar Bharat - UGC-NET",
+      "channelUrl": "https://www.youtube.com/@KumarBharat",
+      "playlistId": "PLp2XwX40sXwWYZO4WSFVLsJARYidfQGLf",
+      "language": "Hinglish",
+      "note": "Passage-solving practice for the comprehension unit."
+    },
+    {
+      "title": "UGC NET Communication by Kumar Bharat",
+      "channel": "Kumar Bharat - UGC-NET",
+      "channelUrl": "https://www.youtube.com/@KumarBharat",
+      "playlistId": "PLp2XwX40sXwVbk3NTXbwq9yBWk2ixv42E",
+      "language": "Hinglish",
+      "note": "Communication unit: process, types, barriers, classroom communication."
+    },
+    {
+      "title": "UGC NET Maths Reasoning by Kumar Bharat",
+      "channel": "Kumar Bharat - UGC-NET",
+      "channelUrl": "https://www.youtube.com/@KumarBharat",
+      "playlistId": "PLp2XwX40sXwXwHwYdI9uHJgS6rngpBndN",
+      "language": "Hinglish",
+      "note": "Mathematical reasoning and aptitude unit for non-maths students."
+    },
+    {
+      "title": "UGC NET ICT by Kumar Bharat",
+      "channel": "Kumar Bharat - UGC-NET",
+      "channelUrl": "https://www.youtube.com/@KumarBharat",
+      "playlistId": "PLp2XwX40sXwXeAfP08OzuO6c8C5KNuerW",
+      "language": "Hinglish",
+      "note": "Information and Communication Technology unit of Paper 1."
+    }
+  ],
+  "resources": [
+    {
+      "title": "UGC NET syllabus (Paper 1 and all subjects)",
+      "url": "https://www.ugcnetonline.in/syllabus-new.php",
+      "source": "UGC",
+      "type": "syllabus",
+      "note": "Official UGC page with syllabus PDFs for Paper 1 and every Paper 2 subject."
+    },
+    {
+      "title": "UGC NET official website",
+      "url": "https://ugcnet.nta.ac.in/",
+      "source": "NTA",
+      "type": "official",
+      "note": "Information bulletin, notices, question papers and answer keys for each cycle."
+    },
+    {
+      "title": "MCO-3 Research Methodology and Statistical Analysis",
+      "url": "https://egyankosh.ac.in/handle/123456789/3156",
+      "source": "IGNOU eGyanKosh",
+      "type": "notes",
+      "note": "Free IGNOU study blocks on research design, sampling, data analysis and report writing."
+    },
+    {
+      "title": "Fundamentals of Social Science Research (Block 1)",
+      "url": "https://egyankosh.ac.in/handle/123456789/48855",
+      "source": "IGNOU eGyanKosh",
+      "type": "notes",
+      "note": "IGNOU block introducing research concepts and approaches."
+    },
+    {
+      "title": "MDV-106 Research Methodology in Development Studies",
+      "url": "https://egyankosh.ac.in/handle/123456789/48784",
+      "source": "IGNOU eGyanKosh",
+      "type": "notes",
+      "note": "Full IGNOU course material on research methods; free PDFs."
+    },
+    {
+      "title": "UGC NET Paper 1 syllabus, unit by unit",
+      "url": "https://testbook.com/ugc-net-paper-1/syllabus",
+      "source": "Testbook",
+      "type": "website",
+      "note": "Free page listing the ten units of Paper 1 for quick reference."
+    }
+  ],
+  "questions": [
+    {
+      "q": "The 'understanding level' of teaching is associated with which thinker?",
+      "options": [
+        "Herbart",
+        "Morrison",
+        "Hunt",
+        "Bloom"
+      ],
+      "answer": 1,
+      "explanation": "Memory level is linked with Herbart, understanding level with Morrison and reflective level with Hunt.",
+      "topic": "Teaching Aptitude"
+    },
+    {
+      "q": "In Bloom's revised taxonomy of the cognitive domain, the highest level is",
+      "options": [
+        "Evaluate",
+        "Analyse",
+        "Create",
+        "Apply"
+      ],
+      "answer": 2,
+      "explanation": "The revised order is Remember, Understand, Apply, Analyse, Evaluate, Create.",
+      "topic": "Teaching Aptitude"
+    },
+    {
+      "q": "The main purpose of formative evaluation is to",
+      "options": [
+        "Improve learning while instruction is going on",
+        "Award final grades",
+        "Rank students for selection",
+        "Certify completion of a course"
+      ],
+      "answer": 0,
+      "explanation": "Formative evaluation gives feedback during teaching; grading at the end is summative evaluation.",
+      "topic": "Teaching Aptitude"
+    },
+    {
+      "q": "A researcher rejects a null hypothesis that is actually true. This is a",
+      "options": [
+        "Type II error",
+        "Sampling frame error",
+        "Type I error",
+        "Measurement error"
+      ],
+      "answer": 2,
+      "explanation": "Rejecting a true null hypothesis is a Type I error; accepting a false one is a Type II error.",
+      "topic": "Research Aptitude"
+    },
+    {
+      "q": "Which of the following is a non-probability sampling technique?",
+      "options": [
+        "Stratified sampling",
+        "Systematic sampling",
+        "Cluster sampling",
+        "Snowball sampling"
+      ],
+      "answer": 3,
+      "explanation": "Snowball sampling relies on referrals from existing subjects, so selection probabilities are unknown. The other three are probability methods.",
+      "topic": "Research Aptitude"
+    },
+    {
+      "q": "Research carried out by a teacher to solve an immediate problem in her own classroom is called",
+      "options": [
+        "Fundamental research",
+        "Action research",
+        "Historical research",
+        "Ex post facto research"
+      ],
+      "answer": 1,
+      "explanation": "Action research is practitioner-led and aims at an immediate local solution rather than at theory building.",
+      "topic": "Research Aptitude"
+    },
+    {
+      "q": "A study looks for causes of an event that has already happened, without manipulating any variable. The design is",
+      "options": [
+        "Experimental",
+        "Quasi-experimental",
+        "Longitudinal survey",
+        "Ex post facto"
+      ],
+      "answer": 3,
+      "explanation": "Ex post facto ('after the fact') research studies effects that have already occurred, so the researcher cannot manipulate the independent variable.",
+      "topic": "Research Aptitude"
+    },
+    {
+      "q": "In the communication process, turning an idea into words or symbols by the sender is called",
+      "options": [
+        "Decoding",
+        "Encoding",
+        "Feedback",
+        "Noise"
+      ],
+      "answer": 1,
+      "explanation": "The sender encodes; the receiver decodes. Feedback is the receiver's response.",
+      "topic": "Communication"
+    },
+    {
+      "q": "If the proposition 'All teachers are graduates' is true, then 'Some teachers are not graduates' is",
+      "options": [
+        "True",
+        "Doubtful",
+        "False",
+        "Either true or false"
+      ],
+      "answer": 2,
+      "explanation": "A and O propositions are contradictories: if one is true, the other must be false.",
+      "topic": "Logical Reasoning"
+    },
+    {
+      "q": "Find the next term: 2, 6, 12, 20, 30, ?",
+      "options": [
+        "42",
+        "40",
+        "36",
+        "44"
+      ],
+      "answer": 0,
+      "explanation": "Terms are n(n+1): 1x2, 2x3, 3x4, 4x5, 5x6, so the next is 6x7 = 42.",
+      "topic": "Mathematical Reasoning and Aptitude"
+    },
+    {
+      "q": "Enrolment in a college rose from 800 to 1,000. The percentage increase is",
+      "options": [
+        "20%",
+        "25%",
+        "80%",
+        "125%"
+      ],
+      "answer": 1,
+      "explanation": "Increase = 200; 200/800 x 100 = 25%. The base is the original value, 800.",
+      "topic": "Data Interpretation"
+    },
+    {
+      "q": "URL stands for",
+      "options": [
+        "Universal Resource Link",
+        "Uniform Reference Locator",
+        "Unified Resource Location",
+        "Uniform Resource Locator"
+      ],
+      "answer": 3,
+      "explanation": "URL is Uniform Resource Locator, the address of a resource on the web.",
+      "topic": "Information and Communication Technology"
+    },
+    {
+      "q": "How many Sustainable Development Goals were adopted by the United Nations in 2015?",
+      "options": [
+        "8",
+        "15",
+        "17",
+        "21"
+      ],
+      "answer": 2,
+      "explanation": "There are 17 SDGs for 2015 to 2030; the earlier Millennium Development Goals were 8.",
+      "topic": "People, Development and Environment"
+    },
+    {
+      "q": "The University Grants Commission became a statutory body in",
+      "options": [
+        "1948",
+        "1956",
+        "1964",
+        "1986"
+      ],
+      "answer": 1,
+      "explanation": "UGC was inaugurated in 1953 and given statutory status by the UGC Act 1956.",
+      "topic": "Higher Education System"
+    },
+    {
+      "q": "In Indian logic, knowledge gained through comparison or analogy is called",
+      "options": [
+        "Upamana",
+        "Anumana",
+        "Shabda",
+        "Arthapatti"
+      ],
+      "answer": 0,
+      "explanation": "Upamana is comparison; anumana is inference; shabda is verbal testimony; arthapatti is implication.",
+      "topic": "Logical Reasoning"
+    }
+  ]
+}

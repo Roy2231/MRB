@@ -1,0 +1,150 @@
+{
+  "slug": "xat",
+  "number": 40,
+  "name": "XAT",
+  "fullName": "Xavier Aptitude Test",
+  "category": "management-commerce",
+  "conductingBody": "XLRI Jamshedpur, on behalf of the Xavier Association of Management Institutes (XAMI)",
+  "officialSite": "https://xatonline.in/",
+  "overview": "XAT is the admission test for XLRI Jamshedpur and XLRI Delhi-NCR, and its score is accepted by XIMB, IMT, TAPMI, GIM and many other private business schools. It is known for its Decision Making section, which no other major MBA test has, and for a harder verbal and quant section than most tests.",
+  "frequency": "Once a year, usually on the first Sunday of January. Registration generally runs from July to late November or December. XAT 2027 was reported as scheduled for 3 January 2027.",
+  "mode": "Online computer-based test at test centres, in English.",
+  "eligibility": {
+    "education": "Bachelor's degree of at least three years' duration in any discipline. No minimum percentage is prescribed for taking XAT, but participating institutes may set their own. Final-year students can apply.",
+    "age": "No age limit.",
+    "other": "NRI and foreign candidates can apply to XLRI through GMAT instead. Each institute accepting XAT needs a separate application."
+  },
+  "stages": [
+    "XAT (computer-based test, Part 1 and Part 2)",
+    "Shortlisting by each institute on XAT percentile and sectional cut-offs",
+    "Group discussion and/or personal interview at each institute",
+    "Final selection by each institute"
+  ],
+  "pattern": [
+    {
+      "name": "Part 1",
+      "sections": "Verbal Ability and Logical Reasoning (VALR), Decision Making (DM), Quantitative Aptitude and Data Interpretation (QA & DI). MCQs with five options. No sectional time limit. Reported split for recent papers: 26 + 21 + 28; it varies slightly by year.",
+      "questions": "About 75",
+      "marks": "1 mark per question",
+      "duration": "170 minutes as reported for recent papers",
+      "negativeMarking": "0.25 mark for each wrong answer. In addition 0.10 mark is deducted for each unattempted question beyond a free limit: 8 questions in recent years, reported as raised to 12 for XAT 2027. Confirm in the current bulletin."
+    },
+    {
+      "name": "Part 2",
+      "sections": "General Knowledge. GK marks are not used for the percentile and shortlisting, but XLRI may consider them at the interview stage. An Analytical Essay has been part of Part 2 in some years and dropped in others; check the current pattern.",
+      "questions": "About 20",
+      "marks": "1 mark per question",
+      "duration": "About 10 minutes",
+      "negativeMarking": "None"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Verbal Ability and Logical Reasoning",
+      "subject": "english",
+      "topics": [
+        "Reading comprehension passages (inference, main idea, tone)",
+        "Para jumbles and sentence rearrangement",
+        "Para summary and odd sentence out",
+        "Sentence completion and fill in the blanks",
+        "Vocabulary in context: synonyms, antonyms, idioms",
+        "Grammar and error spotting",
+        "Critical reasoning on short arguments",
+        "Poem-based comprehension",
+        "Analogy and word usage"
+      ]
+    },
+    {
+      "section": "Decision Making",
+      "subject": "reasoning",
+      "topics": [
+        "Business and workplace caselets with a choice of actions",
+        "Ethical dilemmas: weighing stakeholders and fairness",
+        "Managerial situations: people, resources and deadlines",
+        "Data-based decision sets needing simple calculation",
+        "Identifying the best and worst course of action",
+        "Analytical reasoning and arrangement sets"
+      ]
+    },
+    {
+      "section": "Quantitative Aptitude and Data Interpretation",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Arithmetic: percentages, profit and loss, simple and compound interest",
+        "Ratio and proportion, averages, mixtures and alligation",
+        "Time, speed and distance; time and work",
+        "Number system: divisibility, remainders, factors, HCF and LCM",
+        "Algebra: linear and quadratic equations, inequalities, functions",
+        "Progressions and series, logarithms, surds and indices",
+        "Geometry: lines, triangles, circles, polygons",
+        "Mensuration and coordinate geometry",
+        "Permutation, combination and probability",
+        "Set theory and Venn diagrams",
+        "Data interpretation sets: tables, charts, caselets"
+      ]
+    },
+    {
+      "section": "General Knowledge",
+      "subject": "general-awareness",
+      "topics": [
+        "Current affairs of the last 6-12 months: national and international",
+        "Business and economy news: companies, mergers, CEOs, brands",
+        "Government policies, schemes and the Union Budget",
+        "Awards, sports, books and authors",
+        "Static GK: history, geography, polity basics",
+        "Science and technology in the news",
+        "International organisations and summits"
+      ]
+    }
+  ],
+  "subjects": [
+    "quantitative-aptitude",
+    "reasoning",
+    "english",
+    "general-awareness"
+  ],
+  "resources": [
+    {
+      "title": "XAT official website",
+      "url": "https://xatonline.in/",
+      "source": "XLRI",
+      "type": "official",
+      "note": "Registration, information bulletin, exam pattern, list of institutes accepting XAT, admit card and results."
+    },
+    {
+      "title": "NCERT textbooks (Class 6-12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs. Class 8-10 mathematics covers most of the arithmetic, algebra and geometry tested in MBA entrance quant."
+    },
+    {
+      "title": "SWAYAM",
+      "url": "https://swayam.gov.in/",
+      "source": "Ministry of Education",
+      "type": "course",
+      "note": "Free university courses, useful for revising school-level mathematics and English."
+    }
+  ],
+  "samplePapers": [
+    {
+      "title": "XAT official website (mock test and bulletin)",
+      "url": "https://xatonline.in/",
+      "source": "XLRI",
+      "type": "previous-papers",
+      "note": "XLRI normally releases an official mock test on the XAT site before the exam. Check there for the current link."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "Practise Decision Making from actual past XAT papers. There is no theory to learn; you learn how XLRI weighs ethics, fairness and practicality by reviewing the official answers.",
+    "Plan around the unattempted-question penalty. Know the free limit for your year and decide in mocks how many questions you will leave.",
+    "XAT quant is harder and more geometry- and algebra-heavy than most MBA tests. Skip long questions early and come back; there is no sectional timer.",
+    "Verbal has dense reading passages and poems, and the options are close. Accuracy matters more than attempts.",
+    "GK does not count for the percentile, so do not let it eat into Part 1 preparation. Regular newspaper reading is enough.",
+    "Since you manage your own time across three sections, fix a rough time split in mocks and make sure you clear each sectional cut-off."
+  ],
+  "lastVerified": "2026-12-16"
+}

@@ -1,0 +1,160 @@
+{
+  "slug": "cuet-ug",
+  "number": 54,
+  "name": "CUET UG",
+  "fullName": "Common University Entrance Test (Undergraduate)",
+  "category": "law-liberal-arts",
+  "conductingBody": "National Testing Agency (NTA)",
+  "officialSite": "https://cuet.nta.nic.in/",
+  "overview": "CUET UG is the common entrance test for undergraduate admission to central universities such as Delhi University, BHU, JNU and Jamia Millia Islamia, and to many state, deemed and private universities that have opted in. Candidates choose language, domain and general aptitude papers according to the course they want; each university then uses the scores under its own admission rules.",
+  "frequency": "Once a year, usually in May-June, held over several days and shifts.",
+  "mode": "Online (computer-based test) in recent years. Papers are offered in 13 languages.",
+  "eligibility": {
+    "education": "Passed or appearing in Class 12 (10+2) or equivalent. Subject combinations and minimum marks required are set by each university and programme.",
+    "age": "NTA sets no age limit for appearing; individual universities may have their own rules.",
+    "other": "In recent cycles candidates can choose subjects irrespective of those studied in Class 12, but the university's programme-wise eligibility still applies. Check the university's admission bulletin before choosing papers."
+  },
+  "stages": [
+    "Online application with choice of subjects",
+    "Computer-based test in multiple shifts; scores are normalised across shifts",
+    "NTA scorecard",
+    "Separate registration and counselling at each university (for example DU's CSAS), which prepares its own merit list from CUET scores"
+  ],
+  "pattern": [
+    {
+      "name": "Each subject paper (language, domain or General Aptitude Test)",
+      "sections": "Recent bulletins list 37 papers: 13 languages, 23 domain subjects and one General Aptitude Test. A candidate can choose up to five papers. All questions in a paper are compulsory (the earlier 40-out-of-50 choice was dropped from 2025). Confirm the subject list and limits in the current information bulletin.",
+      "questions": "50 per paper",
+      "marks": "250 per paper",
+      "duration": "60 minutes per paper",
+      "negativeMarking": "1 mark deducted for each wrong answer; 5 marks for each correct answer"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Languages (English and 12 Indian languages)",
+      "subject": "english",
+      "topics": [
+        "Reading comprehension: factual, narrative and literary passages",
+        "Vocabulary: synonyms and antonyms",
+        "Choosing the correct word and sentence",
+        "Rearranging parts of a sentence",
+        "Grammar and usage",
+        "Verbal ability"
+      ]
+    },
+    {
+      "section": "Domain subjects: Science",
+      "subject": "physics",
+      "topics": [
+        "Physics (Class 12 NCERT syllabus)",
+        "Chemistry",
+        "Biology / Biological Science / Biotechnology / Biochemistry",
+        "Mathematics / Applied Mathematics",
+        "Computer Science / Informatics Practices",
+        "Environmental Science",
+        "Agriculture",
+        "Home Science"
+      ]
+    },
+    {
+      "section": "Domain subjects: Commerce",
+      "subject": "accountancy",
+      "topics": [
+        "Accountancy / Book Keeping: partnership accounts, company accounts, financial statement analysis",
+        "Business Studies: management principles, marketing, finance",
+        "Economics / Business Economics: micro, macro and Indian economic development",
+        "Mathematics / Applied Mathematics"
+      ]
+    },
+    {
+      "section": "Domain subjects: Humanities and Social Sciences",
+      "subject": "indian-history",
+      "topics": [
+        "History",
+        "Political Science",
+        "Geography / Geology",
+        "Sociology",
+        "Psychology",
+        "Anthropology",
+        "Economics",
+        "Fine Arts, Performing Arts, Mass Media, Physical Education, Sanskrit and Knowledge Tradition and Practices of India"
+      ]
+    },
+    {
+      "section": "General Aptitude Test",
+      "subject": "general-awareness",
+      "topics": [
+        "General knowledge and current affairs",
+        "General mental ability",
+        "Numerical ability",
+        "Quantitative reasoning: arithmetic, algebra, geometry, mensuration and statistics up to Class 8 level",
+        "Logical and analytical reasoning"
+      ]
+    }
+  ],
+  "subjects": [
+    "english",
+    "general-awareness",
+    "reasoning",
+    "quantitative-aptitude",
+    "mathematics",
+    "physics",
+    "chemistry",
+    "biology",
+    "accountancy",
+    "indian-history",
+    "geography",
+    "indian-polity",
+    "indian-economy"
+  ],
+  "resources": [
+    {
+      "title": "CUET (UG) official website",
+      "url": "https://cuet.nta.nic.in/",
+      "source": "National Testing Agency",
+      "type": "official",
+      "note": "Information bulletin, subject-wise syllabus, application, city slip, admit card, answer keys and scorecard."
+    },
+    {
+      "title": "National Testing Agency",
+      "url": "https://www.nta.ac.in/",
+      "source": "National Testing Agency",
+      "type": "official",
+      "note": "Public notices and links to all NTA examinations."
+    },
+    {
+      "title": "NCERT textbooks",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Domain papers follow the Class 12 syllabus; NCERT textbooks are the base text for every domain subject."
+    },
+    {
+      "title": "SWAYAM",
+      "url": "https://swayam.gov.in/",
+      "source": "Ministry of Education",
+      "type": "course",
+      "note": "Free government courses, including NCERT and NIOS school-level courses, for extra help on Class 11-12 topics."
+    },
+    {
+      "title": "NIOS",
+      "url": "https://www.nios.ac.in/",
+      "source": "National Institute of Open Schooling",
+      "type": "notes",
+      "note": "Free senior secondary study material, a useful second source for domain subjects."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "Decide papers from the eligibility of your target courses, not the other way round. Read the programme-wise subject requirements of each university (for example DU's bulletin) before filling the form.",
+    "Domain papers are set from the Class 12 syllabus. Read the NCERT textbook line by line, including boxes, examples and end-of-chapter exercises.",
+    "All 50 questions are compulsory in 60 minutes with -1 for a wrong answer. Practise full papers at that pace and learn to leave questions you cannot narrow down.",
+    "The language paper is scoring and counts in most merit formulas. Practise reading comprehension and grammar-based questions regularly instead of leaving it to the end.",
+    "Take the General Aptitude Test only if your target course needs it; if it does, practise basic arithmetic and reasoning and follow current affairs for the last six to eight months.",
+    "Scores are normalised across shifts, and after the result every university runs its own counselling. Track each university's registration deadline separately; a good score alone does not create an application."
+  ],
+  "lastVerified": "2026-12-16"
+}

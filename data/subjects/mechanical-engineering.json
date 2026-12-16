@@ -1,0 +1,440 @@
+{
+  "slug": "mechanical-engineering",
+  "name": "Mechanical Engineering",
+  "description": "Core mechanical engineering for SSC JE, RRB JE, ESE, GATE/PSU and ISRO recruitment: mechanics and design, thermal and fluid sciences, and manufacturing and industrial engineering.",
+  "topics": [
+    {
+      "name": "Engineering Mechanics",
+      "points": [
+        "Lami's theorem for three concurrent forces in equilibrium: P/sin(alpha) = Q/sin(beta) = R/sin(gamma), each angle being opposite to its force.",
+        "Limiting friction F = mu N; angle of friction phi = tan^-1(mu); angle of repose equals the angle of friction.",
+        "Second moment of area: rectangle bh^3/12 about the centroidal axis; circle pi d^4/64; triangle bh^3/36 about the centroid and bh^3/12 about the base.",
+        "Parallel axis theorem: I = Ig + A h^2.",
+        "Projectile: range = u^2 sin(2 theta)/g, maximum at 45 degrees; maximum height = u^2 sin^2(theta)/(2g); time of flight = 2u sin(theta)/g.",
+        "Work-energy principle: net work done = change in kinetic energy. Impulse = change in momentum.",
+        "Coefficient of restitution e = relative velocity of separation / relative velocity of approach; e = 1 for perfectly elastic and 0 for perfectly plastic impact.",
+        "Perfect plane truss: m = 2j - 3."
+      ]
+    },
+    {
+      "name": "Strength of Materials",
+      "points": [
+        "E = 2G(1 + mu) = 3K(1 - 2mu) = 9KG/(3K + G).",
+        "Elongation of a bar: PL/(AE); due to self-weight of a prismatic bar: gamma L^2/(2E).",
+        "Thermal stress in a fully restrained bar = E alpha delta-T.",
+        "Principal stresses: (sx + sy)/2 +/- sqrt[((sx - sy)/2)^2 + txy^2]; maximum in-plane shear stress is half the difference of the principal stresses.",
+        "Bending: M/I = sigma/y = E/R. Torsion: T/J = tau/r = G theta/L; power P = 2 pi N T/60.",
+        "Thin cylinder: hoop stress pd/(2t), longitudinal stress pd/(4t). Thin sphere: pd/(4t).",
+        "Strain energy in axial loading = P^2 L/(2AE); suddenly applied load gives twice the static stress.",
+        "Euler's formula applies to long columns; Rankine's formula covers both short and long columns."
+      ]
+    },
+    {
+      "name": "Theory of Machines and Vibrations",
+      "points": [
+        "Degrees of freedom of a planar mechanism (Kutzbach): F = 3(n - 1) - 2j - h. A four-bar chain has F = 1.",
+        "Grashof's law: s + l <= p + q for at least one link to rotate fully.",
+        "Number of instantaneous centres = n(n - 1)/2. Coriolis acceleration = 2 omega v.",
+        "Law of gearing: the common normal at the point of contact passes through the fixed pitch point. Involute profile keeps the pressure angle constant.",
+        "A flywheel limits speed fluctuation within a cycle; a governor regulates mean speed over changing load.",
+        "Natural frequency omega_n = sqrt(k/m); critical damping coefficient = 2 sqrt(km); damping ratio zeta = c/cc.",
+        "Logarithmic decrement = 2 pi zeta / sqrt(1 - zeta^2). Resonance occurs when the forcing frequency equals the natural frequency.",
+        "Static balancing needs zero resultant force; dynamic balancing also needs zero resultant couple."
+      ]
+    },
+    {
+      "name": "Machine Design",
+      "points": [
+        "Failure theories: maximum principal stress (Rankine) for brittle materials; maximum shear stress (Tresca) and distortion energy (von Mises) for ductile materials. Von Mises matches experiments best; Tresca is more conservative.",
+        "Fatigue criteria: Soderberg line (uses yield strength, most conservative), Goodman line (uses ultimate strength), Gerber parabola.",
+        "Endurance limit of steel is roughly half the ultimate tensile strength.",
+        "Rolling bearing life: L10 = (C/P)^k million revolutions, k = 3 for ball bearings and 10/3 for roller bearings.",
+        "Helical spring: shear stress = Kw x 8WD/(pi d^3); stiffness k = G d^4/(8 D^3 n). Springs in series: 1/k = sum of 1/ki; in parallel: k = sum of ki.",
+        "Factor of safety = failure stress / allowable stress (yield for ductile, ultimate for brittle).",
+        "Lewis equation gives beam strength of a gear tooth; the weaker of pinion and gear is the one with the smaller product of allowable stress and form factor.",
+        "Stress concentration factor Kt = maximum stress / nominal stress; it matters most for brittle materials and fatigue loading."
+      ]
+    },
+    {
+      "name": "Fluid Mechanics and Machinery",
+      "points": [
+        "Newton's law of viscosity: tau = mu du/dy. Kinematic viscosity = mu/rho.",
+        "Bernoulli's equation holds for steady, incompressible, inviscid flow along a streamline.",
+        "Laminar pipe flow (Hagen-Poiseuille): pressure drop = 32 mu V L/D^2; maximum velocity = 2 x average velocity; f = 64/Re.",
+        "Darcy-Weisbach: hf = f L V^2/(2 g D). Minor losses are expressed as K V^2/(2g).",
+        "Dimensionless numbers: Reynolds (inertia/viscous), Froude (inertia/gravity), Mach (inertia/elastic), Weber (inertia/surface tension), Euler (pressure/inertia).",
+        "Turbines: Pelton is impulse, for high head and low discharge; Francis is reaction, for medium head; Kaplan is axial-flow reaction, for low head and high discharge.",
+        "Specific speed of a turbine Ns = N sqrt(P)/H^(5/4); of a pump Ns = N sqrt(Q)/H^(3/4).",
+        "Cavitation occurs where local pressure falls below vapour pressure; available NPSH must exceed required NPSH. Centrifugal pumps need priming; reciprocating pumps do not."
+      ]
+    },
+    {
+      "name": "Thermodynamics",
+      "points": [
+        "First law for a closed system: Q - W = delta U. Steady flow energy equation adds enthalpy, kinetic and potential energy terms.",
+        "Carnot efficiency = 1 - TL/TH with temperatures in kelvin; no engine between the same reservoirs can be more efficient.",
+        "COP of refrigerator = QL/W; COP of heat pump = QH/W = COP of refrigerator + 1.",
+        "Clausius inequality: cyclic integral of dQ/T <= 0. Entropy of an isolated system never decreases.",
+        "For air: R = 0.287 kJ/kg K, cp = 1.005 kJ/kg K, cv = 0.718 kJ/kg K, gamma = 1.4.",
+        "Polytropic process pV^n = constant: n = 0 isobaric, n = 1 isothermal, n = gamma adiabatic, n = infinity isochoric.",
+        "Triple point of water: 273.16 K (0.01 degrees C) and about 0.611 kPa. Critical point: about 22.06 MPa and 374 degrees C.",
+        "Intensive properties do not depend on mass (pressure, temperature, density); extensive properties do (volume, energy, entropy)."
+      ]
+    },
+    {
+      "name": "Heat Transfer",
+      "points": [
+        "Fourier's law: q = -k A dT/dx. Thermal resistance of a plane wall = L/(kA); of a cylinder = ln(r2/r1)/(2 pi k L).",
+        "Critical radius of insulation: k/h for a cylinder and 2k/h for a sphere.",
+        "Newton's law of cooling: q = h A (Ts - T_inf).",
+        "Stefan-Boltzmann law: E = sigma T^4 with sigma = 5.67 x 10^-8 W/m2 K4. Wien's law: lambda_max T = 2898 micrometre K.",
+        "Lumped analysis is valid when Biot number hLc/k is below 0.1.",
+        "Nusselt number = hL/k; Prandtl number = mu cp/k; Grashof number governs free convection.",
+        "LMTD = (dT1 - dT2)/ln(dT1/dT2). For the same terminal temperatures a counter-flow exchanger has a higher LMTD than a parallel-flow one.",
+        "Kirchhoff's law: emissivity equals absorptivity for a body in thermal equilibrium."
+      ]
+    },
+    {
+      "name": "IC Engines and Power Cycles",
+      "points": [
+        "Otto cycle efficiency = 1 - 1/r^(gamma - 1); it depends only on compression ratio.",
+        "Diesel cycle efficiency is lower than Otto for the same compression ratio because the cut-off ratio term is greater than 1.",
+        "Same compression ratio and heat input: Otto > Dual > Diesel. Same peak pressure and temperature: Diesel > Dual > Otto.",
+        "Brayton cycle efficiency = 1 - 1/rp^((gamma - 1)/gamma). Regeneration, intercooling and reheating modify gas turbine cycles.",
+        "Rankine cycle: efficiency rises with higher boiler pressure, superheat, lower condenser pressure, reheating and regenerative feed heating.",
+        "SI engines: spark ignition, petrol, compression ratio about 6 to 10, knock limited by octane number. CI engines: compression ignition, diesel, ratio about 16 to 22, rated by cetane number.",
+        "Mechanical efficiency = brake power / indicated power. Brake thermal efficiency = brake power / fuel energy rate.",
+        "Four-stroke engine: one power stroke in two crankshaft revolutions; two-stroke: one in each revolution."
+      ]
+    },
+    {
+      "name": "Refrigeration and Air Conditioning",
+      "points": [
+        "One tonne of refrigeration = 3.517 kW = 211 kJ/min.",
+        "Vapour compression cycle: isentropic compression, constant-pressure condensation, throttling (constant enthalpy), constant-pressure evaporation.",
+        "Sub-cooling the liquid and lowering condenser temperature raise COP; a higher evaporator temperature also raises COP.",
+        "Vapour absorption systems: in ammonia-water, ammonia is the refrigerant; in lithium bromide-water, water is the refrigerant.",
+        "Refrigerant numbers: R-717 ammonia, R-744 carbon dioxide, R-134a tetrafluoroethane, R-22 chlorodifluoromethane.",
+        "Psychrometry: for unsaturated air, dry bulb > wet bulb > dew point; all three are equal at saturation.",
+        "Sensible heating or cooling is a horizontal line on the psychrometric chart (humidity ratio constant).",
+        "Bypass factor of a coil = (exit temperature - coil temperature)/(inlet temperature - coil temperature)."
+      ]
+    },
+    {
+      "name": "Manufacturing and Production Engineering",
+      "points": [
+        "Taylor's tool life equation: V T^n = C. Typical n: about 0.1 to 0.15 for HSS, 0.2 to 0.3 for carbide, higher for ceramics.",
+        "Merchant's relation: 2 phi + beta - alpha = 90 degrees. Chip thickness ratio r = t/tc; tan(phi) = r cos(alpha)/(1 - r sin(alpha)).",
+        "Casting: Chvorinov's rule, solidification time = k (V/A)^2; risers must solidify after the casting. Allowances: shrinkage, machining, draft, distortion.",
+        "Welding: arc voltage-length characteristic V = a + bL; heat input = V I / speed. TIG uses a non-consumable tungsten electrode; MIG uses a consumable wire.",
+        "Metal forming: hot working is done above the recrystallisation temperature; cold working raises strength and hardness by strain hardening.",
+        "Non-traditional machining: EDM (spark erosion, conductive work), ECM (anodic dissolution, no tool wear in theory), USM (abrasive slurry, brittle materials), LBM and EBM (thermal).",
+        "Limits and fits: clearance, transition and interference fits; hole basis system keeps the hole's lower deviation zero (H).",
+        "Iron-carbon diagram: eutectoid at about 0.8% C and 727 degrees C (austenite to pearlite); eutectic at 4.3% C and 1147 degrees C; steels contain up to about 2.1% C."
+      ]
+    },
+    {
+      "name": "Industrial Engineering",
+      "points": [
+        "Economic order quantity = sqrt(2 D Co / Ch); at EOQ, annual ordering cost equals annual carrying cost.",
+        "Break-even quantity = fixed cost / (selling price per unit - variable cost per unit).",
+        "Simple exponential smoothing: F(t+1) = alpha D(t) + (1 - alpha) F(t).",
+        "PERT: te = (to + 4tm + tp)/6, variance = ((tp - to)/6)^2. The critical path is the longest path.",
+        "Standard time = normal time x (1 + allowance fraction); normal time = observed time x rating factor.",
+        "M/M/1 queue with utilisation rho = lambda/mu: mean number in system = rho/(1 - rho); mean number in queue = rho^2/(1 - rho).",
+        "ABC analysis classifies inventory by annual consumption value: A items are few but carry most of the value.",
+        "Johnson's rule sequences n jobs on two machines to minimise makespan."
+      ]
+    },
+    {
+      "name": "Engineering Materials",
+      "points": [
+        "Crystal structures: BCC (alpha iron, chromium, tungsten) has packing factor 0.68 and coordination number 8; FCC (gamma iron, aluminium, copper, nickel) has 0.74 and 12; HCP (zinc, magnesium, titanium) has 0.74 and 12.",
+        "Annealing: slow furnace cooling for softness. Normalising: air cooling for a refined grain. Hardening: quenching to form martensite. Tempering: reheating to reduce brittleness.",
+        "Hardness tests: Brinell (ball), Rockwell (cone or ball, depth-based), Vickers (square pyramid). Toughness tests: Charpy and Izod.",
+        "Cast irons: grey (graphite flakes, good damping), white (cementite, hard and brittle), malleable, nodular or ductile (spheroidal graphite).",
+        "Creep is slow deformation under constant stress at high temperature; fatigue is failure under cyclic stress.",
+        "Stainless steel needs at least about 11 to 12% chromium; 18-8 stainless steel has 18% chromium and 8% nickel.",
+        "Alloying effects: chromium for corrosion and wear resistance, nickel for toughness, tungsten and molybdenum for hot hardness, manganese for hardenability."
+      ]
+    }
+  ],
+  "playlists": [
+    {
+      "title": "Mechanical - Basic Thermodynamics",
+      "channel": "NPTEL (nptelhrd)",
+      "channelUrl": "https://www.youtube.com/user/nptelhrd",
+      "playlistId": "PLD8E646BAB3366BC8",
+      "language": "English",
+      "note": "Prof. S.K. Som, IIT Kharagpur; laws of thermodynamics, entropy, cycles."
+    },
+    {
+      "title": "Mechanical - Fluid Mechanics",
+      "channel": "NPTEL (nptelhrd)",
+      "channelUrl": "https://www.youtube.com/user/nptelhrd",
+      "playlistId": "PLbMVogVj5nJTZJHsH6uLCO00I-ffGyBEm",
+      "language": "English",
+      "note": "Prof. S.K. Som, IIT Kharagpur; full first course in fluid mechanics."
+    },
+    {
+      "title": "Mechanical - Kinematics of Machines",
+      "channel": "NPTEL (nptelhrd)",
+      "channelUrl": "https://www.youtube.com/user/nptelhrd",
+      "playlistId": "PLBEA57F7E7560C8E8",
+      "language": "English",
+      "note": "Prof. Asok Kumar Mallik, IIT Kanpur; mechanisms, cams and gears."
+    },
+    {
+      "title": "Mechanical - Dynamics of Machines",
+      "channel": "NPTEL (nptelhrd)",
+      "channelUrl": "https://www.youtube.com/user/nptelhrd",
+      "playlistId": "PL46AAEDA6ABAFCA78",
+      "language": "English",
+      "note": "NPTEL series on balancing, flywheels, governors and vibrations."
+    },
+    {
+      "title": "Mechanical - Design of Machine Elements",
+      "channel": "NPTEL (nptelhrd)",
+      "channelUrl": "https://www.youtube.com/user/nptelhrd",
+      "playlistId": "PL3D4EECEFAA99D9BE",
+      "language": "English",
+      "note": "IIT Kharagpur lectures on design against static and fatigue loads, joints, shafts, springs."
+    },
+    {
+      "title": "Mechanical - Convective Heat and Mass Transfer",
+      "channel": "NPTEL (nptelhrd)",
+      "channelUrl": "https://www.youtube.com/user/nptelhrd",
+      "playlistId": "PLbMVogVj5nJQ1egblJLMA1gbHs3DYT2uo",
+      "language": "English",
+      "note": "Prof. A.W. Date, IIT Bombay; advanced, for ESE and GATE heat transfer depth."
+    },
+    {
+      "title": "Mechanical - Advanced Manufacturing Processes",
+      "channel": "NPTEL (nptelhrd)",
+      "channelUrl": "https://www.youtube.com/user/nptelhrd",
+      "playlistId": "PLbMVogVj5nJSzoQXmu7dsj9ZKJyZ1P4O8",
+      "language": "English",
+      "note": "Dr. A.K. Sharma, IIT Roorkee; non-traditional machining and modern processes."
+    },
+    {
+      "title": "Fluid Mechanics",
+      "channel": "Adda247 Engineers - AE JE Exams",
+      "channelUrl": "https://www.youtube.com/channel/UCOqpyBqmT-eJsMinC3ggmbw",
+      "playlistId": "PL_Neuu4K0N4RdjhYTpn7TWjImwlqbLkri",
+      "language": "Hinglish",
+      "note": "Fluid mechanics classes pitched at SSC JE level."
+    }
+  ],
+  "resources": [
+    {
+      "title": "GATE 2027: Exam Papers and Syllabus",
+      "url": "https://gate2027.iitm.ac.in/exam_papers_and_syllabus",
+      "source": "IIT Madras (GATE 2027)",
+      "type": "syllabus",
+      "note": "Official paper-wise syllabus PDFs; pick your paper code."
+    },
+    {
+      "title": "GATE 2027 Information Brochure",
+      "url": "https://gate2027.iitm.ac.in/static/doc/IB/GATE2027-IB.pdf",
+      "source": "IIT Madras (GATE 2027)",
+      "type": "official",
+      "note": "Official brochure with paper list, pattern and rules."
+    },
+    {
+      "title": "NPTEL courses on SWAYAM",
+      "url": "https://swayam.gov.in/nc_details/NPTEL",
+      "source": "SWAYAM / NPTEL",
+      "type": "course",
+      "note": "Free IIT and IISc courses; enrol to get lectures, notes and assignments."
+    },
+    {
+      "title": "NPTEL Courses on YouTube",
+      "url": "https://nptel.ac.in/yt-courses",
+      "source": "NPTEL",
+      "type": "course",
+      "note": "NPTEL's index of lecture playlists arranged as YouTube courses."
+    }
+  ],
+  "questions": [
+    {
+      "q": "A Carnot engine works between reservoirs at 600 K and 300 K. Its thermal efficiency is",
+      "options": [
+        "25%",
+        "50%",
+        "66.7%",
+        "75%"
+      ],
+      "answer": 1,
+      "explanation": "Efficiency = 1 - TL/TH = 1 - 300/600 = 0.5.",
+      "topic": "Thermodynamics"
+    },
+    {
+      "q": "An air-standard Otto cycle has a compression ratio of 8 (gamma = 1.4). Its thermal efficiency is about",
+      "options": [
+        "43.5%",
+        "51.2%",
+        "56.5%",
+        "60.2%"
+      ],
+      "answer": 2,
+      "explanation": "Efficiency = 1 - 1/8^0.4 = 1 - 1/2.297 = 0.565.",
+      "topic": "IC Engines and Power Cycles"
+    },
+    {
+      "q": "A thin cylindrical shell of internal diameter 1 m and wall thickness 10 mm carries an internal pressure of 2 MPa. The hoop stress is",
+      "options": [
+        "100 MPa",
+        "50 MPa",
+        "200 MPa",
+        "25 MPa"
+      ],
+      "answer": 0,
+      "explanation": "Hoop stress = pd/(2t) = 2 x 1000/(2 x 10) = 100 MPa. Longitudinal stress is half of this.",
+      "topic": "Strength of Materials"
+    },
+    {
+      "q": "An insulated pipe has insulation of conductivity 0.1 W/m K and an outside heat transfer coefficient of 10 W/m2 K. The critical radius of insulation is",
+      "options": [
+        "1 mm",
+        "5 mm",
+        "20 mm",
+        "10 mm"
+      ],
+      "answer": 3,
+      "explanation": "For a cylinder rc = k/h = 0.1/10 = 0.01 m = 10 mm.",
+      "topic": "Heat Transfer"
+    },
+    {
+      "q": "The number of degrees of freedom of a planar four-bar mechanism is",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 1,
+      "explanation": "F = 3(n - 1) - 2j = 3 x 3 - 2 x 4 = 1.",
+      "topic": "Theory of Machines and Vibrations"
+    },
+    {
+      "q": "A mass of 2 kg hangs on a spring of stiffness 800 N/m. The undamped natural frequency is",
+      "options": [
+        "10 rad/s",
+        "40 rad/s",
+        "20 rad/s",
+        "400 rad/s"
+      ],
+      "answer": 2,
+      "explanation": "omega_n = sqrt(k/m) = sqrt(800/2) = 20 rad/s.",
+      "topic": "Theory of Machines and Vibrations"
+    },
+    {
+      "q": "For a tool with Taylor exponent n = 0.5, doubling the cutting speed changes the tool life to",
+      "options": [
+        "One quarter of the original",
+        "Half of the original",
+        "One eighth of the original",
+        "Twice the original"
+      ],
+      "answer": 0,
+      "explanation": "V T^0.5 = C, so T is proportional to 1/V^2. Doubling V gives T/4.",
+      "topic": "Manufacturing and Production Engineering"
+    },
+    {
+      "q": "Annual demand is 1000 units, ordering cost is Rs 100 per order and carrying cost is Rs 20 per unit per year. The economic order quantity is",
+      "options": [
+        "50 units",
+        "71 units",
+        "141 units",
+        "100 units"
+      ],
+      "answer": 3,
+      "explanation": "EOQ = sqrt(2 x 1000 x 100/20) = sqrt(10000) = 100 units.",
+      "topic": "Industrial Engineering"
+    },
+    {
+      "q": "A refrigerator with a COP of 4 removes heat at 2 kW from the cold space. The power input is",
+      "options": [
+        "8 kW",
+        "0.5 kW",
+        "2 kW",
+        "6 kW"
+      ],
+      "answer": 1,
+      "explanation": "W = QL/COP = 2/4 = 0.5 kW.",
+      "topic": "Refrigeration and Air Conditioning"
+    },
+    {
+      "q": "In fully developed laminar flow through a circular pipe, the ratio of maximum velocity to average velocity is",
+      "options": [
+        "1.5",
+        "1.0",
+        "2.0",
+        "4.0"
+      ],
+      "answer": 2,
+      "explanation": "The velocity profile is parabolic, with centre-line velocity twice the mean.",
+      "topic": "Fluid Mechanics and Machinery"
+    },
+    {
+      "q": "Which turbine is most suitable for a low head and a large discharge?",
+      "options": [
+        "Kaplan turbine",
+        "Pelton wheel",
+        "Francis turbine",
+        "Single-jet impulse turbine"
+      ],
+      "answer": 0,
+      "explanation": "Kaplan is an axial-flow reaction turbine with high specific speed, suited to low heads. Pelton suits high heads.",
+      "topic": "Fluid Mechanics and Machinery"
+    },
+    {
+      "q": "For ductile materials under static loading, the failure theory that agrees best with experiments is the",
+      "options": [
+        "Maximum principal stress theory",
+        "Maximum principal strain theory",
+        "Maximum shear stress theory",
+        "Distortion energy theory"
+      ],
+      "answer": 3,
+      "explanation": "The distortion energy (von Mises) theory fits test data for ductile materials best; Tresca is safe but more conservative.",
+      "topic": "Machine Design"
+    },
+    {
+      "q": "In the iron-carbon system, the eutectoid reaction is",
+      "options": [
+        "Liquid changing to austenite and cementite",
+        "Austenite changing to ferrite and cementite",
+        "Liquid and delta iron changing to austenite",
+        "Ferrite changing to austenite"
+      ],
+      "answer": 1,
+      "explanation": "At about 727 degrees C and 0.8% C, austenite transforms to pearlite, a mixture of ferrite and cementite.",
+      "topic": "Manufacturing and Production Engineering"
+    },
+    {
+      "q": "A 10 kg block rests on a rough horizontal floor with coefficient of static friction 0.3. Taking g = 10 m/s2, the least horizontal force needed to start it moving is",
+      "options": [
+        "3 N",
+        "10 N",
+        "30 N",
+        "100 N"
+      ],
+      "answer": 2,
+      "explanation": "Limiting friction = mu N = 0.3 x 10 x 10 = 30 N.",
+      "topic": "Engineering Mechanics"
+    },
+    {
+      "q": "If the equivalent load on a ball bearing is doubled, its rated life becomes",
+      "options": [
+        "One eighth",
+        "One half",
+        "One quarter",
+        "One sixteenth"
+      ],
+      "answer": 0,
+      "explanation": "L = (C/P)^3 for ball bearings, so doubling P reduces life by a factor of 2^3 = 8.",
+      "topic": "Machine Design"
+    }
+  ]
+}

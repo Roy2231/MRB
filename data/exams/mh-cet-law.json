@@ -1,0 +1,162 @@
+{
+  "slug": "mh-cet-law",
+  "number": 52,
+  "name": "MH CET Law",
+  "fullName": "Maharashtra Common Entrance Test for LL.B. (5-year and 3-year)",
+  "category": "law-liberal-arts",
+  "conductingBody": "State Common Entrance Test Cell, Government of Maharashtra",
+  "officialSite": "https://cetcell.mahacet.org/",
+  "overview": "MH CET Law (MAH-LL.B. CET) is the state entrance test for admission to the five-year integrated LL.B. (after Class 12) and three-year LL.B. (after graduation) courses in government, aided and unaided law colleges in Maharashtra, including Government Law College, Mumbai and ILS Law College, Pune. Two separate tests are held, one for each course.",
+  "frequency": "Once a year for each course, usually between March and May. Dates change each year; check the CET Cell schedule.",
+  "mode": "Online (computer-based test) in English and Marathi",
+  "eligibility": {
+    "education": "Five-year LL.B.: Class 12 (10+2) with at least 45% marks. Three-year LL.B.: a bachelor's degree with at least 45% marks. Lower minimums apply to Maharashtra reserved categories (reported as 40% for SC/ST and 42% for VJNT, SBC and OBC); confirm in the information brochure.",
+    "age": "No upper age limit.",
+    "other": "Candidates from outside Maharashtra can apply for All India seats. Final-year students can appear but must meet the eligibility at the time of admission."
+  },
+  "stages": [
+    "Computer-based entrance test (separate tests for the 5-year and 3-year courses)",
+    "Registration for the Centralised Admission Process (CAP) and document verification",
+    "Merit list, option form and CAP rounds of seat allotment",
+    "Reporting to the allotted college; institute-level rounds for vacant seats"
+  ],
+  "pattern": [
+    {
+      "name": "MAH-LL.B. 5-year CET",
+      "sections": "Legal Aptitude and Legal Reasoning; General Knowledge with Current Affairs; Logical and Analytical Reasoning; English; Basic Mathematics. Since the question count was cut from 150 to 120, the split is reported as 32 + 24 + 32 + 24 + 8; published splits differ between sources, so confirm in the CET Cell brochure.",
+      "questions": "120",
+      "marks": "120",
+      "duration": "2 hours",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "MAH-LL.B. 3-year CET",
+      "sections": "Legal Aptitude and Legal Reasoning; General Knowledge with Current Affairs; Logical and Analytical Reasoning; English. No mathematics section. Section-wise split as per the current brochure.",
+      "questions": "120",
+      "marks": "120",
+      "duration": "2 hours",
+      "negativeMarking": "None"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Legal Aptitude and Legal Reasoning",
+      "subject": "legal-aptitude",
+      "topics": [
+        "Principle-fact questions",
+        "Constitution of India: fundamental rights, duties, directive principles, important articles and amendments",
+        "Law of contracts basics",
+        "Law of torts basics",
+        "Criminal law basics (Bharatiya Nyaya Sanhita and earlier IPC concepts)",
+        "Legal maxims and legal terms",
+        "Landmark judgments",
+        "Family law basics"
+      ]
+    },
+    {
+      "section": "General Knowledge with Current Affairs",
+      "subject": "general-awareness",
+      "topics": [
+        "Indian history and freedom movement",
+        "Geography of India and the world",
+        "Indian polity and governance",
+        "Economy basics",
+        "General science",
+        "National and international current affairs of the past year",
+        "Awards, sports, books and authors",
+        "Maharashtra-related general knowledge"
+      ]
+    },
+    {
+      "section": "Logical and Analytical Reasoning",
+      "subject": "reasoning",
+      "topics": [
+        "Syllogisms",
+        "Analogies and series",
+        "Coding-decoding",
+        "Blood relations and directions",
+        "Seating arrangements and puzzles",
+        "Statement and assumption, statement and conclusion",
+        "Critical reasoning: strengthen and weaken",
+        "Venn diagrams and ranking"
+      ]
+    },
+    {
+      "section": "English",
+      "subject": "english",
+      "topics": [
+        "Reading comprehension",
+        "Vocabulary: synonyms, antonyms, one-word substitution",
+        "Idioms and phrases",
+        "Spotting errors and sentence correction",
+        "Fill in the blanks",
+        "Sentence rearrangement",
+        "Active-passive voice and direct-indirect speech"
+      ]
+    },
+    {
+      "section": "Basic Mathematics (5-year course only)",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Percentages",
+        "Profit and loss",
+        "Ratio and proportion",
+        "Averages",
+        "Time, speed and distance",
+        "Time and work",
+        "Simple and compound interest",
+        "Basic algebra and mensuration (Class 10 level)"
+      ]
+    }
+  ],
+  "subjects": [
+    "legal-aptitude",
+    "reasoning",
+    "general-awareness",
+    "english",
+    "quantitative-aptitude",
+    "indian-polity"
+  ],
+  "resources": [
+    {
+      "title": "State CET Cell, Maharashtra",
+      "url": "https://cetcell.mahacet.org/",
+      "source": "State Common Entrance Test Cell, Maharashtra",
+      "type": "official",
+      "note": "Notices, information brochure with syllabus and marking scheme, hall ticket, results and CAP rounds for LL.B. 5-year and 3-year."
+    },
+    {
+      "title": "India Code: Central and State Acts",
+      "url": "https://www.indiacode.nic.in/",
+      "source": "Legislative Department, Government of India",
+      "type": "official",
+      "note": "Official, up-to-date text of every Central Act (bare acts) with amendments."
+    },
+    {
+      "title": "Legislative Department: Constitution of India and new Acts",
+      "url": "https://legislative.gov.in/",
+      "source": "Ministry of Law and Justice",
+      "type": "official",
+      "note": "Official text of the Constitution of India and recently passed Acts."
+    },
+    {
+      "title": "NCERT textbooks (Classes 1-12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs of all NCERT textbooks."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "There is no negative marking, so attempt all 120 questions. Keep the last few minutes to mark answers for anything left blank.",
+    "Legal Aptitude here is more knowledge-based than CLAT: direct questions on the Constitution, legal maxims, contract, tort and criminal law basics appear. Revise static legal knowledge, not just principle-fact method.",
+    "The paper is easier than CLAT, so cut-offs for the top Mumbai and Pune colleges are high. Accuracy on easy questions matters more than solving the hardest ones.",
+    "Take computer-based mocks, since the test is online and the question palette and timer take some getting used to.",
+    "For the 5-year test, the mathematics section is small and at Class 10 level; revise the standard arithmetic chapters so those marks are not lost.",
+    "Admission is through CAP rounds after the result. Read the CAP notice carefully: seat type (Maharashtra State, All India), document list and option-form deadlines decide the college you get."
+  ],
+  "lastVerified": "2026-12-16"
+}

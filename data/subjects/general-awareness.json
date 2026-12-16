@@ -188,6 +188,41 @@
       "source": "NCERT",
       "type": "book",
       "note": "Social science and science textbooks for Classes 6–10 are the base for most static general awareness questions."
+    },
+    {
+      "title": "Press Information Bureau",
+      "url": "https://www.pib.gov.in/",
+      "source": "Government of India",
+      "type": "website",
+      "note": "Official press releases of the Government of India: schemes, appointments, awards and cabinet decisions."
+    },
+    {
+      "title": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/",
+      "source": "RBI",
+      "type": "official",
+      "note": "Press releases, monetary policy statements and FAQs for banking and financial awareness."
+    },
+    {
+      "title": "Union Budget and Economic Survey",
+      "url": "https://www.indiabudget.gov.in/",
+      "source": "Ministry of Finance",
+      "type": "official",
+      "note": "Budget documents and the Economic Survey, for budget-related current affairs."
+    },
+    {
+      "title": "CDS previous year question papers",
+      "url": "https://www.upsc.gov.in/examinations/previous-question-papers?field_exam_name_value=Combined+Defence+Services+Examination",
+      "source": "UPSC",
+      "type": "previous-papers",
+      "note": "The General Knowledge paper mixes history, geography, polity, economy, science and current affairs."
+    },
+    {
+      "title": "SSC syllabus page",
+      "url": "https://ssc.gov.in/for-candidates/syllabus",
+      "source": "SSC",
+      "type": "syllabus",
+      "note": "Official general awareness syllabus for each SSC exam."
     }
   ],
   "questions": [

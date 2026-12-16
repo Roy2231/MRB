@@ -165,6 +165,41 @@
       "source": "NCERT",
       "type": "book",
       "note": "Economics textbooks for Classes 9–10, 'Indian Economic Development' (Class 11) and 'Introductory Macroeconomics' (Class 12)."
+    },
+    {
+      "title": "NIOS Senior Secondary course material (free lesson PDFs)",
+      "url": "https://nios.ac.in/online-course-material/sr-secondary-courses.aspx",
+      "source": "NIOS",
+      "type": "course",
+      "note": "Economics (318): lesson-wise PDFs on basic economics, national income, money and banking and the Indian economy."
+    },
+    {
+      "title": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/",
+      "source": "RBI",
+      "type": "official",
+      "note": "Current policy rates, monetary policy statements and explanatory FAQs on banking terms."
+    },
+    {
+      "title": "Union Budget and Economic Survey",
+      "url": "https://www.indiabudget.gov.in/",
+      "source": "Ministry of Finance",
+      "type": "official",
+      "note": "Budget at a Glance and the Economic Survey for current deficit figures, tax changes and sector data."
+    },
+    {
+      "title": "NIOS Senior Secondary syllabus and sample question papers",
+      "url": "https://www.nios.ac.in/student-information-section/syllabus-sample-question-paper(sr-secondary).aspx",
+      "source": "NIOS",
+      "type": "pdf",
+      "note": "Syllabus and sample papers for Economics (318), useful for self-testing."
+    },
+    {
+      "title": "CDS previous year question papers",
+      "url": "https://www.upsc.gov.in/examinations/previous-question-papers?field_exam_name_value=Combined+Defence+Services+Examination",
+      "source": "UPSC",
+      "type": "previous-papers",
+      "note": "The General Knowledge paper carries basic economics and Indian economy questions."
     }
   ],
   "questions": [

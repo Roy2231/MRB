@@ -1,0 +1,409 @@
+{
+  "slug": "child-development-pedagogy",
+  "name": "Child Development & Pedagogy",
+  "description": "Child Development and Pedagogy as asked in CTET, state TETs, KVS and NVS teacher recruitment: how children develop and learn, inclusive education, and the pedagogy and assessment that follow from it.",
+  "topics": [
+    {
+      "name": "Growth, Development and its Principles",
+      "points": [
+        "Growth is quantitative (height, weight) and stops at maturity; development is qualitative as well as quantitative and continues through life.",
+        "Development is continuous, orderly and sequential, but its rate differs between children (individual differences).",
+        "Directions: cephalocaudal (head to toe) and proximodistal (centre of the body outwards).",
+        "Development moves from general to specific and from simple to complex.",
+        "Development results from the interaction of heredity and environment; neither works alone.",
+        "Domains are interrelated: physical, cognitive, language, social, emotional and moral.",
+        "Stages: infancy (0-2), early childhood (2-6), later childhood (6-12), adolescence (12-18). Hall called adolescence a period of 'storm and stress'."
+      ]
+    },
+    {
+      "name": "Piaget: Cognitive Development",
+      "points": [
+        "Children actively construct knowledge. Key processes: assimilation (fitting new information into an existing schema), accommodation (changing the schema), equilibration (balance between the two).",
+        "Sensorimotor stage (birth to 2 years): learning through senses and actions; object permanence develops.",
+        "Pre-operational stage (2 to 7): symbolic play, egocentrism, animism, centration, irreversibility; no conservation yet.",
+        "Concrete operational stage (7 to 11): conservation, reversibility, classification, seriation; logic limited to concrete objects.",
+        "Formal operational stage (11 onwards): abstract and hypothetico-deductive reasoning.",
+        "Order of stages is fixed and universal; ages are approximate.",
+        "Classroom meaning: give hands-on activities, discovery learning and tasks matched to the child's stage."
+      ]
+    },
+    {
+      "name": "Vygotsky: Socio-cultural Theory",
+      "points": [
+        "Learning is social first; it leads development. Culture and language are the main tools of thinking.",
+        "Zone of Proximal Development (ZPD): the gap between what a child can do alone and what the child can do with help.",
+        "Scaffolding: temporary support (hints, prompts, modelling) that is withdrawn as the child becomes able.",
+        "More Knowledgeable Other (MKO) can be a teacher, parent or a more able peer.",
+        "Private speech (talking to oneself) guides thinking and later becomes inner speech. Piaget instead saw it as egocentric speech.",
+        "Classroom meaning: group work, peer tutoring, collaborative and cooperative learning.",
+        "Trap: Piaget stresses the individual child's exploration; Vygotsky stresses social interaction."
+      ]
+    },
+    {
+      "name": "Kohlberg: Moral Development",
+      "points": [
+        "Three levels, six stages, studied through moral dilemmas (the Heinz dilemma).",
+        "Pre-conventional level: stage 1 obedience and punishment; stage 2 self-interest or exchange ('you scratch my back').",
+        "Conventional level: stage 3 good boy or good girl (approval of others); stage 4 law and order.",
+        "Post-conventional level: stage 5 social contract; stage 6 universal ethical principles.",
+        "The reasoning behind the answer matters, not the answer itself.",
+        "Carol Gilligan criticised the theory for gender bias and proposed an ethic of care.",
+        "Piaget's earlier idea: heteronomous morality (rules fixed) followed by autonomous morality (rules can be changed by agreement)."
+      ]
+    },
+    {
+      "name": "Intelligence",
+      "points": [
+        "IQ = (mental age / chronological age) x 100. The term IQ was given by William Stern; Binet and Simon made the first intelligence test.",
+        "Spearman: two-factor theory, general factor (g) and specific factors (s).",
+        "Thurstone: seven primary mental abilities. Guilford: structure of intellect with operations, contents and products.",
+        "Gardner's multiple intelligences: linguistic, logical-mathematical, spatial, musical, bodily-kinesthetic, interpersonal, intrapersonal, naturalistic.",
+        "Sternberg's triarchic theory: analytical, creative and practical intelligence.",
+        "Emotional intelligence was popularised by Daniel Goleman.",
+        "Intelligence is multi-dimensional; a single test score should not be used to label a child."
+      ]
+    },
+    {
+      "name": "Language and Thought",
+      "points": [
+        "Chomsky: children are born with a Language Acquisition Device (LAD) and universal grammar.",
+        "Skinner: language is learned through imitation and reinforcement.",
+        "Piaget: thought comes before language. Vygotsky: thought and language start separately and merge around age two.",
+        "Stages: cooing, babbling, one-word (holophrastic), two-word (telegraphic) speech, full sentences.",
+        "Language acquisition is natural and unconscious; language learning is formal and conscious.",
+        "The mother tongue is a resource in the classroom; multilingualism should be treated as a strength.",
+        "Errors are a natural part of language learning and show how the child is thinking."
+      ]
+    },
+    {
+      "name": "Socialisation, Gender and Individual Differences",
+      "points": [
+        "Primary socialisation happens in the family; secondary socialisation through school, peers and media.",
+        "Sex is biological; gender is a social construct. Gender stereotypes are fixed beliefs such as 'boys do not cry'.",
+        "Gender bias in class shows up in textbooks, task allocation and teacher attention; teachers should use gender-neutral language and examples.",
+        "Individual differences arise from heredity, environment, age, sex, socio-economic background and interests.",
+        "Erikson's psychosocial stages for school years: initiative vs guilt (3-6), industry vs inferiority (6-12), identity vs role confusion (adolescence).",
+        "Bronfenbrenner's ecological systems: microsystem, mesosystem, exosystem, macrosystem, chronosystem.",
+        "Teachers should adapt methods and pace to learners rather than expect all children to learn the same way."
+      ]
+    },
+    {
+      "name": "Inclusive Education and Children with Special Needs",
+      "points": [
+        "Inclusion means all children, with and without disabilities, learn together in the regular classroom with needed support. Integration only places the child in school and expects the child to adjust.",
+        "Right to Education Act 2009: free and compulsory education for ages 6 to 14; 25% seats in private unaided schools for disadvantaged groups.",
+        "Rights of Persons with Disabilities Act 2016 recognises 21 disabilities.",
+        "Learning disabilities: dyslexia (reading), dysgraphia (writing), dyscalculia (arithmetic), dyspraxia (motor coordination), aphasia (language loss).",
+        "ADHD: inattention, hyperactivity, impulsivity. Autism: difficulty in social communication and repetitive behaviour.",
+        "Gifted and creative learners need enrichment and open-ended tasks, not just more of the same work.",
+        "Supports: Individualised Education Plan (IEP), Braille and audio material for visual impairment, sign language and visual cues for hearing impairment, flexible assessment."
+      ]
+    },
+    {
+      "name": "Theories of Learning",
+      "points": [
+        "Thorndike (trial and error; cat in a puzzle box): laws of readiness, exercise and effect.",
+        "Pavlov (classical conditioning; dog): a neutral stimulus paired with an unconditioned stimulus becomes a conditioned stimulus.",
+        "Skinner (operant conditioning; rat and pigeon): behaviour is shaped by reinforcement. Negative reinforcement removes something unpleasant and increases behaviour; punishment reduces behaviour.",
+        "Kohler (insight learning; chimpanzee Sultan): sudden understanding of the whole problem; Gestalt view that the whole is more than the sum of parts.",
+        "Bandura (social learning; Bobo doll): observation, imitation and modelling; steps are attention, retention, reproduction, motivation.",
+        "Bruner: discovery learning, spiral curriculum; modes of representation are enactive, iconic and symbolic.",
+        "Ausubel: meaningful reception learning and advance organisers.",
+        "Constructivism: learners build their own knowledge from experience; the teacher is a facilitator."
+      ]
+    },
+    {
+      "name": "Motivation, Emotion and Learning",
+      "points": [
+        "Intrinsic motivation comes from interest and enjoyment; extrinsic motivation comes from rewards, marks or fear of punishment. Intrinsic motivation lasts longer.",
+        "Maslow's hierarchy: physiological, safety, love and belonging, esteem, self-actualisation.",
+        "Factors affecting learning: personal (health, readiness, interest, prior knowledge) and environmental (home, school climate, teaching method).",
+        "Learning is helped by a fear-free classroom, meaningful tasks and feedback on effort.",
+        "Attribution theory (Weiner): learners explain success or failure by ability, effort, task difficulty or luck. Attributing to effort is healthiest.",
+        "Metacognition means thinking about one's own thinking: planning, monitoring and evaluating.",
+        "Children's errors and 'alternative conceptions' are windows into their thinking, not signs of failure."
+      ]
+    },
+    {
+      "name": "Assessment and Evaluation",
+      "points": [
+        "Assessment for learning is formative and continuous; assessment of learning is summative; assessment as learning is self-assessment by the learner.",
+        "Continuous and Comprehensive Evaluation (CCE): continuous means regular; comprehensive covers scholastic and co-scholastic areas.",
+        "Tools: observation, anecdotal records, portfolios, rubrics, checklists, rating scales, projects, oral questions.",
+        "Good questions are open-ended and test higher-order thinking, not only recall.",
+        "A good test is valid (measures what it should), reliable (consistent), objective and usable.",
+        "Diagnostic tests find learning gaps; remedial teaching fills them.",
+        "Assessment should not label, rank or create fear; its purpose is to improve teaching and learning."
+      ]
+    },
+    {
+      "name": "Progressive Education and the National Curriculum Framework",
+      "points": [
+        "Child-centred education: the child's needs, interests and pace are at the centre; learning by doing (John Dewey).",
+        "National Curriculum Framework 2005 guiding principles: connect knowledge to life outside school, move away from rote learning, enrich the curriculum beyond textbooks, make examinations flexible.",
+        "The teacher is a facilitator and co-learner, not only a source of information.",
+        "Activity-based, experiential and inquiry-based learning are preferred to chalk-and-talk.",
+        "Classroom diversity (language, caste, gender, ability) is a resource for learning.",
+        "National Education Policy 2020 introduced the 5+3+3+4 structure and stresses foundational literacy and numeracy.",
+        "Corporal punishment and mental harassment are prohibited under the Right to Education Act 2009."
+      ]
+    }
+  ],
+  "playlists": [
+    {
+      "title": "CTET December 2026 Free Online Classes by Himanshi Singh",
+      "channel": "Let's LEARN",
+      "channelUrl": "https://www.youtube.com/@LetsLEARN2016",
+      "playlistId": "PLydk8qNdwOVSxn4FYQVTgMHg_Dmw63vrP",
+      "language": "Hinglish",
+      "videoCount": 37,
+      "note": "Current-cycle CTET classes with a strong CDP and pedagogy focus."
+    },
+    {
+      "title": "CTET Feb 2026 Free Classes by Himanshi Singh",
+      "channel": "Let's LEARN",
+      "channelUrl": "https://www.youtube.com/@LetsLEARN2016",
+      "playlistId": "PLydk8qNdwOVQ_FArvEEonU4LwjhpPZ6zW",
+      "language": "Hinglish",
+      "videoCount": 27,
+      "note": "Previous-cycle class series; useful for revision and extra questions."
+    },
+    {
+      "title": "Target CTET-2020: CDP Practice Classes",
+      "channel": "Let's LEARN",
+      "channelUrl": "https://www.youtube.com/@LetsLEARN2016",
+      "playlistId": "PLydk8qNdwOVQMogglVLmpu3n2e-I9HB48",
+      "language": "Hinglish",
+      "videoCount": 49,
+      "note": "Topic-wise CDP question practice; older but the syllabus is unchanged in substance."
+    },
+    {
+      "title": "Pedagogy Practice Series for CTET, DSSSB, KVS, REET",
+      "channel": "Let's LEARN",
+      "channelUrl": "https://www.youtube.com/@LetsLEARN2016",
+      "playlistId": "PLydk8qNdwOVR_2Tzx6do5wZCjXR3B2hDj",
+      "language": "Hinglish",
+      "videoCount": 29,
+      "note": "Mixed pedagogy MCQ practice for CTET and other teaching exams."
+    }
+  ],
+  "resources": [
+    {
+      "title": "CTET official website",
+      "url": "https://ctet.nic.in/",
+      "source": "CBSE",
+      "type": "official",
+      "note": "Information bulletin with the official syllabus, plus past question papers and answer keys."
+    },
+    {
+      "title": "BPCC-109 Developmental Psychology, Block 1",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/79110/1/Block-1.pdf",
+      "source": "IGNOU eGyanKosh",
+      "type": "pdf",
+      "note": "Free IGNOU block on life-span development and the theories of Piaget, Erikson and others."
+    },
+    {
+      "title": "CTET CDP syllabus",
+      "url": "https://www.pw.live/teaching/exams/ctet-cdp-syllabus",
+      "source": "Physics Wallah",
+      "type": "website",
+      "note": "Free page with the topic list for the Child Development and Pedagogy section."
+    },
+    {
+      "title": "CTET CDP notes",
+      "url": "https://www.pw.live/teaching/exams/ctet-cdp-notes",
+      "source": "Physics Wallah",
+      "type": "notes",
+      "note": "Free topic-wise notes for CDP."
+    },
+    {
+      "title": "Child Development and Pedagogy study notes",
+      "url": "https://testbook.com/ctet/child-development-and-pedagogy-study-notes",
+      "source": "Testbook",
+      "type": "notes",
+      "note": "Free notes on the main CDP theories and topics."
+    }
+  ],
+  "questions": [
+    {
+      "q": "According to Piaget, object permanence develops during the",
+      "options": [
+        "Sensorimotor stage",
+        "Pre-operational stage",
+        "Concrete operational stage",
+        "Formal operational stage"
+      ],
+      "answer": 0,
+      "explanation": "Object permanence, knowing that objects exist even when out of sight, appears in the sensorimotor stage (birth to about 2 years).",
+      "topic": "Piaget: Cognitive Development"
+    },
+    {
+      "q": "A child understands that the amount of water stays the same when poured from a short wide glass into a tall narrow one. The child is at least in the",
+      "options": [
+        "Sensorimotor stage",
+        "Pre-operational stage",
+        "Concrete operational stage",
+        "Infancy stage"
+      ],
+      "answer": 2,
+      "explanation": "Conservation is achieved in the concrete operational stage (about 7 to 11 years).",
+      "topic": "Piaget: Cognitive Development"
+    },
+    {
+      "q": "The Zone of Proximal Development is the gap between",
+      "options": [
+        "A child's mental age and chronological age",
+        "What a child can do alone and what the child can do with help",
+        "A child's home language and school language",
+        "What is taught and what is assessed"
+      ],
+      "answer": 1,
+      "explanation": "Vygotsky defined ZPD as the distance between independent performance and performance with guidance from a more knowledgeable other.",
+      "topic": "Vygotsky: Socio-cultural Theory"
+    },
+    {
+      "q": "A child says stealing is wrong 'because good children do not steal and people will think badly of me'. In Kohlberg's theory this reasoning belongs to the",
+      "options": [
+        "Pre-conventional level",
+        "Conventional level",
+        "Post-conventional level",
+        "Pre-moral level"
+      ],
+      "answer": 1,
+      "explanation": "Seeking approval of others is stage 3 (good boy or good girl orientation), which lies in the conventional level.",
+      "topic": "Kohlberg: Moral Development"
+    },
+    {
+      "q": "Development that proceeds from head to toe follows the",
+      "options": [
+        "Proximodistal principle",
+        "Principle of individual differences",
+        "Principle of integration",
+        "Cephalocaudal principle"
+      ],
+      "answer": 3,
+      "explanation": "Cephalocaudal means head to tail; proximodistal means from the centre of the body outwards.",
+      "topic": "Growth, Development and its Principles"
+    },
+    {
+      "q": "In Gardner's theory, a learner who understands her own feelings, strengths and motives well shows high",
+      "options": [
+        "Interpersonal intelligence",
+        "Linguistic intelligence",
+        "Intrapersonal intelligence",
+        "Spatial intelligence"
+      ],
+      "answer": 2,
+      "explanation": "Intrapersonal intelligence is understanding oneself; interpersonal intelligence is understanding others.",
+      "topic": "Intelligence"
+    },
+    {
+      "q": "The 'law of effect' was given by",
+      "options": [
+        "Thorndike",
+        "Pavlov",
+        "Skinner",
+        "Kohler"
+      ],
+      "answer": 0,
+      "explanation": "Thorndike's laws of learning are readiness, exercise and effect.",
+      "topic": "Theories of Learning"
+    },
+    {
+      "q": "A teacher stops giving extra homework when the class behaves well, and good behaviour increases. This is an example of",
+      "options": [
+        "Positive reinforcement",
+        "Punishment",
+        "Extinction",
+        "Negative reinforcement"
+      ],
+      "answer": 3,
+      "explanation": "Removing an unpleasant stimulus to increase a behaviour is negative reinforcement; it is not punishment, which reduces behaviour.",
+      "topic": "Theories of Learning"
+    },
+    {
+      "q": "Dyscalculia is a learning disability mainly related to",
+      "options": [
+        "Reading",
+        "Arithmetic and number sense",
+        "Handwriting",
+        "Speech"
+      ],
+      "answer": 1,
+      "explanation": "Dyscalculia affects number sense and calculation; dyslexia affects reading and dysgraphia affects writing.",
+      "topic": "Inclusive Education and Children with Special Needs"
+    },
+    {
+      "q": "The Right of Children to Free and Compulsory Education Act 2009 covers children aged",
+      "options": [
+        "3 to 14 years",
+        "5 to 16 years",
+        "6 to 14 years",
+        "6 to 18 years"
+      ],
+      "answer": 2,
+      "explanation": "The Act guarantees free and compulsory elementary education to children aged 6 to 14.",
+      "topic": "Inclusive Education and Children with Special Needs"
+    },
+    {
+      "q": "'Assessment for learning' is best described as",
+      "options": [
+        "Formative assessment used during teaching to improve learning",
+        "A year-end examination",
+        "A test used to rank students",
+        "An entrance test"
+      ],
+      "answer": 0,
+      "explanation": "Assessment for learning is formative; assessment of learning is summative.",
+      "topic": "Assessment and Evaluation"
+    },
+    {
+      "q": "Inclusive education means",
+      "options": [
+        "Separate schools for children with disabilities",
+        "All children learning together in regular classrooms with the support they need",
+        "Admitting only gifted children",
+        "Teaching the same content in the same way to everyone"
+      ],
+      "answer": 1,
+      "explanation": "Inclusion changes the school to fit every child, including children with disabilities, rather than separating them.",
+      "topic": "Inclusive Education and Children with Special Needs"
+    },
+    {
+      "q": "The idea of a 'Language Acquisition Device' was proposed by",
+      "options": [
+        "Skinner",
+        "Piaget",
+        "Vygotsky",
+        "Chomsky"
+      ],
+      "answer": 3,
+      "explanation": "Chomsky argued that children have an inborn capacity for language, the LAD.",
+      "topic": "Language and Thought"
+    },
+    {
+      "q": "Learning by observing and imitating a model is central to the theory of",
+      "options": [
+        "Pavlov",
+        "Thorndike",
+        "Bandura",
+        "Kohler"
+      ],
+      "answer": 2,
+      "explanation": "Bandura's social learning theory, shown in the Bobo doll experiment, stresses observation and modelling.",
+      "topic": "Theories of Learning"
+    },
+    {
+      "q": "Which is an example of intrinsic motivation?",
+      "options": [
+        "Reading a story book because one enjoys it",
+        "Studying to win a prize",
+        "Finishing homework to avoid scolding",
+        "Practising sums to get a star from the teacher"
+      ],
+      "answer": 0,
+      "explanation": "Intrinsic motivation comes from interest in the activity itself; the other options depend on external reward or punishment.",
+      "topic": "Motivation, Emotion and Learning"
+    }
+  ]
+}

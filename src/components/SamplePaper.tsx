@@ -307,7 +307,7 @@ export default function SamplePaper({
                     i === at
                       ? "bg-accent text-[var(--accent-ink)] border-accent"
                       : flags[i]
-                        ? "bg-[var(--lemon)] text-[#131a30] border-transparent"
+                        ? "bg-[var(--lemon)] text-[#1d1a15] border-transparent"
                         : answers[i] !== null
                           ? "bg-[var(--good-soft)] border-good"
                           : "border-edge-strong hover:bg-surface-2";

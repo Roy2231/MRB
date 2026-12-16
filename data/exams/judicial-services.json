@@ -1,0 +1,200 @@
+{
+  "slug": "judicial-services",
+  "number": 53,
+  "name": "Judicial Services Exams (PCS-J)",
+  "fullName": "State Judicial Services Examination for Civil Judge (Junior Division) / Judicial Magistrate",
+  "category": "law-liberal-arts",
+  "conductingBody": "State Public Service Commission or the High Court of each State (varies by State)",
+  "officialSite": "https://uppsc.up.nic.in/",
+  "overview": "Each State recruits its entry-level judges (Civil Judge, Junior Division / Judicial Magistrate First Class) through its own judicial service examination, known as PCS-J in Uttar Pradesh and by similar names elsewhere. Depending on the State, the High Court or the State Public Service Commission holds it. Nearly all States follow the same three stages: an objective preliminary test, a written mains and a viva-voce. The official site shown is UPPSC as one example; use the site of the State you are applying to.",
+  "frequency": "No fixed calendar. Each State notifies when vacancies arise, roughly once every one to two years in the larger States.",
+  "mode": "Prelims: objective (OMR or computer-based, by State). Mains: pen-and-paper descriptive. Then an in-person interview.",
+  "eligibility": {
+    "education": "LL.B. degree (three-year or five-year) recognised by the Bar Council of India. Most States also require enrolment as an advocate under the Advocates Act, 1961.",
+    "age": "Varies by State; commonly a minimum of 21 or 22 years and an upper limit around 35 years, with relaxation for reserved categories as per State rules.",
+    "other": "Practice requirement: on 20 May 2025 the Supreme Court restored a minimum of three years' practice at the Bar for Civil Judge (Junior Division) candidates. A Supreme Court order of 21 August 2026 is reported to have modified this to one year of practice for notifications issued on or after 1 April 2027, with no prior practice needed for notifications issued between 20 May 2025 and 31 March 2027. Rely on the text of the State notification and service rules. Many States also require knowledge of the local language and script."
+  },
+  "stages": [
+    "Preliminary examination (objective, screening only; marks usually not counted in the final merit)",
+    "Main examination (descriptive papers on civil law, criminal law, language and, in many States, general knowledge and judgment writing)",
+    "Viva-voce / interview",
+    "Final merit list from mains and interview marks; medical examination and verification"
+  ],
+  "pattern": [
+    {
+      "name": "Preliminary examination",
+      "sections": "Objective multiple-choice paper(s) on law, plus general knowledge in most States. For example, Uttar Pradesh has traditionally held two papers (General Knowledge and Law), while Delhi holds a single paper. Number of papers and questions varies by State.",
+      "questions": "Varies by State",
+      "marks": "Varies by State",
+      "duration": "Typically 2 hours per paper",
+      "negativeMarking": "Varies: some States deduct marks (for example 0.25 or 0.5 per wrong answer), others have none; minimum qualifying marks are common"
+    },
+    {
+      "name": "Main examination",
+      "sections": "Descriptive papers: Civil Law (substantive and procedural), Criminal Law (substantive, procedure and evidence), language papers (English and the State's official language: essay, translation, precis) and, in several States, General Knowledge and local laws. Judgment and order writing is tested in many States.",
+      "questions": "Varies by State",
+      "marks": "Varies by State; several hundred marks in total",
+      "duration": "Typically 3 hours per paper",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Viva-voce",
+      "sections": "Personal interview before a board that usually includes High Court judges; tests legal knowledge, temperament and suitability. Several States require minimum marks in the interview.",
+      "marks": "Varies by State"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Constitutional Law",
+      "subject": "indian-polity",
+      "topics": [
+        "Preamble, fundamental rights, directive principles and duties",
+        "Union and State judiciary; appointment and removal of judges",
+        "Writ jurisdiction: Articles 32 and 226",
+        "Centre-State relations",
+        "Emergency provisions and amendment",
+        "Landmark constitutional judgments"
+      ]
+    },
+    {
+      "section": "Civil Law: substantive",
+      "subject": "legal-aptitude",
+      "topics": [
+        "Indian Contract Act, 1872",
+        "Specific Relief Act, 1963",
+        "Transfer of Property Act, 1882",
+        "Law of torts",
+        "Sale of Goods Act and Partnership Act",
+        "Hindu law and Muslim law",
+        "Limitation Act, 1963",
+        "State rent, land revenue and local laws"
+      ]
+    },
+    {
+      "section": "Civil Procedure",
+      "topics": [
+        "Code of Civil Procedure, 1908: jurisdiction, res judicata, res sub judice",
+        "Pleadings: plaint and written statement",
+        "Parties, framing of issues, summons",
+        "Interim orders: temporary injunction, receiver, attachment",
+        "Decree, judgment and execution",
+        "Appeals, reference, review and revision",
+        "Framing of issues and judgment writing"
+      ]
+    },
+    {
+      "section": "Criminal Law and Procedure",
+      "subject": "legal-aptitude",
+      "topics": [
+        "Bharatiya Nyaya Sanhita, 2023 (and corresponding IPC provisions)",
+        "General exceptions, joint liability, abetment, conspiracy, attempt",
+        "Offences against the body, property, women and public tranquillity",
+        "Bharatiya Nagarik Suraksha Sanhita, 2023 (and CrPC): FIR, arrest, bail, charge, trial, appeals",
+        "Maintenance of wives, children and parents",
+        "Framing of charge and criminal judgment writing",
+        "Negotiable Instruments Act: dishonour of cheques"
+      ]
+    },
+    {
+      "section": "Law of Evidence",
+      "topics": [
+        "Bharatiya Sakshya Adhiniyam, 2023 (and Indian Evidence Act, 1872)",
+        "Relevancy of facts",
+        "Admissions and confessions",
+        "Dying declaration",
+        "Documentary and electronic evidence",
+        "Burden of proof and presumptions",
+        "Estoppel",
+        "Examination of witnesses"
+      ]
+    },
+    {
+      "section": "Language papers",
+      "subject": "english",
+      "topics": [
+        "Essay in English",
+        "Precis writing",
+        "Translation between English and the State language",
+        "Grammar and usage",
+        "Essay or composition in the State's official language"
+      ]
+    },
+    {
+      "section": "General Knowledge and Current Affairs",
+      "subject": "general-awareness",
+      "topics": [
+        "Current national and international events",
+        "Indian history and culture",
+        "Geography of India",
+        "Indian polity and economy",
+        "Science and technology",
+        "Recent legislation and legal developments",
+        "State-specific general knowledge"
+      ]
+    }
+  ],
+  "subjects": [
+    "legal-aptitude",
+    "indian-polity",
+    "general-awareness",
+    "english",
+    "hindi",
+    "indian-history"
+  ],
+  "resources": [
+    {
+      "title": "Uttar Pradesh Public Service Commission (UP PCS-J)",
+      "url": "https://uppsc.up.nic.in/",
+      "source": "UPPSC",
+      "type": "official",
+      "note": "Example of a commission-conducted exam: notifications, syllabus and earlier papers for UP Judicial Service Civil Judge (Junior Division)."
+    },
+    {
+      "title": "Delhi High Court (Delhi Judicial Service)",
+      "url": "https://delhihighcourt.nic.in/",
+      "source": "High Court of Delhi",
+      "type": "official",
+      "note": "Example of a High Court-conducted exam: recruitment notices and results for the Delhi Judicial Service."
+    },
+    {
+      "title": "India Code: Central and State Acts",
+      "url": "https://www.indiacode.nic.in/",
+      "source": "Legislative Department, Government of India",
+      "type": "official",
+      "note": "Official, up-to-date text of every Central Act (bare acts) with amendments."
+    },
+    {
+      "title": "Legislative Department: Constitution of India and new Acts",
+      "url": "https://legislative.gov.in/",
+      "source": "Ministry of Law and Justice",
+      "type": "official",
+      "note": "Official text of the Constitution of India and recently passed Acts."
+    },
+    {
+      "title": "Supreme Court judgment of 20 May 2025 on the practice requirement (PDF)",
+      "url": "https://api.sci.gov.in/supremecourt/1989/60181/60181_1989_1_1501_61910_Judgement_20-May-2025.pdf",
+      "source": "Supreme Court of India",
+      "type": "pdf",
+      "note": "All India Judges Association matter: the judgment that restored the minimum practice condition for Civil Judge (Junior Division). Later orders have modified it; read with the current notification."
+    },
+    {
+      "title": "Supreme Court of India: judgments",
+      "url": "https://www.sci.gov.in/",
+      "source": "Supreme Court of India",
+      "type": "official",
+      "note": "Full text of judgments for case-law preparation."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "Bare acts are the main source. Read each section with its illustrations, provisos and explanations from India Code; prelims questions are often lifted directly from the wording of sections.",
+    "Since 1 July 2024 the Bharatiya Nyaya Sanhita, BNSS and Bharatiya Sakshya Adhiniyam apply. Prepare the new section numbers with a comparison table to the IPC, CrPC and Evidence Act, since older cases and some questions still cite the old numbers.",
+    "Pick one or two target States and read their notification and rules first: local laws, the language paper and the eligibility conditions differ a lot between States.",
+    "Mains is descriptive. Practise writing answers that state the provision, explain it, cite one or two leading cases and conclude. Practise judgment writing and framing of issues and charges where your State tests them.",
+    "The language paper (translation, essay, precis) often decides rank and is neglected. Practise translation in both directions every week.",
+    "Solve previous years' papers of your target State; commissions and High Courts repeat themes, and the papers show the depth expected in each subject."
+  ],
+  "lastVerified": "2026-12-16"
+}

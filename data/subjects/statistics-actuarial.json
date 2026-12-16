@@ -1,0 +1,455 @@
+{
+  "slug": "statistics-actuarial",
+  "name": "Statistics, Probability & Actuarial Mathematics",
+  "description": "Probability, statistics and supporting mathematics for the ISI admission test and the Actuarial Common Entrance Test (ACET) of the Institute of Actuaries of India, with the basics of financial mathematics.",
+  "topics": [
+    {
+      "name": "Counting, Sets and Basic Algebra",
+      "points": [
+        "Permutations: nPr = n!/(n - r)!. Combinations: nCr = n!/(r!(n - r)!). nCr = nC(n-r); nCr + nC(r-1) = (n+1)Cr.",
+        "Arrangements of n objects with repeats: n!/(p! q! r! ...). Circular arrangements of n distinct objects: (n - 1)!.",
+        "Inclusion-exclusion: |A or B| = |A| + |B| - |A and B|. Non-negative integer solutions of x1 + ... + xk = n: C(n + k - 1, k - 1).",
+        "Binomial theorem: (1 + x)^n = sum of nCr x^r; sum of all coefficients is 2^n.",
+        "AP: nth term a + (n - 1)d, sum n(2a + (n - 1)d)/2. GP: sum a(r^n - 1)/(r - 1); infinite sum a/(1 - r) for |r| < 1.",
+        "Sums: 1 + 2 + ... + n = n(n + 1)/2; sum of squares n(n + 1)(2n + 1)/6; sum of cubes [n(n + 1)/2]^2.",
+        "AM >= GM >= HM for positive numbers, with equality only when all are equal.",
+        "Number of divisors of p^a q^b r^c is (a + 1)(b + 1)(c + 1). Fermat's little theorem: a^(p-1) = 1 (mod p) for prime p not dividing a."
+      ]
+    },
+    {
+      "name": "Probability Fundamentals",
+      "points": [
+        "Axioms: 0 <= P(A) <= 1, P(sample space) = 1, additivity for disjoint events. P(A or B) = P(A) + P(B) - P(A and B).",
+        "Conditional probability: P(A | B) = P(A and B)/P(B).",
+        "Independence: P(A and B) = P(A)P(B). Mutually exclusive events with positive probability are never independent.",
+        "Total probability: P(B) = sum of P(B | Ai)P(Ai) over a partition.",
+        "Bayes' theorem: P(Ai | B) = P(B | Ai)P(Ai)/P(B).",
+        "P(at least one) = 1 - P(none) is usually the quickest route.",
+        "Pairwise independence does not imply mutual independence.",
+        "For two dice there are 36 equally likely outcomes; sums 2 to 12 have 1, 2, 3, 4, 5, 6, 5, 4, 3, 2, 1 ways."
+      ]
+    },
+    {
+      "name": "Random Variables and Expectation",
+      "points": [
+        "E(aX + b) = aE(X) + b; Var(aX + b) = a^2 Var(X); Var(X) = E(X^2) - [E(X)]^2.",
+        "E(X + Y) = E(X) + E(Y) always. Var(X + Y) = Var(X) + Var(Y) + 2Cov(X, Y); Var(X - Y) has -2Cov.",
+        "Cov(X, Y) = E(XY) - E(X)E(Y). Independence implies zero covariance, not the reverse.",
+        "A density integrates to 1; the CDF F(x) = P(X <= x) is non-decreasing and right-continuous.",
+        "Moment generating function M(t) = E(e^(tX)); the rth derivative at 0 gives E(X^r). The MGF of a sum of independent variables is the product of the MGFs.",
+        "Tower rule: E(X) = E[E(X | Y)]. Var(X) = E[Var(X | Y)] + Var[E(X | Y)].",
+        "Markov: P(X >= a) <= E(X)/a for X >= 0. Chebyshev: P(|X - mu| >= k sigma) <= 1/k^2.",
+        "For non-negative integer X, E(X) = sum over k >= 1 of P(X >= k)."
+      ]
+    },
+    {
+      "name": "Discrete Distributions",
+      "points": [
+        "Bernoulli(p): mean p, variance p(1 - p).",
+        "Binomial(n, p): P(X = k) = nCk p^k q^(n-k); mean np, variance npq (variance < mean).",
+        "Poisson(lambda): P(X = k) = e^(-lambda) lambda^k/k!; mean = variance = lambda. It is the limit of the binomial as n grows with np fixed.",
+        "Geometric (trials until first success): P(X = k) = q^(k-1) p; mean 1/p, variance q/p^2; it is memoryless.",
+        "Negative binomial (trials until rth success): mean r/p, variance rq/p^2.",
+        "Hypergeometric (sampling without replacement): mean nK/N.",
+        "Sums of independent Poisson variables are Poisson with the rates added; sums of independent binomials with the same p are binomial.",
+        "Discrete uniform on 1..n: mean (n + 1)/2, variance (n^2 - 1)/12."
+      ]
+    },
+    {
+      "name": "Continuous Distributions",
+      "points": [
+        "Uniform(a, b): mean (a + b)/2, variance (b - a)^2/12.",
+        "Exponential(rate lambda): density lambda e^(-lambda x), P(X > x) = e^(-lambda x), mean 1/lambda, variance 1/lambda^2; memoryless.",
+        "Normal(mu, sigma^2): about 68.3%, 95.4% and 99.7% of values lie within 1, 2 and 3 standard deviations. Standardise with Z = (X - mu)/sigma.",
+        "Linear combinations of independent normal variables are normal.",
+        "Gamma(alpha, rate lambda): mean alpha/lambda, variance alpha/lambda^2; the sum of n independent exponentials is gamma with alpha = n.",
+        "Chi-square with k degrees of freedom: sum of k squared standard normals; mean k, variance 2k.",
+        "Student's t with v degrees of freedom is symmetric about 0 with heavier tails than the normal; variance v/(v - 2) for v > 2.",
+        "Beta(a, b) on (0, 1): mean a/(a + b). Normal MGF: exp(mu t + sigma^2 t^2/2)."
+      ]
+    },
+    {
+      "name": "Descriptive Statistics",
+      "points": [
+        "Mean uses every value and is pulled by outliers; median is the middle value; mode is the most frequent value.",
+        "For moderately skewed data: mode is approximately 3 x median - 2 x mean. Positive skew: mean > median > mode.",
+        "Variance is the mean squared deviation from the mean; standard deviation is its square root. Adding a constant leaves it unchanged; multiplying by c multiplies the SD by |c|.",
+        "Coefficient of variation = (SD/mean) x 100; it compares variability across data sets with different units.",
+        "Quartiles divide ordered data into four parts; interquartile range = Q3 - Q1.",
+        "Combined mean of two groups = (n1 x mean1 + n2 x mean2)/(n1 + n2).",
+        "Kurtosis of the normal distribution is 3 (mesokurtic); above 3 is leptokurtic, below 3 platykurtic.",
+        "The sum of deviations from the mean is zero; the sum of squared deviations is least about the mean; the sum of absolute deviations is least about the median."
+      ]
+    },
+    {
+      "name": "Correlation and Regression",
+      "points": [
+        "Pearson's r = Cov(X, Y)/(SD of X x SD of Y); it lies between -1 and 1 and measures only linear association.",
+        "r does not change with shift of origin or positive change of scale.",
+        "Regression of y on x: slope b_yx = r SD_y/SD_x. Regression of x on y: b_xy = r SD_x/SD_y.",
+        "r^2 = b_yx x b_xy, and r takes the common sign of the two coefficients. Both coefficients cannot exceed 1 in magnitude together.",
+        "The two regression lines cross at (mean of x, mean of y); they coincide when r = +1 or -1 and are perpendicular when r = 0.",
+        "Coefficient of determination r^2 is the share of variance explained by the linear fit.",
+        "Spearman's rank correlation = 1 - 6 sum(d^2)/(n(n^2 - 1)) when there are no ties.",
+        "Correlation does not imply causation."
+      ]
+    },
+    {
+      "name": "Sampling Distributions and Limit Theorems",
+      "points": [
+        "For a random sample of size n from a population with variance sigma^2: E(sample mean) = mu and its standard error = sigma/sqrt(n).",
+        "Sample variance with divisor n - 1 is unbiased for sigma^2.",
+        "For normal samples: (n - 1)S^2/sigma^2 is chi-square with n - 1 degrees of freedom, independent of the sample mean; (sample mean - mu)/(S/sqrt(n)) is t with n - 1 degrees of freedom.",
+        "A ratio of two independent chi-squares, each divided by its degrees of freedom, follows an F distribution.",
+        "Weak law of large numbers: the sample mean converges in probability to mu.",
+        "Central limit theorem: the standardised sample mean tends to the standard normal as n grows, whatever the population (finite variance needed).",
+        "Simple random sampling without replacement: Var(sample mean) = (1 - n/N) S^2/n; the factor (1 - n/N) is the finite population correction.",
+        "Normal approximation to the binomial works when np and nq are both reasonably large; use a continuity correction of 0.5."
+      ]
+    },
+    {
+      "name": "Estimation",
+      "points": [
+        "Unbiased: E(estimator) = parameter. Consistent: converges to the parameter as n grows. Efficient: smallest variance among unbiased estimators.",
+        "Mean squared error = variance + bias^2.",
+        "A sufficient statistic carries all the sample information about the parameter (factorisation theorem).",
+        "Maximum likelihood estimates: Bernoulli p is the sample proportion; Poisson lambda is the sample mean; exponential rate is 1/sample mean; normal mean is the sample mean and normal variance uses divisor n (biased).",
+        "For Uniform(0, theta), the MLE is the sample maximum, which is biased: its expectation is n theta/(n + 1).",
+        "Cramer-Rao lower bound: the variance of an unbiased estimator is at least 1/(n I(theta)).",
+        "Confidence interval for a mean with known sigma: sample mean +/- z sigma/sqrt(n); z = 1.645, 1.96 and 2.576 for 90%, 95% and 99%.",
+        "With sigma unknown and a small normal sample, use the t distribution with n - 1 degrees of freedom."
+      ]
+    },
+    {
+      "name": "Hypothesis Testing",
+      "points": [
+        "Type I error: rejecting a true null hypothesis (probability alpha, the significance level). Type II error: not rejecting a false null (probability beta). Power = 1 - beta.",
+        "p-value: the probability, under the null, of a result at least as extreme as the one observed; reject if p-value <= alpha.",
+        "For fixed n, reducing alpha increases beta; both fall only if n increases.",
+        "z-test for a mean with known variance or large samples; t-test for small normal samples with unknown variance; paired t-test for matched pairs.",
+        "Chi-square goodness of fit: degrees of freedom = classes - 1 - parameters estimated. Test of independence in an r x c table: (r - 1)(c - 1).",
+        "F-test compares two variances and is the basis of analysis of variance.",
+        "Neyman-Pearson lemma: the likelihood ratio test is most powerful for a simple null against a simple alternative.",
+        "A statistically significant result need not be practically important, especially with large samples."
+      ]
+    },
+    {
+      "name": "Calculus and Matrices",
+      "points": [
+        "Standard limits: sin(x)/x tends to 1 as x tends to 0; (1 + 1/n)^n tends to e; (e^x - 1)/x tends to 1; (a^x - 1)/x tends to ln a.",
+        "Derivatives: product rule, quotient rule, chain rule. A stationary point with positive second derivative is a local minimum.",
+        "Integration by parts: integral of u dv = uv - integral of v du. Integral of 1/x is ln|x|.",
+        "Gaussian integral: integral of e^(-x^2/2) over the real line = sqrt(2 pi). Gamma(n) = (n - 1)! and Gamma(1/2) = sqrt(pi).",
+        "Series: e^x = sum of x^n/n!; ln(1 + x) = x - x^2/2 + x^3/3 - ... for -1 < x <= 1; geometric series 1/(1 - x) for |x| < 1.",
+        "Determinant: det(AB) = det(A)det(B); det(kA) = k^n det(A) for an n x n matrix; A is invertible if and only if det(A) is non-zero.",
+        "Rank-nullity: rank + nullity = number of columns. A system Ax = b is consistent if rank(A) = rank([A | b]).",
+        "Eigenvalues: their sum is the trace and their product the determinant; a symmetric matrix has real eigenvalues."
+      ]
+    },
+    {
+      "name": "Financial Mathematics",
+      "points": [
+        "Simple interest: A = P(1 + in). Compound interest: A = P(1 + i)^n.",
+        "Nominal rate i(m) convertible m times a year: effective annual rate = (1 + i(m)/m)^m - 1.",
+        "Discount factor v = 1/(1 + i). Rate of discount d = i/(1 + i) = 1 - v. Force of interest delta = ln(1 + i).",
+        "Annuity-immediate (payments at period ends): present value a_n = (1 - v^n)/i; accumulated value s_n = ((1 + i)^n - 1)/i.",
+        "Annuity-due (payments at period starts): present value = (1 - v^n)/d = (1 + i) a_n.",
+        "Perpetuity: present value 1/i if paid in arrear, 1/d if paid in advance.",
+        "Rule of 72: money doubles in roughly 72/(rate in per cent) years.",
+        "Net present value discounts all cash flows at a chosen rate; the internal rate of return is the rate that makes NPV zero."
+      ]
+    }
+  ],
+  "playlists": [
+    {
+      "title": "MIT RES.6-012 Introduction to Probability, Spring 2018",
+      "channel": "MIT OpenCourseWare",
+      "channelUrl": "https://www.youtube.com/@mitocw",
+      "playlistId": "PLUl4u3cNGP60hI9ATjSFgLZpbNJ7myAg6",
+      "language": "English",
+      "note": "John Tsitsiklis and Patrick Jaillet; short segments covering a full first course in probability."
+    },
+    {
+      "title": "MIT 6.041SC Probabilistic Systems Analysis and Applied Probability, Fall 2013",
+      "channel": "MIT OpenCourseWare",
+      "channelUrl": "https://www.youtube.com/@mitocw",
+      "playlistId": "PLUl4u3cNGP60A3XMwZ5sep719_nh95qOe",
+      "language": "English",
+      "note": "Full lectures plus recitation problem-solving videos."
+    },
+    {
+      "title": "MIT 6.041 Probabilistic Systems Analysis and Applied Probability",
+      "channel": "MIT OpenCourseWare",
+      "channelUrl": "https://www.youtube.com/@mitocw",
+      "playlistId": "PLUl4u3cNGP61MdtwGTqZA0MreSaDybji8",
+      "language": "English",
+      "note": "The classic 25-lecture probability course from Fall 2010."
+    },
+    {
+      "title": "MIT 18.650 Statistics for Applications, Fall 2016",
+      "channel": "MIT OpenCourseWare",
+      "channelUrl": "https://www.youtube.com/@mitocw",
+      "playlistId": "PLUl4u3cNGP60uVBMaoNERc6knT_MgPKS0",
+      "language": "English",
+      "note": "Philippe Rigollet; estimation, testing and regression with mathematical rigour."
+    },
+    {
+      "title": "Statistics",
+      "channel": "Khan Academy",
+      "channelUrl": "https://www.youtube.com/user/khanacademy",
+      "playlistId": "PL1328115D3D8A2566",
+      "language": "English",
+      "note": "Gentle introduction from descriptive statistics to inference; good starting point."
+    },
+    {
+      "title": "Probabilities of probabilities",
+      "channel": "3Blue1Brown",
+      "channelUrl": "https://www.youtube.com/c/3blue1brown",
+      "playlistId": "PLZHQObOWTQDOjmo3Y6ADm0ScWAlEXf-fp",
+      "language": "English",
+      "note": "Short visual series on the binomial and beta distributions."
+    },
+    {
+      "title": "Linear Algebra (Complete Playlist)",
+      "channel": "Gate Smashers",
+      "channelUrl": "https://www.youtube.com/@GateSmashers",
+      "playlistId": "PLxCzCOWd7aiGmXGb0t8YXtWl7qAe6hk25",
+      "language": "Hinglish",
+      "videoCount": 21,
+      "note": "Matrices, rank, systems of equations and eigenvalues in Hinglish."
+    }
+  ],
+  "resources": [
+    {
+      "title": "ISI Admissions",
+      "url": "https://www.isical.ac.in/~admission/",
+      "source": "Indian Statistical Institute",
+      "type": "official",
+      "note": "Official admission page: prospectus, syllabus and previous years' question papers."
+    },
+    {
+      "title": "MIT RES.6-012 Introduction to Probability",
+      "url": "https://ocw.mit.edu/RES-6-012S18",
+      "source": "MIT OpenCourseWare",
+      "type": "course",
+      "note": "Free course with lecture videos, notes and solved problems."
+    },
+    {
+      "title": "AST-01 Statistical Techniques",
+      "url": "https://egyankosh.ac.in/handle/123456789/3118",
+      "source": "IGNOU eGyanKosh",
+      "type": "notes",
+      "note": "IGNOU course: descriptive statistics, probability, inference and sampling."
+    },
+    {
+      "title": "Statistics and Probability (AST-01, Block 1)",
+      "url": "https://egyankosh.ac.in/handle/123456789/3119",
+      "source": "IGNOU eGyanKosh",
+      "type": "notes",
+      "note": "Units on descriptive statistics, probability concepts and probability distributions."
+    },
+    {
+      "title": "BCS-040 Statistical Techniques",
+      "url": "https://egyankosh.ac.in/handle/123456789/464",
+      "source": "IGNOU eGyanKosh",
+      "type": "notes",
+      "note": "Compact IGNOU course in basic statistics; free PDFs."
+    },
+    {
+      "title": "MST-013 Survey Sampling and Design of Experiments-I",
+      "url": "https://egyankosh.ac.in/handle/123456789/97917",
+      "source": "IGNOU eGyanKosh",
+      "type": "notes",
+      "note": "Sampling methods, analysis of variance and basic experimental designs."
+    },
+    {
+      "title": "MCO-3 Research Methodology and Statistical Analysis",
+      "url": "https://egyankosh.ac.in/handle/123456789/3156",
+      "source": "IGNOU eGyanKosh",
+      "type": "notes",
+      "note": "Includes blocks on probability and hypothesis testing with business examples."
+    }
+  ],
+  "questions": [
+    {
+      "q": "Two fair dice are thrown. The probability that the sum is 8 is",
+      "options": [
+        "1/9",
+        "5/36",
+        "1/6",
+        "7/36"
+      ],
+      "answer": 1,
+      "explanation": "The favourable outcomes are (2,6), (3,5), (4,4), (5,3), (6,2): 5 out of 36.",
+      "topic": "Probability Fundamentals"
+    },
+    {
+      "q": "A disease affects 1% of a population. A test detects it in 99% of affected people and gives a false positive in 5% of healthy people. If a person tests positive, the probability that the person has the disease is",
+      "options": [
+        "0.99",
+        "0.50",
+        "1/6",
+        "1/20"
+      ],
+      "answer": 2,
+      "explanation": "P = (0.01 x 0.99)/(0.01 x 0.99 + 0.99 x 0.05) = 0.0099/0.0594 = 1/6.",
+      "topic": "Probability Fundamentals"
+    },
+    {
+      "q": "X follows a binomial distribution with n = 10 and p = 0.4. Var(X) is",
+      "options": [
+        "2.4",
+        "4",
+        "6",
+        "1.6"
+      ],
+      "answer": 0,
+      "explanation": "Variance = npq = 10 x 0.4 x 0.6 = 2.4.",
+      "topic": "Discrete Distributions"
+    },
+    {
+      "q": "X follows a Poisson distribution with mean 2. P(X = 0) is closest to",
+      "options": [
+        "0.368",
+        "0.271",
+        "0.5",
+        "0.135"
+      ],
+      "answer": 3,
+      "explanation": "P(X = 0) = e^(-2) = 0.1353.",
+      "topic": "Discrete Distributions"
+    },
+    {
+      "q": "X is uniformly distributed on (0, 12). Var(X) is",
+      "options": [
+        "6",
+        "12",
+        "36",
+        "144"
+      ],
+      "answer": 1,
+      "explanation": "Variance = (b - a)^2/12 = 144/12 = 12.",
+      "topic": "Continuous Distributions"
+    },
+    {
+      "q": "X and Y are independent with Var(X) = 4 and Var(Y) = 1. Var(2X - 3Y) is",
+      "options": [
+        "5",
+        "7",
+        "25",
+        "11"
+      ],
+      "answer": 2,
+      "explanation": "Var(2X - 3Y) = 4 Var(X) + 9 Var(Y) = 16 + 9 = 25. Variances add even for a difference.",
+      "topic": "Random Variables and Expectation"
+    },
+    {
+      "q": "The lifetime of a component is exponential with mean 5 years. The probability that it lasts more than 10 years is",
+      "options": [
+        "e^(-2)",
+        "e^(-1/2)",
+        "1 - e^(-2)",
+        "1/2"
+      ],
+      "answer": 0,
+      "explanation": "Rate = 1/5; P(X > 10) = e^(-10/5) = e^(-2), about 0.135.",
+      "topic": "Continuous Distributions"
+    },
+    {
+      "q": "The regression coefficient of y on x is 0.8 and that of x on y is 0.45. The correlation coefficient is",
+      "options": [
+        "0.36",
+        "0.625",
+        "-0.6",
+        "0.6"
+      ],
+      "answer": 3,
+      "explanation": "r^2 = 0.8 x 0.45 = 0.36, and r takes the sign of the coefficients, so r = +0.6.",
+      "topic": "Correlation and Regression"
+    },
+    {
+      "q": "A population has standard deviation 12. The standard error of the mean of a random sample of size 36 is",
+      "options": [
+        "0.33",
+        "2",
+        "3",
+        "12"
+      ],
+      "answer": 1,
+      "explanation": "Standard error = sigma/sqrt(n) = 12/6 = 2.",
+      "topic": "Sampling Distributions and Limit Theorems"
+    },
+    {
+      "q": "A sample of 100 from a population with known standard deviation 10 has mean 50. The 95% confidence interval for the population mean is",
+      "options": [
+        "(49.02, 50.98)",
+        "(40.2, 59.8)",
+        "(48.04, 51.96)",
+        "(48.36, 51.65)"
+      ],
+      "answer": 2,
+      "explanation": "Margin = 1.96 x 10/sqrt(100) = 1.96, giving 50 +/- 1.96.",
+      "topic": "Estimation"
+    },
+    {
+      "q": "In a chi-square test of independence on a 3 x 4 contingency table, the degrees of freedom are",
+      "options": [
+        "6",
+        "12",
+        "11",
+        "7"
+      ],
+      "answer": 0,
+      "explanation": "Degrees of freedom = (r - 1)(c - 1) = 2 x 3 = 6.",
+      "topic": "Hypothesis Testing"
+    },
+    {
+      "q": "For a random sample from a Poisson distribution, the maximum likelihood estimator of the mean is the",
+      "options": [
+        "Sample median",
+        "Sample maximum",
+        "Sample variance",
+        "Sample mean"
+      ],
+      "answer": 3,
+      "explanation": "Setting the derivative of the log-likelihood to zero gives lambda-hat = sum of x/n, the sample mean.",
+      "topic": "Estimation"
+    },
+    {
+      "q": "If the probability of a Type II error for a test is 0.2, the power of the test is",
+      "options": [
+        "0.2",
+        "0.8",
+        "0.95",
+        "0.05"
+      ],
+      "answer": 1,
+      "explanation": "Power = 1 - beta = 1 - 0.2 = 0.8.",
+      "topic": "Hypothesis Testing"
+    },
+    {
+      "q": "The present value of a perpetuity paying Rs 1,000 at the end of every year, at an effective annual interest rate of 5%, is",
+      "options": [
+        "Rs 5,000",
+        "Rs 21,000",
+        "Rs 20,000",
+        "Rs 50,000"
+      ],
+      "answer": 2,
+      "explanation": "Present value of a perpetuity-immediate = payment/i = 1000/0.05 = Rs 20,000.",
+      "topic": "Financial Mathematics"
+    },
+    {
+      "q": "The number of distinct arrangements of the letters of the word STATISTICS is",
+      "options": [
+        "50,400",
+        "25,200",
+        "100,800",
+        "3,628,800"
+      ],
+      "answer": 0,
+      "explanation": "There are 10 letters with S three times, T three times and I twice: 10!/(3! x 3! x 2!) = 3,628,800/72 = 50,400.",
+      "topic": "Counting, Sets and Basic Algebra"
+    }
+  ]
+}

@@ -1,0 +1,443 @@
+{
+  "slug": "electrical-engineering",
+  "name": "Electrical Engineering",
+  "description": "Core electrical engineering for SSC JE, RRB JE, state AE/JE, ESE and GATE/PSU recruitment: circuits, measurements, machines, power systems, power electronics and control.",
+  "topics": [
+    {
+      "name": "Circuit Theory and Network Theorems",
+      "points": [
+        "Kirchhoff's current law conserves charge at a node; Kirchhoff's voltage law conserves energy round a loop.",
+        "Thevenin: any linear two-terminal network equals a voltage source Vth in series with Rth. Norton: current source In = Vth/Rth in parallel with Rth.",
+        "Maximum power transfer: RL = Rth for DC (ZL = conjugate of Zth for AC); Pmax = Vth^2/(4 Rth); efficiency is only 50%.",
+        "Superposition applies only to linear circuits and to voltage and current, not to power.",
+        "Star-delta: for three equal resistors, R_star = R_delta/3.",
+        "Time constants: L/R for an RL circuit, RC for an RC circuit. Inductor current and capacitor voltage cannot change instantly.",
+        "Series resonance: f0 = 1/(2 pi sqrt(LC)); impedance is minimum (= R); Q = omega0 L/R; bandwidth = f0/Q. Parallel resonance gives maximum impedance.",
+        "Energy stored: 0.5 L I^2 in an inductor and 0.5 C V^2 in a capacitor."
+      ]
+    },
+    {
+      "name": "AC Fundamentals and Three-phase Circuits",
+      "points": [
+        "For a sine wave: RMS = Vm/sqrt(2) = 0.707 Vm; average over half cycle = 2Vm/pi = 0.637 Vm; form factor 1.11; peak factor 1.414.",
+        "Power: P = V I cos(phi) watts, Q = V I sin(phi) VAR, S = V I VA; power factor = P/S.",
+        "Current lags voltage in an inductive circuit and leads in a capacitive circuit.",
+        "Balanced star: line voltage = sqrt(3) x phase voltage, line current = phase current. Balanced delta: line current = sqrt(3) x phase current, line voltage = phase voltage.",
+        "Three-phase power = sqrt(3) VL IL cos(phi), for star or delta.",
+        "Two-wattmeter method: total power = W1 + W2; tan(phi) = sqrt(3)(W1 - W2)/(W1 + W2).",
+        "Wattmeter readings: equal at unity power factor; one reads zero at 0.5 power factor; one reads negative below 0.5.",
+        "Power factor is improved by shunt capacitors or synchronous condensers; it reduces line current and losses."
+      ]
+    },
+    {
+      "name": "Electrical Measurements and Instruments",
+      "points": [
+        "PMMC instruments work on DC only and have a uniform scale; moving-iron instruments work on AC and DC and have a non-uniform scale.",
+        "Electrodynamometer instruments work on AC and DC and are used as wattmeters; induction instruments work on AC only and are used as energy meters.",
+        "Three torques in an indicating instrument: deflecting, controlling (spring or gravity) and damping (air friction, eddy current, fluid).",
+        "Range extension: shunt for an ammeter, Rsh = Rm/(m - 1); series multiplier for a voltmeter.",
+        "Bridges: Wheatstone (medium resistance), Kelvin double bridge (low resistance), megger (insulation resistance).",
+        "AC bridges: Maxwell (inductance, medium Q), Hay (inductance, high Q), Anderson (inductance, low Q), Schering (capacitance and dielectric loss), Wien (frequency).",
+        "Never open the secondary of a current transformer while the primary carries current; never short the secondary of a potential transformer.",
+        "Creeping in an energy meter is slow rotation with voltage applied and no load; it is prevented by two holes or slots in the disc."
+      ]
+    },
+    {
+      "name": "Transformers",
+      "points": [
+        "EMF equation: E = 4.44 f N phi_m. Voltage ratio V1/V2 = N1/N2; current ratio is the inverse.",
+        "Open-circuit test (usually on the LV side) gives core loss and shunt branch parameters; short-circuit test (usually on the HV side) gives copper loss and equivalent impedance.",
+        "Efficiency is maximum when copper loss equals iron loss. Load for maximum efficiency = full load x sqrt(iron loss / full-load copper loss).",
+        "Hysteresis loss is proportional to f Bm^1.6; eddy current loss is proportional to f^2 Bm^2 t^2. Laminations reduce eddy loss; silicon steel reduces hysteresis loss.",
+        "Voltage regulation = (no-load voltage - full-load voltage)/no-load voltage; it can be zero or negative at leading power factor.",
+        "All-day efficiency = energy output in 24 h / energy input in 24 h; it matters for distribution transformers.",
+        "Conditions for parallel operation: same voltage ratio, same polarity, same phase sequence and phase shift, and preferably equal per-unit impedance.",
+        "Autotransformer: copper saving is greatest when the ratio is near 1. Buchholz relay protects oil-immersed transformers against internal faults."
+      ]
+    },
+    {
+      "name": "DC Machines",
+      "points": [
+        "Generated EMF E = P phi N Z/(60 A); A = P for lap winding and A = 2 for wave winding.",
+        "Torque T = P phi Z Ia/(2 pi A), so T is proportional to phi Ia.",
+        "Motor speed N is proportional to (V - Ia Ra)/phi. Field weakening raises speed above base speed; armature voltage control works below base speed.",
+        "Shunt motor: nearly constant speed. Series motor: high starting torque (T proportional to Ia^2 before saturation); it must never run without load.",
+        "A starter limits the starting current, which would otherwise be V/Ra because back EMF is zero at standstill.",
+        "Armature reaction distorts and weakens the main field; interpoles and compensating windings counter it and improve commutation.",
+        "Losses: copper (variable), iron and mechanical (roughly constant). Efficiency is maximum when variable loss equals constant loss.",
+        "Tests: Swinburne's (no-load, shunt machines), Hopkinson's (back-to-back, two identical machines)."
+      ]
+    },
+    {
+      "name": "Induction Motors",
+      "points": [
+        "Synchronous speed Ns = 120 f/P rpm. Slip s = (Ns - N)/Ns. Rotor frequency = s f.",
+        "Power split of air-gap power Pg: rotor copper loss = s Pg; gross mechanical power = (1 - s) Pg.",
+        "Torque is proportional to V^2. Maximum torque occurs at slip s = R2/X2 and its value does not depend on R2.",
+        "Adding rotor resistance (slip-ring motor) raises starting torque and lowers starting current.",
+        "Star-delta starting reduces starting line current and starting torque to one third of the direct-on-line values.",
+        "Speed control: V/f control, pole changing, rotor resistance, slip power recovery.",
+        "A single-phase induction motor is not self-starting (double revolving field theory); it uses a split-phase, capacitor or shaded-pole arrangement.",
+        "Crawling: running stably near one seventh of synchronous speed due to the 7th harmonic. Cogging: refusal to start when stator and rotor slot numbers are equal or integrally related."
+      ]
+    },
+    {
+      "name": "Synchronous Machines",
+      "points": [
+        "Speed is fixed at Ns = 120 f/P. Salient-pole rotors suit low-speed hydro generators; cylindrical rotors suit high-speed turbo-alternators.",
+        "EMF per phase = 4.44 Kp Kd f phi T. Pitch factor Kp = cos(alpha/2); distribution factor Kd = sin(m beta/2)/(m sin(beta/2)).",
+        "Power output per phase of a cylindrical machine = (E V/Xs) sin(delta); steady-state limit at delta = 90 degrees.",
+        "Synchronising conditions: equal voltage, equal frequency, same phase sequence, and voltages in phase.",
+        "V-curves plot armature current against field current. An over-excited synchronous motor draws leading current (synchronous condenser); under-excited draws lagging current.",
+        "A synchronous motor is not self-starting; damper windings provide starting torque and suppress hunting.",
+        "Voltage regulation methods: EMF (pessimistic), MMF (optimistic), ZPF or Potier (most accurate).",
+        "Short-circuit ratio = field current for rated open-circuit voltage / field current for rated short-circuit current; a high SCR means better stability."
+      ]
+    },
+    {
+      "name": "Power Generation, Transmission and Distribution",
+      "points": [
+        "Load factor = average load/maximum demand. Demand factor = maximum demand/connected load (at most 1). Diversity factor = sum of individual maximum demands/system maximum demand (at least 1).",
+        "Plant capacity factor = average load/installed capacity.",
+        "Line models: short (up to about 80 km), medium (80 to 250 km, nominal T or pi), long (above 250 km, distributed parameters). For a short line A = D = 1, B = Z, C = 0; always AD - BC = 1.",
+        "Ferranti effect: receiving-end voltage exceeds sending-end voltage on a long line at no load or light load, due to line capacitance.",
+        "Skin effect raises AC resistance and grows with frequency and conductor diameter. Corona is reduced by larger or bundled conductors and wider spacing.",
+        "Surge impedance = sqrt(L/C), about 400 ohm for overhead lines and about 40 ohm for cables. Surge impedance loading = V^2/Zc.",
+        "Sag of a conductor with level supports = w L^2/(8T). String efficiency = string voltage/(n x voltage across the unit nearest the conductor); guard rings improve it.",
+        "Standard AC voltage levels in India include 11, 33, 66, 132, 220, 400 and 765 kV at 50 Hz."
+      ]
+    },
+    {
+      "name": "Switchgear and Protection",
+      "points": [
+        "Fault frequency: single line-to-ground is the most common; the three-phase symmetrical fault is the least common but usually the most severe.",
+        "Symmetrical components: positive, negative and zero sequence. LG fault: all three sequence networks in series. LL fault: positive and negative in parallel. LLG: all three in parallel.",
+        "Relays: overcurrent (IDMT) for feeders, distance (impedance, reactance, mho) for transmission lines, differential (Merz-Price) for transformers, alternators and busbars.",
+        "Buchholz relay is a gas-actuated relay fitted between the tank and conservator of an oil-immersed transformer.",
+        "Circuit breakers by arc-quenching medium: oil, air-blast, SF6 (EHV), vacuum (commonly 11 to 33 kV).",
+        "Making capacity = 2.55 x symmetrical breaking current.",
+        "Restriking voltage is the transient voltage across the contacts just after arc extinction; RRRV is its rate of rise.",
+        "Lightning arresters divert surge to earth; earthing limits touch and step potential. A fuse is the simplest overcurrent device; an MCB is resettable."
+      ]
+    },
+    {
+      "name": "Power Electronics and Drives",
+      "points": [
+        "SCR: a four-layer, three-junction device; turned on by a gate pulse, turned off only when anode current falls below the holding current. Latching current is higher than holding current.",
+        "Uncontrolled rectifier average output: half-wave Vm/pi; full-wave 2Vm/pi. Ripple factor: 1.21 half-wave, 0.482 full-wave. Maximum efficiency: 40.6% and 81.2%.",
+        "Single-phase fully controlled bridge, continuous conduction: Vo = (2Vm/pi) cos(alpha). Semi-converter: Vo = (Vm/pi)(1 + cos(alpha)).",
+        "Three-phase six-pulse fully controlled bridge: Vo = (3 Vml/pi) cos(alpha), Vml being the peak line voltage.",
+        "DC choppers: buck Vo = D Vs; boost Vo = Vs/(1 - D); buck-boost Vo = D Vs/(1 - D) with reversed polarity.",
+        "Inverters convert DC to AC; cycloconverters convert AC at one frequency directly to AC at a lower frequency; AC voltage controllers change RMS voltage at the same frequency.",
+        "MOSFET and IGBT are voltage-controlled devices; BJT is current-controlled. TRIAC conducts in both directions; a freewheeling diode improves load current continuity and power factor.",
+        "Drives: armature voltage control gives constant torque below base speed; field weakening gives constant power above it. V/f control keeps induction motor flux constant."
+      ]
+    },
+    {
+      "name": "Control Systems",
+      "points": [
+        "Closed-loop transfer function with negative feedback = G/(1 + GH). Mason's gain formula handles signal flow graphs.",
+        "System type = number of open-loop poles at the origin. Steady-state error: type 0 gives 1/(1 + Kp) for a step; type 1 gives 0 for a step and 1/Kv for a ramp; type 2 gives 1/Ka for a parabola.",
+        "Standard second-order system: omega_n^2/(s^2 + 2 zeta omega_n s + omega_n^2). Peak overshoot = exp(-pi zeta/sqrt(1 - zeta^2)); settling time (2%) is about 4/(zeta omega_n).",
+        "Routh-Hurwitz: the number of sign changes in the first column equals the number of right-half-plane poles.",
+        "Root locus: starts at open-loop poles, ends at zeros; asymptote angles (2q + 1)180/(P - Z); centroid = (sum of poles - sum of zeros)/(P - Z).",
+        "Bode plot: each pole adds -20 dB/decade, each zero +20 dB/decade. Gain margin and phase margin are both positive for a stable minimum-phase system.",
+        "Nyquist criterion: N = P - Z relates encirclements of -1 + j0 to right-half-plane poles (sign depends on the direction convention used).",
+        "Lead compensator improves transient response and stability margin; lag compensator improves steady-state accuracy. PID combines both effects."
+      ]
+    },
+    {
+      "name": "Utilisation and Basic Electronics",
+      "points": [
+        "Illumination: luminous flux in lumen; illuminance in lux = lumen/m2. Inverse square law E = I/d^2; Lambert's cosine law E = I cos(theta)/d^2.",
+        "Electric heating: resistance, induction (eddy currents, conductive charge) and dielectric (insulating materials, high frequency).",
+        "Traction speed-time curve: acceleration, free running, coasting, braking. DC series motors and now three-phase induction motors are used for traction.",
+        "Tariffs: flat rate, block rate, two-part (fixed charge on maximum demand plus energy charge), power factor tariff.",
+        "Diode: forward drop about 0.7 V for silicon and 0.3 V for germanium. Zener diode works in reverse breakdown as a voltage regulator.",
+        "BJT: beta = alpha/(1 - alpha). Common-emitter gives 180 degree phase shift; common-collector is a buffer with voltage gain near 1.",
+        "Ideal op-amp: infinite gain and input resistance, zero output resistance. Inverting gain = -Rf/R1; non-inverting gain = 1 + Rf/R1.",
+        "Logic: NAND and NOR are universal gates. De Morgan: (A.B)' = A' + B' and (A + B)' = A'.B'."
+      ]
+    }
+  ],
+  "playlists": [
+    {
+      "title": "Electrical - Electrical Machines-I",
+      "channel": "NPTEL (nptelhrd)",
+      "channelUrl": "https://www.youtube.com/user/nptelhrd",
+      "playlistId": "PL59861DBF8EC85491",
+      "language": "English",
+      "note": "Prof. Debaprasad Kastha, IIT Kharagpur; transformers and DC machines."
+    },
+    {
+      "title": "Electrical - Advanced Control Systems",
+      "channel": "NPTEL (nptelhrd)",
+      "channelUrl": "https://www.youtube.com/user/nptelhrd",
+      "playlistId": "PLbMVogVj5nJTNkhtkCEKQHhPOr2bpS3za",
+      "language": "English",
+      "note": "NPTEL course beyond the first control course; useful for ESE and GATE depth."
+    },
+    {
+      "title": "Electronics - Signals and Systems",
+      "channel": "NPTEL (nptelhrd)",
+      "channelUrl": "https://www.youtube.com/user/nptelhrd",
+      "playlistId": "PLbMVogVj5nJQQZbah2uRZIRZ_9kfoqZyx",
+      "language": "English",
+      "note": "NPTEL lecture series on signals and systems, part of the GATE EE syllabus."
+    },
+    {
+      "title": "Network Analysis / Network Theory",
+      "channel": "ALL ABOUT ELECTRONICS",
+      "channelUrl": "https://www.youtube.com/@ALLABOUTELECTRONICS",
+      "playlistId": "PLwjK_iyK4LLBN9RIDQfl9YB4caBYyD_uo",
+      "language": "English",
+      "videoCount": 136,
+      "note": "Short topic-wise videos on theorems, transients, resonance and two-port networks."
+    },
+    {
+      "title": "Circuit Analysis using Laplace Transform",
+      "channel": "ALL ABOUT ELECTRONICS",
+      "channelUrl": "https://www.youtube.com/@ALLABOUTELECTRONICS",
+      "playlistId": "PLwjK_iyK4LLD8Cdj0SKiMZFoK2d3eE6v2",
+      "language": "English",
+      "videoCount": 18,
+      "note": "Laplace-domain circuit solving with worked problems."
+    },
+    {
+      "title": "Digital Electronics",
+      "channel": "ALL ABOUT ELECTRONICS",
+      "channelUrl": "https://www.youtube.com/@ALLABOUTELECTRONICS",
+      "playlistId": "PLwjK_iyK4LLBC_so3odA64E2MLgIRKafl",
+      "language": "English",
+      "videoCount": 230,
+      "note": "Complete digital electronics, from number systems to counters and converters."
+    },
+    {
+      "title": "SSC JE 2025",
+      "channel": "Adda247 Engineers - AE JE Exams",
+      "channelUrl": "https://www.youtube.com/channel/UCOqpyBqmT-eJsMinC3ggmbw",
+      "playlistId": "PL_Neuu4K0N4Tfo6yQ8LdDq7Kc3AgAYAbi",
+      "language": "Hinglish",
+      "note": "SSC JE preparation series from the Adda247 engineering channel."
+    }
+  ],
+  "resources": [
+    {
+      "title": "GATE 2027: Exam Papers and Syllabus",
+      "url": "https://gate2027.iitm.ac.in/exam_papers_and_syllabus",
+      "source": "IIT Madras (GATE 2027)",
+      "type": "syllabus",
+      "note": "Official paper-wise syllabus PDFs; pick your paper code."
+    },
+    {
+      "title": "GATE 2027 Information Brochure",
+      "url": "https://gate2027.iitm.ac.in/static/doc/IB/GATE2027-IB.pdf",
+      "source": "IIT Madras (GATE 2027)",
+      "type": "official",
+      "note": "Official brochure with paper list, pattern and rules."
+    },
+    {
+      "title": "NPTEL courses on SWAYAM",
+      "url": "https://swayam.gov.in/nc_details/NPTEL",
+      "source": "SWAYAM / NPTEL",
+      "type": "course",
+      "note": "Free IIT and IISc courses; enrol to get lectures, notes and assignments."
+    },
+    {
+      "title": "NPTEL Courses on YouTube",
+      "url": "https://nptel.ac.in/yt-courses",
+      "source": "NPTEL",
+      "type": "course",
+      "note": "NPTEL's index of lecture playlists arranged as YouTube courses."
+    },
+    {
+      "title": "Signals and Systems (NPTEL online course)",
+      "url": "https://onlinecourses.nptel.ac.in/noc25_ee78/preview",
+      "source": "NPTEL",
+      "type": "course",
+      "note": "Free IIT course page with week-wise lectures and assignments."
+    }
+  ],
+  "questions": [
+    {
+      "q": "A network has a Thevenin voltage of 20 V and a Thevenin resistance of 5 ohm. The maximum power it can deliver to a load is",
+      "options": [
+        "10 W",
+        "20 W",
+        "40 W",
+        "80 W"
+      ],
+      "answer": 1,
+      "explanation": "Pmax = Vth^2/(4 Rth) = 400/20 = 20 W, when RL = 5 ohm.",
+      "topic": "Circuit Theory and Network Theorems"
+    },
+    {
+      "q": "A series RLC circuit has L = 10 mH and C = 100 microfarad. Its resonant angular frequency is",
+      "options": [
+        "100 rad/s",
+        "10000 rad/s",
+        "1000 rad/s",
+        "316 rad/s"
+      ],
+      "answer": 2,
+      "explanation": "omega0 = 1/sqrt(LC) = 1/sqrt(0.01 x 0.0001) = 1/0.001 = 1000 rad/s.",
+      "topic": "Circuit Theory and Network Theorems"
+    },
+    {
+      "q": "The efficiency of a transformer is maximum when",
+      "options": [
+        "Copper loss equals iron loss",
+        "Copper loss is zero",
+        "Iron loss is twice the copper loss",
+        "It operates at no load"
+      ],
+      "answer": 0,
+      "explanation": "Efficiency peaks when the variable (copper) loss equals the constant (iron) loss.",
+      "topic": "Transformers"
+    },
+    {
+      "q": "A 4-pole, 50 Hz induction motor runs at a slip of 4%. Its rotor speed is",
+      "options": [
+        "1500 rpm",
+        "1460 rpm",
+        "1400 rpm",
+        "1440 rpm"
+      ],
+      "answer": 3,
+      "explanation": "Ns = 120 x 50/4 = 1500 rpm; N = 1500 x (1 - 0.04) = 1440 rpm.",
+      "topic": "Induction Motors"
+    },
+    {
+      "q": "The air-gap power of an induction motor is 10 kW and the slip is 5%. The rotor copper loss is",
+      "options": [
+        "0.25 kW",
+        "0.5 kW",
+        "1 kW",
+        "9.5 kW"
+      ],
+      "answer": 1,
+      "explanation": "Rotor copper loss = s x air-gap power = 0.05 x 10 = 0.5 kW.",
+      "topic": "Induction Motors"
+    },
+    {
+      "q": "A DC series motor should never be started without load because",
+      "options": [
+        "It draws no current",
+        "Its torque becomes zero",
+        "Its speed becomes dangerously high",
+        "Its field winding burns out"
+      ],
+      "answer": 2,
+      "explanation": "At no load the current and flux are very small, and since speed is inversely proportional to flux the motor races.",
+      "topic": "DC Machines"
+    },
+    {
+      "q": "In the two-wattmeter method of measuring three-phase power, one wattmeter reads zero. The load power factor is",
+      "options": [
+        "0.5",
+        "0.866",
+        "Unity",
+        "Zero"
+      ],
+      "answer": 0,
+      "explanation": "At 60 degrees phase angle (power factor 0.5) one wattmeter reads zero.",
+      "topic": "AC Fundamentals and Three-phase Circuits"
+    },
+    {
+      "q": "Which bridge is used to measure very low resistance?",
+      "options": [
+        "Wheatstone bridge",
+        "Schering bridge",
+        "Maxwell bridge",
+        "Kelvin double bridge"
+      ],
+      "answer": 3,
+      "explanation": "Kelvin double bridge removes the effect of lead and contact resistance and is used for low resistances.",
+      "topic": "Electrical Measurements and Instruments"
+    },
+    {
+      "q": "The form factor of a sinusoidal voltage is",
+      "options": [
+        "1.414",
+        "1.11",
+        "0.707",
+        "0.637"
+      ],
+      "answer": 1,
+      "explanation": "Form factor = RMS/average = 0.707/0.637 = 1.11.",
+      "topic": "AC Fundamentals and Three-phase Circuits"
+    },
+    {
+      "q": "A step-down (buck) chopper has a 200 V DC input and a duty ratio of 0.4. The average output voltage is",
+      "options": [
+        "500 V",
+        "120 V",
+        "80 V",
+        "333 V"
+      ],
+      "answer": 2,
+      "explanation": "Vo = D Vs = 0.4 x 200 = 80 V.",
+      "topic": "Power Electronics and Drives"
+    },
+    {
+      "q": "The Ferranti effect on a long transmission line is observed",
+      "options": [
+        "At no load or light load",
+        "At full load with lagging power factor",
+        "Only during short circuits",
+        "Only on DC lines"
+      ],
+      "answer": 0,
+      "explanation": "With little load the charging current through line inductance raises the receiving-end voltage above the sending-end voltage.",
+      "topic": "Power Generation, Transmission and Distribution"
+    },
+    {
+      "q": "A power station has an average load of 60 MW and a maximum demand of 100 MW. Its load factor is",
+      "options": [
+        "1.67",
+        "0.4",
+        "0.16",
+        "0.6"
+      ],
+      "answer": 3,
+      "explanation": "Load factor = average load/maximum demand = 60/100 = 0.6.",
+      "topic": "Power Generation, Transmission and Distribution"
+    },
+    {
+      "q": "The steady-state error of a type 1 unity-feedback system for a unit step input is",
+      "options": [
+        "Infinite",
+        "Zero",
+        "1/Kv",
+        "1/(1 + Kp)"
+      ],
+      "answer": 1,
+      "explanation": "A type 1 system has infinite position error constant, so step error is zero; its ramp error is 1/Kv.",
+      "topic": "Control Systems"
+    },
+    {
+      "q": "A system has the characteristic equation s^2 + 4s + 16 = 0. Its damping ratio is",
+      "options": [
+        "0.25",
+        "1.0",
+        "0.5",
+        "2.0"
+      ],
+      "answer": 2,
+      "explanation": "omega_n = 4 rad/s and 2 zeta omega_n = 4, so zeta = 4/(2 x 4) = 0.5.",
+      "topic": "Control Systems"
+    },
+    {
+      "q": "An over-excited synchronous motor operates at",
+      "options": [
+        "Leading power factor",
+        "Lagging power factor",
+        "Unity power factor only",
+        "Zero speed"
+      ],
+      "answer": 0,
+      "explanation": "Over-excitation makes the motor draw leading current, which is why it is used as a synchronous condenser.",
+      "topic": "Synchronous Machines"
+    }
+  ]
+}

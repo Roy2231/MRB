@@ -1,0 +1,159 @@
+{
+  "slug": "cmat",
+  "number": 41,
+  "name": "CMAT",
+  "fullName": "Common Management Admission Test",
+  "category": "management-commerce",
+  "conductingBody": "National Testing Agency (NTA)",
+  "officialSite": "https://exams.nta.ac.in/CMAT/",
+  "overview": "CMAT is the national-level management entrance test run by NTA. Its score is accepted by AICTE-approved institutes and university departments for MBA and PGDM admission, including JBIMS, SIMSREE, K J Somaiya, GIM and Great Lakes. It is a speed-based test of moderate difficulty with a section on innovation and entrepreneurship.",
+  "frequency": "Once a year. The date has moved around in recent years (January in some cycles, later in others); CMAT 2026 was reported as held on 25 January 2026. Watch the NTA site for the notification.",
+  "mode": "Online computer-based test at test centres, in English.",
+  "eligibility": {
+    "education": "Bachelor's degree in any discipline from a recognised university. Final-year students whose results will be declared before admission can apply.",
+    "age": "No age limit.",
+    "other": "Indian citizens. Minimum marks in graduation are set by the admitting institutes or state rules, not by NTA."
+  },
+  "stages": [
+    "CMAT (single computer-based paper)",
+    "NTA score and all-India rank",
+    "Application to individual institutes or state counselling, which may include group discussion and interview"
+  ],
+  "pattern": [
+    {
+      "name": "CMAT (single paper)",
+      "sections": "Five sections of 20 questions each: Quantitative Techniques and Data Interpretation; Logical Reasoning; Language Comprehension; General Awareness; Innovation and Entrepreneurship. No sectional time limit.",
+      "questions": "100",
+      "marks": "400 (4 marks per question)",
+      "duration": "180 minutes",
+      "negativeMarking": "1 mark deducted for each wrong answer"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Quantitative Techniques and Data Interpretation",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Arithmetic: percentages, profit and loss, simple and compound interest",
+        "Ratio and proportion, averages, mixtures and alligation",
+        "Time, speed and distance; time and work",
+        "Number system: divisibility, remainders, factors, HCF and LCM",
+        "Algebra: linear and quadratic equations, inequalities, functions",
+        "Progressions and series, logarithms, surds and indices",
+        "Geometry: lines, triangles, circles, polygons",
+        "Mensuration and coordinate geometry",
+        "Permutation, combination and probability",
+        "Data interpretation: tables, bar, line and pie charts"
+      ]
+    },
+    {
+      "section": "Logical Reasoning",
+      "subject": "reasoning",
+      "topics": [
+        "Arrangements: linear, circular and matrix",
+        "Puzzles with multiple conditions, games and tournaments",
+        "Blood relations, direction sense, coding-decoding",
+        "Series, analogies and odd one out",
+        "Syllogisms and Venn diagrams",
+        "Statements with assumptions, conclusions and arguments",
+        "Binary logic and logical deductions",
+        "Clocks and calendars"
+      ]
+    },
+    {
+      "section": "Language Comprehension",
+      "subject": "english",
+      "topics": [
+        "Reading comprehension passages (inference, main idea, tone)",
+        "Para jumbles and sentence rearrangement",
+        "Para summary and odd sentence out",
+        "Sentence completion and fill in the blanks",
+        "Vocabulary in context: synonyms, antonyms, idioms",
+        "Grammar and error spotting",
+        "Critical reasoning on short arguments"
+      ]
+    },
+    {
+      "section": "General Awareness",
+      "subject": "general-awareness",
+      "topics": [
+        "Current affairs of the last 6-12 months: national and international",
+        "Business and economy news: companies, mergers, CEOs, brands",
+        "Government policies, schemes and the Union Budget",
+        "Awards, sports, books and authors",
+        "Static GK: history, geography, polity basics",
+        "Science and technology in the news",
+        "International organisations and summits"
+      ]
+    },
+    {
+      "section": "Innovation and Entrepreneurship",
+      "topics": [
+        "Basics of entrepreneurship and types of entrepreneurs",
+        "Innovation, creativity and design thinking",
+        "Start-up ecosystem: incubators, accelerators, unicorns",
+        "Funding: bootstrapping, angel investors, venture capital, IPO",
+        "Government schemes: Startup India, Stand-Up India, MUDRA, Atal Innovation Mission",
+        "Business models, business plan and feasibility",
+        "Intellectual property: patents, trademarks, copyright",
+        "Well-known founders and start-ups in the news"
+      ]
+    }
+  ],
+  "subjects": [
+    "quantitative-aptitude",
+    "reasoning",
+    "english",
+    "general-awareness"
+  ],
+  "resources": [
+    {
+      "title": "CMAT official website",
+      "url": "https://exams.nta.ac.in/CMAT/",
+      "source": "NTA",
+      "type": "official",
+      "note": "Information bulletin with syllabus and pattern, application form, city intimation, admit card, answer key and scorecard."
+    },
+    {
+      "title": "National Testing Agency",
+      "url": "https://nta.ac.in/",
+      "source": "NTA",
+      "type": "official",
+      "note": "Public notices for all NTA exams, including CMAT dates and corrections."
+    },
+    {
+      "title": "NCERT textbooks (Class 6-12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs. Class 8-10 mathematics covers most of the arithmetic, algebra and geometry tested in MBA entrance quant."
+    },
+    {
+      "title": "SWAYAM",
+      "url": "https://swayam.gov.in/",
+      "source": "Ministry of Education",
+      "type": "course",
+      "note": "Free courses, including introductory entrepreneurship and management courses useful for the Innovation and Entrepreneurship section."
+    }
+  ],
+  "samplePapers": [
+    {
+      "title": "NTA: question papers and answer keys",
+      "url": "https://nta.ac.in/",
+      "source": "NTA",
+      "type": "previous-papers",
+      "note": "NTA publishes the question paper with responses and the provisional answer key after each exam; look under the CMAT section and the downloads area."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "Every section carries equal weight, so General Awareness and Innovation and Entrepreneurship together are 40% of the paper. They take the least time per question, so prepare them seriously.",
+    "With 180 minutes for 100 questions, time is less tight than in other tests. Use the slack on quant and reasoning, and review marked questions.",
+    "At +4/-1 a wrong answer costs a quarter of a right one. Attempt when you can eliminate two options; skip pure guesses.",
+    "For Innovation and Entrepreneurship, learn start-up terms, funding stages, government schemes and basic IP concepts, then follow start-up news for a few months.",
+    "Top colleges such as JBIMS need very high percentiles, where a few questions decide the rank. Past NTA papers are the best guide to the level."
+  ],
+  "lastVerified": "2026-12-16"
+}

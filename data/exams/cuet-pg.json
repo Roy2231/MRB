@@ -1,0 +1,188 @@
+{
+  "slug": "cuet-pg",
+  "number": 55,
+  "name": "CUET PG",
+  "fullName": "Common University Entrance Test (Postgraduate)",
+  "category": "law-liberal-arts",
+  "conductingBody": "National Testing Agency (NTA)",
+  "officialSite": "https://exams.nta.ac.in/CUET-PG/",
+  "overview": "CUET PG is the common entrance test for admission to master's programmes (M.A., M.Sc., M.Com., M.B.A., LL.M., M.Ed., B.Ed. and others) at central universities and other participating universities. Candidates sit subject papers identified by question paper codes, and each university admits students through its own counselling using the scores.",
+  "frequency": "Once a year, usually in March, held over several days and shifts. Third-party sites report a March 2027 window for CUET PG 2027; confirm on the NTA site.",
+  "mode": "Online (computer-based test). Most papers are bilingual (English and Hindi); language and literature papers are in the language concerned.",
+  "eligibility": {
+    "education": "A bachelor's degree or equivalent, or appearing in the final year. The required degree, subjects and minimum marks are set by each university for each programme.",
+    "age": "No age limit set by NTA; universities may have their own rules.",
+    "other": "A candidate can choose a limited number of question paper codes (reported as up to four in recent cycles). The paper code that a university accepts for a programme is listed in the information bulletin and the university's prospectus; check both."
+  },
+  "stages": [
+    "Online application with choice of question paper codes",
+    "Computer-based test",
+    "NTA scorecard",
+    "Separate registration and counselling at each participating university"
+  ],
+  "pattern": [
+    {
+      "name": "Each subject paper (per question paper code)",
+      "sections": "Multiple-choice questions on the subject. Most papers are entirely domain-based; a few (for example general, management and education papers) test language comprehension, quantitative ability, reasoning, general awareness or teaching aptitude as laid down in their syllabus.",
+      "questions": "75",
+      "marks": "300",
+      "duration": "90 minutes (reduced from 105 minutes in 2025, as reported)",
+      "negativeMarking": "1 mark deducted for each wrong answer; 4 marks for each correct answer"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "General and common papers",
+      "subject": "reasoning",
+      "topics": [
+        "Language comprehension and verbal ability",
+        "Mathematical and quantitative ability",
+        "Analytical skills and logical reasoning",
+        "General awareness and current affairs",
+        "Data interpretation",
+        "Computer basics"
+      ]
+    },
+    {
+      "section": "Humanities and Social Sciences papers",
+      "subject": "indian-history",
+      "topics": [
+        "History",
+        "Political Science",
+        "Sociology",
+        "Geography",
+        "Psychology",
+        "Economics",
+        "Philosophy",
+        "Social Work, Public Administration, Mass Communication and Journalism"
+      ]
+    },
+    {
+      "section": "Science papers",
+      "subject": "mathematics",
+      "topics": [
+        "Physics",
+        "Chemistry",
+        "Mathematics",
+        "Statistics",
+        "Botany, Zoology and Life Sciences",
+        "Biochemistry, Biotechnology and Microbiology",
+        "Computer Science and Information Technology",
+        "Environmental Science, Geology and Home Science"
+      ]
+    },
+    {
+      "section": "Commerce and Management papers",
+      "subject": "accountancy",
+      "topics": [
+        "Commerce: accounting, business studies, economics, finance, taxation and auditing",
+        "Management (M.B.A.): comprehension, quantitative ability, reasoning and data interpretation",
+        "Business Economics",
+        "Tourism and Hotel Management",
+        "Library and Information Science"
+      ]
+    },
+    {
+      "section": "Law paper (LL.M.)",
+      "subject": "legal-aptitude",
+      "topics": [
+        "Constitutional Law",
+        "Jurisprudence",
+        "Law of Contract and Torts",
+        "Criminal Law",
+        "Family Law and Property Law",
+        "Administrative Law",
+        "Public International Law",
+        "Company, Labour, Environmental and Intellectual Property Law"
+      ]
+    },
+    {
+      "section": "Education papers (B.Ed., M.Ed.)",
+      "subject": "teaching-research-aptitude",
+      "topics": [
+        "Teaching aptitude",
+        "Child development and learning",
+        "School subject knowledge at graduation level (for subject-wise B.Ed. papers)",
+        "Educational philosophy, sociology and psychology (M.Ed.)",
+        "General awareness, reasoning and language comprehension"
+      ]
+    },
+    {
+      "section": "Language and literature papers",
+      "subject": "english",
+      "topics": [
+        "English: literary history, criticism, comprehension",
+        "Hindi: sahitya ka itihas, kavya shastra",
+        "Sanskrit and other Indian languages",
+        "Foreign languages",
+        "Linguistics"
+      ]
+    }
+  ],
+  "subjects": [
+    "english",
+    "reasoning",
+    "quantitative-aptitude",
+    "general-awareness",
+    "legal-aptitude",
+    "teaching-research-aptitude",
+    "accountancy",
+    "mathematics",
+    "physics",
+    "chemistry",
+    "biology",
+    "computer-science",
+    "indian-history",
+    "indian-economy",
+    "hindi"
+  ],
+  "resources": [
+    {
+      "title": "CUET (PG) official website",
+      "url": "https://exams.nta.ac.in/CUET-PG/",
+      "source": "National Testing Agency",
+      "type": "official",
+      "note": "Information bulletin, question paper codes, paper-wise syllabus, application, admit card, answer keys and scorecard."
+    },
+    {
+      "title": "National Testing Agency",
+      "url": "https://www.nta.ac.in/",
+      "source": "National Testing Agency",
+      "type": "official",
+      "note": "Public notices and links to all NTA examinations."
+    },
+    {
+      "title": "e-PG Pathshala",
+      "url": "https://epgp.inflibnet.ac.in/",
+      "source": "INFLIBNET / Ministry of Education",
+      "type": "notes",
+      "note": "Free postgraduate-level e-text and video modules in about 70 subjects; useful for revising graduation-level topics."
+    },
+    {
+      "title": "SWAYAM",
+      "url": "https://swayam.gov.in/",
+      "source": "Ministry of Education",
+      "type": "course",
+      "note": "Free university-level courses from NPTEL, UGC, CEC and IGNOU."
+    },
+    {
+      "title": "eGyanKosh",
+      "url": "https://egyankosh.ac.in/",
+      "source": "IGNOU",
+      "type": "notes",
+      "note": "IGNOU's free self-learning material for bachelor's and master's courses in most subjects."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "First find the exact question paper code that your target universities accept for your programme. The same programme can map to different codes at different universities.",
+    "Download the syllabus for your paper code from the NTA site and prepare strictly to it; most papers are fully domain-based at graduation level.",
+    "75 questions in 90 minutes with +4/-1 marking rewards accuracy. Attempt sure questions first and avoid blind guesses.",
+    "Use your undergraduate textbooks plus free sources such as e-PG Pathshala, SWAYAM and eGyanKosh for topics that your college course did not cover.",
+    "Practise previous CUET PG papers for your code on a computer; NTA releases question papers with answer keys after each exam for challenges.",
+    "After the scorecard, apply separately to each university within its counselling window; seats are allotted by the university, not by NTA."
+  ],
+  "lastVerified": "2026-12-16"
+}

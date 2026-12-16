@@ -1,0 +1,180 @@
+{
+  "slug": "clat-ug",
+  "number": 49,
+  "name": "CLAT UG",
+  "fullName": "Common Law Admission Test (Undergraduate)",
+  "category": "law-liberal-arts",
+  "conductingBody": "Consortium of National Law Universities",
+  "officialSite": "https://consortiumofnlus.ac.in/",
+  "overview": "CLAT UG is the national entrance test for the five-year integrated LL.B. programmes (B.A. LL.B. and similar) at the participating National Law Universities; NLU Delhi admits through AILET instead. Many private law schools also accept the score. The paper is passage-based and tests reading, reasoning and awareness rather than prior knowledge of law.",
+  "frequency": "Once a year, usually on a Sunday in December for admission in the following academic year. CLAT 2027 was reported as scheduled for 6 December 2026; confirm dates on the Consortium site.",
+  "mode": "Offline (pen and paper, OMR sheet), in English",
+  "eligibility": {
+    "education": "Class 12 (10+2) or equivalent with at least 45% marks (40% for SC/ST candidates). Students appearing in Class 12 in the admission year can apply.",
+    "age": "No upper age limit.",
+    "other": "The percentage rules for other reserved categories and the NRI/OCI/foreign national rules are given in the notification and by each NLU; check the current eligibility page."
+  },
+  "stages": [
+    "Single written test (CLAT UG)",
+    "Centralised counselling by the Consortium: preference filling and seat allotment in several rounds on the basis of rank, category and domicile reservation of each NLU",
+    "Document verification and admission at the allotted NLU"
+  ],
+  "pattern": [
+    {
+      "name": "CLAT UG paper",
+      "sections": "Five sections of passage-based multiple-choice questions: English Language, Current Affairs including General Knowledge, Legal Reasoning, Logical Reasoning, Quantitative Techniques. Approximate weightage published by the Consortium: English 22-26 questions, Current Affairs 28-32, Legal Reasoning 28-32, Logical Reasoning 22-26, Quantitative Techniques 10-14. No sectional time limit.",
+      "questions": "120",
+      "marks": "120",
+      "duration": "2 hours",
+      "negativeMarking": "0.25 mark deducted for each wrong answer; 1 mark for each correct answer"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "English Language",
+      "subject": "english",
+      "topics": [
+        "Passages of about 450 words from fiction and non-fiction",
+        "Main idea and author's point of view",
+        "Inference and conclusion",
+        "Summarising a passage",
+        "Comparing and contrasting arguments",
+        "Meaning of words and phrases in context",
+        "Class 12 level reading skills"
+      ]
+    },
+    {
+      "section": "Current Affairs including General Knowledge",
+      "subject": "general-awareness",
+      "topics": [
+        "Passages from news, journalistic and non-fiction writing",
+        "Contemporary events of national and international significance",
+        "Arts and culture",
+        "International affairs",
+        "Historical events of continuing significance",
+        "Legal and constitutional developments in the news",
+        "Awards, sports, science and economy in the news"
+      ]
+    },
+    {
+      "section": "Legal Reasoning",
+      "subject": "legal-aptitude",
+      "topics": [
+        "Passages on legal matters, public policy or moral philosophy",
+        "Identifying the rules and principles in a passage",
+        "Applying the rules to different fact situations",
+        "How a change in the rule or facts changes the outcome",
+        "General awareness of contemporary legal and moral issues",
+        "Basics that help: Constitution, contract, tort and criminal law concepts",
+        "No prior knowledge of law is required"
+      ]
+    },
+    {
+      "section": "Logical Reasoning",
+      "subject": "reasoning",
+      "topics": [
+        "Short passages of about 450 words",
+        "Identifying premises and conclusions",
+        "Strengthening and weakening arguments",
+        "Assumptions and inferences",
+        "Analogies and relationships",
+        "Contradictions and equivalence",
+        "Assessing the effectiveness of arguments"
+      ]
+    },
+    {
+      "section": "Quantitative Techniques",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Sets of facts, propositions, graphs or other numerical information",
+        "Deriving and inferring numerical information",
+        "Ratio and proportion",
+        "Percentages, profit and loss",
+        "Averages",
+        "Basic algebra",
+        "Mensuration",
+        "Statistical estimation (Class 10 level mathematics)"
+      ]
+    }
+  ],
+  "subjects": [
+    "legal-aptitude",
+    "english",
+    "reasoning",
+    "general-awareness",
+    "quantitative-aptitude",
+    "indian-polity"
+  ],
+  "resources": [
+    {
+      "title": "Consortium of National Law Universities",
+      "url": "https://consortiumofnlus.ac.in/",
+      "source": "Consortium of NLUs",
+      "type": "official",
+      "note": "Notification, application, admit card, answer keys and counselling."
+    },
+    {
+      "title": "CLAT 2027 UG syllabus",
+      "url": "https://consortiumofnlus.ac.in/clat-2027/ug-syllabus.html",
+      "source": "Consortium of NLUs",
+      "type": "syllabus",
+      "note": "Official description of each section and the skills tested."
+    },
+    {
+      "title": "CLAT 2027 UG question paper format",
+      "url": "https://consortiumofnlus.ac.in/clat-2027/ug-question-format.html",
+      "source": "Consortium of NLUs",
+      "type": "official",
+      "note": "Number of questions, duration, marking scheme and section weightage."
+    },
+    {
+      "title": "CLAT 2027 FAQs",
+      "url": "https://consortiumofnlus.ac.in/clat-2027/FAQs.html",
+      "source": "Consortium of NLUs",
+      "type": "official",
+      "note": "Official answers on eligibility, application and the test."
+    },
+    {
+      "title": "India Code: Central and State Acts",
+      "url": "https://www.indiacode.nic.in/",
+      "source": "Legislative Department, Government of India",
+      "type": "official",
+      "note": "Official, up-to-date text of every Central Act (bare acts) with amendments."
+    },
+    {
+      "title": "NCERT textbooks (Classes 1-12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs of all NCERT textbooks."
+    }
+  ],
+  "samplePapers": [
+    {
+      "title": "CLAT 2027 UG official mock test 1 (PDF)",
+      "url": "https://consortiumofnlus.ac.in/clat-2027/mock/CLAT_2027_UG_Mock_1.pdf",
+      "source": "Consortium of NLUs",
+      "type": "previous-papers",
+      "note": "Official mock paper in the current passage-based format."
+    },
+    {
+      "title": "CLAT 2027 UG official mock test 2 (PDF)",
+      "url": "https://consortiumofnlus.ac.in/clat-2027/mock/CLAT_2027_UG_Mock_2.pdf",
+      "source": "Consortium of NLUs",
+      "type": "previous-papers",
+      "note": "Second official mock paper."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "The paper is about 120 questions on roughly 20 or more passages in 120 minutes, so reading speed decides the score. Read an editorial and one long-form article every day and time yourself.",
+    "In Legal Reasoning, answer only from the principle given in the passage, even if you know the real law says something different. Outside knowledge helps you read faster but must not replace the passage's rule.",
+    "Current Affairs has the largest share along with Legal Reasoning and cannot be crammed at the end. Keep monthly notes for the 10-12 months before the test and revise them repeatedly.",
+    "Quantitative Techniques is only 10-14 questions of Class 10 level data-based arithmetic. Do not skip it: these are among the most certain marks if percentages, ratios and averages are solid.",
+    "Solve the Consortium's own mock papers and the last few years' papers under timed conditions on an OMR sheet, and decide in advance the order in which you attempt sections.",
+    "With 0.25 negative marking, eliminate options before guessing; leave questions where you cannot rule out at least two options."
+  ],
+  "lastVerified": "2026-12-16"
+}

@@ -160,110 +160,211 @@
       ]
     }
   ],
-  "playlists": [],
-  "resources": [],
+  "playlists": [
+    {
+      "title": "Chemistry Class 12 One Shot | Full NCERT Revision | VIJETA Series",
+      "channel": "NCERT Wallah",
+      "channelUrl": "https://www.youtube.com/@NCERTWallahClass12PW",
+      "playlistId": "PL2xF3HCNxGM-CPwmiTmk8ys07WM2Na898",
+      "language": "Hinglish",
+      "videoCount": 10,
+      "note": "Long chapter-wise NCERT revision lectures for class 12 physical, inorganic and organic chemistry."
+    },
+    {
+      "title": "Class 12 Chemistry One Shot videos by Roshni Ma'am | New NCERT book",
+      "channel": "LearnoHub - Class 11, 12",
+      "channelUrl": "https://www.youtube.com/channel/UCEg3PHVR0vt3azbs_Qk_6cw",
+      "playlistId": "PLCzaIJYXP5YchCb5sqF-nTpT5ymuwuC4e",
+      "language": "Hinglish",
+      "note": "One video per chapter of the class 12 NCERT book; clear explanations for concept building."
+    }
+  ],
+  "resources": [
+    {
+      "title": "NCERT Textbooks (official PDF download page)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Select Class 11 or 12 and subject Chemistry. Read class 9-10 Science as well for the NDA General Ability Test, which asks many basic chemistry questions."
+    }
+  ],
   "questions": [
     {
       "q": "The maximum number of electrons that can be accommodated in the shell with n = 3 is:",
-      "options": ["8", "9", "18", "32"],
+      "options": [
+        "8",
+        "9",
+        "18",
+        "32"
+      ],
       "answer": 2,
       "explanation": "Maximum electrons in a shell = 2n² = 2 × 9 = 18 (3s 2 + 3p 6 + 3d 10).",
       "topic": "Atomic Structure"
     },
     {
       "q": "An orbital with n = 3 and l = 2 is designated as:",
-      "options": ["3s", "3p", "3d", "3f"],
+      "options": [
+        "3s",
+        "3p",
+        "3d",
+        "3f"
+      ],
       "answer": 2,
       "explanation": "l = 0, 1, 2, 3 correspond to s, p, d, f. For n = 3, l can be at most 2, so 3f does not exist.",
       "topic": "Atomic Structure"
     },
     {
       "q": "Which element has the most negative electron gain enthalpy?",
-      "options": ["Fluorine", "Chlorine", "Oxygen", "Nitrogen"],
-      "answer": 1,
+      "options": [
+        "Chlorine",
+        "Fluorine",
+        "Oxygen",
+        "Nitrogen"
+      ],
+      "answer": 0,
       "explanation": "Chlorine. Fluorine is the most electronegative, but its very small size causes electron-electron repulsion, so it releases less energy than chlorine on gaining an electron.",
       "topic": "Periodic Classification and Periodicity"
     },
     {
       "q": "The shape of the ammonia (NH₃) molecule is:",
-      "options": ["Trigonal planar", "Tetrahedral", "Trigonal pyramidal", "Bent"],
-      "answer": 2,
+      "options": [
+        "Trigonal pyramidal",
+        "Tetrahedral",
+        "Trigonal planar",
+        "Bent"
+      ],
+      "answer": 0,
       "explanation": "Nitrogen is sp³ hybridised with three bond pairs and one lone pair, giving a trigonal pyramidal shape with a bond angle of about 107°.",
       "topic": "Chemical Bonding and Molecular Structure"
     },
     {
       "q": "How many moles are present in 22 g of carbon dioxide? (C = 12, O = 16)",
-      "options": ["0.25", "0.5", "1", "2"],
+      "options": [
+        "0.25",
+        "0.5",
+        "1",
+        "2"
+      ],
       "answer": 1,
       "explanation": "Molar mass of CO₂ = 12 + 32 = 44 g/mol. Moles = 22/44 = 0.5.",
       "topic": "Mole Concept and Stoichiometry"
     },
     {
       "q": "What mass of NaOH is needed to prepare 500 mL of a 0.1 M solution? (Na = 23, O = 16, H = 1)",
-      "options": ["1 g", "2 g", "4 g", "20 g"],
+      "options": [
+        "1 g",
+        "2 g",
+        "4 g",
+        "20 g"
+      ],
       "answer": 1,
       "explanation": "Moles = 0.1 × 0.5 = 0.05 mol. Mass = 0.05 × 40 = 2 g.",
       "topic": "Mole Concept and Stoichiometry"
     },
     {
       "q": "Which of the following is NOT a colligative property?",
-      "options": ["Osmotic pressure", "Elevation of boiling point", "Depression of freezing point", "Surface tension"],
+      "options": [
+        "Osmotic pressure",
+        "Elevation of boiling point",
+        "Depression of freezing point",
+        "Surface tension"
+      ],
       "answer": 3,
       "explanation": "Colligative properties depend only on the number of solute particles. Surface tension depends on the nature of the liquid.",
       "topic": "States of Matter and Solutions"
     },
     {
       "q": "For the exothermic reaction N₂(g) + 3H₂(g) ⇌ 2NH₃(g), an increase in pressure will:",
-      "options": ["Shift the equilibrium towards the reactants", "Shift the equilibrium towards ammonia", "Have no effect on the equilibrium", "Change the value of the equilibrium constant"],
-      "answer": 1,
+      "options": [
+        "Shift the equilibrium towards ammonia",
+        "Shift the equilibrium towards the reactants",
+        "Have no effect on the equilibrium",
+        "Change the value of the equilibrium constant"
+      ],
+      "answer": 0,
       "explanation": "There are 4 moles of gas on the left and 2 on the right. By Le Chatelier's principle higher pressure favours the side with fewer gas moles (ammonia). The equilibrium constant changes only with temperature.",
       "topic": "Thermodynamics and Chemical Equilibrium"
     },
     {
       "q": "The pH of a 0.001 M HCl solution is:",
-      "options": ["1", "2", "3", "11"],
+      "options": [
+        "1",
+        "2",
+        "3",
+        "11"
+      ],
       "answer": 2,
       "explanation": "HCl is a strong acid, so [H⁺] = 10⁻³ M and pH = −log(10⁻³) = 3.",
       "topic": "Acids, Bases, Redox and Electrochemistry"
     },
     {
       "q": "The oxidation number of manganese in KMnO₄ is:",
-      "options": ["+2", "+4", "+6", "+7"],
+      "options": [
+        "+2",
+        "+4",
+        "+6",
+        "+7"
+      ],
       "answer": 3,
       "explanation": "(+1) + x + 4(−2) = 0, so x = +7.",
       "topic": "Acids, Bases, Redox and Electrochemistry"
     },
     {
       "q": "A first-order reaction has a rate constant of 0.0693 min⁻¹. Its half-life is:",
-      "options": ["1 min", "6.93 min", "10 min", "100 min"],
+      "options": [
+        "1 min",
+        "6.93 min",
+        "10 min",
+        "100 min"
+      ],
       "answer": 2,
       "explanation": "t½ = 0.693/k = 0.693/0.0693 = 10 min.",
       "topic": "Chemical Kinetics and Surface Chemistry"
     },
     {
       "q": "Bauxite is an ore of:",
-      "options": ["Iron", "Aluminium", "Copper", "Zinc"],
-      "answer": 1,
+      "options": [
+        "Iron",
+        "Zinc",
+        "Copper",
+        "Aluminium"
+      ],
+      "answer": 3,
       "explanation": "Bauxite (Al₂O₃·xH₂O) is the chief ore of aluminium, which is extracted by electrolysis of alumina.",
       "topic": "Inorganic Chemistry: Elements, Compounds and Metallurgy"
     },
     {
       "q": "The general formula of alkynes (with one triple bond) is:",
-      "options": ["CₙH₂ₙ₊₂", "CₙH₂ₙ", "CₙH₂ₙ₋₂", "CₙHₙ"],
-      "answer": 2,
+      "options": [
+        "CₙH₂ₙ₋₂",
+        "CₙH₂ₙ",
+        "CₙH₂ₙ₊₂",
+        "CₙHₙ"
+      ],
+      "answer": 0,
       "explanation": "Alkynes: CₙH₂ₙ₋₂, e.g. ethyne C₂H₂ and propyne C₃H₄.",
       "topic": "Organic Chemistry: Basics and Hydrocarbons"
     },
     {
       "q": "The IUPAC name of CH₃−CH(CH₃)−CH₂−OH is:",
-      "options": ["Butan-1-ol", "Butan-2-ol", "2-Methylpropan-1-ol", "2-Methylpropan-2-ol"],
+      "options": [
+        "Butan-1-ol",
+        "Butan-2-ol",
+        "2-Methylpropan-1-ol",
+        "2-Methylpropan-2-ol"
+      ],
       "answer": 2,
       "explanation": "The longest chain containing the −OH carbon has three carbons (propan-1-ol), with a methyl group on carbon 2: 2-methylpropan-1-ol (isobutyl alcohol).",
       "topic": "Organic Chemistry: Basics and Hydrocarbons"
     },
     {
       "q": "Which polymer is obtained from the monomer tetrafluoroethene?",
-      "options": ["PVC", "Teflon", "Nylon-6,6", "Bakelite"],
+      "options": [
+        "PVC",
+        "Teflon",
+        "Nylon-6,6",
+        "Bakelite"
+      ],
       "answer": 1,
       "explanation": "Teflon is polytetrafluoroethene (PTFE). PVC comes from vinyl chloride, nylon-6,6 from hexamethylenediamine and adipic acid, Bakelite from phenol and formaldehyde.",
       "topic": "Functional Groups, Biomolecules and Polymers"

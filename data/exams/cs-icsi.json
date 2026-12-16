@@ -1,0 +1,178 @@
+{
+  "slug": "cs-icsi",
+  "number": 47,
+  "name": "CS (Company Secretary)",
+  "fullName": "Company Secretary Course: CSEET, Executive Programme and Professional Programme",
+  "category": "management-commerce",
+  "conductingBody": "The Institute of Company Secretaries of India (ICSI)",
+  "officialSite": "https://www.icsi.edu/",
+  "overview": "The Company Secretary course is run by ICSI, a statutory body under the Company Secretaries Act, 1980. It has an entrance test (CSEET), the Executive Programme and the Professional Programme, along with practical training. A qualified CS is a key managerial person responsible for company law compliance, board and shareholder processes, corporate governance and securities law matters.",
+  "frequency": "CSEET is held several times a year (four sessions in recent years: January, May, July and November). Executive and Professional Programme exams are held twice a year, in June and December.",
+  "mode": "CSEET has been a computer-based objective test (remote-proctored in recent years); ICSI has notified a restructured CSEET, so check the current mode. Executive and Professional exams are offline pen-and-paper exams at centres.",
+  "eligibility": {
+    "education": "CSEET: passed or appearing in Class 12. Exempt from CSEET (direct entry to Executive): graduates and postgraduates as per ICSI's current rules, and those who have passed the Foundation/Final levels of ICAI or ICMAI as specified. Professional Programme: pass the Executive Programme.",
+    "age": "No age limit.",
+    "other": "Students must complete ICSI's pre-exam tests, training programmes (such as EDP and CLDP) and practical training with a company or practising CS as per the current training structure. Registration at each stage has a validity period."
+  },
+  "stages": [
+    "CSEET (or exemption)",
+    "Executive Programme: 7 papers in two groups (ICSI Syllabus 2022)",
+    "Professional Programme: 7 papers in two groups, including two electives",
+    "Practical training and ICSI's mandatory training programmes",
+    "Associate membership of ICSI (ACS)"
+  ],
+  "pattern": [
+    {
+      "name": "CSEET",
+      "sections": "Four papers: Business Communication; Legal Aptitude and Logical Reasoning; Economic and Business Environment; Current Affairs and Quantitative Aptitude. For several years this was a 2-hour objective test of 200 marks with 40% required in each paper and 50% in aggregate and no negative marking. ICSI has published a restructured CSEET syllabus with papers on separate days and a changed format, so confirm the pattern for your session on the ICSI site.",
+      "marks": "200 in the earlier format",
+      "duration": "2 hours in the earlier format",
+      "negativeMarking": "None in the earlier format"
+    },
+    {
+      "name": "Executive Programme (Syllabus 2022)",
+      "sections": "Group 1: Jurisprudence, Interpretation and General Laws; Company Law and Practice; Setting Up of Business, Industrial and Labour Laws; Corporate Accounting and Financial Management. Group 2: Capital Market and Securities Laws; Economic, Commercial and Intellectual Property Laws; Tax Laws and Practice. Pass: 40% in each paper and 50% aggregate of the group.",
+      "marks": "700 (100 per paper)",
+      "duration": "3 hours per paper",
+      "negativeMarking": "Applies only to papers or parts set as OMR-based objective questions, if any; check the instructions for your session"
+    },
+    {
+      "name": "Professional Programme (Syllabus 2022)",
+      "sections": "Group 1: Environmental, Social and Governance (ESG): Principles and Practice; Drafting, Pleadings and Appearances; Compliance Management, Audit and Due Diligence; Elective 1. Group 2: Strategic Management and Corporate Finance; Corporate Restructuring, Valuation and Insolvency; Elective 2. Elective papers are open book. Pass: 40% in each paper and 50% aggregate of the group.",
+      "marks": "700 (100 per paper)",
+      "duration": "3 hours per paper",
+      "negativeMarking": "None (descriptive papers)"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "CSEET: Business Communication",
+      "subject": "english",
+      "topics": [
+        "English grammar and usage",
+        "Vocabulary: synonyms, antonyms, one-word substitution",
+        "Business correspondence: letters, emails, memos, notices",
+        "Listening and communication skills",
+        "Common business terminology"
+      ]
+    },
+    {
+      "section": "CSEET: Legal Aptitude and Logical Reasoning",
+      "subject": "legal-aptitude",
+      "topics": [
+        "Indian Constitution: basic features, fundamental rights, DPSP",
+        "Elements of general laws: contract, torts",
+        "Elements of company law and company secretary profession",
+        "Legal reasoning",
+        "Logical reasoning: verbal and non-verbal",
+        "Data interpretation basics"
+      ]
+    },
+    {
+      "section": "CSEET: Economic and Business Environment",
+      "subject": "indian-economy",
+      "topics": [
+        "Basics of demand, supply and market forms",
+        "National income and Indian economy basics",
+        "Indian financial markets and institutions",
+        "Business environment and forms of business organisation",
+        "Entrepreneurship and government schemes",
+        "Key economic terms and indices"
+      ]
+    },
+    {
+      "section": "CSEET: Current Affairs and Quantitative Aptitude",
+      "subject": "general-awareness",
+      "topics": [
+        "National and international current affairs",
+        "Business, economy, legal and governance news",
+        "Awards, sports, summits",
+        "Arithmetic: percentages, ratio, interest, profit and loss",
+        "Basic algebra and data interpretation"
+      ]
+    },
+    {
+      "section": "Executive Programme",
+      "subject": "accountancy",
+      "topics": [
+        "Jurisprudence, interpretation of statutes, Constitution, CPC, CrPC/BNSS, evidence, limitation, RTI",
+        "Company Law and Practice: Companies Act 2013, meetings, directors, charges, accounts",
+        "Setting up of business entities; industrial and labour laws",
+        "Corporate accounting: share capital, debentures, final accounts, consolidation; financial management",
+        "Capital market and securities laws: SEBI Act, SCRA, ICDR, LODR, takeover and insider trading regulations",
+        "Economic, commercial and IP laws: FEMA, Competition Act, Consumer Protection, contracts, patents, trademarks",
+        "Tax laws: income tax and GST"
+      ]
+    },
+    {
+      "section": "Professional Programme",
+      "topics": [
+        "ESG and corporate governance: board processes, CSR, sustainability reporting",
+        "Drafting, pleadings and appearances before tribunals and regulators",
+        "Compliance management, secretarial audit and due diligence",
+        "Strategic management and corporate finance",
+        "Corporate restructuring, valuation and the Insolvency and Bankruptcy Code",
+        "Electives: options such as banking and insurance law, intellectual property rights, arbitration and mediation, GST, labour laws, forensic audit, insolvency practice (see the current list)"
+      ]
+    }
+  ],
+  "subjects": [
+    "legal-aptitude",
+    "accountancy",
+    "english",
+    "indian-economy",
+    "general-awareness",
+    "quantitative-aptitude"
+  ],
+  "resources": [
+    {
+      "title": "ICSI official website",
+      "url": "https://www.icsi.edu/",
+      "source": "ICSI",
+      "type": "official",
+      "note": "Admissions, CSEET schedule, exam notifications, results and the Students / Academic Portal with free study material, supplements and past question papers for each paper."
+    },
+    {
+      "title": "ICSI Syllabus 2022 (CSEET, Executive, Professional)",
+      "url": "https://www.icsi.edu/media/webmodules/Syllabus2022.pdf",
+      "source": "ICSI",
+      "type": "syllabus",
+      "note": "Official syllabus document with paper-wise contents and groups."
+    },
+    {
+      "title": "Restructured CSEET syllabus",
+      "url": "https://www.icsi.edu/media/webmodules/Restructured_Syllabus_CSEET_with_Cover.pdf",
+      "source": "ICSI",
+      "type": "syllabus",
+      "note": "ICSI's document on the restructured CSEET papers and exam format."
+    },
+    {
+      "title": "NCERT textbooks: Accountancy, Business Studies, Economics (Class 11-12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs. Useful for building basics of accounting, business law concepts and economics before the institute study material."
+    }
+  ],
+  "samplePapers": [
+    {
+      "title": "ICSI: past question papers and guideline answers",
+      "url": "https://www.icsi.edu/",
+      "source": "ICSI",
+      "type": "previous-papers",
+      "note": "ICSI publishes previous session question papers and guideline answers free under the Students section; follow the links from the home page."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "Read the bare Acts alongside the ICSI study material. Law papers reward quoting the correct section and the reasoning behind it, and exam case studies are built from the provisions.",
+    "Download the supplements and amendment updates for your session from ICSI. Company law, SEBI regulations and tax change often, and old material costs marks.",
+    "Practise drafting: resolutions, notices, minutes, petitions and agreements. Professional Programme papers test format as well as content.",
+    "Use the guideline answers to past papers to see how much to write and how answers are structured; then write full answers by hand under time.",
+    "Open-book electives are not easier. Questions are application-based, so you need to know where things are in the material and practise case studies.",
+    "Aim well above 40% in each paper. Many candidates fail a group on the 50% aggregate despite clearing every individual paper."
+  ],
+  "lastVerified": "2026-12-16"
+}

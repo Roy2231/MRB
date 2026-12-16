@@ -158,110 +158,218 @@
       ]
     }
   ],
-  "playlists": [],
-  "resources": [],
+  "playlists": [
+    {
+      "title": "Banking Awareness Complete Course For All Bank Exams",
+      "channel": "GA with Sheetal Mam",
+      "channelUrl": "https://www.youtube.com/@GAwithSheetalMam",
+      "playlistId": "PL6Ks3-9S5i3BYGkHmTEWYSbSJHal4bk03",
+      "language": "Hinglish",
+      "videoCount": 22,
+      "note": "Static banking awareness from history of banking and RBI to NBFCs, money market and negotiable instruments."
+    },
+    {
+      "title": "Banking Knowledge for All Bank & Insurance Exams",
+      "channel": "GA with Sheetal Mam",
+      "channelUrl": "https://www.youtube.com/@GAwithSheetalMam",
+      "playlistId": "PL6Ks3-9S5i3CSBnEHx5Wq_pcgHZE1PZID",
+      "language": "Hinglish",
+      "note": "Short lessons on banking terms and concepts for bank and insurance exams."
+    }
+  ],
+  "resources": [
+    {
+      "title": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/",
+      "source": "RBI",
+      "type": "official",
+      "note": "Primary source for current policy rates, monetary policy statements, master directions, FAQs and press releases. Always confirm rates and limits here."
+    },
+    {
+      "title": "NCERT Textbooks (official PDF download page)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Select Class 12, subject Economics, book 'Introductory Macroeconomics' and read the chapter on Money and Banking for the basics of money supply, the RBI and credit creation."
+    }
+  ],
   "questions": [
     {
       "q": "The Reserve Bank of India was established in which year?",
-      "options": ["1934", "1935", "1947", "1949"],
+      "options": [
+        "1934",
+        "1935",
+        "1947",
+        "1949"
+      ],
       "answer": 1,
       "explanation": "The RBI began operations on 1 April 1935 under the RBI Act, 1934. It was nationalised in 1949.",
       "topic": "Reserve Bank of India: History and Functions"
     },
     {
       "q": "The rate at which the RBI lends short-term funds to commercial banks against government securities is called the:",
-      "options": ["Reverse repo rate", "Bank rate", "Repo rate", "Base rate"],
-      "answer": 2,
+      "options": [
+        "Repo rate",
+        "Bank rate",
+        "Reverse repo rate",
+        "Base rate"
+      ],
+      "answer": 0,
       "explanation": "Repo (repurchase) rate is the RBI's policy lending rate against government securities. Under reverse repo the RBI borrows from banks.",
       "topic": "Monetary Policy and Its Tools"
     },
     {
       "q": "Cash Reserve Ratio (CRR) is the portion of a bank's deposits that must be kept:",
-      "options": ["With the bank itself in gold", "With the RBI in cash", "In government securities", "With NABARD"],
-      "answer": 1,
+      "options": [
+        "With the RBI in cash",
+        "With the bank itself in gold",
+        "In government securities",
+        "With NABARD"
+      ],
+      "answer": 0,
       "explanation": "CRR is held as cash balances with the RBI and earns no interest. SLR is held by the bank itself in cash, gold or approved securities.",
       "topic": "Monetary Policy and Its Tools"
     },
     {
       "q": "How many members does the Monetary Policy Committee (MPC) have?",
-      "options": ["4", "5", "6", "8"],
+      "options": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
       "answer": 2,
       "explanation": "The MPC has six members: three from the RBI, including the Governor as chairperson, and three nominated by the central government.",
       "topic": "Monetary Policy and Its Tools"
     },
     {
       "q": "Which of the following can a payments bank NOT do?",
-      "options": ["Accept savings deposits", "Issue debit cards", "Give loans", "Offer remittance services"],
-      "answer": 2,
+      "options": [
+        "Give loans",
+        "Issue debit cards",
+        "Accept savings deposits",
+        "Offer remittance services"
+      ],
+      "answer": 0,
       "explanation": "Payments banks can accept limited deposits and offer payments and remittance services, but they cannot lend or issue credit cards.",
       "topic": "Structure and Types of Banks in India"
     },
     {
       "q": "NABARD is primarily concerned with:",
-      "options": ["Housing finance", "Export credit", "Agriculture and rural development", "Small industries"],
-      "answer": 2,
+      "options": [
+        "Housing finance",
+        "Export credit",
+        "Small industries",
+        "Agriculture and rural development"
+      ],
+      "answer": 3,
       "explanation": "The National Bank for Agriculture and Rural Development (1982) is the apex institution for agricultural and rural credit. NHB handles housing, EXIM Bank exports and SIDBI small industries.",
       "topic": "Structure and Types of Banks in India"
     },
     {
       "q": "The maximum deposit insurance cover provided by DICGC per depositor per bank is:",
-      "options": ["₹1 lakh", "₹2 lakh", "₹5 lakh", "₹10 lakh"],
+      "options": [
+        "₹1 lakh",
+        "₹2 lakh",
+        "₹5 lakh",
+        "₹10 lakh"
+      ],
       "answer": 2,
       "explanation": "The cover was raised from ₹1 lakh to ₹5 lakh with effect from 4 February 2020 and includes principal and interest.",
       "topic": "Deposits, Accounts and KYC"
     },
     {
       "q": "A cheque remains valid for how long from the date written on it?",
-      "options": ["1 month", "3 months", "6 months", "1 year"],
+      "options": [
+        "1 month",
+        "3 months",
+        "6 months",
+        "1 year"
+      ],
       "answer": 1,
       "explanation": "Since 1 April 2012 cheques, drafts and pay orders are valid for three months. After that the cheque is 'stale'.",
       "topic": "Negotiable Instruments and Cheques"
     },
     {
       "q": "What is the effect of crossing a cheque?",
-      "options": ["It can be encashed at any bank counter", "It can only be credited to a bank account, not paid in cash over the counter", "It becomes invalid", "It can be paid only after six months"],
+      "options": [
+        "It can be encashed at any bank counter",
+        "It can only be credited to a bank account, not paid in cash over the counter",
+        "It becomes invalid",
+        "It can be paid only after six months"
+      ],
       "answer": 1,
       "explanation": "Two parallel lines across a cheque direct the bank to pay only through a bank account, which makes it safer than an open cheque.",
       "topic": "Negotiable Instruments and Cheques"
     },
     {
       "q": "The minimum amount that can be transferred through RTGS is:",
-      "options": ["No minimum", "₹50,000", "₹1 lakh", "₹2 lakh"],
+      "options": [
+        "No minimum",
+        "₹50,000",
+        "₹1 lakh",
+        "₹2 lakh"
+      ],
       "answer": 3,
       "explanation": "RTGS is meant for large-value transfers: the minimum is ₹2 lakh with no upper limit. NEFT has no minimum.",
       "topic": "Payment Systems and Digital Banking"
     },
     {
       "q": "Unified Payments Interface (UPI) was developed by:",
-      "options": ["Reserve Bank of India", "State Bank of India", "National Payments Corporation of India", "SEBI"],
-      "answer": 2,
+      "options": [
+        "National Payments Corporation of India",
+        "State Bank of India",
+        "Reserve Bank of India",
+        "SEBI"
+      ],
+      "answer": 0,
       "explanation": "NPCI launched UPI in 2016. NPCI also operates IMPS, RuPay, NACH and AePS.",
       "topic": "Payment Systems and Digital Banking"
     },
     {
       "q": "A loan account is classified as a non-performing asset when interest or principal remains overdue for more than:",
-      "options": ["30 days", "60 days", "90 days", "180 days"],
+      "options": [
+        "30 days",
+        "60 days",
+        "90 days",
+        "180 days"
+      ],
       "answer": 2,
       "explanation": "The 90-day overdue norm applies to most loans. Accounts overdue for up to 90 days are tracked as Special Mention Accounts.",
       "topic": "NPAs, Basel Norms and Recovery"
     },
     {
       "q": "Which of the following is NOT a money market instrument?",
-      "options": ["Treasury bill", "Commercial paper", "Certificate of deposit", "Equity share"],
+      "options": [
+        "Treasury bill",
+        "Commercial paper",
+        "Certificate of deposit",
+        "Equity share"
+      ],
       "answer": 3,
       "explanation": "Equity shares are capital market instruments. Money market instruments have maturities of up to one year.",
       "topic": "Financial Markets and Their Regulators"
     },
     {
       "q": "Under the Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY), the life insurance cover is:",
-      "options": ["₹1 lakh", "₹2 lakh", "₹5 lakh", "₹10 lakh"],
+      "options": [
+        "₹1 lakh",
+        "₹2 lakh",
+        "₹5 lakh",
+        "₹10 lakh"
+      ],
       "answer": 1,
       "explanation": "PMJJBY gives a renewable one-year life cover of ₹2 lakh to account holders aged 18-50. PMSBY gives ₹2 lakh accident cover.",
       "topic": "Financial Inclusion and Government Schemes"
     },
     {
       "q": "The headquarters of the Insurance Regulatory and Development Authority of India (IRDAI) is in:",
-      "options": ["Mumbai", "New Delhi", "Hyderabad", "Chennai"],
+      "options": [
+        "Mumbai",
+        "New Delhi",
+        "Hyderabad",
+        "Chennai"
+      ],
       "answer": 2,
       "explanation": "IRDAI is based in Hyderabad. SEBI and the RBI are headquartered in Mumbai.",
       "topic": "Insurance Basics"

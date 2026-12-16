@@ -1,0 +1,147 @@
+{
+  "slug": "cat",
+  "number": 39,
+  "name": "CAT",
+  "fullName": "Common Admission Test",
+  "category": "management-commerce",
+  "conductingBody": "Indian Institutes of Management (one IIM convenes the test each year, by rotation)",
+  "officialSite": "https://iimcat.ac.in/",
+  "overview": "CAT is the computer-based aptitude test used by the IIMs for admission to their MBA/PGP and fellowship programmes. Its score is also accepted by many other institutes, including FMS Delhi, MDI, SPJIMR, the IIT management schools and IIFT. A CAT score only gets you shortlisted: each institute then runs its own written test and interview round and builds its own merit list.",
+  "frequency": "Once a year, normally on the last Sunday of November in three slots. Registration usually opens in early August; results come in late December or early January. CAT 2026 was reported as held on 29 November 2026.",
+  "mode": "Online computer-based test at test centres, in English only.",
+  "eligibility": {
+    "education": "Bachelor's degree in any discipline with at least 50% marks or equivalent CGPA (45% for SC, ST and PwD candidates). Final-year students and holders of professional qualifications such as CA, CS and CMA can also apply.",
+    "age": "No age limit and no limit on the number of attempts.",
+    "other": "Reservation for SC, ST, NC-OBC, EWS and PwD candidates applies at the IIMs as per government rules. Each IIM sets its own shortlisting criteria (sectional cut-offs, academic record, work experience, diversity), so read the admission policy of the institutes you are targeting."
+  },
+  "stages": [
+    "CAT (computer-based test, three sections)",
+    "Shortlisting by each institute using CAT percentile, sectional cut-offs and profile",
+    "Written Ability Test / group discussion and personal interview (varies by institute; the newer IIMs run a common process)",
+    "Final merit list by each institute combining CAT score, interview and academic/work profile"
+  ],
+  "pattern": [
+    {
+      "name": "CAT (single paper, three timed sections in fixed order)",
+      "sections": "Section 1: Verbal Ability and Reading Comprehension (VARC); Section 2: Data Interpretation and Logical Reasoning (DILR); Section 3: Quantitative Ability (QA). Mix of MCQs and type-in-the-answer (TITA) questions. You cannot switch between sections. Recent papers are reported as 24 + 22 + 22 questions; the count has changed between years (66 in 2021-2023).",
+      "questions": "68 in recent papers as reported; the IIMs do not fix the number in advance, so check the official mock",
+      "marks": "3 marks per question (204 for 68 questions)",
+      "duration": "120 minutes: 40 minutes per section (extra time for PwD candidates)",
+      "negativeMarking": "1 mark deducted for each wrong MCQ; no negative marking for TITA questions or unattempted questions"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Verbal Ability and Reading Comprehension (VARC)",
+      "subject": "english",
+      "topics": [
+        "Reading comprehension passages (inference, main idea, tone)",
+        "Para jumbles and sentence rearrangement",
+        "Para summary and odd sentence out",
+        "Sentence completion and fill in the blanks",
+        "Vocabulary in context: synonyms, antonyms, idioms",
+        "Grammar and error spotting",
+        "Critical reasoning on short arguments"
+      ]
+    },
+    {
+      "section": "Data Interpretation (DILR)",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Tables and caselets",
+        "Bar graphs, line graphs and pie charts",
+        "Combination and multi-chart sets",
+        "Data sufficiency",
+        "Venn diagram and set-based data sets",
+        "Routes, networks and scheduling sets",
+        "Games and tournament data sets",
+        "Sets needing calculation plus logic (quant-based reasoning)"
+      ]
+    },
+    {
+      "section": "Logical Reasoning (DILR)",
+      "subject": "reasoning",
+      "topics": [
+        "Arrangements: linear, circular and matrix",
+        "Puzzles with multiple conditions, games and tournaments",
+        "Blood relations, direction sense, coding-decoding",
+        "Series, analogies and odd one out",
+        "Syllogisms and Venn diagrams",
+        "Statements with assumptions, conclusions and arguments",
+        "Binary logic and logical deductions"
+      ]
+    },
+    {
+      "section": "Quantitative Ability (QA)",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Arithmetic: percentages, profit and loss, simple and compound interest",
+        "Ratio and proportion, averages, mixtures and alligation",
+        "Time, speed and distance; time and work",
+        "Number system: divisibility, remainders, factors, HCF and LCM",
+        "Algebra: linear and quadratic equations, inequalities, functions",
+        "Progressions and series, logarithms, surds and indices",
+        "Geometry: lines, triangles, circles, polygons",
+        "Mensuration and coordinate geometry",
+        "Permutation, combination and probability",
+        "Set theory and Venn diagrams"
+      ]
+    }
+  ],
+  "subjects": [
+    "quantitative-aptitude",
+    "reasoning",
+    "english"
+  ],
+  "resources": [
+    {
+      "title": "CAT official website",
+      "url": "https://iimcat.ac.in/",
+      "source": "IIMs",
+      "type": "official",
+      "note": "Notification, information bulletin, registration, the official mock test and the admission policies of the IIMs. The IIMs do not publish a formal syllabus; the mock and past papers define it."
+    },
+    {
+      "title": "NCERT textbooks (Class 6-12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs. Class 8-10 mathematics covers most of the arithmetic, algebra and geometry tested in MBA entrance quant."
+    },
+    {
+      "title": "SATHEE: CAT",
+      "url": "https://sathee.iitk.ac.in/article/cat",
+      "source": "Ministry of Education / IIT Kanpur",
+      "type": "website",
+      "note": "Government-run free preparation portal with an overview of CAT and study material."
+    },
+    {
+      "title": "SWAYAM",
+      "url": "https://swayam.gov.in/",
+      "source": "Ministry of Education",
+      "type": "course",
+      "note": "Free courses from Indian universities; useful for brushing up school-level mathematics and English."
+    }
+  ],
+  "samplePapers": [
+    {
+      "title": "CAT official mock test",
+      "url": "https://iimcat.ac.in/",
+      "source": "IIMs",
+      "type": "previous-papers",
+      "note": "The convening IIM puts a mock link on the CAT website a few weeks before the test. It is built from a previous year's paper and shows the exact interface and section timing."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "CAT has no published syllabus. Work through the last five or six years of actual CAT papers, slot by slot, before spending time on harder unofficial material.",
+    "In DILR the skill is choosing sets. Spend the first few minutes reading all sets and start with the two you find most approachable; solving two or three sets fully is usually enough for a strong percentile.",
+    "Read long-form articles daily (essays, editorials, philosophy, economics, science). Reading comprehension makes up most of VARC and improves slowly, so start early.",
+    "In QA, arithmetic and algebra account for the bulk of the questions. Get these to near-certain accuracy before spending time on rarer topics.",
+    "TITA questions carry no negative marking, so always enter an answer for them. For MCQs, guess only when you can rule out at least two options.",
+    "Sectional cut-offs matter at the IIMs. A very high overall score with one weak section can still miss shortlists, so do not drop a section."
+  ],
+  "lastVerified": "2026-12-16"
+}

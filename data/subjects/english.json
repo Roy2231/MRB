@@ -144,7 +144,49 @@
       ]
     }
   ],
-  "playlists": [],
+  "playlists": [
+    {
+      "title": "60 Rules of Grammar 2.O",
+      "channel": "English With Rani Mam",
+      "channelUrl": "https://www.youtube.com/@EnglishWithRaniMam",
+      "playlistId": "PLM9OY0jASMM36doB9o6mSN5jzRmJt5Kk4",
+      "language": "Hinglish",
+      "videoCount": 25,
+      "note": "Grammar rules most often tested in SSC, defence and banking exams, taught class by class with two marathon revisions."
+    },
+    {
+      "title": "60 Important Rules of Grammar by Rani Ma'am",
+      "channel": "English With Rani Mam",
+      "channelUrl": "https://www.youtube.com/@EnglishWithRaniMam",
+      "playlistId": "PLM9OY0jASMM10ePBTt_zgNSKYXDY0qHvV",
+      "language": "Hinglish",
+      "note": "Earlier edition of the same grammar-rules series."
+    },
+    {
+      "title": "Perfection Batch by Nimisha Ma'am",
+      "channel": "Nimisha Bansal",
+      "channelUrl": "https://www.youtube.com/@NIMISHABANSAL",
+      "playlistId": "PLQnVQWG46dr0nMn4z_VV5arO6Acvb4O5M",
+      "language": "Hinglish",
+      "note": "English concept and practice classes aimed at bank exams."
+    },
+    {
+      "title": "Descriptive Writing for SBI PO Mains 2024",
+      "channel": "Guidely - Bank & Insurance",
+      "channelUrl": "https://www.youtube.com/c/guidelybankinsurance",
+      "playlistId": "PLEUMmAu7SqS-ms3PcpRGSuVJGXbnqgsCH",
+      "language": "Bilingual",
+      "note": "Essay and letter writing format with sample answers, for the descriptive paper in bank PO mains."
+    },
+    {
+      "title": "Noun by Rani Mam",
+      "channel": "English With Rani Mam",
+      "channelUrl": "https://www.youtube.com/@EnglishWithRaniMam",
+      "playlistId": "PLM9OY0jASMM34lci0ThVuO6r-MhhypRfc",
+      "language": "Hinglish",
+      "note": "Basic grammar from the noun chapter, explained in Hindi for SSC, bank, CDS and NDA aspirants."
+    }
+  ],
   "resources": [
     {
       "title": "NCERT textbooks (Classes I–XII), free PDFs",
@@ -152,6 +194,34 @@
       "source": "NCERT",
       "type": "book",
       "note": "English textbooks and supplementary readers for Classes 9–12 give graded reading practice for comprehension passages."
+    },
+    {
+      "title": "NIOS Senior Secondary course material (free lesson PDFs)",
+      "url": "https://nios.ac.in/online-course-material/sr-secondary-courses.aspx",
+      "source": "NIOS",
+      "type": "course",
+      "note": "The English course has lesson-wise PDFs with grammar and reading exercises."
+    },
+    {
+      "title": "SSC syllabus page",
+      "url": "https://ssc.gov.in/for-candidates/syllabus",
+      "source": "SSC",
+      "type": "syllabus",
+      "note": "Official list of English language topics for each SSC exam."
+    },
+    {
+      "title": "SSC answer keys and response sheets",
+      "url": "https://ssc.gov.in/home/answer-key",
+      "source": "SSC",
+      "type": "previous-papers",
+      "note": "English sections with official answer keys from recent SSC exams; vocabulary is often repeated."
+    },
+    {
+      "title": "CDS previous year question papers",
+      "url": "https://www.upsc.gov.in/examinations/previous-question-papers?field_exam_name_value=Combined+Defence+Services+Examination",
+      "source": "UPSC",
+      "type": "previous-papers",
+      "note": "The English paper has error spotting, sentence ordering, synonyms, antonyms and comprehension with official papers back to earlier years."
     }
   ],
   "questions": [
@@ -248,7 +318,7 @@
         "He told that he was tired."
       ],
       "answer": 2,
-      "explanation": "The reporting verb is in the past, so 'am' becomes 'was' and 'I' becomes 'he'. 'Told' needs an object, so the last option is wrong.",
+      "explanation": "The reporting verb is in the past, so 'am' becomes 'was' and 'I' becomes 'he'. 'Told' needs an object ('told me'), so the version with 'told' is wrong.",
       "topic": "Direct and Indirect Speech"
     },
     {

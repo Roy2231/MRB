@@ -147,110 +147,203 @@
       ]
     }
   ],
-  "playlists": [],
-  "resources": [],
+  "playlists": [
+    {
+      "title": "Environment and ecology | Shankar IAS Academy",
+      "channel": "OOkul - UPSC & SSC Exams",
+      "channelUrl": "https://www.youtube.com/@OOkulShiksha",
+      "playlistId": "PLDq1y_5mpm2DnY6VXXNBmsA_YImHhbO3Q",
+      "language": "Hindi",
+      "videoCount": 115,
+      "note": "Chapter-by-chapter lectures following the Shankar IAS environment book: ecology, pollution, biodiversity, climate change and conventions."
+    }
+  ],
+  "resources": [
+    {
+      "title": "NCERT Textbooks (official PDF download page)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "For ecology read Class 12 Biology (ecology unit) and Class 11 Geography 'Fundamentals of Physical Geography'; for CTET, read the Class 3 to 5 Environmental Studies (Looking Around) books."
+    }
+  ],
   "questions": [
     {
       "q": "The 'ten per cent law' of energy transfer between trophic levels was proposed by:",
-      "options": ["A.G. Tansley", "Ernst Haeckel", "Raymond Lindeman", "Charles Elton"],
-      "answer": 2,
+      "options": [
+        "Raymond Lindeman",
+        "Ernst Haeckel",
+        "A.G. Tansley",
+        "Charles Elton"
+      ],
+      "answer": 0,
       "explanation": "Lindeman (1942) stated that only about 10% of the energy at one trophic level is passed to the next. Tansley coined 'ecosystem' and Haeckel coined 'ecology'.",
       "topic": "Food Chains, Energy Flow and Nutrient Cycles"
     },
     {
       "q": "Which ecological pyramid is always upright?",
-      "options": ["Pyramid of numbers", "Pyramid of biomass", "Pyramid of energy", "None of these"],
+      "options": [
+        "Pyramid of numbers",
+        "Pyramid of biomass",
+        "Pyramid of energy",
+        "None of these"
+      ],
       "answer": 2,
       "explanation": "Energy always decreases at each successive trophic level, so the pyramid of energy can never be inverted. Pyramids of numbers and biomass can be inverted in some ecosystems.",
       "topic": "Food Chains, Energy Flow and Nutrient Cycles"
     },
     {
       "q": "In a grassland food chain 'grass → grasshopper → frog → snake', the frog is a:",
-      "options": ["Producer", "Primary consumer", "Secondary consumer", "Tertiary consumer"],
-      "answer": 2,
+      "options": [
+        "Secondary consumer",
+        "Primary consumer",
+        "Producer",
+        "Tertiary consumer"
+      ],
+      "answer": 0,
       "explanation": "Grass is the producer, the grasshopper (herbivore) is the primary consumer, the frog that eats it is the secondary consumer, and the snake is the tertiary consumer.",
       "topic": "Food Chains, Energy Flow and Nutrient Cycles"
     },
     {
       "q": "The transition zone between two adjacent ecosystems is called:",
-      "options": ["Ecotone", "Ecological niche", "Biome", "Ecotype"],
+      "options": [
+        "Ecotone",
+        "Ecological niche",
+        "Biome",
+        "Ecotype"
+      ],
       "answer": 0,
       "explanation": "An ecotone is the zone of junction between two ecosystems, such as a mangrove or estuary; it often has more species than either side (edge effect).",
       "topic": "Ecology and Ecosystem Basics"
     },
     {
       "q": "How many of the world's recognised biodiversity hotspots include Indian territory?",
-      "options": ["2", "3", "4", "6"],
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
       "answer": 2,
       "explanation": "Four: the Himalaya, the Western Ghats and Sri Lanka, Indo-Burma, and Sundaland (which includes the Nicobar Islands).",
       "topic": "Biomes and Biodiversity"
     },
     {
       "q": "Which of the following is an example of in situ conservation?",
-      "options": ["Seed bank", "Zoological park", "National park", "Botanical garden"],
-      "answer": 2,
+      "options": [
+        "National park",
+        "Zoological park",
+        "Seed bank",
+        "Botanical garden"
+      ],
+      "answer": 0,
       "explanation": "In situ conservation protects species in their natural habitat (national parks, sanctuaries, biosphere reserves). Seed banks, zoos and botanical gardens are ex situ methods.",
       "topic": "Biodiversity Conservation and Protected Areas in India"
     },
     {
       "q": "India's first national park, established in 1936, is now known as:",
-      "options": ["Kaziranga National Park", "Jim Corbett National Park", "Kanha National Park", "Gir National Park"],
+      "options": [
+        "Kaziranga National Park",
+        "Jim Corbett National Park",
+        "Kanha National Park",
+        "Gir National Park"
+      ],
       "answer": 1,
       "explanation": "It was set up as Hailey National Park in 1936 in present-day Uttarakhand and later renamed Jim Corbett National Park. Project Tiger was launched there in 1973.",
       "topic": "Biodiversity Conservation and Protected Areas in India"
     },
     {
       "q": "Minamata disease is caused by poisoning from:",
-      "options": ["Lead", "Cadmium", "Arsenic", "Mercury"],
+      "options": [
+        "Lead",
+        "Cadmium",
+        "Arsenic",
+        "Mercury"
+      ],
       "answer": 3,
       "explanation": "Minamata disease (Japan) resulted from methylmercury in fish. Cadmium causes itai-itai and arsenic causes blackfoot disease.",
       "topic": "Pollution: Air, Water, Soil and Noise"
     },
     {
       "q": "A high biochemical oxygen demand (BOD) value of a water sample indicates:",
-      "options": ["Very clean water", "High organic pollution", "High dissolved oxygen", "High salinity"],
+      "options": [
+        "Very clean water",
+        "High organic pollution",
+        "High dissolved oxygen",
+        "High salinity"
+      ],
       "answer": 1,
       "explanation": "BOD is the oxygen microbes need to decompose organic matter. More organic waste means a higher BOD and less dissolved oxygen for aquatic life.",
       "topic": "Pollution: Air, Water, Soil and Noise"
     },
     {
       "q": "Which of the following is NOT a greenhouse gas?",
-      "options": ["Carbon dioxide", "Methane", "Nitrous oxide", "Nitrogen"],
+      "options": [
+        "Carbon dioxide",
+        "Methane",
+        "Nitrous oxide",
+        "Nitrogen"
+      ],
       "answer": 3,
       "explanation": "Nitrogen (N₂), the most abundant gas in the atmosphere, does not absorb infrared radiation. Nitrous oxide (N₂O) is a greenhouse gas.",
       "topic": "Climate Change and Ozone Depletion"
     },
     {
       "q": "The ozone layer that shields the Earth from ultraviolet radiation is located mainly in the:",
-      "options": ["Troposphere", "Stratosphere", "Mesosphere", "Thermosphere"],
+      "options": [
+        "Troposphere",
+        "Stratosphere",
+        "Mesosphere",
+        "Thermosphere"
+      ],
       "answer": 1,
       "explanation": "Most atmospheric ozone lies in the stratosphere, roughly 15-35 km above the surface.",
       "topic": "Climate Change and Ozone Depletion"
     },
     {
       "q": "The Montreal Protocol (1987) deals with:",
-      "options": ["Trade in endangered species", "Conservation of wetlands", "Substances that deplete the ozone layer", "Movement of hazardous waste"],
+      "options": [
+        "Trade in endangered species",
+        "Conservation of wetlands",
+        "Substances that deplete the ozone layer",
+        "Movement of hazardous waste"
+      ],
       "answer": 2,
       "explanation": "The Montreal Protocol phases out ozone-depleting substances such as CFCs. CITES covers trade in endangered species, Ramsar covers wetlands and Basel covers hazardous waste.",
       "topic": "International Conventions and Organisations"
     },
     {
       "q": "The Ramsar Convention is related to the conservation of:",
-      "options": ["Deserts", "Wetlands", "Coral reefs", "Mountains"],
+      "options": [
+        "Deserts",
+        "Wetlands",
+        "Coral reefs",
+        "Mountains"
+      ],
       "answer": 1,
       "explanation": "The Convention on Wetlands was signed at Ramsar, Iran, in 1971. World Wetlands Day is observed on 2 February.",
       "topic": "International Conventions and Organisations"
     },
     {
       "q": "The National Green Tribunal (NGT) of India was established in:",
-      "options": ["1986", "2002", "2006", "2010"],
+      "options": [
+        "1986",
+        "2002",
+        "2006",
+        "2010"
+      ],
       "answer": 3,
       "explanation": "The NGT was set up under the National Green Tribunal Act, 2010 for speedy disposal of environmental cases. 1986 is the year of the Environment (Protection) Act and 2002 that of the Biological Diversity Act.",
       "topic": "Environmental Laws and Institutions in India"
     },
     {
       "q": "According to the NCERT approach to EVS at the primary stage, which activity is most appropriate for teaching the theme 'Water'?",
-      "options": ["Asking children to memorise the definition of the water cycle", "Dictating notes on sources of water", "Asking children to survey and discuss how water is collected, used and wasted in their homes and neighbourhood", "Giving a written test on the chemical formula of water"],
+      "options": [
+        "Asking children to memorise the definition of the water cycle",
+        "Dictating notes on sources of water",
+        "Asking children to survey and discuss how water is collected, used and wasted in their homes and neighbourhood",
+        "Giving a written test on the chemical formula of water"
+      ],
       "answer": 2,
       "explanation": "Primary EVS is child-centred and starts from the child's own environment: surveys, observation and discussion build understanding better than rote memorisation.",
       "topic": "EVS for Teaching Exams (CTET and State TETs)"

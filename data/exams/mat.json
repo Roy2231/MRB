@@ -1,0 +1,143 @@
+{
+  "slug": "mat",
+  "number": 42,
+  "name": "MAT",
+  "fullName": "Management Aptitude Test",
+  "category": "management-commerce",
+  "conductingBody": "All India Management Association (AIMA)",
+  "officialSite": "https://mat.aima.in/",
+  "overview": "MAT is a management aptitude test run by AIMA since 1988 and accepted by several hundred business schools for MBA and PGDM admission. It is held several times a year in more than one mode, so it works as a flexible option alongside CAT, XAT and CMAT. Most participating schools are mid-tier; check that your target institute accepts MAT before applying.",
+  "frequency": "Four sessions a year in recent years: February, May, September and December. Each session offers a paper-based test (PBT) and a computer-based test (CBT) on different dates; a remote internet-based mode has been offered in some sessions.",
+  "mode": "Paper-based test (OMR) or computer-based test at centres, as chosen at registration. Candidates can opt for more than one mode in a session for an extra fee.",
+  "eligibility": {
+    "education": "Graduation in any discipline. Final-year students can apply.",
+    "age": "No age limit.",
+    "other": "No minimum percentage is set by AIMA; institutes apply their own criteria. The score is valid for one year."
+  },
+  "stages": [
+    "MAT (PBT or CBT)",
+    "Scorecard with composite score and percentile",
+    "Application to institutes, which hold their own group discussion and interview"
+  ],
+  "pattern": [
+    {
+      "name": "MAT (single paper)",
+      "sections": "Five sections of 30 questions each: Language Comprehension; Intelligence and Critical Reasoning; Mathematical Skills; Data Analysis and Sufficiency; Economic and Business Environment (called Indian and Global Environment in earlier years). The composite score (200-800 scale) is based on the first four; the environment section is reported separately. AIMA revised the pattern from 200 to 150 questions in recent years, so confirm on the official site.",
+      "questions": "150",
+      "marks": "1 mark per question; composite score reported on a 200-800 scale",
+      "duration": "120 minutes, no sectional time limit",
+      "negativeMarking": "0.25 mark for each wrong answer"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Language Comprehension",
+      "subject": "english",
+      "topics": [
+        "Reading comprehension passages (inference, main idea, tone)",
+        "Para jumbles and sentence rearrangement",
+        "Para summary and odd sentence out",
+        "Sentence completion and fill in the blanks",
+        "Vocabulary in context: synonyms, antonyms, idioms",
+        "Grammar and error spotting",
+        "Critical reasoning on short arguments"
+      ]
+    },
+    {
+      "section": "Intelligence and Critical Reasoning",
+      "subject": "reasoning",
+      "topics": [
+        "Arrangements: linear, circular and matrix",
+        "Puzzles with multiple conditions, games and tournaments",
+        "Blood relations, direction sense, coding-decoding",
+        "Series, analogies and odd one out",
+        "Syllogisms and Venn diagrams",
+        "Statements with assumptions, conclusions and arguments",
+        "Binary logic and logical deductions",
+        "Clocks and calendars"
+      ]
+    },
+    {
+      "section": "Mathematical Skills",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Arithmetic: percentages, profit and loss, simple and compound interest",
+        "Ratio and proportion, averages, mixtures and alligation",
+        "Time, speed and distance; time and work",
+        "Number system: divisibility, remainders, factors, HCF and LCM",
+        "Algebra: linear and quadratic equations, inequalities, functions",
+        "Progressions and series, logarithms, surds and indices",
+        "Geometry: lines, triangles, circles, polygons",
+        "Mensuration and coordinate geometry",
+        "Permutation, combination and probability",
+        "Set theory and Venn diagrams"
+      ]
+    },
+    {
+      "section": "Data Analysis and Sufficiency",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Tables and caselets",
+        "Bar graphs, line graphs and pie charts",
+        "Combination and multi-chart sets",
+        "Data sufficiency",
+        "Venn diagram and set-based data sets",
+        "Quantitative comparison"
+      ]
+    },
+    {
+      "section": "Economic and Business Environment",
+      "subject": "general-awareness",
+      "topics": [
+        "Current affairs of the last 6-12 months: national and international",
+        "Business and economy news: companies, mergers, CEOs, brands",
+        "Government policies, schemes and the Union Budget",
+        "Awards, sports, books and authors",
+        "Static GK: history, geography, polity basics",
+        "Science and technology in the news",
+        "International organisations and summits"
+      ]
+    }
+  ],
+  "subjects": [
+    "quantitative-aptitude",
+    "reasoning",
+    "english",
+    "general-awareness"
+  ],
+  "resources": [
+    {
+      "title": "MAT official website",
+      "url": "https://mat.aima.in/",
+      "source": "AIMA",
+      "type": "official",
+      "note": "Registration, session dates, admit card and results."
+    },
+    {
+      "title": "AIMA: about MAT",
+      "url": "https://www.aima.in/testing-services/mat/mat.html",
+      "source": "AIMA",
+      "type": "official",
+      "note": "AIMA's page on MAT with the test structure, important dates and list of participating institutes."
+    },
+    {
+      "title": "NCERT textbooks (Class 6-12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs. Class 8-10 mathematics covers most of the arithmetic, algebra and geometry tested in MBA entrance quant."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "MAT is a speed test: 150 questions in 120 minutes is under a minute each. Practise skipping quickly; the questions are easier than CAT but there are more of them.",
+    "The composite score uses four sections only. Give the environment section a few minutes and spend the rest on the scored sections.",
+    "Mathematical Skills and Data Analysis are calculation-heavy. Learn tables, fraction-percentage equivalents and approximation.",
+    "Pick the mode you are used to. If you practise on screen take the CBT; PBT suits those who work faster on paper with an OMR sheet.",
+    "Before registering, check the session-wise list of institutes accepting MAT and their recent cut-off percentiles, since acceptance varies by session.",
+    "Because MAT is held four times a year, you can retake it; use the first attempt as a benchmark if your target admission cycle allows."
+  ],
+  "lastVerified": "2026-12-16"
+}

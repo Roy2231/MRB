@@ -173,6 +173,34 @@
       "source": "NCERT",
       "type": "book",
       "note": "Political science textbooks: 'Democratic Politics' (Classes 9–10) and 'Indian Constitution at Work' (Class 11)."
+    },
+    {
+      "title": "NIOS Senior Secondary course material (free lesson PDFs)",
+      "url": "https://nios.ac.in/online-course-material/sr-secondary-courses.aspx",
+      "source": "NIOS",
+      "type": "course",
+      "note": "Political Science (317): lesson-wise PDFs on the Constitution, organs of government and local bodies."
+    },
+    {
+      "title": "NIOS Senior Secondary syllabus and sample question papers",
+      "url": "https://www.nios.ac.in/student-information-section/syllabus-sample-question-paper(sr-secondary).aspx",
+      "source": "NIOS",
+      "type": "pdf",
+      "note": "Syllabus and sample papers for Political Science (317), useful for self-testing."
+    },
+    {
+      "title": "CDS previous year question papers",
+      "url": "https://www.upsc.gov.in/examinations/previous-question-papers?field_exam_name_value=Combined+Defence+Services+Examination",
+      "source": "UPSC",
+      "type": "previous-papers",
+      "note": "The General Knowledge paper carries polity questions on articles, amendments and institutions."
+    },
+    {
+      "title": "SSC syllabus page",
+      "url": "https://ssc.gov.in/for-candidates/syllabus",
+      "source": "SSC",
+      "type": "syllabus",
+      "note": "Official general awareness syllabus; polity is asked under it."
     }
   ],
   "questions": [

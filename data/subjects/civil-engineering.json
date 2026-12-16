@@ -1,0 +1,410 @@
+{
+  "slug": "civil-engineering",
+  "name": "Civil Engineering",
+  "description": "Core civil engineering for SSC JE, RRB JE, state AE/JE, ESE and GATE/PSU recruitment: materials, structures, geotechnical, water resources, environmental, transportation and surveying. Code values quoted are from IS 456:2000, IS 800:2007 and IS 10500:2012; check the current code for amendments.",
+  "topics": [
+    {
+      "name": "Building Materials and Concrete Technology",
+      "points": [
+        "Bogue compounds of cement: C3S gives early strength, C2S gives later strength, C3A causes flash set and high heat (controlled by gypsum), C4AF gives colour.",
+        "Ordinary Portland cement: initial setting time not less than 30 minutes, final setting time not more than 600 minutes.",
+        "Tests: Vicat apparatus for consistency and setting time, Le Chatelier for soundness, slump and compaction factor for workability.",
+        "Strength of concrete falls as the water-cement ratio rises (Abrams' law). Grade M20 means characteristic cube strength 20 N/mm2 at 28 days.",
+        "Nominal mixes: M15 is 1:2:4, M20 is 1:1.5:3, M25 is 1:1:2.",
+        "Modular brick: 19 x 9 x 9 cm actual, 20 x 10 x 10 cm nominal; about 500 bricks per cubic metre of brickwork.",
+        "One 50 kg bag of cement has a volume of about 0.035 m3 (bulk density about 1440 kg/m3). Density of steel is 7850 kg/m3.",
+        "Seasoning of timber reduces moisture; curing of concrete keeps it moist for hydration."
+      ]
+    },
+    {
+      "name": "Strength of Materials and Structural Analysis",
+      "points": [
+        "Elastic constants: E = 2G(1 + mu) = 3K(1 - 2mu).",
+        "Simply supported beam with UDL w: maximum bending moment wL^2/8, maximum deflection 5wL^4/(384EI). With central point load W: WL/4 and WL^3/(48EI).",
+        "Cantilever: end point load gives moment WL and deflection WL^3/(3EI); UDL gives wL^2/2 and wL^4/(8EI).",
+        "Bending equation M/I = sigma/y = E/R. Torsion equation T/J = tau/r = G theta/L.",
+        "Euler buckling load P = pi^2 EI / Le^2. Effective length: both ends hinged L, fixed-free 2L, both fixed L/2, fixed-hinged L/sqrt(2).",
+        "Shear force is the slope of the bending moment diagram; bending moment is maximum where shear force is zero or changes sign.",
+        "Static indeterminacy of a plane frame = 3m + r - 3j; of a plane truss = m + r - 2j.",
+        "Point of contraflexure is where bending moment changes sign."
+      ]
+    },
+    {
+      "name": "RCC Design (IS 456:2000)",
+      "points": [
+        "Limit state method: partial safety factors 1.5 for concrete and 1.15 for steel; design stresses 0.447 fck and 0.87 fy.",
+        "Maximum compressive strain in concrete in bending is 0.0035.",
+        "Limiting neutral axis depth xu,max/d: 0.53 for Fe250, 0.48 for Fe415, 0.46 for Fe500.",
+        "Minimum tension steel in beams: As/(bd) = 0.85/fy. Maximum tension or compression steel: 4% of gross area.",
+        "Slabs: minimum steel 0.12% of gross area for HYSD bars, 0.15% for mild steel. Columns: longitudinal steel between 0.8% and 6%.",
+        "Minimum eccentricity for columns = L/500 + D/30, not less than 20 mm.",
+        "Development length Ld = phi x sigma_s / (4 x tau_bd). Short column: slenderness ratio below 12.",
+        "One-way slab if longer span / shorter span is more than 2; otherwise two-way."
+      ]
+    },
+    {
+      "name": "Steel Design (IS 800:2007)",
+      "points": [
+        "Partial safety factors: 1.10 for yielding (gamma_m0) and 1.25 for ultimate stress and for bolts and shop welds (gamma_m1, gamma_mb, gamma_mw).",
+        "Effective throat thickness of a 90 degree fillet weld = 0.7 x size of weld.",
+        "Maximum slenderness ratio: 180 for a member carrying compression from dead and imposed loads; 400 for a tension member.",
+        "Bolt hole diameter = bolt diameter + 2 mm for bolts of 16 to 24 mm.",
+        "Minimum pitch of bolts = 2.5 x nominal bolt diameter.",
+        "Lacing bars are inclined at 40 to 70 degrees to the member axis; lacing is designed for a transverse shear of 2.5% of the axial load.",
+        "Tension member strength is the least of gross-section yielding, net-section rupture and block shear."
+      ]
+    },
+    {
+      "name": "Soil Mechanics and Foundation Engineering",
+      "points": [
+        "Basic relations: S e = w G; n = e/(1 + e); dry unit weight = G gamma_w/(1 + e) = bulk unit weight/(1 + w).",
+        "Plasticity index = liquid limit - plastic limit. A-line: PI = 0.73(LL - 20).",
+        "Effective stress = total stress - pore water pressure. Critical hydraulic gradient = (G - 1)/(1 + e), about 1 for most sands.",
+        "Darcy's law: v = k i (valid for laminar flow). Seepage through a flow net: q = k H Nf/Nd.",
+        "Consolidation: Tv = cv t / d^2, with d the drainage path (H for single drainage, H/2 for double). For U up to 60%, Tv = (pi/4) U^2.",
+        "Terzaghi's bearing capacity for a strip footing: qu = c Nc + q Nq + 0.5 gamma B N_gamma.",
+        "Rankine coefficients: Ka = (1 - sin phi)/(1 + sin phi); Kp = 1/Ka.",
+        "Compaction expels air quickly (Proctor test); consolidation expels water slowly under sustained load."
+      ]
+    },
+    {
+      "name": "Fluid Mechanics and Hydraulics",
+      "points": [
+        "Continuity: A1V1 = A2V2. Bernoulli: p/(rho g) + V^2/(2g) + z = constant along a streamline for ideal flow.",
+        "Pipe flow is laminar for Reynolds number below about 2000. Laminar friction factor f = 64/Re.",
+        "Darcy-Weisbach head loss hf = f L V^2/(2 g D).",
+        "Manning's formula: V = (1/n) R^(2/3) S^(1/2). Chezy: V = C sqrt(R S).",
+        "Most economical rectangular channel: width = 2 x depth, hydraulic radius = depth/2. Most economical trapezoidal channel is half a regular hexagon.",
+        "Critical depth in a rectangular channel yc = (q^2/g)^(1/3); minimum specific energy = 1.5 yc; Froude number = 1 at critical flow.",
+        "Hydraulic jump: y2/y1 = 0.5[sqrt(1 + 8 Fr1^2) - 1]; energy loss = (y2 - y1)^3/(4 y1 y2).",
+        "Venturimeter and orificemeter measure discharge; Pitot tube measures velocity; notches and weirs measure open-channel discharge."
+      ]
+    },
+    {
+      "name": "Surveying",
+      "points": [
+        "Principle: work from whole to part, so errors are localised.",
+        "Back bearing = fore bearing +/- 180 degrees in the whole circle system.",
+        "Sum of interior angles of a closed traverse = (2n - 4) x 90 degrees.",
+        "Levelling corrections for distance d in km: curvature 0.0785 d^2 m (subtract), refraction 0.0112 d^2 m (add), combined 0.0673 d^2 m.",
+        "Contour lines of different elevation do not cross, except at an overhanging cliff; close contours mean a steep slope.",
+        "Simpson's one-third rule needs an even number of divisions (odd number of ordinates).",
+        "Metric chains are 20 m or 30 m long; a 20 m chain has 100 links. Gunter's chain is 66 ft.",
+        "Local attraction is detected when fore and back bearings of a line do not differ by exactly 180 degrees."
+      ]
+    },
+    {
+      "name": "Environmental Engineering",
+      "points": [
+        "Design water demand for Indian towns with full flushing systems is commonly taken as 135 litres per capita per day.",
+        "IS 10500:2012 acceptable limits for drinking water: pH 6.5 to 8.5, turbidity 1 NTU, TDS 500 mg/L, total hardness 200 mg/L, chloride 250 mg/L, fluoride 1.0 mg/L, nitrate 45 mg/L.",
+        "Treatment sequence: screening, aeration, coagulation and flocculation (alum), sedimentation, filtration, disinfection.",
+        "Rapid sand filters work at about 3000 to 6000 L/m2/h; slow sand filters at about 100 to 200 L/m2/h.",
+        "Minimum residual chlorine of 0.2 mg/L after 30 minutes of contact is normally required.",
+        "BOD exerted at time t: L0(1 - e^(-kt)). Standard BOD is 5 days at 20 degrees C; COD is always higher than BOD.",
+        "Sewers are designed for self-cleansing velocity (about 0.6 m/s or more) and run partly full.",
+        "Sewage treatment: primary (settling), secondary (biological, for example activated sludge or trickling filter), tertiary (nutrient removal, disinfection)."
+      ]
+    },
+    {
+      "name": "Transportation Engineering",
+      "points": [
+        "Stopping sight distance = lag distance + braking distance = v t + v^2/(2 g f); IRC reaction time is 2.5 s.",
+        "Superelevation: e + f = V^2/(127 R), V in km/h and R in m. IRC maximum e is 7% in plain and rolling terrain and 10% in hilly terrain; lateral friction f = 0.15.",
+        "Carriageway width: 3.75 m for single lane, 7.0 m for two lanes without raised kerbs.",
+        "For sight distance, driver's eye height is 1.2 m and object height is 0.15 m.",
+        "Flexible pavement design uses the CBR value of the subgrade; bitumen mix design uses the Marshall test.",
+        "Aggregate tests: crushing, impact (toughness), Los Angeles abrasion (hardness), shape tests (flakiness, elongation).",
+        "Indian Railways gauges: broad gauge 1.676 m, metre gauge 1.000 m, narrow gauge 0.762 m."
+      ]
+    },
+    {
+      "name": "Irrigation and Hydrology",
+      "points": [
+        "Duty-delta relation: delta (m) = 8.64 B / D, with base period B in days and duty D in hectares per cumec.",
+        "Lacey's regime equations: wetted perimeter P = 4.75 sqrt(Q); velocity V = (Q f^2/140)^(1/6); silt factor f = 1.76 sqrt(d), d in mm.",
+        "Kennedy's critical velocity V0 = 0.55 m y^0.64.",
+        "Mean rainfall over a catchment: arithmetic mean, Thiessen polygon, isohyetal method (most accurate).",
+        "A unit hydrograph is the direct runoff hydrograph from 1 cm of rainfall excess over the catchment in a given duration.",
+        "Rational formula: Q (m3/s) = C i A / 360, with i in mm/h and A in hectares.",
+        "Weirs on permeable foundations: Bligh's creep theory and Khosla's theory (exit gradient must be safe).",
+        "Gravity dams fail by overturning, sliding, crushing or tension; resultant should fall in the middle third for no tension."
+      ]
+    },
+    {
+      "name": "Estimating, Costing and Construction Management",
+      "points": [
+        "Dry volume of concrete materials is about 1.54 times the wet volume; for mortar about 1.33 times.",
+        "Methods of building estimate: long wall-short wall method and centre line method.",
+        "CPM is deterministic and activity-oriented; PERT is probabilistic and event-oriented.",
+        "PERT expected time te = (to + 4tm + tp)/6; standard deviation = (tp - to)/6.",
+        "Critical path is the longest path through the network; activities on it have zero total float.",
+        "Total float = latest finish - earliest start - duration. Free float is the part that does not delay the next activity.",
+        "Depreciation methods: straight line, constant percentage (declining balance), sinking fund.",
+        "Plinth area is the built-up covered area at floor level; carpet area excludes walls."
+      ]
+    }
+  ],
+  "playlists": [
+    {
+      "title": "Civil - Advanced Structural Analysis",
+      "channel": "NPTEL (nptelhrd)",
+      "channelUrl": "https://www.youtube.com/user/nptelhrd",
+      "playlistId": "PLEE5D02698EAAF2C0",
+      "language": "English",
+      "note": "IIT Madras lectures by Prof. Devdas Menon; suits ESE and GATE level structural analysis."
+    },
+    {
+      "title": "Civil - Concrete Technology",
+      "channel": "NPTEL (nptelhrd)",
+      "channelUrl": "https://www.youtube.com/user/nptelhrd",
+      "playlistId": "PLbMVogVj5nJT6RXK4VKPGOfWHp2ZH8xin",
+      "language": "English",
+      "note": "NPTEL course on cement, aggregates, mix design and concrete properties."
+    },
+    {
+      "title": "Mechanical - Fluid Mechanics",
+      "channel": "NPTEL (nptelhrd)",
+      "channelUrl": "https://www.youtube.com/user/nptelhrd",
+      "playlistId": "PLbMVogVj5nJTZJHsH6uLCO00I-ffGyBEm",
+      "language": "English",
+      "note": "Prof. S.K. Som, IIT Kharagpur; covers the fluid mechanics common to civil and mechanical papers."
+    },
+    {
+      "title": "Civil Engineering",
+      "channel": "Adda247 Engineers - AE JE Exams",
+      "channelUrl": "https://www.youtube.com/channel/UCOqpyBqmT-eJsMinC3ggmbw",
+      "playlistId": "PL_Neuu4K0N4TutMagkr2CvndR8VkqA675",
+      "language": "Hinglish",
+      "note": "Subject classes aimed at SSC JE, RRB JE and state AE/JE civil papers."
+    },
+    {
+      "title": "SSC JE 2025",
+      "channel": "Adda247 Engineers - AE JE Exams",
+      "channelUrl": "https://www.youtube.com/channel/UCOqpyBqmT-eJsMinC3ggmbw",
+      "playlistId": "PL_Neuu4K0N4QfZ_XDeuiyk_CUzM6SQVd8",
+      "language": "Hinglish",
+      "note": "SSC JE preparation series with previous-year question papers."
+    },
+    {
+      "title": "SSC JE 2024",
+      "channel": "Adda247 Engineers - AE JE Exams",
+      "channelUrl": "https://www.youtube.com/channel/UCOqpyBqmT-eJsMinC3ggmbw",
+      "playlistId": "PL_Neuu4K0N4Su1BVzjaYiTTklVEUXeJsM",
+      "language": "Hinglish",
+      "note": "Earlier SSC JE civil engineering series; good for extra practice."
+    }
+  ],
+  "resources": [
+    {
+      "title": "GATE 2027: Exam Papers and Syllabus",
+      "url": "https://gate2027.iitm.ac.in/exam_papers_and_syllabus",
+      "source": "IIT Madras (GATE 2027)",
+      "type": "syllabus",
+      "note": "Official paper-wise syllabus PDFs; pick your paper code."
+    },
+    {
+      "title": "GATE 2027 Information Brochure",
+      "url": "https://gate2027.iitm.ac.in/static/doc/IB/GATE2027-IB.pdf",
+      "source": "IIT Madras (GATE 2027)",
+      "type": "official",
+      "note": "Official brochure with paper list, pattern and rules."
+    },
+    {
+      "title": "NPTEL courses on SWAYAM",
+      "url": "https://swayam.gov.in/nc_details/NPTEL",
+      "source": "SWAYAM / NPTEL",
+      "type": "course",
+      "note": "Free IIT and IISc courses; enrol to get lectures, notes and assignments."
+    },
+    {
+      "title": "NPTEL Courses on YouTube",
+      "url": "https://nptel.ac.in/yt-courses",
+      "source": "NPTEL",
+      "type": "course",
+      "note": "NPTEL's index of lecture playlists arranged as YouTube courses."
+    }
+  ],
+  "questions": [
+    {
+      "q": "A simply supported beam of span 6 m carries a uniformly distributed load of 10 kN/m over the whole span. The maximum bending moment is",
+      "options": [
+        "30 kN m",
+        "45 kN m",
+        "60 kN m",
+        "90 kN m"
+      ],
+      "answer": 1,
+      "explanation": "M = wL^2/8 = 10 x 36 / 8 = 45 kN m at mid-span.",
+      "topic": "Strength of Materials and Structural Analysis"
+    },
+    {
+      "q": "A fully saturated soil has water content 20% and specific gravity of solids 2.70. Its void ratio is",
+      "options": [
+        "0.27",
+        "0.40",
+        "0.54",
+        "0.74"
+      ],
+      "answer": 2,
+      "explanation": "S e = w G; with S = 1, e = 0.20 x 2.70 = 0.54.",
+      "topic": "Soil Mechanics and Foundation Engineering"
+    },
+    {
+      "q": "As per IS 456:2000, the limiting depth of neutral axis xu,max/d for Fe415 steel is",
+      "options": [
+        "0.48",
+        "0.46",
+        "0.53",
+        "0.43"
+      ],
+      "answer": 0,
+      "explanation": "The values are 0.53 for Fe250, 0.48 for Fe415 and 0.46 for Fe500.",
+      "topic": "RCC Design (IS 456:2000)"
+    },
+    {
+      "q": "The initial setting time of ordinary Portland cement should not be less than",
+      "options": [
+        "10 minutes",
+        "45 minutes",
+        "60 minutes",
+        "30 minutes"
+      ],
+      "answer": 3,
+      "explanation": "For OPC the initial setting time is at least 30 minutes and the final setting time at most 600 minutes.",
+      "topic": "Building Materials and Concrete Technology"
+    },
+    {
+      "q": "The combined correction for curvature and refraction for a sight distance of 1 km is about",
+      "options": [
+        "0.0112 m",
+        "0.0673 m",
+        "0.0785 m",
+        "0.673 m"
+      ],
+      "answer": 1,
+      "explanation": "Combined correction = 0.0673 d^2 with d in km, so 0.0673 m for 1 km.",
+      "topic": "Surveying"
+    },
+    {
+      "q": "The whole circle fore bearing of a line is 30 degrees. Its back bearing is",
+      "options": [
+        "150 degrees",
+        "330 degrees",
+        "210 degrees",
+        "60 degrees"
+      ],
+      "answer": 2,
+      "explanation": "Back bearing = fore bearing + 180 degrees when the fore bearing is less than 180 degrees: 30 + 180 = 210.",
+      "topic": "Surveying"
+    },
+    {
+      "q": "For the most economical rectangular channel section, the bed width b and depth of flow y are related by",
+      "options": [
+        "b = 2y",
+        "b = y",
+        "b = y/2",
+        "b = 4y"
+      ],
+      "answer": 0,
+      "explanation": "For maximum discharge at a given area the wetted perimeter is minimum when b = 2y, giving hydraulic radius y/2.",
+      "topic": "Fluid Mechanics and Hydraulics"
+    },
+    {
+      "q": "For laminar flow in a pipe at a Reynolds number of 1600, the Darcy friction factor is",
+      "options": [
+        "0.01",
+        "0.02",
+        "0.064",
+        "0.04"
+      ],
+      "answer": 3,
+      "explanation": "f = 64/Re = 64/1600 = 0.04.",
+      "topic": "Fluid Mechanics and Hydraulics"
+    },
+    {
+      "q": "As per IS 10500:2012, the acceptable pH range of drinking water is",
+      "options": [
+        "5.5 to 7.5",
+        "6.5 to 8.5",
+        "7.0 to 9.5",
+        "6.0 to 9.0"
+      ],
+      "answer": 1,
+      "explanation": "The acceptable range is 6.5 to 8.5, with no relaxation.",
+      "topic": "Environmental Engineering"
+    },
+    {
+      "q": "A horizontal curve of radius 400 m is designed for 80 km/h. The required value of (e + f) is about",
+      "options": [
+        "0.063",
+        "0.100",
+        "0.126",
+        "0.160"
+      ],
+      "answer": 2,
+      "explanation": "e + f = V^2/(127 R) = 6400/(127 x 400) = 6400/50800 = 0.126.",
+      "topic": "Transportation Engineering"
+    },
+    {
+      "q": "An activity has optimistic, most likely and pessimistic times of 4, 7 and 16 days. Its PERT expected time is",
+      "options": [
+        "8 days",
+        "7 days",
+        "9 days",
+        "10 days"
+      ],
+      "answer": 0,
+      "explanation": "te = (4 + 4 x 7 + 16)/6 = 48/6 = 8 days.",
+      "topic": "Estimating, Costing and Construction Management"
+    },
+    {
+      "q": "A crop has a base period of 120 days and a duty of 864 hectares per cumec. Its delta is",
+      "options": [
+        "0.6 m",
+        "1.0 m",
+        "1.44 m",
+        "1.2 m"
+      ],
+      "answer": 3,
+      "explanation": "Delta = 8.64 B/D = 8.64 x 120/864 = 1.2 m.",
+      "topic": "Irrigation and Hydrology"
+    },
+    {
+      "q": "The effective length of a column of length L with both ends fixed is",
+      "options": [
+        "2L",
+        "0.5L",
+        "L",
+        "0.707L"
+      ],
+      "answer": 1,
+      "explanation": "Both ends fixed gives Le = L/2; fixed-hinged gives L/sqrt(2); fixed-free gives 2L.",
+      "topic": "Strength of Materials and Structural Analysis"
+    },
+    {
+      "q": "The effective throat thickness of a 10 mm fillet weld joining plates at 90 degrees is",
+      "options": [
+        "10 mm",
+        "5 mm",
+        "7 mm",
+        "14 mm"
+      ],
+      "answer": 2,
+      "explanation": "Throat thickness = 0.7 x weld size = 0.7 x 10 = 7 mm.",
+      "topic": "Steel Design (IS 800:2007)"
+    },
+    {
+      "q": "A clay layer with drainage at one face takes 4 years to reach 50% consolidation. With drainage at both faces, the same layer would take",
+      "options": [
+        "1 year",
+        "2 years",
+        "4 years",
+        "8 years"
+      ],
+      "answer": 0,
+      "explanation": "Time is proportional to the square of the drainage path. Double drainage halves the path, so time becomes one quarter: 1 year.",
+      "topic": "Soil Mechanics and Foundation Engineering"
+    }
+  ]
+}

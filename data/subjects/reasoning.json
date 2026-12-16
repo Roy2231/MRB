@@ -181,12 +181,20 @@
       "note": "Topic playlist on calendar and clock questions."
     },
     {
-      "title": "Analogy Reasoning",
-      "channel": "Reasoning By Piyush Varshney",
-      "channelUrl": "https://www.youtube.com/channel/UCyoOKrfVu89ZAGwYqQAyM8A",
-      "playlistId": "PL9zUT-wt5ugofRwKbL9Ik7MDReawGfgem",
-      "language": "Hindi",
-      "note": "Topic playlist on analogy."
+      "title": "Back to Basics (Reasoning)",
+      "channel": "Adda247 Bank Exams",
+      "channelUrl": "https://www.youtube.com/channel/UC1L2JoMpcY6MRLhFd3gg5Xg",
+      "playlistId": "PL4t_secZTPn4zWkKd3SFMB3BmwDkdxlU3",
+      "language": "Hinglish",
+      "note": "Beginner series for bank exams: syllogism, inequality, coding and puzzles from first principles."
+    },
+    {
+      "title": "Reasoning for IBPS RRB PO/Clerk",
+      "channel": "Guidely - Bank & Insurance",
+      "channelUrl": "https://www.youtube.com/c/guidelybankinsurance",
+      "playlistId": "PLEUMmAu7SqS-9VpGDzC4o6uWpXOub2OF9",
+      "language": "Bilingual",
+      "note": "Previous-year puzzles and seating arrangement questions from IBPS RRB papers."
     },
     {
       "title": "Logical Reasoning Tutorial",
@@ -211,17 +219,31 @@
       "playlistId": "PLffLKBjSzxT9MqEG9TpJJXg-UxlYvB59k",
       "language": "English",
       "note": "English-medium topic playlist; number series carries good weight in bank and SSC exams."
-    },
-    {
-      "title": "Letter Series",
-      "channel": "TalentSprint Aptitude Prep",
-      "channelUrl": "https://www.youtube.com/channel/UC4HASgkb75MnG2kMbC-zQrQ",
-      "playlistId": "PLffLKBjSzxT8-HHLV_6Ey8YGin9dkw3V0",
-      "language": "English",
-      "note": "English-medium topic playlist."
     }
   ],
-  "resources": [],
+  "resources": [
+    {
+      "title": "SSC syllabus page",
+      "url": "https://ssc.gov.in/for-candidates/syllabus",
+      "source": "SSC",
+      "type": "syllabus",
+      "note": "Official list of general intelligence and reasoning topics for each SSC exam."
+    },
+    {
+      "title": "SSC answer keys and response sheets",
+      "url": "https://ssc.gov.in/home/answer-key",
+      "source": "SSC",
+      "type": "previous-papers",
+      "note": "Reasoning questions with official answer keys from recent SSC exams."
+    },
+    {
+      "title": "IBPS official website",
+      "url": "https://www.ibps.in/",
+      "source": "IBPS",
+      "type": "official",
+      "note": "Notifications and information handouts with sample reasoning questions for bank exams."
+    }
+  ],
   "questions": [
     {
       "q": "Find the next term: 2, 6, 12, 20, 30, ?",

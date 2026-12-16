@@ -157,110 +157,234 @@
       ]
     }
   ],
-  "playlists": [],
-  "resources": [],
+  "playlists": [
+    {
+      "title": "General Science for SSC & Railway Exams",
+      "channel": "Parcham Classes",
+      "channelUrl": "https://www.youtube.com/channel/UC9IBv9i3bTd6zKS2hlj7-Bw",
+      "playlistId": "PLJ0PDUtEYgazL412a27mn-Uuc0FhhUv23",
+      "language": "Hindi",
+      "note": "Exam-oriented series covering the science topics asked in SSC and railway papers."
+    },
+    {
+      "title": "General Science for SSC, Railway & Defence",
+      "channel": "Parcham Classes",
+      "channelUrl": "https://www.youtube.com/channel/UC9IBv9i3bTd6zKS2hlj7-Bw",
+      "playlistId": "PLJ0PDUtEYgazFwpFOuallcYi7k7OqM_jc",
+      "language": "Hindi",
+      "note": "Complete general science with previous-year questions; suits SSC, railway and defence aspirants."
+    },
+    {
+      "title": "General Science for Competitive Exams",
+      "channel": "Parcham Classes",
+      "channelUrl": "https://www.youtube.com/channel/UC9IBv9i3bTd6zKS2hlj7-Bw",
+      "playlistId": "PLJ0PDUtEYgayA3iLLo-jwuKacvkSplM0-",
+      "language": "Hindi",
+      "note": "Another general science set from the same channel, useful for revision."
+    },
+    {
+      "title": "General Science Complete Course Playlist",
+      "channel": "Online Study Point",
+      "channelUrl": "https://www.youtube.com/channel/UCILLlgN9cpmdf7dP9yOTuTw",
+      "playlistId": "PL8xew4Zu94_B30vi2QErjwDMg9-iZVLij",
+      "language": "Hindi",
+      "note": "Topic-wise general science classes (biology, physics, chemistry) for SSC, railway and police exams."
+    },
+    {
+      "title": "Science full playlist for railway exam, RRB NTPC, SSC",
+      "channel": "Online Study Point",
+      "channelUrl": "https://www.youtube.com/channel/UCILLlgN9cpmdf7dP9yOTuTw",
+      "playlistId": "PL8xew4Zu94_AGJ_0PwX2UZl7w1nfDdv1N",
+      "language": "Hindi",
+      "note": "Science classes and question practice aimed at railway exams."
+    }
+  ],
+  "resources": [
+    {
+      "title": "NCERT Textbooks (official PDF download page)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Select Class 6 to 10 and subject Science. These books are the base for almost every general science question in SSC and railway exams; Hindi-medium editions are on the same page."
+    }
+  ],
   "questions": [
     {
       "q": "A car starts from rest and accelerates uniformly to 20 m/s in 5 s. How far does it travel in this time?",
-      "options": ["25 m", "50 m", "100 m", "40 m"],
+      "options": [
+        "25 m",
+        "50 m",
+        "100 m",
+        "40 m"
+      ],
       "answer": 1,
       "explanation": "a = (20 − 0)/5 = 4 m/s². s = ut + ½at² = 0 + ½ × 4 × 25 = 50 m.",
       "topic": "Motion, Force and Laws of Motion"
     },
     {
       "q": "Which of the following is the SI unit of pressure?",
-      "options": ["Newton", "Joule", "Pascal", "Watt"],
-      "answer": 2,
+      "options": [
+        "Pascal",
+        "Joule",
+        "Newton",
+        "Watt"
+      ],
+      "answer": 0,
       "explanation": "Pressure = force/area; 1 pascal = 1 N/m². Newton is force, joule is energy, watt is power.",
       "topic": "Units, Instruments and Everyday Science"
     },
     {
       "q": "How much work is done in lifting a 10 kg mass vertically through 2 m? (Take g = 10 m/s²)",
-      "options": ["20 J", "100 J", "200 J", "2000 J"],
+      "options": [
+        "20 J",
+        "100 J",
+        "200 J",
+        "2000 J"
+      ],
       "answer": 2,
       "explanation": "Work = mgh = 10 × 10 × 2 = 200 J.",
       "topic": "Work, Energy, Power and Gravitation"
     },
     {
       "q": "A 100 W bulb is used for 10 hours. How many units of electrical energy does it consume?",
-      "options": ["0.1 unit", "1 unit", "10 units", "1000 units"],
+      "options": [
+        "0.1 unit",
+        "1 unit",
+        "10 units",
+        "1000 units"
+      ],
       "answer": 1,
       "explanation": "Energy = 100 W × 10 h = 1000 Wh = 1 kWh = 1 unit.",
       "topic": "Electricity and Magnetism"
     },
     {
       "q": "Three resistors of 6 Ω each are connected in parallel. Their equivalent resistance is:",
-      "options": ["18 Ω", "6 Ω", "3 Ω", "2 Ω"],
+      "options": [
+        "18 Ω",
+        "6 Ω",
+        "3 Ω",
+        "2 Ω"
+      ],
       "answer": 3,
       "explanation": "1/R = 1/6 + 1/6 + 1/6 = 3/6, so R = 2 Ω. In parallel the equivalent is always less than the smallest resistor.",
       "topic": "Electricity and Magnetism"
     },
     {
       "q": "In which of the following does sound travel fastest?",
-      "options": ["Air", "Water", "Steel", "Vacuum"],
-      "answer": 2,
+      "options": [
+        "Steel",
+        "Water",
+        "Air",
+        "Vacuum"
+      ],
+      "answer": 0,
       "explanation": "Sound travels fastest in solids, then liquids, then gases. It cannot travel in vacuum at all.",
       "topic": "Heat, Sound and Light"
     },
     {
       "q": "A convex lens has a focal length of 50 cm. Its power is:",
-      "options": ["+2 D", "−2 D", "+0.5 D", "+5 D"],
+      "options": [
+        "+2 D",
+        "−2 D",
+        "+0.5 D",
+        "+5 D"
+      ],
       "answer": 0,
       "explanation": "P = 1/f (in metres) = 1/0.5 = +2 dioptre. A convex lens has positive power.",
       "topic": "Heat, Sound and Light"
     },
     {
       "q": "The chemical formula of baking soda is:",
-      "options": ["Na₂CO₃", "NaHCO₃", "NaOH", "CaOCl₂"],
-      "answer": 1,
+      "options": [
+        "NaHCO₃",
+        "Na₂CO₃",
+        "NaOH",
+        "CaOCl₂"
+      ],
+      "answer": 0,
       "explanation": "Baking soda is sodium hydrogen carbonate, NaHCO₃. Na₂CO₃ is soda ash/washing soda, NaOH is caustic soda and CaOCl₂ is bleaching powder.",
       "topic": "Acids, Bases, Salts and Chemical Reactions"
     },
     {
       "q": "Which gas is released when zinc reacts with dilute hydrochloric acid?",
-      "options": ["Oxygen", "Chlorine", "Carbon dioxide", "Hydrogen"],
+      "options": [
+        "Oxygen",
+        "Chlorine",
+        "Carbon dioxide",
+        "Hydrogen"
+      ],
       "answer": 3,
       "explanation": "Zn + 2HCl → ZnCl₂ + H₂. Metals above hydrogen in the reactivity series displace hydrogen from dilute acids.",
       "topic": "Acids, Bases, Salts and Chemical Reactions"
     },
     {
       "q": "An atom has atomic number 17 and mass number 35. The number of neutrons in its nucleus is:",
-      "options": ["17", "18", "35", "52"],
+      "options": [
+        "17",
+        "18",
+        "35",
+        "52"
+      ],
       "answer": 1,
       "explanation": "Neutrons = mass number − atomic number = 35 − 17 = 18 (this is chlorine-35).",
       "topic": "Matter, Atoms and the Periodic Table"
     },
     {
       "q": "Brass is an alloy of:",
-      "options": ["Copper and tin", "Copper and zinc", "Lead and tin", "Iron and nickel"],
-      "answer": 1,
+      "options": [
+        "Copper and tin",
+        "Lead and tin",
+        "Copper and zinc",
+        "Iron and nickel"
+      ],
+      "answer": 2,
       "explanation": "Brass = copper + zinc. Copper + tin is bronze; lead + tin is solder.",
       "topic": "Metals, Non-metals and Carbon Compounds"
     },
     {
       "q": "Which cell organelle is known as the 'powerhouse of the cell'?",
-      "options": ["Ribosome", "Lysosome", "Mitochondrion", "Golgi apparatus"],
+      "options": [
+        "Ribosome",
+        "Lysosome",
+        "Mitochondrion",
+        "Golgi apparatus"
+      ],
       "answer": 2,
       "explanation": "Mitochondria release energy as ATP during cellular respiration.",
       "topic": "Cell, Tissues and Classification of Living Things"
     },
     {
       "q": "The functional unit of the human kidney is the:",
-      "options": ["Neuron", "Nephron", "Alveolus", "Villus"],
+      "options": [
+        "Neuron",
+        "Nephron",
+        "Alveolus",
+        "Villus"
+      ],
       "answer": 1,
       "explanation": "Each kidney has about a million nephrons that filter blood and form urine. The neuron is the unit of the nervous system, alveoli are in the lungs and villi in the small intestine.",
       "topic": "Human Body Systems"
     },
     {
       "q": "Scurvy is caused by the deficiency of which vitamin?",
-      "options": ["Vitamin A", "Vitamin B1", "Vitamin D", "Vitamin C"],
+      "options": [
+        "Vitamin A",
+        "Vitamin B1",
+        "Vitamin D",
+        "Vitamin C"
+      ],
       "answer": 3,
       "explanation": "Vitamin C (ascorbic acid) deficiency causes scurvy (bleeding gums). Vitamin A - night blindness, B1 - beriberi, D - rickets.",
       "topic": "Nutrition, Diseases and Health"
     },
     {
       "q": "Malaria is caused by:",
-      "options": ["A virus spread by the Aedes mosquito", "A bacterium spread by houseflies", "A protozoan spread by the female Anopheles mosquito", "A fungus spread through contaminated water"],
+      "options": [
+        "A virus spread by the Aedes mosquito",
+        "A bacterium spread by houseflies",
+        "A protozoan spread by the female Anopheles mosquito",
+        "A fungus spread through contaminated water"
+      ],
       "answer": 2,
       "explanation": "Malaria is caused by the protozoan Plasmodium and transmitted by the female Anopheles mosquito. Aedes spreads dengue and chikungunya.",
       "topic": "Nutrition, Diseases and Health"

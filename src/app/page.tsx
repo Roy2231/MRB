@@ -45,7 +45,7 @@ export default function Home() {
           <h1 className="mt-4 text-[40px] font-extrabold md:text-[58px]">
             One exam.
             <br />
-            Everything to <span className="rounded-lg bg-highlight px-2 whitespace-nowrap text-[#131a30]">study it.</span>
+            Everything to <span className="rounded-lg bg-highlight px-2 whitespace-nowrap text-[#1d1a15]">study it.</span>
           </h1>
           <p className="mt-5 max-w-xl text-[17px] text-ink-2">
             Pick your exam and get its syllabus, pattern, the best YouTube playlists by subject, revision notes,

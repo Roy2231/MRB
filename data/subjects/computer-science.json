@@ -1,0 +1,451 @@
+{
+  "slug": "computer-science",
+  "name": "Computer Science & IT",
+  "description": "Core computer science for GATE/PSU, ISRO, IBPS SO (IT Officer) and UGC NET Computer Science: discrete mathematics, digital logic, architecture, programming, algorithms, theory, compilers, operating systems, databases, networks and software engineering.",
+  "topics": [
+    {
+      "name": "Discrete Mathematics",
+      "points": [
+        "Logic: p -> q is equivalent to (not p) or q; its contrapositive (not q -> not p) is equivalent to it, its converse is not.",
+        "A set with n elements has 2^n subsets. Relations on it: 2^(n^2) in all, 2^(n^2 - n) reflexive, 2^(n(n+1)/2) symmetric.",
+        "An equivalence relation is reflexive, symmetric and transitive; a partial order is reflexive, antisymmetric and transitive.",
+        "Handshaking lemma: the sum of degrees = 2 x number of edges, so the number of odd-degree vertices is even.",
+        "A tree with n vertices has n - 1 edges. The complete graph Kn has n(n - 1)/2 edges.",
+        "A connected graph has an Euler circuit if and only if every vertex has even degree.",
+        "Planar graphs: V - E + F = 2 and E <= 3V - 6 (for V >= 3). K5 and K3,3 are non-planar.",
+        "Counting tools: pigeonhole principle, inclusion-exclusion, derangements D(n) = n! x sum of (-1)^k/k!, Catalan number C(2n, n)/(n + 1)."
+      ]
+    },
+    {
+      "name": "Digital Logic",
+      "points": [
+        "NAND and NOR are universal. An XOR needs four 2-input NAND gates.",
+        "K-map groups must be powers of two; prime implicants that cover a minterm alone are essential.",
+        "n-bit two's complement range: -2^(n-1) to 2^(n-1) - 1. Overflow occurs when the carry into the sign bit differs from the carry out.",
+        "A 2^n-to-1 multiplexer has n select lines; a decoder with n inputs has 2^n outputs.",
+        "Flip-flop characteristic equations: D: Q+ = D; T: Q+ = T xor Q; JK: Q+ = JQ' + K'Q.",
+        "A mod-N counter needs ceil(log2 N) flip-flops; ring counter has n states and Johnson counter 2n states for n flip-flops.",
+        "Carry look-ahead adders compute carries in parallel using generate (AB) and propagate (A xor B) terms."
+      ]
+    },
+    {
+      "name": "Computer Organisation and Architecture",
+      "points": [
+        "IEEE 754 single precision: 1 sign bit, 8 exponent bits (bias 127), 23 fraction bits. Double precision: 1, 11 (bias 1023), 52.",
+        "Cache address split: tag | index | block offset. Direct-mapped has one line per set; fully associative has one set; k-way set-associative lies between.",
+        "Average memory access time = hit time + miss rate x miss penalty.",
+        "Pipelining: ideal speed-up equals the number of stages; hazards are structural, data (solved by forwarding or stalls) and control (branch prediction).",
+        "Amdahl's law: speed-up = 1/((1 - f) + f/s), where f is the fraction improved by a factor s.",
+        "Addressing modes: immediate, direct, indirect, register, register indirect, indexed, relative (PC-relative gives position-independent code).",
+        "RISC: fixed-length instructions, load-store design, hardwired control. CISC: variable-length instructions, many addressing modes, microprogrammed control.",
+        "I/O methods: programmed I/O, interrupt-driven I/O and DMA (device transfers data directly to memory)."
+      ]
+    },
+    {
+      "name": "Programming and Data Structures",
+      "points": [
+        "Stack is LIFO (recursion, expression evaluation, DFS); queue is FIFO (BFS, scheduling).",
+        "A binary tree of height h (root at height 0) has at most 2^(h+1) - 1 nodes. In a full binary tree, leaves = internal nodes + 1.",
+        "In-order traversal of a binary search tree gives keys in sorted order. BST search is O(log n) on average and O(n) in the worst case.",
+        "AVL trees keep the balance factor in {-1, 0, 1}, so height is O(log n).",
+        "Binary heap: insert and delete-min are O(log n); building a heap from n keys is O(n).",
+        "Hashing: average O(1) search; collisions are handled by chaining or open addressing; load factor = n/m.",
+        "Graph storage: adjacency matrix takes O(V^2) space; adjacency list takes O(V + E).",
+        "C traps: arrays decay to pointers when passed to functions; a[i] equals *(a + i); static variables keep their value between calls."
+      ]
+    },
+    {
+      "name": "Algorithms",
+      "points": [
+        "Sorting: merge sort is O(n log n) always, stable, needs O(n) extra space; quicksort is O(n log n) on average and O(n^2) in the worst case; heap sort is O(n log n) and in place; insertion sort is O(n) on sorted input.",
+        "Any comparison sort needs Omega(n log n) comparisons in the worst case. Counting sort runs in O(n + k).",
+        "Master theorem for T(n) = aT(n/b) + f(n): compare f(n) with n^(log_b a). Example: T(n) = 2T(n/2) + n gives Theta(n log n).",
+        "BFS and DFS run in O(V + E). Topological sorting exists only for directed acyclic graphs.",
+        "Shortest paths: Dijkstra (no negative edges) O((V + E) log V) with a binary heap; Bellman-Ford O(VE), handles negative edges and detects negative cycles; Floyd-Warshall O(V^3) for all pairs.",
+        "Minimum spanning tree: Kruskal O(E log E) using union-find; Prim O(E log V) with a binary heap.",
+        "Dynamic programming examples: longest common subsequence O(mn), matrix chain multiplication O(n^3), 0/1 knapsack O(nW) (pseudo-polynomial). Greedy works for fractional knapsack and Huffman coding.",
+        "NP-complete problems include SAT, 3-SAT, vertex cover, clique, Hamiltonian cycle and subset sum. The halting problem is undecidable."
+      ]
+    },
+    {
+      "name": "Theory of Computation",
+      "points": [
+        "Chomsky hierarchy: regular (finite automata), context-free (pushdown automata), context-sensitive (linear bounded automata), recursively enumerable (Turing machines).",
+        "DFA and NFA accept the same class of languages; an n-state NFA may need up to 2^n DFA states. Deterministic PDAs are strictly weaker than non-deterministic PDAs.",
+        "Regular languages are closed under union, intersection, complement, concatenation, star and reversal.",
+        "Context-free languages are closed under union, concatenation and star but not under intersection or complement.",
+        "{a^n b^n} is context-free but not regular; {a^n b^n c^n} is context-sensitive but not context-free.",
+        "Decidable: membership, emptiness and equivalence for DFAs; membership (CYK, O(n^3)) and emptiness for CFGs. Undecidable: ambiguity and equivalence of CFGs, and the halting problem.",
+        "Recursive languages are closed under complement; recursively enumerable languages are not.",
+        "Rice's theorem: every non-trivial property of the language of a Turing machine is undecidable."
+      ]
+    },
+    {
+      "name": "Compiler Design",
+      "points": [
+        "Phases: lexical analysis, syntax analysis, semantic analysis, intermediate code generation, optimisation, code generation. The symbol table is used by all phases.",
+        "Lexical analysers are built from regular expressions (tool: Lex); parsers from context-free grammars (tool: Yacc, which builds LALR(1) parsers).",
+        "LL(1) parsing is top-down; the grammar must have no left recursion and must be left-factored.",
+        "Bottom-up parser power: LR(0) < SLR(1) < LALR(1) < CLR(1). LALR(1) and SLR(1) tables have the same number of states.",
+        "Conflicts in LR parsing are shift-reduce or reduce-reduce.",
+        "Syntax-directed translation: S-attributed definitions use only synthesised attributes; L-attributed definitions also allow inherited attributes from the parent and left siblings.",
+        "Intermediate forms: three-address code (quadruples, triples, indirect triples), syntax trees, DAGs.",
+        "Optimisations: constant folding, common sub-expression elimination, dead code elimination, loop-invariant code motion, strength reduction."
+      ]
+    },
+    {
+      "name": "Operating Systems",
+      "points": [
+        "Scheduling: FCFS (convoy effect), SJF (minimum average waiting time, may starve long jobs), SRTF (pre-emptive SJF), round robin (time quantum), priority (ageing prevents starvation).",
+        "Critical section solutions must give mutual exclusion, progress and bounded waiting. Semaphores use wait (P) and signal (V).",
+        "Deadlock needs all four conditions: mutual exclusion, hold and wait, no pre-emption, circular wait. Banker's algorithm is used for avoidance.",
+        "Paging removes external fragmentation but may cause internal fragmentation; segmentation can cause external fragmentation.",
+        "Number of pages = logical address space / page size. Page table entries hold frame numbers; a TLB caches translations.",
+        "Page replacement: FIFO can show Belady's anomaly; optimal and LRU (stack algorithms) cannot. Thrashing is excessive paging activity.",
+        "Disk scheduling: FCFS, SSTF, SCAN (elevator), C-SCAN, LOOK.",
+        "fork() returns 0 in the child and the child's PID in the parent; n successive fork() calls create 2^n processes in total."
+      ]
+    },
+    {
+      "name": "Database Management Systems",
+      "points": [
+        "Keys: a super key identifies tuples uniquely; a candidate key is a minimal super key; one candidate key is chosen as the primary key; a foreign key refers to a key of another relation.",
+        "Normal forms: 1NF atomic values; 2NF no partial dependency of a non-prime attribute on a candidate key; 3NF no transitive dependency (for X -> A, X is a super key or A is prime); BCNF every determinant is a super key.",
+        "A lossless, dependency-preserving decomposition into 3NF always exists; BCNF decomposition can always be lossless but may lose dependencies.",
+        "ACID: atomicity, consistency, isolation, durability.",
+        "A schedule is conflict serialisable if and only if its precedence graph is acyclic. Every conflict-serialisable schedule is view serialisable, not the reverse.",
+        "Two-phase locking guarantees conflict serialisability but not freedom from deadlock; strict 2PL also avoids cascading rollbacks.",
+        "SQL classes: DDL (CREATE, ALTER, DROP, TRUNCATE), DML (SELECT, INSERT, UPDATE, DELETE), DCL (GRANT, REVOKE), TCL (COMMIT, ROLLBACK). WHERE filters rows; HAVING filters groups; aggregates except COUNT(*) ignore NULLs.",
+        "B+ trees keep all records or record pointers in linked leaf nodes, which makes range queries efficient."
+      ]
+    },
+    {
+      "name": "Computer Networks",
+      "points": [
+        "OSI layers: physical, data link, network, transport, session, presentation, application. Hubs work at the physical layer, switches and bridges at the data link layer, routers at the network layer.",
+        "Address sizes: IPv4 32 bits, IPv6 128 bits, MAC 48 bits, port numbers 16 bits. A subnet with h host bits has 2^h - 2 usable addresses.",
+        "TCP is connection-oriented and reliable (three-way handshake, 20 to 60 byte header, sliding-window flow control, congestion control). UDP is connectionless with an 8-byte header.",
+        "Well-known ports: FTP 21, SSH 22, Telnet 23, SMTP 25, DNS 53, HTTP 80, POP3 110, IMAP 143, HTTPS 443.",
+        "ARP maps an IP address to a MAC address; DHCP assigns IP addresses; DNS maps names to IP addresses; ICMP reports errors (used by ping).",
+        "Sliding window with m-bit sequence numbers: Go-Back-N sender window at most 2^m - 1; Selective Repeat window at most 2^(m-1). Stop-and-wait efficiency = 1/(1 + 2a).",
+        "CSMA/CD needs frame transmission time of at least twice the propagation delay; classic Ethernet minimum frame is 64 bytes. Maximum throughput: pure ALOHA 18.4%, slotted ALOHA 36.8%.",
+        "Routing: distance vector (RIP, Bellman-Ford, count-to-infinity problem), link state (OSPF, Dijkstra), path vector (BGP, between autonomous systems)."
+      ]
+    },
+    {
+      "name": "Software Engineering and Information Security",
+      "points": [
+        "Process models: waterfall (sequential), prototyping, spiral (risk-driven), incremental, agile (short iterations, working software, customer collaboration).",
+        "Good design has high cohesion and low coupling.",
+        "Cyclomatic complexity V(G) = E - N + 2P = number of decision points + 1 for a single connected flow graph.",
+        "Black-box techniques: equivalence partitioning, boundary value analysis. White-box techniques: statement, branch and path coverage.",
+        "Testing levels: unit, integration, system, acceptance (alpha at the developer's site, beta at the user's site).",
+        "Basic COCOMO project classes: organic, semi-detached, embedded. The Capability Maturity Model has five levels, from initial to optimising.",
+        "Cryptography: symmetric ciphers (DES, AES) share one key; asymmetric ciphers (RSA) use a public and private key pair; hash functions (SHA family) give integrity; digital signatures give authentication and non-repudiation.",
+        "Threats: phishing, SQL injection, cross-site scripting, denial of service, man-in-the-middle. A firewall filters traffic by rules."
+      ]
+    }
+  ],
+  "playlists": [
+    {
+      "title": "Operating System (Complete Playlist)",
+      "channel": "Gate Smashers",
+      "channelUrl": "https://www.youtube.com/@GateSmashers",
+      "playlistId": "PLxCzCOWd7aiGz9donHRrE9I3Mwn6XdP8p",
+      "language": "Hinglish",
+      "note": "Widely recommended OS course for GATE, UGC NET and university exams."
+    },
+    {
+      "title": "DBMS (Database Management System) Complete Playlist",
+      "channel": "Gate Smashers",
+      "channelUrl": "https://www.youtube.com/@GateSmashers",
+      "playlistId": "PLxCzCOWd7aiFAN6I8CuViBuCdJgiOkT2Y",
+      "language": "Hinglish",
+      "note": "ER model, normalisation, SQL, transactions and indexing."
+    },
+    {
+      "title": "Computer Networks (Complete Playlist)",
+      "channel": "Gate Smashers",
+      "channelUrl": "https://www.youtube.com/@GateSmashers",
+      "playlistId": "PLxCzCOWd7aiGFBD2-2joCpWOLUrDLvVV_",
+      "language": "Hinglish",
+      "note": "Layer-by-layer networking with numerical problems."
+    },
+    {
+      "title": "Algorithms",
+      "channel": "Abdul Bari",
+      "channelUrl": "https://www.youtube.com/@abdul_bari",
+      "playlistId": "PLDN4rrl48XKpZkf03iYFl-O29szjTrs_O",
+      "language": "English",
+      "videoCount": 84,
+      "note": "Clear whiteboard lectures on analysis, divide and conquer, greedy, DP and graphs."
+    },
+    {
+      "title": "Theory of Computation (TOC)",
+      "channel": "Neso Academy",
+      "channelUrl": "https://www.youtube.com/@nesoacademy",
+      "playlistId": "PLBlnK6fEyqRhd3kSEsaT5rxvVnIh4UK-r",
+      "language": "English",
+      "videoCount": 47,
+      "note": "Automata, regular expressions and grammars explained slowly with examples."
+    },
+    {
+      "title": "Computer Networks",
+      "channel": "Neso Academy",
+      "channelUrl": "https://www.youtube.com/@nesoacademy",
+      "playlistId": "PLBlnK6fEyqRgMCUAG0XRw78UA8qnv6jEx",
+      "language": "English",
+      "note": "English-medium networking course from basics upwards."
+    },
+    {
+      "title": "Data Structures and Algorithms",
+      "channel": "Jenny's Lectures CS IT",
+      "channelUrl": "https://www.youtube.com/@JennyslecturesCSIT",
+      "playlistId": "PLdo5W4Nhv31bbKJzrsKfMpo_grxuLl8LU",
+      "language": "English",
+      "note": "Arrays, linked lists, trees, graphs, sorting and hashing with dry runs."
+    },
+    {
+      "title": "UGC NET Preparation",
+      "channel": "KnowledgeGATE by Sanchit Sir",
+      "channelUrl": "https://www.youtube.com/@KNOWLEDGEGATE_kg",
+      "playlistId": "PLmXKhU9FNesR6AH4Dr1vkpHui66lbofhp",
+      "language": "Hinglish",
+      "videoCount": 79,
+      "note": "Sessions aimed at UGC NET Computer Science."
+    }
+  ],
+  "resources": [
+    {
+      "title": "GATE 2027: Exam Papers and Syllabus",
+      "url": "https://gate2027.iitm.ac.in/exam_papers_and_syllabus",
+      "source": "IIT Madras (GATE 2027)",
+      "type": "syllabus",
+      "note": "Official paper-wise syllabus PDFs; pick your paper code."
+    },
+    {
+      "title": "GATE 2027 Information Brochure",
+      "url": "https://gate2027.iitm.ac.in/static/doc/IB/GATE2027-IB.pdf",
+      "source": "IIT Madras (GATE 2027)",
+      "type": "official",
+      "note": "Official brochure with paper list, pattern and rules."
+    },
+    {
+      "title": "NPTEL courses on SWAYAM",
+      "url": "https://swayam.gov.in/nc_details/NPTEL",
+      "source": "SWAYAM / NPTEL",
+      "type": "course",
+      "note": "Free IIT and IISc courses; enrol to get lectures, notes and assignments."
+    },
+    {
+      "title": "NPTEL Courses on YouTube",
+      "url": "https://nptel.ac.in/yt-courses",
+      "source": "NPTEL",
+      "type": "course",
+      "note": "NPTEL's index of lecture playlists arranged as YouTube courses."
+    },
+    {
+      "title": "Computer Networking Fundamentals",
+      "url": "https://www.freecodecamp.org/news/computer-networking-fundamentals/",
+      "source": "freeCodeCamp",
+      "type": "website",
+      "note": "Free long-form guide to how networks and the internet work."
+    },
+    {
+      "title": "Master Database Management Systems",
+      "url": "https://www.freecodecamp.org/news/master-database-management-systems/",
+      "source": "freeCodeCamp",
+      "type": "course",
+      "note": "Free DBMS course write-up with video."
+    },
+    {
+      "title": "DBMS Short Notes",
+      "url": "https://media.geeksforgeeks.org/wp-content/uploads/20250806165401103214/DBMS-SHORT-NOTES_compressed.pdf",
+      "source": "GeeksforGeeks",
+      "type": "pdf",
+      "note": "Free revision notes for DBMS published by GeeksforGeeks."
+    }
+  ],
+  "questions": [
+    {
+      "q": "The worst-case time complexity of quicksort is",
+      "options": [
+        "O(n log n)",
+        "O(n^2)",
+        "O(n)",
+        "O(log n)"
+      ],
+      "answer": 1,
+      "explanation": "When partitions are highly unbalanced, for example a sorted array with the first element as pivot, quicksort takes O(n^2).",
+      "topic": "Algorithms"
+    },
+    {
+      "q": "The recurrence T(n) = 2T(n/2) + n has the solution",
+      "options": [
+        "Theta(n)",
+        "Theta(n^2)",
+        "Theta(n log n)",
+        "Theta(log n)"
+      ],
+      "answer": 2,
+      "explanation": "By the master theorem, n^(log_2 2) = n equals f(n), so T(n) = Theta(n log n).",
+      "topic": "Algorithms"
+    },
+    {
+      "q": "The maximum number of nodes in a binary tree of height 4, with the root at height 0, is",
+      "options": [
+        "31",
+        "15",
+        "16",
+        "32"
+      ],
+      "answer": 0,
+      "explanation": "Maximum nodes = 2^(h+1) - 1 = 2^5 - 1 = 31.",
+      "topic": "Programming and Data Structures"
+    },
+    {
+      "q": "The language {a^n b^n : n >= 1} is",
+      "options": [
+        "Regular",
+        "Context-sensitive but not context-free",
+        "Not recursively enumerable",
+        "Context-free but not regular"
+      ],
+      "answer": 3,
+      "explanation": "A pushdown automaton can match a's with b's using its stack, but no finite automaton can count unboundedly (pumping lemma).",
+      "topic": "Theory of Computation"
+    },
+    {
+      "q": "A system uses 32-bit logical addresses and a page size of 4 KB. The number of pages in the logical address space is",
+      "options": [
+        "2^12",
+        "2^20",
+        "2^32",
+        "2^10"
+      ],
+      "answer": 1,
+      "explanation": "Page offset = 12 bits, so page number = 32 - 12 = 20 bits, giving 2^20 pages.",
+      "topic": "Operating Systems"
+    },
+    {
+      "q": "Belady's anomaly can occur with which page replacement algorithm?",
+      "options": [
+        "LRU",
+        "Optimal",
+        "FIFO",
+        "LFU with ageing"
+      ],
+      "answer": 2,
+      "explanation": "With FIFO, more frames can sometimes cause more page faults. LRU and optimal are stack algorithms and do not show it.",
+      "topic": "Operating Systems"
+    },
+    {
+      "q": "Which of the following is NOT a necessary condition for deadlock?",
+      "options": [
+        "Pre-emption of resources",
+        "Mutual exclusion",
+        "Hold and wait",
+        "Circular wait"
+      ],
+      "answer": 0,
+      "explanation": "The necessary condition is no pre-emption. If resources can be pre-empted, deadlock can be broken.",
+      "topic": "Operating Systems"
+    },
+    {
+      "q": "Relation R(A, B, C) has functional dependencies A -> B and B -> C. The highest normal form R satisfies is",
+      "options": [
+        "1NF",
+        "3NF",
+        "BCNF",
+        "2NF"
+      ],
+      "answer": 3,
+      "explanation": "The only candidate key is A, so there is no partial dependency (2NF holds). B -> C is a transitive dependency with B not a super key and C non-prime, so 3NF fails.",
+      "topic": "Database Management Systems"
+    },
+    {
+      "q": "The number of usable host addresses in a /26 IPv4 subnet is",
+      "options": [
+        "64",
+        "62",
+        "30",
+        "126"
+      ],
+      "answer": 1,
+      "explanation": "Host bits = 32 - 26 = 6; usable hosts = 2^6 - 2 = 62.",
+      "topic": "Computer Networks"
+    },
+    {
+      "q": "In Go-Back-N ARQ with 3-bit sequence numbers, the maximum sender window size is",
+      "options": [
+        "8",
+        "4",
+        "7",
+        "3"
+      ],
+      "answer": 2,
+      "explanation": "For Go-Back-N the window is at most 2^m - 1 = 7; for Selective Repeat it is 2^(m-1) = 4.",
+      "topic": "Computer Networks"
+    },
+    {
+      "q": "In IEEE 754 single-precision format the exponent bias is",
+      "options": [
+        "127",
+        "128",
+        "1023",
+        "255"
+      ],
+      "answer": 0,
+      "explanation": "Single precision uses an 8-bit exponent with bias 127; double precision uses bias 1023.",
+      "topic": "Computer Organisation and Architecture"
+    },
+    {
+      "q": "A simple graph has 10 vertices, each of degree 3. The number of edges is",
+      "options": [
+        "30",
+        "10",
+        "13",
+        "15"
+      ],
+      "answer": 3,
+      "explanation": "Sum of degrees = 30 = 2E, so E = 15.",
+      "topic": "Discrete Mathematics"
+    },
+    {
+      "q": "Which of these parsers is the most powerful?",
+      "options": [
+        "SLR(1)",
+        "CLR(1)",
+        "LALR(1)",
+        "LR(0)"
+      ],
+      "answer": 1,
+      "explanation": "Canonical LR(1) accepts the largest class of grammars: LR(0) < SLR(1) < LALR(1) < CLR(1).",
+      "topic": "Compiler Design"
+    },
+    {
+      "q": "A connected control-flow graph has 10 edges and 8 nodes. Its cyclomatic complexity is",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "18"
+      ],
+      "answer": 2,
+      "explanation": "V(G) = E - N + 2 = 10 - 8 + 2 = 4.",
+      "topic": "Software Engineering and Information Security"
+    },
+    {
+      "q": "The minimum number of 2-input NAND gates needed to realise a 2-input XOR function is",
+      "options": [
+        "4",
+        "3",
+        "5",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "XOR can be built with four NAND gates: one shared NAND of A and B feeding two more, then a final NAND.",
+      "topic": "Digital Logic"
+    }
+  ]
+}

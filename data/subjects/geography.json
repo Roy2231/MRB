@@ -157,6 +157,30 @@
       "playlistId": "PLbQjvOjgnKR0LHeyMxUaJrEH4rJt-wFC4",
       "language": "Hindi",
       "note": "SSC-level Indian and world geography from the Parmar GK series."
+    },
+    {
+      "title": "Complete NCERT Geography for UPSC 2027",
+      "channel": "StudyIQ IAS",
+      "channelUrl": "https://www.youtube.com/channel/UCrC8mOqJQpoB7NuIMKIS6rQ",
+      "playlistId": "PLpuxPG4TUOR6ZcVpR3edwwJ2PedNX311x",
+      "language": "Hinglish",
+      "note": "NCERT-based geography from the basics; UPSC-oriented but a sound foundation for any exam."
+    },
+    {
+      "title": "Geography for UPSC Prelims by Pritesh Maturkar",
+      "channel": "StudyIQ IAS",
+      "channelUrl": "https://www.youtube.com/channel/UCrC8mOqJQpoB7NuIMKIS6rQ",
+      "playlistId": "PLpuxPG4TUOR79ZKLY9uNsb6eEjGWCi3FE",
+      "language": "Hinglish",
+      "note": "Objective-question oriented geography topics."
+    },
+    {
+      "title": "Geography Through Maps by Rohan Tyagi",
+      "channel": "StudyIQ IAS",
+      "channelUrl": "https://www.youtube.com/channel/UCrC8mOqJQpoB7NuIMKIS6rQ",
+      "playlistId": "PLpuxPG4TUOR7lo6VykaCmd0d7F0A8rlBb",
+      "language": "Hinglish",
+      "note": "Map-based learning of places, rivers and physical features."
     }
   ],
   "resources": [
@@ -166,6 +190,34 @@
       "source": "NCERT",
       "type": "book",
       "note": "Geography textbooks for Classes 6–10, then 'Fundamentals of Physical Geography' and 'India: Physical Environment' (Class 11)."
+    },
+    {
+      "title": "NIOS Senior Secondary course material (free lesson PDFs)",
+      "url": "https://nios.ac.in/online-course-material/sr-secondary-courses.aspx",
+      "source": "NIOS",
+      "type": "course",
+      "note": "Geography (316): lesson-wise PDFs on physical geography and the geography of India."
+    },
+    {
+      "title": "NIOS Senior Secondary syllabus and sample question papers",
+      "url": "https://www.nios.ac.in/student-information-section/syllabus-sample-question-paper(sr-secondary).aspx",
+      "source": "NIOS",
+      "type": "pdf",
+      "note": "Syllabus and sample papers for Geography (316), useful for self-testing."
+    },
+    {
+      "title": "CDS previous year question papers",
+      "url": "https://www.upsc.gov.in/examinations/previous-question-papers?field_exam_name_value=Combined+Defence+Services+Examination",
+      "source": "UPSC",
+      "type": "previous-papers",
+      "note": "The General Knowledge paper carries physical, Indian and world geography questions every year."
+    },
+    {
+      "title": "SSC syllabus page",
+      "url": "https://ssc.gov.in/for-candidates/syllabus",
+      "source": "SSC",
+      "type": "syllabus",
+      "note": "Official general awareness syllabus; geography is asked under it."
     }
   ],
   "questions": [

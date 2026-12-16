@@ -1,0 +1,173 @@
+{
+  "slug": "clat-pg",
+  "number": 50,
+  "name": "CLAT PG",
+  "fullName": "Common Law Admission Test (Postgraduate)",
+  "category": "law-liberal-arts",
+  "conductingBody": "Consortium of National Law Universities",
+  "officialSite": "https://consortiumofnlus.ac.in/",
+  "overview": "CLAT PG is the entrance test for the one-year LL.M. programmes at the participating National Law Universities. Some public sector undertakings have also used CLAT PG scores to shortlist law officers; this depends on each PSU's own advertisement. The paper tests reading of legal material and knowledge of core LL.B. subjects.",
+  "frequency": "Once a year, on the same day as CLAT UG (usually a Sunday in December). Confirm dates on the Consortium site.",
+  "mode": "Offline (pen and paper, OMR sheet), in English",
+  "eligibility": {
+    "education": "LL.B. degree (three-year or five-year integrated) or equivalent with at least 50% marks (45% for SC/ST candidates). Final-year LL.B. students can apply.",
+    "age": "No upper age limit.",
+    "other": "Confirm the exact percentage rules and relaxations on the official CLAT PG eligibility page for the current year."
+  },
+  "stages": [
+    "Single written test (CLAT PG)",
+    "Centralised counselling by the Consortium for LL.M. seats",
+    "Document verification and admission at the allotted NLU"
+  ],
+  "pattern": [
+    {
+      "name": "CLAT PG paper",
+      "sections": "Multiple-choice questions, largely based on extracts from judgments, statutes and regulations. Subjects: Constitutional Law, Jurisprudence, Administrative Law, Law of Contract, Torts, Family Law, Criminal Law, Property Law, Company Law, Public International Law, Tax Law, Environmental Law, Labour and Industrial Law. There are no separate sections or sectional time limits.",
+      "questions": "120",
+      "marks": "120",
+      "duration": "2 hours",
+      "negativeMarking": "0.25 mark deducted for each wrong answer; 1 mark for each correct answer"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Constitutional Law",
+      "subject": "indian-polity",
+      "topics": [
+        "Preamble, Union and its territory, citizenship",
+        "Fundamental Rights (Articles 12-35) and reasonable restrictions",
+        "Directive Principles and Fundamental Duties",
+        "Union and State executive, Parliament and legislatures",
+        "Judiciary, judicial review and writ jurisdiction",
+        "Centre-State relations and federalism",
+        "Emergency provisions",
+        "Amendment and the basic structure doctrine",
+        "Recent Constitution Bench judgments"
+      ]
+    },
+    {
+      "section": "Jurisprudence",
+      "topics": [
+        "Schools: natural law, analytical positivism, historical, sociological, realist",
+        "Austin, Bentham, Hart, Kelsen, Fuller, Dworkin, Rawls",
+        "Sources of law: legislation, precedent, custom",
+        "Rights and duties; Hohfeld's analysis",
+        "Legal personality, possession and ownership",
+        "Theories of punishment",
+        "Law and morality"
+      ]
+    },
+    {
+      "section": "Law of Contract and Torts",
+      "subject": "legal-aptitude",
+      "topics": [
+        "Offer, acceptance, consideration and capacity",
+        "Free consent; void and voidable agreements",
+        "Performance, breach, frustration and damages",
+        "Quasi-contracts; indemnity, guarantee, bailment, agency",
+        "Specific Relief Act basics",
+        "Negligence, nuisance, defamation",
+        "Strict and absolute liability; vicarious liability",
+        "Consumer protection and motor accident claims"
+      ]
+    },
+    {
+      "section": "Criminal Law",
+      "subject": "legal-aptitude",
+      "topics": [
+        "Bharatiya Nyaya Sanhita, 2023 and corresponding IPC provisions",
+        "General principles: mens rea, general exceptions, joint liability, abetment, conspiracy, attempt",
+        "Offences against the body, property, women and the State",
+        "Bharatiya Nagarik Suraksha Sanhita, 2023: arrest, bail, investigation, trial",
+        "Bharatiya Sakshya Adhiniyam, 2023: relevancy, admissions, confessions, burden of proof",
+        "Recent Supreme Court decisions on criminal law"
+      ]
+    },
+    {
+      "section": "Administrative Law, Family Law and Property Law",
+      "subject": "legal-aptitude",
+      "topics": [
+        "Delegated legislation and its control",
+        "Natural justice and judicial review of administrative action",
+        "Hindu law: marriage, divorce, adoption, maintenance, succession",
+        "Muslim law: marriage, dower, divorce, inheritance",
+        "Special Marriage Act and guardianship",
+        "Transfer of Property Act: sale, mortgage, lease, gift",
+        "Doctrines: lis pendens, part performance, election"
+      ]
+    },
+    {
+      "section": "Company, Tax, Labour, Environmental and Public International Law",
+      "topics": [
+        "Companies Act, 2013: incorporation, corporate personality, directors, winding up",
+        "Insolvency and Bankruptcy Code basics",
+        "Income tax and GST basics",
+        "Labour codes, industrial disputes, trade unions, social security",
+        "Environment (Protection) Act, polluter pays and precautionary principles, public trust doctrine",
+        "Sources of international law, treaties, state responsibility",
+        "United Nations, ICJ, human rights and humanitarian law"
+      ]
+    }
+  ],
+  "subjects": [
+    "legal-aptitude",
+    "indian-polity",
+    "english"
+  ],
+  "resources": [
+    {
+      "title": "Consortium of National Law Universities",
+      "url": "https://consortiumofnlus.ac.in/",
+      "source": "Consortium of NLUs",
+      "type": "official",
+      "note": "Notification, application, admit card, answer keys and counselling."
+    },
+    {
+      "title": "CLAT 2027 PG syllabus",
+      "url": "https://consortiumofnlus.ac.in/clat-2027/pg-syllabus.html",
+      "source": "Consortium of NLUs",
+      "type": "syllabus",
+      "note": "Official list of subjects and the style of questions."
+    },
+    {
+      "title": "CLAT 2027 PG eligibility",
+      "url": "https://consortiumofnlus.ac.in/clat-2027/pg-eligibility.html",
+      "source": "Consortium of NLUs",
+      "type": "official",
+      "note": "Official eligibility criteria for the LL.M. test."
+    },
+    {
+      "title": "CLAT 2027 PG question paper format",
+      "url": "https://clat2027.consortiumofnlus.ac.in/clat-2027/pg-question-format.html",
+      "source": "Consortium of NLUs",
+      "type": "official",
+      "note": "Number of questions, marks and duration."
+    },
+    {
+      "title": "India Code: Central and State Acts",
+      "url": "https://www.indiacode.nic.in/",
+      "source": "Legislative Department, Government of India",
+      "type": "official",
+      "note": "Official, up-to-date text of every Central Act (bare acts) with amendments."
+    },
+    {
+      "title": "Supreme Court of India: judgments",
+      "url": "https://www.sci.gov.in/",
+      "source": "Supreme Court of India",
+      "type": "official",
+      "note": "Full text of judgments; recent Constitution Bench decisions are a frequent source of passages."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "Questions are built on extracts from judgments and statutes, so practise reading original judgments, not only summaries. For each landmark case know the facts, the issue, the ratio and any dissent.",
+    "Constitutional Law and Jurisprudence have traditionally carried the largest share. Finish these two first, then Contract, Torts and Criminal Law, then the smaller subjects.",
+    "Follow Supreme Court decisions of the last 12-18 months closely. Recent Constitution Bench rulings are regularly used as passages.",
+    "Read bare acts from India Code alongside your textbook. Since 1 July 2024 the criminal law questions can use the Bharatiya Nyaya Sanhita, BNSS and BSA, so learn the new section numbers with the old equivalents.",
+    "Solve previous CLAT PG papers within two hours. The Consortium sells its previous papers with the application; the official answer keys are also published on its site after each test.",
+    "Passages are long. If a passage question can be answered from your own knowledge of the case, answer and move on rather than re-reading the extract."
+  ],
+  "lastVerified": "2026-12-16"
+}

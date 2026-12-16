@@ -166,6 +166,34 @@
       "source": "NCERT",
       "type": "book",
       "note": "History textbooks: 'Our Pasts' (Classes 6–8), 'India and the Contemporary World' (Classes 9–10) and 'Themes in Indian History' (Class 12)."
+    },
+    {
+      "title": "NIOS Senior Secondary course material (free lesson PDFs)",
+      "url": "https://nios.ac.in/online-course-material/sr-secondary-courses.aspx",
+      "source": "NIOS",
+      "type": "course",
+      "note": "History (315): lesson-wise PDFs covering ancient, medieval and modern India in simple language."
+    },
+    {
+      "title": "NIOS Senior Secondary syllabus and sample question papers",
+      "url": "https://www.nios.ac.in/student-information-section/syllabus-sample-question-paper(sr-secondary).aspx",
+      "source": "NIOS",
+      "type": "pdf",
+      "note": "Syllabus and sample papers for History (315), useful for self-testing."
+    },
+    {
+      "title": "CDS previous year question papers",
+      "url": "https://www.upsc.gov.in/examinations/previous-question-papers?field_exam_name_value=Combined+Defence+Services+Examination",
+      "source": "UPSC",
+      "type": "previous-papers",
+      "note": "The General Knowledge paper carries history questions every year, especially on the freedom movement."
+    },
+    {
+      "title": "SSC syllabus page",
+      "url": "https://ssc.gov.in/for-candidates/syllabus",
+      "source": "SSC",
+      "type": "syllabus",
+      "note": "Official general awareness syllabus; history is asked under it."
     }
   ],
   "questions": [

@@ -1,0 +1,128 @@
+{
+  "slug": "snap",
+  "number": 44,
+  "name": "SNAP",
+  "fullName": "Symbiosis National Aptitude Test",
+  "category": "management-commerce",
+  "conductingBody": "Symbiosis International (Deemed University), Pune",
+  "officialSite": "https://www.snaptest.org/",
+  "overview": "SNAP is the common entrance test for MBA programmes at the institutes of Symbiosis International (Deemed University), including SIBM Pune, SCMHRD, SIIB and SIBM Bengaluru. It is a one-hour speed test. After SNAP, each institute shortlists candidates separately for group exercise, personal interaction and a writing test.",
+  "frequency": "Once a year, held on three separate dates in December. A candidate can take up to three attempts in the same cycle and the best score is used. SNAP 2026 dates were reported as 13, 19 and 26 December 2026.",
+  "mode": "Online computer-based test at test centres, in English.",
+  "eligibility": {
+    "education": "Bachelor's degree with at least 50% marks or equivalent grade (45% for SC and ST candidates). Final-year students can apply.",
+    "age": "No age limit.",
+    "other": "Besides registering for SNAP, you must register and pay separately for each Symbiosis institute and programme you want to be considered for."
+  },
+  "stages": [
+    "SNAP (computer-based test; best of up to three attempts)",
+    "Shortlisting by each institute on SNAP percentile",
+    "Group Exercise, Personal Interaction and Writing Ability Test (GE-PI-WAT)",
+    "Final merit list by each institute"
+  ],
+  "pattern": [
+    {
+      "name": "SNAP (single paper)",
+      "sections": "For several years the paper had three sections: General English (15), Analytical and Logical Reasoning (25), Quantitative, Data Interpretation and Data Sufficiency (20). For SNAP 2026 some sources report a fourth section on ethics with the per-section counts adjusted, while others still list three sections. The total of 60 questions in 60 minutes is consistent; confirm the split in the official bulletin.",
+      "questions": "60",
+      "marks": "60 (1 mark per question)",
+      "duration": "60 minutes, no sectional time limit",
+      "negativeMarking": "0.25 mark for each wrong answer"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "General English: Reading Comprehension, Verbal Reasoning, Verbal Ability",
+      "subject": "english",
+      "topics": [
+        "Reading comprehension passages (inference, main idea, tone)",
+        "Para jumbles and sentence rearrangement",
+        "Para summary and odd sentence out",
+        "Sentence completion and fill in the blanks",
+        "Vocabulary in context: synonyms, antonyms, idioms",
+        "Grammar and error spotting",
+        "Critical reasoning on short arguments"
+      ]
+    },
+    {
+      "section": "Analytical and Logical Reasoning",
+      "subject": "reasoning",
+      "topics": [
+        "Arrangements: linear, circular and matrix",
+        "Puzzles with multiple conditions, games and tournaments",
+        "Blood relations, direction sense, coding-decoding",
+        "Series, analogies and odd one out",
+        "Syllogisms and Venn diagrams",
+        "Statements with assumptions, conclusions and arguments",
+        "Binary logic and logical deductions",
+        "Clocks and calendars"
+      ]
+    },
+    {
+      "section": "Quantitative, Data Interpretation and Data Sufficiency",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Arithmetic: percentages, profit and loss, simple and compound interest",
+        "Ratio and proportion, averages, mixtures and alligation",
+        "Time, speed and distance; time and work",
+        "Number system: divisibility, remainders, factors, HCF and LCM",
+        "Algebra: linear and quadratic equations, inequalities, functions",
+        "Progressions and series, logarithms, surds and indices",
+        "Geometry: lines, triangles, circles, polygons",
+        "Mensuration and coordinate geometry",
+        "Permutation, combination and probability",
+        "Data interpretation and data sufficiency"
+      ]
+    },
+    {
+      "section": "Ethics (if included in your year's pattern)",
+      "topics": [
+        "Honesty and integrity in everyday and workplace situations",
+        "Fairness, conflict of interest and responsibility",
+        "Choosing an appropriate course of action in a dilemma",
+        "Academic and professional conduct",
+        "Confirm scope and question type in the official bulletin"
+      ]
+    }
+  ],
+  "subjects": [
+    "reasoning",
+    "quantitative-aptitude",
+    "english"
+  ],
+  "resources": [
+    {
+      "title": "SNAP official website",
+      "url": "https://www.snaptest.org/",
+      "source": "Symbiosis International (Deemed University)",
+      "type": "official",
+      "note": "Bulletin, registration, test dates, admit card, results and programme-wise registration for the Symbiosis institutes."
+    },
+    {
+      "title": "NCERT textbooks (Class 6-12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs. Class 8-10 mathematics covers most of the arithmetic, algebra and geometry tested in MBA entrance quant."
+    },
+    {
+      "title": "SWAYAM",
+      "url": "https://swayam.gov.in/",
+      "source": "Ministry of Education",
+      "type": "course",
+      "note": "Free courses for revising school-level mathematics and English."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "You get one minute per question. Decide within a few seconds whether to solve or skip; long calculations are a trap.",
+    "Reasoning has traditionally carried the most questions, so it decides the percentile. Practise short puzzles and series for speed.",
+    "Use the multiple attempts. Many candidates improve on the second attempt simply from familiarity; the best score counts.",
+    "English is vocabulary- and grammar-oriented rather than long passages, so it can be finished quickly to buy time for quant.",
+    "Remember the separate programme registration for each institute, with its own deadline and fee. A good SNAP score is useless for an institute you did not register for.",
+    "Check the current bulletin for the exact section split before your first mock, since it changed in recent cycles."
+  ],
+  "lastVerified": "2026-12-16"
+}

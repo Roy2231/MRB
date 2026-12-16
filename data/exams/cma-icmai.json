@@ -1,0 +1,192 @@
+{
+  "slug": "cma-icmai",
+  "number": 48,
+  "name": "CMA (Cost & Management Accountant)",
+  "fullName": "Cost and Management Accountancy Course: Foundation, Intermediate and Final Examinations",
+  "category": "management-commerce",
+  "conductingBody": "The Institute of Cost Accountants of India (ICMAI)",
+  "officialSite": "https://icmai.in/",
+  "overview": "The CMA course is run by the Institute of Cost Accountants of India, a statutory body under the Cost and Works Accountants Act, 1959. It has three levels (Foundation, Intermediate and Final) with practical training. Cost and management accountants work in costing, budgeting, cost audit, financial planning, taxation and management roles in manufacturing, PSUs, banks and consulting.",
+  "frequency": "Twice a year, in June and December, for all three levels.",
+  "mode": "Offline exams at centres. Foundation is objective (MCQ); Intermediate and Final are descriptive papers with some objective questions. ICMAI has changed the Foundation delivery mode in the past (online during some sessions), so check the current notification.",
+  "eligibility": {
+    "education": "Foundation: passed Class 10 to register and Class 12 to appear. Direct entry to Intermediate: graduates in any discipline (other than fine arts), or those who have passed CMA Foundation, CS Foundation/CSEET-level or CA Intermediate as specified by ICMAI. Final: pass both Intermediate groups and complete the required training.",
+    "age": "No upper age limit (minimum age applies for registration as per ICMAI rules).",
+    "other": "Registration cut-off dates apply for each term (typically 31 January for June exams and 31 July for December exams; confirm). Students must complete ICMAI's mandatory skills training and practical training before membership."
+  },
+  "stages": [
+    "CMA Foundation (4 papers)",
+    "CMA Intermediate (8 papers in two groups)",
+    "CMA Final (8 papers in two groups, one elective)",
+    "Practical training and mandatory training programmes",
+    "Membership of ICMAI (ACMA)"
+  ],
+  "pattern": [
+    {
+      "name": "CMA Foundation (Syllabus 2022)",
+      "sections": "Paper 1: Fundamentals of Business Laws and Business Communication; Paper 2: Fundamentals of Financial and Cost Accounting; Paper 3: Fundamentals of Business Mathematics and Statistics; Paper 4: Fundamentals of Business Economics and Management. Objective questions. Pass: 40% in each paper and 50% aggregate.",
+      "marks": "400 (100 per paper)",
+      "duration": "As per the current exam notification (papers have been held in paired sessions)",
+      "negativeMarking": "Not applied in recent sessions as far as known; confirm in the current notification"
+    },
+    {
+      "name": "CMA Intermediate (Syllabus 2022)",
+      "sections": "Group I: Paper 5 Business Laws and Ethics; Paper 6 Financial Accounting; Paper 7 Direct and Indirect Taxation; Paper 8 Cost Accounting. Group II: Paper 9 Operations Management and Strategic Management; Paper 10 Corporate Accounting and Auditing; Paper 11 Financial Management and Business Data Analytics; Paper 12 Management Accounting. Pass: 40% in each paper and 50% aggregate of the group.",
+      "marks": "800 (100 per paper)",
+      "duration": "3 hours per paper",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "CMA Final (Syllabus 2022)",
+      "sections": "Group III: Paper 13 Corporate and Economic Laws; Paper 14 Strategic Financial Management; Paper 15 Direct Tax Laws and International Taxation; Paper 16 Strategic Cost Management. Group IV: Paper 17 Cost and Management Audit; Paper 18 Corporate Financial Reporting; Paper 19 Indirect Tax Laws and Practice; Paper 20 Elective (Strategic Performance Management and Business Valuation, Risk Management in Banking and Insurance, or Entrepreneurship and Start-up). Pass: 40% in each paper and 50% aggregate of the group.",
+      "marks": "800 (100 per paper)",
+      "duration": "3 hours per paper",
+      "negativeMarking": "None"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Foundation Paper 1: Fundamentals of Business Laws and Business Communication",
+      "subject": "legal-aptitude",
+      "topics": [
+        "Introduction to law and the Indian legal system",
+        "Indian Contract Act, 1872",
+        "Sale of Goods Act, 1930",
+        "Negotiable Instruments Act, 1881",
+        "Business communication: types, process, barriers",
+        "Business correspondence and report writing"
+      ]
+    },
+    {
+      "section": "Foundation Paper 2: Fundamentals of Financial and Cost Accounting",
+      "subject": "accountancy",
+      "topics": [
+        "Accounting principles, concepts and conventions",
+        "Journal, ledger, cash book, trial balance",
+        "Bank reconciliation, depreciation, rectification of errors",
+        "Bills of exchange, consignment and joint venture",
+        "Final accounts of sole proprietors and not-for-profit organisations",
+        "Cost accounting basics: cost concepts, classification, cost sheet"
+      ]
+    },
+    {
+      "section": "Foundation Paper 3: Fundamentals of Business Mathematics and Statistics",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Ratio, proportion, variation, simple and compound interest",
+        "Set theory, indices, logarithms",
+        "Permutations and combinations, quadratic equations",
+        "Calculus basics: limits, differentiation, integration applications",
+        "Statistical representation of data",
+        "Central tendency and dispersion",
+        "Correlation and regression",
+        "Probability and index numbers, time series"
+      ]
+    },
+    {
+      "section": "Foundation Paper 4: Fundamentals of Business Economics and Management",
+      "subject": "indian-economy",
+      "topics": [
+        "Basic concepts of economics; demand and supply",
+        "Theory of production, cost and market forms",
+        "National income; money and banking",
+        "Management process: planning, organising, staffing, leading, controlling",
+        "Communication, coordination and motivation",
+        "Organisational structure and decision making"
+      ]
+    },
+    {
+      "section": "Intermediate",
+      "subject": "accountancy",
+      "topics": [
+        "Business laws and ethics; company law basics; industrial laws",
+        "Financial accounting: partnership, branch, hire purchase, accounting standards",
+        "Direct taxation (income tax) and indirect taxation (GST and customs)",
+        "Cost accounting: material, labour, overheads, methods of costing, cost accounting standards",
+        "Operations management and strategic management",
+        "Corporate accounting and auditing",
+        "Financial management and business data analytics",
+        "Management accounting: marginal costing, standard costing, budgeting, transfer pricing"
+      ]
+    },
+    {
+      "section": "Final",
+      "subject": "accountancy",
+      "topics": [
+        "Corporate and economic laws: Companies Act, SEBI, Competition Act, FEMA, IBC",
+        "Strategic financial management: investment decisions, derivatives, portfolio and risk management",
+        "Direct tax laws and international taxation",
+        "Strategic cost management: activity-based costing, target costing, quantitative techniques",
+        "Cost and management audit: Companies (Cost Records and Audit) Rules, cost audit report",
+        "Corporate financial reporting: Ind AS, consolidation",
+        "Indirect tax laws and practice",
+        "Elective paper"
+      ]
+    }
+  ],
+  "subjects": [
+    "accountancy",
+    "quantitative-aptitude",
+    "indian-economy",
+    "legal-aptitude",
+    "statistics-actuarial"
+  ],
+  "resources": [
+    {
+      "title": "ICMAI official website",
+      "url": "https://icmai.in/",
+      "source": "ICMAI",
+      "type": "official",
+      "note": "Admission, exam notifications, time tables and results."
+    },
+    {
+      "title": "ICMAI study materials (Syllabus 2022)",
+      "url": "https://icmai.in/ClntStudents/StudyMaterials",
+      "source": "ICMAI",
+      "type": "notes",
+      "note": "Free paper-wise study material PDFs for Foundation, Intermediate and Final."
+    },
+    {
+      "title": "CMA syllabus",
+      "url": "https://www.icmai.in/ClntStudents/CMASyllabus",
+      "source": "ICMAI",
+      "type": "syllabus",
+      "note": "Official syllabus page; the Curriculum 2022 document gives section-wise weightage for each paper."
+    },
+    {
+      "title": "CMA Curriculum 2022 (PDF)",
+      "url": "https://icmai.in/upload/Students/Syllabus2022/Curriculum_2022.pdf",
+      "source": "ICMAI",
+      "type": "syllabus",
+      "note": "Full curriculum document with paper contents and weightage."
+    },
+    {
+      "title": "NCERT textbooks: Accountancy, Business Studies, Economics (Class 11-12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs. Useful for building basics of accounting, business law concepts and economics before the institute study material."
+    }
+  ],
+  "samplePapers": [
+    {
+      "title": "ICMAI question papers",
+      "url": "https://www.icmai.in/ClntStudents/ClntQuestionPaperList?menuId=1",
+      "source": "ICMAI",
+      "type": "previous-papers",
+      "note": "Official past question papers by term for Syllabus 2022 and earlier syllabuses."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "The Curriculum 2022 document gives the weightage of each section of each paper. Allocate study time by those weights.",
+    "Costing papers are practice-driven. Solve problems from the ICMAI study material and past papers by hand, with formats for cost sheets, process accounts and variance analysis memorised.",
+    "Work through the official past papers for the 2022 syllabus terms; question styles repeat, and ICMAI also issues model test papers and suggested answers on its site.",
+    "For tax and law, check which Finance Act and amendments apply to your term before starting.",
+    "Each group needs 40% per paper and 50% aggregate. Pick one paper in each group as your scoring paper to lift the aggregate.",
+    "If you take both groups together, start at least five to six months ahead; eight papers in one term is a heavy load, and one group at a time is a reasonable choice for working students."
+  ],
+  "lastVerified": "2026-12-16"
+}

@@ -143,110 +143,203 @@
       ]
     }
   ],
-  "playlists": [],
-  "resources": [],
+  "playlists": [
+    {
+      "title": "IBPS RRB PO/Clerk Computer Complete Syllabus | Complete Playlist | Computer Awareness",
+      "channel": "Arora Educator",
+      "channelUrl": "https://www.youtube.com/@AroraEducator",
+      "playlistId": "PLspGXahxbrNyj8JVUd8T0p1JLZuAG-ed4",
+      "language": "Hindi",
+      "videoCount": 91,
+      "note": "Full bank-exam computer syllabus with topic-wise theory and MCQ sessions by Sachin Arora."
+    }
+  ],
+  "resources": [
+    {
+      "title": "NCERT Textbooks (official PDF download page)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Select Class 11 or 12 and subject Computer Science or Informatics Practices for clear, free explanations of hardware, number systems, networking, databases and cyber safety."
+    }
+  ],
   "questions": [
     {
       "q": "Third-generation computers were based on:",
-      "options": ["Vacuum tubes", "Transistors", "Integrated circuits", "Microprocessors"],
-      "answer": 2,
+      "options": [
+        "Vacuum tubes",
+        "Transistors",
+        "Microprocessors",
+        "Integrated circuits"
+      ],
+      "answer": 3,
       "explanation": "First generation - vacuum tubes; second - transistors; third - integrated circuits; fourth - microprocessors.",
       "topic": "History and Generations of Computers"
     },
     {
       "q": "Which part of the CPU performs calculations and logical comparisons?",
-      "options": ["Control Unit", "Arithmetic Logic Unit", "Cache", "BIOS"],
-      "answer": 1,
+      "options": [
+        "Arithmetic Logic Unit",
+        "Control Unit",
+        "Cache",
+        "BIOS"
+      ],
+      "answer": 0,
       "explanation": "The ALU does arithmetic and logic operations; the Control Unit directs the flow of operations.",
       "topic": "Hardware: CPU, Input and Output Devices"
     },
     {
       "q": "Which technology is used to read the code line printed at the bottom of bank cheques?",
-      "options": ["OCR", "OMR", "MICR", "Barcode reader"],
-      "answer": 2,
+      "options": [
+        "OCR",
+        "OMR",
+        "Barcode reader",
+        "MICR"
+      ],
+      "answer": 3,
       "explanation": "Magnetic Ink Character Recognition (MICR) reads the magnetic-ink characters on cheques. OMR reads marked bubbles on answer sheets.",
       "topic": "Hardware: CPU, Input and Output Devices"
     },
     {
       "q": "1 kilobyte (KB) is equal to:",
-      "options": ["1000 bits", "1024 bits", "1024 bytes", "1024 megabytes"],
+      "options": [
+        "1000 bits",
+        "1024 bits",
+        "1024 bytes",
+        "1024 megabytes"
+      ],
       "answer": 2,
       "explanation": "In computer memory terms 1 KB = 1024 bytes (2¹⁰ bytes).",
       "topic": "Memory and Storage"
     },
     {
       "q": "Which of the following is volatile memory?",
-      "options": ["ROM", "RAM", "Hard disk", "Pen drive"],
-      "answer": 1,
+      "options": [
+        "RAM",
+        "ROM",
+        "Hard disk",
+        "Pen drive"
+      ],
+      "answer": 0,
       "explanation": "RAM loses its contents when power is switched off. ROM, hard disks and flash drives are non-volatile.",
       "topic": "Memory and Storage"
     },
     {
       "q": "Linux is an example of:",
-      "options": ["Application software", "An open-source operating system", "A programming language", "A web browser"],
-      "answer": 1,
+      "options": [
+        "Application software",
+        "A web browser",
+        "A programming language",
+        "An open-source operating system"
+      ],
+      "answer": 3,
       "explanation": "Linux is a free, open-source operating system (system software).",
       "topic": "Software and Operating Systems"
     },
     {
       "q": "A program that translates an entire high-level language program into machine code at once is called:",
-      "options": ["An interpreter", "An assembler", "A compiler", "A loader"],
+      "options": [
+        "An interpreter",
+        "An assembler",
+        "A compiler",
+        "A loader"
+      ],
       "answer": 2,
       "explanation": "A compiler translates the whole program in one go; an interpreter works line by line; an assembler handles assembly language.",
       "topic": "Software and Operating Systems"
     },
     {
       "q": "The binary equivalent of the decimal number 13 is:",
-      "options": ["1011", "1101", "1110", "1001"],
+      "options": [
+        "1011",
+        "1101",
+        "1110",
+        "1001"
+      ],
       "answer": 1,
       "explanation": "13 = 8 + 4 + 0 + 1 = 1101₂. (1011 is 11, 1110 is 14, 1001 is 9.)",
       "topic": "Number Systems and Data Representation"
     },
     {
       "q": "The hexadecimal number 1F is equal to which decimal number?",
-      "options": ["16", "25", "31", "115"],
+      "options": [
+        "16",
+        "25",
+        "31",
+        "115"
+      ],
       "answer": 2,
       "explanation": "1F = 1 × 16 + 15 = 31.",
       "topic": "Number Systems and Data Representation"
     },
     {
       "q": "Which protocol is used for sending email?",
-      "options": ["FTP", "SMTP", "HTTP", "DHCP"],
-      "answer": 1,
+      "options": [
+        "SMTP",
+        "FTP",
+        "HTTP",
+        "DHCP"
+      ],
+      "answer": 0,
       "explanation": "Simple Mail Transfer Protocol (SMTP) sends mail; POP3 and IMAP are used to receive it.",
       "topic": "Networking and the Internet"
     },
     {
       "q": "How many bits are there in an IPv4 address?",
-      "options": ["16", "32", "64", "128"],
+      "options": [
+        "16",
+        "32",
+        "64",
+        "128"
+      ],
       "answer": 1,
       "explanation": "IPv4 addresses are 32 bits (four 8-bit octets). IPv6 addresses are 128 bits.",
       "topic": "Networking and the Internet"
     },
     {
       "q": "In MS Excel, the cell in the third column and fifth row is referred to as:",
-      "options": ["5C", "C5", "E3", "3E"],
+      "options": [
+        "5C",
+        "C5",
+        "E3",
+        "3E"
+      ],
       "answer": 1,
       "explanation": "A cell address is the column letter followed by the row number. The third column is C, so the cell is C5.",
       "topic": "MS Office: Word, Excel and PowerPoint"
     },
     {
       "q": "Which shortcut key is used to undo the last action?",
-      "options": ["Ctrl + Y", "Ctrl + U", "Ctrl + Z", "Ctrl + X"],
+      "options": [
+        "Ctrl + Y",
+        "Ctrl + U",
+        "Ctrl + Z",
+        "Ctrl + X"
+      ],
       "answer": 2,
       "explanation": "Ctrl + Z is undo. Ctrl + Y is redo, Ctrl + U underlines and Ctrl + X cuts.",
       "topic": "Keyboard Shortcuts"
     },
     {
       "q": "In a database table, the field that uniquely identifies each record is called the:",
-      "options": ["Foreign key", "Primary key", "Attribute", "Tuple"],
+      "options": [
+        "Foreign key",
+        "Primary key",
+        "Attribute",
+        "Tuple"
+      ],
       "answer": 1,
       "explanation": "A primary key is unique and not null for every record. A foreign key links to the primary key of another table.",
       "topic": "Database Management Basics"
     },
     {
       "q": "Sending fraudulent emails that appear to come from a bank in order to steal passwords or card details is called:",
-      "options": ["Phishing", "Spamming", "Hacking", "Debugging"],
+      "options": [
+        "Phishing",
+        "Spamming",
+        "Hacking",
+        "Debugging"
+      ],
       "answer": 0,
       "explanation": "Phishing tricks users into revealing confidential information through fake emails or websites.",
       "topic": "Cyber Security"

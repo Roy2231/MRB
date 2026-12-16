@@ -1,0 +1,120 @@
+{
+  "slug": "nmat",
+  "number": 43,
+  "name": "NMAT",
+  "fullName": "NMAT by GMAC",
+  "category": "management-commerce",
+  "conductingBody": "Graduate Management Admission Council (GMAC)",
+  "officialSite": "https://www.mba.com/exams/nmat/about",
+  "overview": "NMAT by GMAC is the entrance test for NMIMS (Mumbai, Bengaluru, Hyderabad and other campuses) and is accepted by other private schools such as SPJIMR (profile-based shortlists), K J Somaiya, XIM University and several ISB and overseas programmes. It is computer-adaptive, has a long testing window and lets you choose your date, section order and up to three attempts.",
+  "frequency": "Once a year with a testing window of roughly 8-10 weeks, usually between October/November and December. Candidates can take the test up to three times in a window (first attempt plus two retakes) with a gap of at least 15 days between attempts.",
+  "mode": "Computer-adaptive test at test centres; an online proctored at-home option has been offered in some years. In English.",
+  "eligibility": {
+    "education": "Bachelor's degree in any discipline. Minimum marks depend on the admitting school (NMIMS has asked for 50% aggregate in recent years). Final-year students can apply.",
+    "age": "No age limit.",
+    "other": "Each school has its own cut-offs and sectional requirements, and counts retake scores differently. NMIMS states its policy in its own admission handbook."
+  },
+  "stages": [
+    "NMAT by GMAC (up to three attempts in the window)",
+    "Send scores to chosen schools and apply to each school separately",
+    "School-level selection: case discussion or group exercise and personal interview",
+    "Final merit list by each school"
+  ],
+  "pattern": [
+    {
+      "name": "NMAT by GMAC (computer-adaptive, three sections)",
+      "sections": "Language Skills (36 questions, 28 minutes), Quantitative Skills (36 questions, 52 minutes), Logical Reasoning (36 questions, 40 minutes). You choose the order of sections at the start. Each section is separately timed; you cannot go back to a question once answered or return to a finished section.",
+      "questions": "108",
+      "marks": "Scaled score: 12-120 per section, 36-360 total",
+      "duration": "120 minutes",
+      "negativeMarking": "None. Every question must be answered to move on, and unanswered questions at the end of a section are penalised, so finish each section."
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Language Skills",
+      "subject": "english",
+      "topics": [
+        "Reading comprehension (short passages)",
+        "Para jumbles",
+        "Error identification and sentence correction",
+        "Prepositions and fill in the blanks",
+        "Sentence completion and cloze test",
+        "Analogies",
+        "Synonyms and antonyms"
+      ]
+    },
+    {
+      "section": "Quantitative Skills",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Arithmetic: percentages, profit and loss, simple and compound interest",
+        "Ratio and proportion, averages, mixtures and alligation",
+        "Time, speed and distance; time and work",
+        "Number system: divisibility, remainders, factors, HCF and LCM",
+        "Algebra: linear and quadratic equations, inequalities, functions",
+        "Progressions and series, logarithms, surds and indices",
+        "Geometry: lines, triangles, circles, polygons",
+        "Mensuration and coordinate geometry",
+        "Permutation, combination and probability",
+        "Data interpretation: tables, graphs and charts",
+        "Data sufficiency"
+      ]
+    },
+    {
+      "section": "Logical Reasoning",
+      "subject": "reasoning",
+      "topics": [
+        "Arrangements: linear, circular and matrix",
+        "Puzzles with multiple conditions, games and tournaments",
+        "Blood relations, direction sense, coding-decoding",
+        "Series, analogies and odd one out",
+        "Syllogisms and Venn diagrams",
+        "Statements with assumptions, conclusions and arguments",
+        "Critical reasoning: strengthen, weaken, inference",
+        "Decision making and course of action",
+        "Input-output and symbol-based logic"
+      ]
+    }
+  ],
+  "subjects": [
+    "quantitative-aptitude",
+    "reasoning",
+    "english"
+  ],
+  "resources": [
+    {
+      "title": "NMAT by GMAC: exam structure",
+      "url": "https://www.mba.com/exams/nmat/about",
+      "source": "GMAC",
+      "type": "official",
+      "note": "Official page with section-wise questions, timing and the score range."
+    },
+    {
+      "title": "mba.com",
+      "url": "https://www.mba.com/",
+      "source": "GMAC",
+      "type": "official",
+      "note": "Registration, scheduling, accepting schools and official preparation material (some free, some paid)."
+    },
+    {
+      "title": "NCERT textbooks (Class 6-12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs. Class 8-10 mathematics covers most of the arithmetic, algebra and geometry tested in MBA entrance quant."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "Language Skills gives you 28 minutes for 36 questions, under 50 seconds each. Answer vocabulary and grammar questions in seconds to save time for the passages.",
+    "The test is adaptive and you cannot go back. Do not leave questions unanswered at the end of a section; guess and move on if you are stuck.",
+    "Choose a section order in mocks and stick to it. Many candidates start with their strongest section to settle in.",
+    "Book the first attempt early in the window so that the 15-day gaps still leave room for retakes before school deadlines.",
+    "Check how your target school treats multiple attempts (best score or first score) before deciding whether to retake.",
+    "Sectional cut-offs apply at NMIMS, so balanced scores across the three sections matter more than one very high section."
+  ],
+  "lastVerified": "2026-12-16"
+}

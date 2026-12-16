@@ -1,0 +1,426 @@
+{
+  "slug": "electronics-engineering",
+  "name": "Electronics & Communication Engineering",
+  "description": "Core electronics and communication engineering for ESE, GATE/PSU, ISRO, DRDO and AAI recruitment: networks, devices, analog and digital circuits, signals, control, communication and electromagnetics.",
+  "topics": [
+    {
+      "name": "Network Theory",
+      "points": [
+        "Thevenin and Norton equivalents apply to linear networks. Maximum power transfer: ZL equals the conjugate of Zth; Pmax = Vth^2/(4 Rth).",
+        "Graph theory: for n nodes and b branches, tree branches (twigs) = n - 1 and links = b - n + 1.",
+        "Inductor current and capacitor voltage are continuous. At t = 0+ an uncharged capacitor acts as a short and an unfluxed inductor as an open; in DC steady state the roles reverse.",
+        "Time constants: RC and L/R. A first-order response reaches 63.2% of its final change in one time constant.",
+        "Series RLC: omega0 = 1/sqrt(LC), Q = omega0 L/R, bandwidth = R/L rad/s. Damping: overdamped if R > 2 sqrt(L/C).",
+        "Two-port parameters: Z (open-circuit), Y (short-circuit), h (hybrid), ABCD (transmission).",
+        "Reciprocity: Z12 = Z21, Y12 = Y21, h12 = -h21, AD - BC = 1. Symmetry: Z11 = Z22, A = D.",
+        "Series connection adds Z matrices; parallel adds Y matrices; cascade multiplies ABCD matrices."
+      ]
+    },
+    {
+      "name": "Electronic Devices",
+      "points": [
+        "Band gap at 300 K: silicon about 1.12 eV, germanium about 0.67 eV, gallium arsenide about 1.42 eV. Intrinsic concentration of silicon is about 1.5 x 10^10 per cm3.",
+        "Mass action law: n p = ni^2. Thermal voltage VT = kT/q, about 26 mV at 300 K.",
+        "Drift current is due to electric field; diffusion current is due to concentration gradient. Einstein relation: D/mu = kT/q.",
+        "Diode equation: I = Is[exp(V/(eta VT)) - 1].",
+        "Zener breakdown: heavily doped junction, below about 5 V, negative temperature coefficient. Avalanche breakdown: lightly doped, higher voltage, positive temperature coefficient.",
+        "BJT: beta = alpha/(1 - alpha); active region has emitter junction forward and collector junction reverse biased.",
+        "MOSFET in saturation: ID = (mu Cox/2)(W/L)(VGS - VT)^2; saturation when VDS >= VGS - VT.",
+        "Special diodes: tunnel diode (negative resistance), varactor (voltage-variable capacitance), LED (direct band gap material), photodiode (reverse biased)."
+      ]
+    },
+    {
+      "name": "Analog Circuits",
+      "points": [
+        "BJT amplifier configurations: common-emitter has high voltage and current gain with 180 degree phase shift; common-collector is a buffer (voltage gain about 1); common-base has current gain about 1.",
+        "Ideal op-amp: infinite open-loop gain, infinite input resistance, zero output resistance, virtual short between inputs under negative feedback.",
+        "Inverting amplifier gain = -Rf/R1; non-inverting gain = 1 + Rf/R1. CMRR = differential gain/common-mode gain.",
+        "Negative feedback reduces gain by (1 + A beta), widens bandwidth by the same factor, reduces distortion and stabilises gain.",
+        "Barkhausen criterion for oscillation: loop gain magnitude 1 and loop phase 0 or 360 degrees.",
+        "Oscillators: RC phase shift f = 1/(2 pi RC sqrt(6)), amplifier gain at least 29; Wien bridge f = 1/(2 pi RC), gain 3; Hartley and Colpitts are LC types; crystal gives the best frequency stability.",
+        "Power amplifier maximum efficiency: class A 25% (50% transformer-coupled), class B 78.5%, class C above 90%.",
+        "555 timer: astable frequency = 1.44/((RA + 2RB)C); monostable pulse width = 1.1 RC."
+      ]
+    },
+    {
+      "name": "Digital Circuits",
+      "points": [
+        "NAND and NOR are universal gates. De Morgan: (AB)' = A' + B'; (A + B)' = A'B'.",
+        "An n-bit two's complement number ranges from -2^(n-1) to 2^(n-1) - 1. Gray code changes one bit between successive values.",
+        "Half adder: sum = A xor B, carry = AB. A full adder can be built from two half adders and an OR gate.",
+        "A 2^n-to-1 multiplexer has n select lines and can implement any function of n + 1 variables with at most one inverter.",
+        "Flip-flops: JK toggles when J = K = 1; race-around in a level-triggered JK is avoided by master-slave or edge triggering. D gives Q+ = D; T gives Q+ = T xor Q.",
+        "A mod-N counter needs at least ceil(log2 N) flip-flops. An n-bit ring counter has n states; a Johnson counter has 2n states.",
+        "ADCs: flash is fastest and needs 2^n - 1 comparators; successive approximation needs n clock cycles; dual-slope is slow but accurate.",
+        "Logic families: ECL is fastest, CMOS has the lowest static power; standard TTL fan-out is 10."
+      ]
+    },
+    {
+      "name": "Signals and Systems",
+      "points": [
+        "Energy signals have finite energy and zero average power; power signals have finite power and infinite energy.",
+        "LTI system output is the convolution of input and impulse response. Causal: h(t) = 0 for t < 0. BIBO stable: impulse response is absolutely integrable (or summable).",
+        "Sampling theorem: fs must exceed twice the highest frequency; fs = 2 fm is the Nyquist rate. Under-sampling causes aliasing.",
+        "Fourier pairs: impulse and constant; rectangular pulse and sinc; time shift gives a linear phase; convolution in time is multiplication in frequency.",
+        "Parseval's theorem: energy is the same in time and frequency domains.",
+        "Laplace transform: a causal system is stable if all poles are in the left half plane.",
+        "z-transform: a causal discrete system is stable if all poles are inside the unit circle; stability in general needs the ROC to include the unit circle.",
+        "DTFT is periodic with period 2 pi. An N-point DFT samples the DTFT at N equally spaced frequencies. FIR filters can have exactly linear phase."
+      ]
+    },
+    {
+      "name": "Control Systems",
+      "points": [
+        "Closed-loop transfer function = G/(1 + GH) for negative feedback. Sensitivity to forward-path changes is reduced by 1/(1 + GH).",
+        "System type is the number of open-loop poles at the origin. Error constants: Kp (step), Kv (ramp), Ka (parabola).",
+        "Second-order system: peak overshoot = exp(-pi zeta/sqrt(1 - zeta^2)); peak time = pi/omega_d; settling time (2%) about 4/(zeta omega_n).",
+        "Routh-Hurwitz: sign changes in the first column count right-half-plane roots; a full zero row points to symmetric roots.",
+        "Root locus: branches run from poles to zeros; points on the real axis lie to the left of an odd number of real poles and zeros.",
+        "Gain margin is read at the phase crossover frequency; phase margin at the gain crossover frequency.",
+        "State space: transfer function = C (sI - A)^-1 B + D; poles are the eigenvalues of A. Controllable if rank [B AB ... A^(n-1)B] = n.",
+        "Lead compensator adds phase and speeds up the response; lag compensator improves steady-state error."
+      ]
+    },
+    {
+      "name": "Analog and Digital Communication",
+      "points": [
+        "AM: total power = Pc(1 + mu^2/2); bandwidth = 2 fm; maximum efficiency 33.3% at mu = 1. SSB bandwidth is fm; VSB is used for analogue TV video.",
+        "FM: modulation index beta = delta-f/fm; Carson's rule bandwidth = 2(delta-f + fm). Broadcast FM uses 75 kHz peak deviation.",
+        "Superheterodyne receiver: intermediate frequency 455 kHz for AM broadcast and 10.7 MHz for FM; image frequency = signal frequency + 2 x IF.",
+        "PCM: bit rate = n fs; signal-to-quantisation-noise ratio for a full-scale sine wave = 6.02 n + 1.76 dB.",
+        "Delta modulation suffers slope overload (step too small) and granular noise (step too large).",
+        "Digital modulation: BPSK carries 1 bit per symbol, QPSK 2 bits, M-ary schemes log2(M) bits. BPSK bit error probability = Q(sqrt(2 Eb/N0)).",
+        "Entropy H = -sum of p log2(p) bits per symbol. Shannon capacity C = B log2(1 + S/N).",
+        "A code with minimum Hamming distance d detects d - 1 errors and corrects floor((d - 1)/2) errors. A matched filter maximises output SNR at the sampling instant."
+      ]
+    },
+    {
+      "name": "Electromagnetics",
+      "points": [
+        "Maxwell's equations: Gauss's law, no magnetic monopoles, Faraday's law, Ampere's law with displacement current.",
+        "Free space: intrinsic impedance 120 pi, about 377 ohm; wave velocity 3 x 10^8 m/s. In a medium v = 1/sqrt(mu epsilon).",
+        "Skin depth in a good conductor = 1/sqrt(pi f mu sigma). Poynting vector S = E x H gives power flow per unit area.",
+        "Boundary conditions: tangential E and normal B are continuous; tangential H is discontinuous by the surface current; normal D by the surface charge.",
+        "Transmission line: Z0 = sqrt(L/C) when lossless; reflection coefficient = (ZL - Z0)/(ZL + Z0); VSWR = (1 + |gamma|)/(1 - |gamma|).",
+        "Quarter-wave transformer: Z0 = sqrt(Zin ZL). A quarter-wave short-circuited line looks like an open circuit.",
+        "Rectangular waveguide: dominant mode TE10 with cut-off frequency c/(2a); a hollow single-conductor guide cannot carry a TEM wave.",
+        "Antennas: half-wave dipole has radiation resistance about 73 ohm and directivity 1.64 (2.15 dBi); Hertzian dipole directivity is 1.5. Friis: Pr = Pt Gt Gr (lambda/(4 pi R))^2."
+      ]
+    },
+    {
+      "name": "Microprocessors and Computer Organisation",
+      "points": [
+        "8085: 8-bit data bus, 16-bit address bus (64 KB memory); lower address lines are multiplexed with data (AD0 to AD7) and separated using ALE.",
+        "8085 interrupts in priority order: TRAP (non-maskable, highest), RST 7.5, RST 6.5, RST 5.5, INTR (lowest, non-vectored).",
+        "8085 vector addresses: TRAP 0024H, RST 5.5 002CH, RST 6.5 0034H, RST 7.5 003CH.",
+        "8085 flags: sign, zero, auxiliary carry, parity, carry. Program counter and stack pointer are 16-bit.",
+        "Instruction sizes: MOV is 1 byte, MVI is 2 bytes, LXI, JMP and CALL are 3 bytes.",
+        "8086: 16-bit data bus, 20-bit address bus (1 MB), segmented memory.",
+        "Support chips: 8255 programmable peripheral interface, 8259 interrupt controller, 8253/8254 timer, 8251 USART, 8257 DMA controller.",
+        "Memory: SRAM uses flip-flops and is fast; DRAM uses capacitors and needs refresh. Cache exploits locality of reference."
+      ]
+    },
+    {
+      "name": "Electronic Measurements and Instrumentation",
+      "points": [
+        "Accuracy is closeness to the true value; precision is repeatability. Resolution is the smallest detectable change.",
+        "Transducers: LVDT (displacement), strain gauge (strain; gauge factor = (dR/R)/strain), thermocouple (Seebeck effect), RTD (positive temperature coefficient, platinum), thermistor (usually negative temperature coefficient), piezoelectric (dynamic force only).",
+        "CRO: Lissajous patterns give frequency ratio and phase difference; a straight line means 0 or 180 degrees, a circle means 90 degrees with equal amplitudes.",
+        "A digital voltmeter of N and a half digits has a resolution of 1 part in 2 x 10^N.",
+        "Dual-slope integrating DVMs reject mains-frequency noise.",
+        "Q-meter works on series resonance. Bridges: Maxwell and Hay for inductance, Schering for capacitance, Wien for frequency.",
+        "Loading effect: a voltmeter should have high input resistance and an ammeter low resistance. Voltmeter sensitivity is given in ohm per volt."
+      ]
+    }
+  ],
+  "playlists": [
+    {
+      "title": "Analog Electronics",
+      "channel": "ALL ABOUT ELECTRONICS",
+      "channelUrl": "https://www.youtube.com/@ALLABOUTELECTRONICS",
+      "playlistId": "PLwjK_iyK4LLBVM18VZ7JKW-q88FAtnr8_",
+      "language": "English",
+      "videoCount": 359,
+      "note": "Diodes, BJT, MOSFET, op-amps and oscillators with solved problems."
+    },
+    {
+      "title": "Digital Electronics",
+      "channel": "ALL ABOUT ELECTRONICS",
+      "channelUrl": "https://www.youtube.com/@ALLABOUTELECTRONICS",
+      "playlistId": "PLwjK_iyK4LLBC_so3odA64E2MLgIRKafl",
+      "language": "English",
+      "videoCount": 230,
+      "note": "Complete digital electronics course with many worked examples."
+    },
+    {
+      "title": "Network Analysis / Network Theory",
+      "channel": "ALL ABOUT ELECTRONICS",
+      "channelUrl": "https://www.youtube.com/@ALLABOUTELECTRONICS",
+      "playlistId": "PLwjK_iyK4LLBN9RIDQfl9YB4caBYyD_uo",
+      "language": "English",
+      "videoCount": 136,
+      "note": "Network theorems, transients, resonance and two-port networks."
+    },
+    {
+      "title": "Analog and Digital Communication",
+      "channel": "ALL ABOUT ELECTRONICS",
+      "channelUrl": "https://www.youtube.com/@ALLABOUTELECTRONICS",
+      "playlistId": "PLwjK_iyK4LLArUHRm3SvPLT0XWlVhpl4h",
+      "language": "English",
+      "videoCount": 33,
+      "note": "Modulation, sampling, PCM and digital modulation basics."
+    },
+    {
+      "title": "Electromagnetic Theory (EMT)",
+      "channel": "ALL ABOUT ELECTRONICS",
+      "channelUrl": "https://www.youtube.com/@ALLABOUTELECTRONICS",
+      "playlistId": "PLwjK_iyK4LLCt_s18Pmo9cjNykaVZTUdk",
+      "language": "English",
+      "videoCount": 20,
+      "note": "Short introduction to vector calculus, Maxwell's equations and waves."
+    },
+    {
+      "title": "Signals and Systems",
+      "channel": "Neso Academy",
+      "channelUrl": "https://www.youtube.com/@nesoacademy",
+      "playlistId": "PLBlnK6fEyqRhG6s3jYIU48CqsT5cyiDTO",
+      "language": "English",
+      "note": "Long, step-by-step course popular with GATE ECE students."
+    },
+    {
+      "title": "GATE Solved Problems - Digital Electronics",
+      "channel": "Neso Academy",
+      "channelUrl": "https://www.youtube.com/@nesoacademy",
+      "playlistId": "PLBlnK6fEyqRiHqaYKYVtjQh4o4oXkXZMb",
+      "language": "English",
+      "note": "Worked GATE questions in digital electronics."
+    },
+    {
+      "title": "Electronics - Signals and Systems",
+      "channel": "NPTEL (nptelhrd)",
+      "channelUrl": "https://www.youtube.com/user/nptelhrd",
+      "playlistId": "PLbMVogVj5nJQQZbah2uRZIRZ_9kfoqZyx",
+      "language": "English",
+      "note": "NPTEL lecture series; more rigorous treatment for ESE and GATE."
+    }
+  ],
+  "resources": [
+    {
+      "title": "GATE 2027: Exam Papers and Syllabus",
+      "url": "https://gate2027.iitm.ac.in/exam_papers_and_syllabus",
+      "source": "IIT Madras (GATE 2027)",
+      "type": "syllabus",
+      "note": "Official paper-wise syllabus PDFs; pick your paper code."
+    },
+    {
+      "title": "GATE 2027 Information Brochure",
+      "url": "https://gate2027.iitm.ac.in/static/doc/IB/GATE2027-IB.pdf",
+      "source": "IIT Madras (GATE 2027)",
+      "type": "official",
+      "note": "Official brochure with paper list, pattern and rules."
+    },
+    {
+      "title": "NPTEL courses on SWAYAM",
+      "url": "https://swayam.gov.in/nc_details/NPTEL",
+      "source": "SWAYAM / NPTEL",
+      "type": "course",
+      "note": "Free IIT and IISc courses; enrol to get lectures, notes and assignments."
+    },
+    {
+      "title": "NPTEL Courses on YouTube",
+      "url": "https://nptel.ac.in/yt-courses",
+      "source": "NPTEL",
+      "type": "course",
+      "note": "NPTEL's index of lecture playlists arranged as YouTube courses."
+    },
+    {
+      "title": "Signals and Systems (NPTEL online course)",
+      "url": "https://onlinecourses.nptel.ac.in/noc25_ee78/preview",
+      "source": "NPTEL",
+      "type": "course",
+      "note": "Free IIT course page with week-wise lectures and assignments."
+    }
+  ],
+  "questions": [
+    {
+      "q": "A transistor has a common-base current gain alpha of 0.98. Its common-emitter current gain beta is",
+      "options": [
+        "98",
+        "49",
+        "50",
+        "0.98"
+      ],
+      "answer": 1,
+      "explanation": "beta = alpha/(1 - alpha) = 0.98/0.02 = 49.",
+      "topic": "Electronic Devices"
+    },
+    {
+      "q": "An inverting op-amp amplifier uses a feedback resistor of 100 kilo-ohm and an input resistor of 10 kilo-ohm. Its voltage gain is",
+      "options": [
+        "10",
+        "11",
+        "-10",
+        "-11"
+      ],
+      "answer": 2,
+      "explanation": "Gain = -Rf/R1 = -100/10 = -10.",
+      "topic": "Analog Circuits"
+    },
+    {
+      "q": "An AM transmitter has a carrier power of 100 W and a modulation index of 0.5. The total transmitted power is",
+      "options": [
+        "112.5 W",
+        "125 W",
+        "150 W",
+        "106.25 W"
+      ],
+      "answer": 0,
+      "explanation": "Pt = Pc(1 + mu^2/2) = 100 x (1 + 0.125) = 112.5 W.",
+      "topic": "Analog and Digital Communication"
+    },
+    {
+      "q": "An FM signal has a peak frequency deviation of 75 kHz and a maximum modulating frequency of 15 kHz. By Carson's rule the bandwidth is",
+      "options": [
+        "90 kHz",
+        "150 kHz",
+        "165 kHz",
+        "180 kHz"
+      ],
+      "answer": 3,
+      "explanation": "BW = 2(delta-f + fm) = 2(75 + 15) = 180 kHz.",
+      "topic": "Analog and Digital Communication"
+    },
+    {
+      "q": "A signal band-limited to 4 kHz must be sampled at a rate of at least",
+      "options": [
+        "4 kHz",
+        "8 kHz",
+        "2 kHz",
+        "16 kHz"
+      ],
+      "answer": 1,
+      "explanation": "The Nyquist rate is twice the highest frequency: 2 x 4 = 8 kHz.",
+      "topic": "Signals and Systems"
+    },
+    {
+      "q": "The minimum number of flip-flops needed for a mod-10 counter is",
+      "options": [
+        "3",
+        "10",
+        "4",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "2^3 = 8 is less than 10 and 2^4 = 16 is enough, so 4 flip-flops are needed.",
+      "topic": "Digital Circuits"
+    },
+    {
+      "q": "The range of an 8-bit two's complement number is",
+      "options": [
+        "-128 to +127",
+        "-127 to +127",
+        "-128 to +128",
+        "0 to 255"
+      ],
+      "answer": 0,
+      "explanation": "An n-bit two's complement number spans -2^(n-1) to 2^(n-1) - 1.",
+      "topic": "Digital Circuits"
+    },
+    {
+      "q": "A transmission line has a reflection coefficient of magnitude 0.5 at the load. The VSWR is",
+      "options": [
+        "1.5",
+        "2",
+        "0.33",
+        "3"
+      ],
+      "answer": 3,
+      "explanation": "VSWR = (1 + 0.5)/(1 - 0.5) = 3.",
+      "topic": "Electromagnetics"
+    },
+    {
+      "q": "A unity-feedback system has the open-loop transfer function 10/(s(s + 1)). The system is of",
+      "options": [
+        "Type 0",
+        "Type 1",
+        "Type 2",
+        "Type 3"
+      ],
+      "answer": 1,
+      "explanation": "There is one open-loop pole at the origin, so it is a type 1 system (and second order).",
+      "topic": "Control Systems"
+    },
+    {
+      "q": "Which interrupt of the 8085 has the highest priority?",
+      "options": [
+        "RST 7.5",
+        "INTR",
+        "TRAP",
+        "RST 5.5"
+      ],
+      "answer": 2,
+      "explanation": "TRAP is non-maskable and has the highest priority; INTR has the lowest.",
+      "topic": "Microprocessors and Computer Organisation"
+    },
+    {
+      "q": "A channel has a bandwidth of 3 kHz and a signal-to-noise power ratio of 15. Its Shannon capacity is",
+      "options": [
+        "12 kbps",
+        "45 kbps",
+        "9 kbps",
+        "6 kbps"
+      ],
+      "answer": 0,
+      "explanation": "C = B log2(1 + S/N) = 3000 x log2(16) = 3000 x 4 = 12000 bit/s.",
+      "topic": "Analog and Digital Communication"
+    },
+    {
+      "q": "A causal discrete-time LTI system is stable if all poles of its transfer function lie",
+      "options": [
+        "On the unit circle",
+        "Outside the unit circle",
+        "In the right half of the z-plane",
+        "Inside the unit circle"
+      ],
+      "answer": 3,
+      "explanation": "For a causal system the ROC is outside the outermost pole; it includes the unit circle only if all poles are inside it.",
+      "topic": "Signals and Systems"
+    },
+    {
+      "q": "A Wien bridge oscillator uses R = 10 kilo-ohm and C = 0.01 microfarad in each arm. The frequency of oscillation is about",
+      "options": [
+        "159 Hz",
+        "1.59 kHz",
+        "15.9 kHz",
+        "650 Hz"
+      ],
+      "answer": 1,
+      "explanation": "f = 1/(2 pi RC) = 1/(2 pi x 10^4 x 10^-8) = 1592 Hz.",
+      "topic": "Analog Circuits"
+    },
+    {
+      "q": "The number of comparators needed in an 8-bit flash ADC is",
+      "options": [
+        "8",
+        "256",
+        "255",
+        "16"
+      ],
+      "answer": 2,
+      "explanation": "A flash ADC needs 2^n - 1 comparators: 2^8 - 1 = 255.",
+      "topic": "Digital Circuits"
+    },
+    {
+      "q": "A connected network graph has 6 nodes and 9 branches. The number of links (independent loops) is",
+      "options": [
+        "4",
+        "5",
+        "3",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "Links = b - n + 1 = 9 - 6 + 1 = 4.",
+      "topic": "Network Theory"
+    }
+  ]
+}

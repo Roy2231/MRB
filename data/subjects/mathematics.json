@@ -146,110 +146,202 @@
       ]
     }
   ],
-  "playlists": [],
-  "resources": [],
+  "playlists": [
+    {
+      "title": "NDA Online Free Classes Abhyaas 4.0 | Complete Course on Maths for NDA",
+      "channel": "Learn with Sumit",
+      "channelUrl": "https://www.youtube.com/@LearnwithSumitSir",
+      "playlistId": "PLPd2uagPeaaPFCOtjVENDyjC0SSMaoF8h",
+      "language": "Hinglish",
+      "note": "Chapter-wise NDA mathematics with previous-year questions; a popular free course among NDA aspirants."
+    }
+  ],
+  "resources": [
+    {
+      "title": "NCERT Textbooks (official PDF download page)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Select Class 11 or 12 and subject Mathematics. The NDA and technical-entry maths syllabus follows these books closely; solve the exercises and miscellaneous examples."
+    }
+  ],
   "questions": [
     {
       "q": "How many subsets does a set with 5 elements have?",
-      "options": ["10", "25", "31", "32"],
+      "options": [
+        "10",
+        "25",
+        "31",
+        "32"
+      ],
       "answer": 3,
       "explanation": "A set with n elements has 2ⁿ subsets: 2⁵ = 32 (31 would be the number of proper subsets).",
       "topic": "Sets, Relations and Functions"
     },
     {
       "q": "The value of i²⁰²³ (where i = √−1) is:",
-      "options": ["1", "−1", "i", "−i"],
+      "options": [
+        "1",
+        "−1",
+        "i",
+        "−i"
+      ],
       "answer": 3,
       "explanation": "2023 = 4 × 505 + 3, so i²⁰²³ = i³ = −i.",
       "topic": "Complex Numbers and Quadratic Equations"
     },
     {
       "q": "If α and β are the roots of x² − 5x + 6 = 0, then α² + β² equals:",
-      "options": ["13", "19", "25", "37"],
+      "options": [
+        "13",
+        "19",
+        "25",
+        "37"
+      ],
       "answer": 0,
       "explanation": "α + β = 5, αβ = 6. α² + β² = (α + β)² − 2αβ = 25 − 12 = 13 (roots are 2 and 3: 4 + 9 = 13).",
       "topic": "Complex Numbers and Quadratic Equations"
     },
     {
       "q": "The sum of the first 20 terms of the AP 3, 7, 11, ... is:",
-      "options": ["780", "800", "820", "840"],
-      "answer": 2,
+      "options": [
+        "820",
+        "840",
+        "860",
+        "880"
+      ],
+      "answer": 0,
       "explanation": "a = 3, d = 4. S₂₀ = 20/2 [2 × 3 + 19 × 4] = 10 × 82 = 820.",
       "topic": "Sequences, Series, Logarithms and Binary Numbers"
     },
     {
       "q": "The sum to infinity of the series 1 + 1/3 + 1/9 + 1/27 + ... is:",
-      "options": ["4/3", "3/2", "2", "3"],
+      "options": [
+        "4/3",
+        "3/2",
+        "2",
+        "3"
+      ],
       "answer": 1,
       "explanation": "Infinite GP with a = 1, r = 1/3: sum = a/(1 − r) = 1/(2/3) = 3/2.",
       "topic": "Sequences, Series, Logarithms and Binary Numbers"
     },
     {
       "q": "In how many distinct ways can the letters of the word LEVEL be arranged?",
-      "options": ["20", "30", "60", "120"],
-      "answer": 1,
+      "options": [
+        "30",
+        "60",
+        "90",
+        "120"
+      ],
+      "answer": 0,
       "explanation": "5 letters with L repeated twice and E repeated twice: 5!/(2! × 2!) = 120/4 = 30.",
       "topic": "Permutations, Combinations and Binomial Theorem"
     },
     {
       "q": "The coefficient of x² in the expansion of (1 + 2x)⁵ is:",
-      "options": ["10", "20", "40", "80"],
+      "options": [
+        "10",
+        "20",
+        "40",
+        "80"
+      ],
       "answer": 2,
       "explanation": "Term with x²: ⁵C₂ (2x)² = 10 × 4x² = 40x².",
       "topic": "Permutations, Combinations and Binomial Theorem"
     },
     {
       "q": "If A is a 3 × 3 matrix with |A| = 4, then |2A| equals:",
-      "options": ["8", "16", "32", "64"],
-      "answer": 2,
+      "options": [
+        "4",
+        "8",
+        "16",
+        "32"
+      ],
+      "answer": 3,
       "explanation": "|kA| = kⁿ|A| for an n × n matrix: 2³ × 4 = 32.",
       "topic": "Matrices and Determinants"
     },
     {
       "q": "The value of tan 15° is:",
-      "options": ["2 − √3", "2 + √3", "√3 − 1", "(√3 − 1)/2"],
+      "options": [
+        "2 − √3",
+        "2 + √3",
+        "√3 − 1",
+        "(√3 − 1)/2"
+      ],
       "answer": 0,
       "explanation": "tan(45° − 30°) = (1 − 1/√3)/(1 + 1/√3) = (√3 − 1)/(√3 + 1) = (√3 − 1)²/2 = (4 − 2√3)/2 = 2 − √3.",
       "topic": "Trigonometry"
     },
     {
       "q": "The distance between the parallel lines 3x + 4y + 5 = 0 and 3x + 4y − 10 = 0 is:",
-      "options": ["1", "2", "3", "5"],
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
       "answer": 2,
       "explanation": "Distance = |c₁ − c₂|/√(a² + b²) = |5 − (−10)|/√(9 + 16) = 15/5 = 3.",
       "topic": "Coordinate Geometry (Two Dimensions)"
     },
     {
       "q": "The radius of the circle x² + y² − 4x + 6y − 12 = 0 is:",
-      "options": ["4", "5", "√12", "25"],
+      "options": [
+        "4",
+        "5",
+        "√12",
+        "25"
+      ],
       "answer": 1,
       "explanation": "Here g = −2, f = 3, c = −12. Centre (2, −3); radius = √(g² + f² − c) = √(4 + 9 + 12) = 5.",
       "topic": "Coordinate Geometry (Two Dimensions)"
     },
     {
       "q": "For what value of λ are the vectors 2i + λj + k and i − 2j + 4k perpendicular?",
-      "options": ["−3", "2", "3", "6"],
+      "options": [
+        "−3",
+        "2",
+        "3",
+        "6"
+      ],
       "answer": 2,
       "explanation": "Perpendicular vectors have zero dot product: 2(1) + λ(−2) + 1(4) = 0, so 6 − 2λ = 0 and λ = 3.",
       "topic": "Three-Dimensional Geometry and Vectors"
     },
     {
       "q": "The local maximum value of f(x) = x³ − 3x is:",
-      "options": ["−2", "0", "2", "4"],
+      "options": [
+        "−2",
+        "0",
+        "2",
+        "4"
+      ],
       "answer": 2,
       "explanation": "f′(x) = 3x² − 3 = 0 gives x = ±1. f″(x) = 6x is negative at x = −1, so that is a local maximum: f(−1) = −1 + 3 = 2.",
       "topic": "Differential Calculus"
     },
     {
       "q": "The value of ∫₀¹ (3x² + 2x) dx is:",
-      "options": ["1", "2", "3", "5"],
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
       "answer": 1,
       "explanation": "Antiderivative is x³ + x². Evaluated from 0 to 1: (1 + 1) − 0 = 2.",
       "topic": "Integral Calculus and Differential Equations"
     },
     {
       "q": "Two fair dice are thrown together. The probability that the sum of the numbers is 8 is:",
-      "options": ["1/9", "5/36", "1/6", "7/36"],
+      "options": [
+        "1/9",
+        "5/36",
+        "1/6",
+        "7/36"
+      ],
       "answer": 1,
       "explanation": "Favourable outcomes: (2,6), (3,5), (4,4), (5,3), (6,2) = 5 out of 36.",
       "topic": "Statistics and Probability"
