@@ -181,23 +181,20 @@ export default function AboutPage() {
         </h2>
         <div className="mt-3 space-y-4 text-[16px] leading-relaxed text-ink-2">
           <p>
-            Hi, I am {site.author}, founder of Ateegnas. I come from Nabarangpur in Odisha, where I grew up watching
-            people prepare for these exams with very little to study from.
+            Hi, I am {site.author}, founder of Ateegnas. I am from Nabarangpur, Odisha. I grew up watching people
+            prepare for these exams without the resources they needed.
           </p>
           <p>
-            They are not alone. Across India, millions of students have the ability but not the books, the coaching
-            or the guidance. Among them could be the next Ramanujan, Einstein, Tesla, Edison, J. C. Bose, Kalam,
-            Kiran Bedi or Kalpana Chawla, and a lack of resources should not be what holds them back.
-          </p>
-          <p>
-            I built this website for them. It is also a place where students can{" "}
+            India has millions of students like them. Any one of them could be the next Ramanujan, Einstein, Tesla,
+            Edison, J. C. Bose, Kalam, Kiran Bedi or Kalpana Chawla, but they lack resources. I built this website
+            for them. Here they can{" "}
             <Link href="/contribute/" className="link">
-              share what they have found
+              share resources
             </Link>{" "}
             and help each other prepare.
           </p>
           <p className="text-[18px] font-bold text-ink">
-            I believe education should be free for everyone. That is the motto of this site.
+            I believe &ldquo;education should be free for everyone&rdquo;. That is the motto of this site.
           </p>
           <p>Thank you.</p>
           <p className="font-bold text-ink">{site.author}</p>
