@@ -5,8 +5,8 @@ import Link from "next/link";
 import { Languages } from "lucide-react";
 import { dictionary, locales, type LocaleCode } from "@/lib/i18n";
 
-// The chosen language lives in this browser only (localStorage). Pages are built in English
-// and the interface text is swapped after load.
+// Every visit starts in English. A language picked from the toggle lasts for that visit only
+// (sessionStorage), so it survives a reload but not a new visit.
 const Ctx = createContext<{
   lang: LocaleCode;
   setLang: (l: LocaleCode) => void;
@@ -23,7 +23,7 @@ export function LangProvider({ children }: { children: React.ReactNode }) {
   const [widened, setWidened] = useState(false);
   useEffect(() => {
     try {
-      const saved = localStorage.getItem("lang");
+      const saved = sessionStorage.getItem("lang");
       if (saved && locales.some((l) => l.code === saved)) set(saved as LocaleCode);
     } catch {}
   }, []);
@@ -34,7 +34,7 @@ export function LangProvider({ children }: { children: React.ReactNode }) {
     set(l);
     setWidened(false);
     try {
-      localStorage.setItem("lang", l);
+      sessionStorage.setItem("lang", l);
     } catch {}
   };
   return <Ctx.Provider value={{ lang, setLang, widened, setWidened }}>{children}</Ctx.Provider>;
@@ -116,7 +116,7 @@ export function VideoLanguageNote({ available }: { available: string[] }) {
   return (
     <div className="tint mb-4 flex flex-wrap items-center gap-x-4 gap-y-3 rounded-xl border border-edge px-4 py-3 text-[14px]">
       <p className="min-w-0 flex-1 basis-64">
-        {t("We don't have videos in your language here yet.")}{" "}
+        {t("We don't have videos in your language here yet.")} {t("Watch in Hindi or English for now.")}{" "}
         <Link href={`/contribute/?lang=${mine}`} className="link font-bold">
           {t("Know a good one? Share it with us.")}
         </Link>
