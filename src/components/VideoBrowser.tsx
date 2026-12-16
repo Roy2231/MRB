@@ -68,9 +68,12 @@ export default function VideoBrowser({
       ) : (
         <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
           {shown.slice(0, limit).map((p) => (
-            <div key={p.playlistId}>
+            <div key={p.playlistId} className="flex flex-col">
               <p className="label mb-1.5">{p.subjectName}</p>
-              <PlaylistCard playlist={p} color={p.color} />
+              {/* The card fills what is left under the label, so it never spills onto the next row. */}
+              <div className="min-h-0 flex-1">
+                <PlaylistCard playlist={p} color={p.color} />
+              </div>
             </div>
           ))}
         </div>
