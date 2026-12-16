@@ -17,6 +17,6 @@ export const site = {
   /** Address the sidebar "Contact" link writes to (opens Gmail's compose window). */
   email: "princemrb89@gmail.com",
   /** Profile links shown as icons at the bottom of the sidebar. Leave empty to hide an icon. */
-  linkedin: "",
-  x: "",
+  linkedin: "https://www.linkedin.com/in/manas-ranjan-bissoyi-76a29b202",
+  x: "https://x.com/BissoyiMan13159",
 };
