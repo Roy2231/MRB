@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open Sky Travels — Budget Holiday Packages Across India</title>
+<meta name="claude:search" content="Website for Open Sky Travels, a travel agency selling budget holiday packages in India. Visitors browse Kashmir, Shimla-Kullu-Manali and Amritsar packages with starting prices, estimate a trip budget by number of travellers, and send an enquiry over WhatsApp. Photo-led landing page in navy, cream and saffron.">
+<meta name="description" content="Open Sky Travels — cheapest travel packages with transparent pricing. Kashmir from ₹12,999, Shimla–Kullu–Manali from ₹11,500, Amritsar from ₹4,500. Holidays, honeymoons, flights, hotels and cabs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0f1e33; --ink-2:#3c4a5e; --sky:#1d5fa8; --sky-deep:#0d2f57;
+  --saffron:#f08a1c; --saffron-deep:#c96a05; --cream:#fbf6ec; --paper:#ffffff;
+  --line:#e6dfd0; --green:#128c4a;
+  --display:"Fraunces",Georgia,serif; --body:"Instrument Sans",system-ui,sans-serif;
+  --r:18px; --wrap:1160px;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--cream);line-height:1.55;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--display);font-weight:500;letter-spacing:-.02em;line-height:1.05}
+h2{font-size:clamp(2rem,4.4vw,3.2rem)}
+.eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--saffron-deep)}
+.lede{color:var(--ink-2);font-size:1.08rem;max-width:56ch}
+section{padding:96px 0}
+.btn{display:inline-flex;align-items:center;gap:10px;font:600 1rem var(--body);padding:14px 24px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--saffron);color:#231300}
+.btn-primary:hover{background:#ff9b2e}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.45);backdrop-filter:blur(6px)}
+.btn-wa{background:var(--green);color:#fff}
+.btn-dark{background:var(--ink);color:#fff}
+
+/* nav */
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .25s,box-shadow .25s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font:600 1.3rem var(--display);letter-spacing:-.01em}
+.brand svg{width:30px;height:30px}
+.nav ul{display:flex;gap:30px;list-style:none;padding:0}
+.nav ul a{color:#fff;text-decoration:none;font-weight:500;font-size:.95rem;opacity:.9}
+.nav ul a:hover{opacity:1;text-decoration:underline;text-underline-offset:6px}
+.nav .btn{padding:10px 18px;font-size:.92rem}
+.nav.solid{background:rgba(251,246,236,.94);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line)}
+.nav.solid .brand,.nav.solid ul a{color:var(--ink)}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;padding:0;overflow:hidden}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,24,46,.55) 0%,rgba(9,24,46,.15) 35%,rgba(9,24,46,.82) 100%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:56px;padding-top:140px}
+.hero .eyebrow{color:#ffd9a8}
+.hero h1{font-size:clamp(3rem,9vw,7.2rem);margin:14px 0 20px;max-width:11ch}
+.hero h1 em{font-style:italic;color:#ffc27a}
+.hero p{font-size:1.15rem;max-width:48ch;opacity:.95}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;margin-top:56px;background:rgba(255,255,255,.25);border:1px solid rgba(255,255,255,.25);border-radius:var(--r);overflow:hidden;backdrop-filter:blur(8px)}
+.strip a{background:rgba(9,24,46,.45);padding:18px 22px;text-decoration:none;display:flex;justify-content:space-between;align-items:baseline;gap:12px;transition:background .15s}
+.strip a:hover{background:rgba(9,24,46,.7)}
+.strip span{font-weight:600}
+.strip b{font:500 1.35rem var(--display);color:#ffc27a;white-space:nowrap}
+.strip small{display:block;font-weight:400;opacity:.8;font-size:.8rem}
+
+/* packages */
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-bottom:44px}
+.head h2{margin-top:10px;max-width:16ch}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:var(--paper);border-radius:var(--r);overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-6px);box-shadow:0 24px 48px -24px rgba(15,30,51,.35)}
+.card .ph{position:relative;aspect-ratio:4/3;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .ph img{transform:scale(1.05)}
+.tag{position:absolute;left:14px;top:14px;background:var(--cream);color:var(--ink);font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+.card .body{padding:24px;display:flex;flex-direction:column;gap:14px;flex:1}
+.card h3{font-size:1.6rem}
+.card .where{color:var(--ink-2);font-size:.95rem}
+.card ul{list-style:none;padding:0;display:grid;gap:7px;font-size:.95rem}
+.card li{display:flex;gap:10px;align-items:flex-start}
+.card li::before{content:"";flex:none;width:18px;height:18px;margin-top:3px;border-radius:50%;background:var(--sky) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M5 9.3l2.6 2.6L13 6.5' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px}
+.price{margin-top:auto;padding-top:18px;border-top:1px dashed var(--line);display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
+.price small{display:block;color:var(--ink-2);font-size:.78rem;text-transform:uppercase;letter-spacing:.1em;font-weight:600}
+.price b{white-space:nowrap;font:600 2.1rem var(--display);letter-spacing:-.02em}
+.price b i{font-style:normal;font-size:.9rem;font-family:var(--body);font-weight:500;color:var(--ink-2)}
+.note{margin-top:22px;color:var(--ink-2);font-size:.9rem}
+
+/* budget */
+.budget{background:var(--sky-deep);color:#fff}
+.budget .eyebrow{color:#ffc27a}
+.budget .lede{color:#c9d6e8}
+.bgrid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.panel{background:#fff;color:var(--ink);border-radius:24px;padding:32px}
+.panel label{display:block;font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2);margin-bottom:10px}
+.opts{display:grid;gap:10px;margin-bottom:26px}
+.opt{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 16px;border:1.5px solid var(--line);border-radius:14px;cursor:pointer;font-weight:600;background:#fff;font-family:inherit;font-size:1rem;color:inherit;text-align:left;width:100%}
+.opt span{font-weight:500;color:var(--ink-2)}
+.opt[aria-pressed="true"]{border-color:var(--sky);background:#eef5fd}
+.stepper{display:flex;align-items:center;gap:16px;margin-bottom:26px}
+.stepper button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:#fff;font-size:1.4rem;cursor:pointer;color:var(--ink)}
+.stepper button:hover{border-color:var(--sky)}
+.stepper output{font:600 1.8rem var(--display);min-width:2ch;text-align:center}
+.total{background:var(--cream);border-radius:16px;padding:20px 22px;display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:18px}
+.total small{color:var(--ink-2);font-size:.85rem;display:block}
+.total b{font:600 2.4rem var(--display);letter-spacing:-.02em}
+.panel .btn{width:100%;justify-content:center}
+.panel p.fine{font-size:.8rem;color:var(--ink-2);margin-top:12px}
+.table{margin-top:32px;border-top:1px solid rgba(255,255,255,.2)}
+.table div{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.2)}
+.table b{font:500 1.3rem var(--display);color:#ffc27a;white-space:nowrap}
+
+/* services */
+.svc{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.svc div{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:26px 20px}
+.svc svg{width:34px;height:34px;color:var(--sky);margin-bottom:16px}
+.svc h3{font-size:1.3rem;margin-bottom:6px}
+.svc p{font-size:.92rem;color:var(--ink-2)}
+
+/* why */
+.why{background:var(--paper);border-block:1px solid var(--line)}
+.wgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.wgrid .pic{border-radius:24px;overflow:hidden;aspect-ratio:4/5}
+.wgrid .pic img{width:100%;height:100%;object-fit:cover}
+.points{display:grid;gap:26px;margin-top:34px}
+.points>div{display:grid;grid-template-columns:54px 1fr;gap:18px}
+.points i{font:italic 500 2rem var(--display);color:var(--saffron-deep)}
+.points h3{font-size:1.35rem;margin-bottom:4px}
+.points p{color:var(--ink-2)}
+blockquote{font:italic 500 clamp(1.5rem,3vw,2.1rem) var(--display);margin-top:40px;padding-left:22px;border-left:3px solid var(--saffron);line-height:1.2}
+
+/* insta */
+.reels{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.reel{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;color:#fff;text-decoration:none;display:flex;align-items:flex-end}
+.reel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.reel:hover img{transform:scale(1.06)}
+.reel::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,24,46,0) 35%,rgba(9,24,46,.88) 100%)}
+.reel div{position:relative;z-index:2;padding:22px}
+.reel b{font:600 2.2rem var(--display);display:block;letter-spacing:-.02em}
+.reel small{font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;font-weight:600;opacity:.85}
+.reel p{margin-top:8px;font-size:.95rem;opacity:.95}
+.play{position:absolute;z-index:2;top:16px;right:16px;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.2);backdrop-filter:blur(6px);display:grid;place-items:center}
+.play svg{width:16px;height:16px}
+
+/* contact */
+.contact{background:var(--ink);color:#fff}
+.contact .eyebrow{color:#ffc27a}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.contact h2{margin:10px 0 18px}
+.contact .lede{color:#b9c4d4}
+.lines{margin-top:34px;display:grid;gap:14px}
+.lines a,.lines div{display:flex;align-items:center;gap:14px;text-decoration:none;font-size:1.1rem;font-weight:500}
+.lines svg{width:22px;height:22px;color:#ffc27a;flex:none}
+.lines small{display:block;color:#93a1b5;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;font-weight:600}
+form{background:#fff;color:var(--ink);border-radius:24px;padding:32px;display:grid;gap:16px;grid-template-columns:1fr 1fr}
+form .full{grid-column:1/-1}
+form label{font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2);display:grid;gap:8px}
+input,select,textarea{font:500 1rem var(--body);color:var(--ink);padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;width:100%;letter-spacing:0;text-transform:none}
+input:focus,select:focus,textarea:focus,.opt:focus-visible,.btn:focus-visible{outline:3px solid rgba(29,95,168,.35);outline-offset:1px;border-color:var(--sky)}
+textarea{resize:vertical;min-height:88px}
+form .btn{justify-content:center}
+#sent{font-size:.9rem;color:var(--ink-2)}
+
+footer{background:#0a1626;color:#93a1b5;padding:40px 0;font-size:.88rem}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+footer .brand{font-size:1.15rem}
+footer a{color:#c9d6e8}
+
+.fab{position:fixed;right:20px;bottom:20px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--green);display:grid;place-items:center;box-shadow:0 12px 28px -8px rgba(0,0,0,.5)}
+.fab svg{width:30px;height:30px;color:#fff}
+
+@media (max-width:960px){
+  section{padding:72px 0}
+  .nav ul{display:none}
+  .cards,.reels{grid-template-columns:1fr}
+  .card .ph{aspect-ratio:16/10}
+  .reel{aspect-ratio:16/11}
+  .bgrid,.wgrid,.cgrid{grid-template-columns:1fr;gap:36px}
+  .wgrid .pic{aspect-ratio:16/11}
+  .svc{grid-template-columns:repeat(2,1fr)}
+  .strip{grid-template-columns:1fr}
+}
+@media (max-width:520px){
+  form{grid-template-columns:1fr;padding:22px}
+  .panel{padding:22px}
+  .svc{grid-template-columns:1fr}
+  .hero h1{font-size:3.1rem}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Open Sky Travels home">
+      <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="15" stroke="currentColor" stroke-width="1.6"/><path d="M6 19.5l19-8.2-5.2 12.4-3.3-5.1-5 3.4.6-4.3z" fill="#f08a1c"/></svg>
+      Open Sky Travels
+    </a>
+    <ul>
+      <li><a href="#packages">Packages</a></li>
+      <li><a href="#budget">Budget</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#why">Why us</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn btn-primary" href="#contact">Plan my trip</a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <img class="bg" src="images/hero.jpg" alt="Shikara boat on Dal Lake, Kashmir, with mountains behind">
+  <div class="wrap">
+    <div class="eyebrow">Holidays · Honeymoons · Flights · Hotels · Cabs</div>
+    <h1>Travel more. <em>Worry less.</em></h1>
+    <p>India's mountains, valleys and sacred cities at honest prices. Best deals, transparent pricing, and easy payment in parts.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="#packages">See packages</a>
+      <a class="btn btn-ghost" href="https://wa.me/918249261016?text=Hi%20Open%20Sky%20Travels%2C%20I%20want%20to%20plan%20a%20trip." target="_blank" rel="noopener">WhatsApp 82492 61016</a>
+    </div>
+    <div class="strip">
+      <a href="#packages"><span>Kashmir<small>Snow, lakes &amp; valleys</small></span><b>₹12,999</b></a>
+      <a href="#packages"><span>Shimla · Kullu · Manali<small>4 nights / 5 days</small></span><b>₹11,500</b></a>
+      <a href="#packages"><span>Amritsar<small>Golden Temple &amp; Wagah</small></span><b>₹4,500</b></a>
+    </div>
+  </div>
+</section>
+
+<section id="packages">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <div class="eyebrow">Our packages</div>
+        <h2>Three trips, priced so you can actually go.</h2>
+      </div>
+      <p class="lede">Every price below is the starting price per person. Tell us your dates and group size and we'll send the full day-wise plan.</p>
+    </div>
+
+    <div class="cards">
+      <article class="card">
+        <div class="ph"><img src="images/kashmir.jpg" alt="Shikaras on Dal Lake in Kashmir" loading="lazy"><span class="tag">Most loved</span></div>
+        <div class="body">
+          <div><h3>Kashmir</h3><p class="where">Jammu &amp; Kashmir</p></div>
+          <p>Snow lovers, this one is yours. The trip people ask us about the most.</p>
+          <ul><li>Limited seats on every departure</li><li>Easy payment in parts</li><li>Great for couples, families and friends</li></ul>
+          <div class="price"><div><small>Starting at</small><b>₹12,999</b></div>
+            <a class="btn btn-dark" href="#contact" data-pick="Kashmir">Enquire</a></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="ph"><img src="images/himachal.jpg" alt="Snow-covered Himalayan mountains in Himachal Pradesh" loading="lazy"><span class="tag">4 nights · 5 days</span></div>
+        <div class="body">
+          <div><h3>Shimla · Kullu · Manali</h3><p class="where">Himachal Pradesh</p></div>
+          <p>Escape to the heart of the Himalayas — snow-capped peaks and wide green valleys.</p>
+          <ul><li>Comfortable stay</li><li>Sightseeing</li><li>Transportation</li><li>All inclusive pricing</li></ul>
+          <div class="price"><div><small>Starting at</small><b>₹11,500 <i>/ person</i></b></div>
+            <a class="btn btn-dark" href="#contact" data-pick="Shimla · Kullu · Manali">Enquire</a></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="ph"><img src="images/amritsar.jpg" alt="The Golden Temple in Amritsar reflected in its sacred pool" loading="lazy"><span class="tag">Spiritual</span></div>
+        <div class="body">
+          <div><h3>Amritsar</h3><p class="where">Punjab</p></div>
+          <p>Every journey tells a story. Let yours begin in the spiritual heart of India.</p>
+          <ul><li>Golden Temple</li><li>Wagah Border ceremony</li><li>Jallianwala Bagh</li></ul>
+          <div class="price"><div><small>Starting at</small><b>₹4,500 <i>/ person</i></b></div>
+            <a class="btn btn-dark" href="#contact" data-pick="Amritsar">Enquire</a></div>
+        </div>
+      </article>
+    </div>
+    <p class="note">Prices are starting prices and can change with season, dates and group size. Book early — rates go up as seats fill.</p>
+  </div>
+</section>
+
+<section class="budget" id="budget">
+  <div class="wrap bgrid">
+    <div>
+      <div class="eyebrow">Budget planner</div>
+      <h2 style="margin:10px 0 18px">Know your budget before you call.</h2>
+      <p class="lede">Pick a trip, add your travellers, and see what the starting cost looks like. No need to pay it all at once — we take payment in parts.</p>
+      <div class="table">
+        <div><span>Amritsar</span><b>from ₹4,500</b></div>
+        <div><span>Shimla · Kullu · Manali — 4N / 5D</span><b>from ₹11,500</b></div>
+        <div><span>Kashmir</span><b>from ₹12,999</b></div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <label id="lbl-trip">Choose a trip</label>
+      <div class="opts" role="group" aria-labelledby="lbl-trip" id="opts">
+        <button type="button" class="opt" data-name="Amritsar" data-price="4500" aria-pressed="false">Amritsar <span>₹4,500</span></button>
+        <button type="button" class="opt" data-name="Shimla · Kullu · Manali" data-price="11500" aria-pressed="true">Shimla · Kullu · Manali <span>₹11,500</span></button>
+        <button type="button" class="opt" data-name="Kashmir" data-price="12999" aria-pressed="false">Kashmir <span>₹12,999</span></button>
+      </div>
+      <label for="count">Travellers</label>
+      <div class="stepper">
+        <button type="button" id="minus" aria-label="Fewer travellers">−</button>
+        <output id="count" aria-live="polite">2</output>
+        <button type="button" id="plus" aria-label="More travellers">+</button>
+      </div>
+      <div class="total">
+        <div><small id="calc">2 × ₹11,500</small><small>Estimated starting budget</small></div>
+        <b id="total">₹23,000</b>
+      </div>
+      <a class="btn btn-wa" id="wa-budget" target="_blank" rel="noopener" href="#">Get exact quote on WhatsApp</a>
+      <p class="fine">An estimate from starting prices, not a final quote. Travel to the trip's starting point may be extra — ask us.</p>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="eyebrow">What we do</div><h2>One call, whole trip sorted.</h2></div>
+      <p class="lede">Whether you want a complete package or just one piece of the journey, we book it.</p>
+    </div>
+    <div class="svc">
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18M5 20l7-14 7 14M9.5 13h5"/></svg><h3>Holidays</h3><p>Group and family packages to India's favourite destinations.</p></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-9.5A3.5 3.5 0 0112 8a3.5 3.5 0 017 2.5C19 15.600 12 20 12 20z"/></svg><h3>Honeymoons</h3><p>Trips for two, planned around the moments that matter.</p></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.500 13.500l19-7-5 14-3.500-6-5.500 3.500.500-4.500z"/></svg><h3>Flights</h3><p>Ticket booking at the best fares we can find.</p></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20V8l9-4 9 4v12M3 20h18M9 20v-6h6v6M8 10h.01M12 10h.01M16 10h.01"/></svg><h3>Hotels</h3><p>Comfortable stays that fit your budget.</p></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16v-4l2-5h12l2 5v4M4 16h16M4 16v2M20 16v2M7 13h.01M17 13h.01M5 11h14"/></svg><h3>Cabs</h3><p>Local transfers and sightseeing transport.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap wgrid">
+    <div class="pic"><img src="images/amritsar-sunset.jpg" alt="Golden Temple at sunset, Amritsar" loading="lazy"></div>
+    <div>
+      <div class="eyebrow">Why Open Sky</div>
+      <h2 style="margin-top:10px">Cheapest packages. Nothing hidden.</h2>
+      <div class="points">
+        <div><i>01</i><div><h3>Transparent pricing</h3><p>You see the price up front. What we quote is what you pay.</p></div></div>
+        <div><i>02</i><div><h3>Easy payment in parts</h3><p>No need to pay the whole amount at once — split it into instalments.</p></div></div>
+        <div><i>03</i><div><h3>Best deals</h3><p>Packages priced hard to find elsewhere, with limited-time seasonal offers.</p></div></div>
+      </div>
+      <blockquote>“Don't just dream it. Travel it.”</blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="instagram">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="eyebrow">@open_sky_travels</div><h2>Seen by lakhs on Instagram.</h2></div>
+      <a class="btn btn-dark" href="https://www.instagram.com/open_sky_travels/" target="_blank" rel="noopener">Follow on Instagram</a>
+    </div>
+    <div class="reels">
+      <a class="reel" href="https://www.instagram.com/reel/DaUW7BaxLnx/" target="_blank" rel="noopener">
+        <img src="images/kashmir-winter.jpg" alt="Shikara on Dal Lake in winter" loading="lazy">
+        <span class="play"><svg viewBox="0 0 16 16" fill="#fff"><path d="M4 2.500v11l9-5.500z"/></svg></span>
+        <div><small>Reel · plays</small><b>4.8 lakh+</b><p>Kashmir at just ₹12,999</p></div>
+      </a>
+      <a class="reel" href="https://www.instagram.com/p/DdqRS4IJy7F/" target="_blank" rel="noopener">
+        <img src="images/shimla.jpg" alt="Shimla hills at sunrise" loading="lazy">
+        <span class="play"><svg viewBox="0 0 16 16" fill="#fff"><path d="M4 2.500v11l9-5.500z"/></svg></span>
+        <div><small>Reel · plays</small><b>2.8 lakh+</b><p>Shimla · Manali · Kullu, 4 nights 5 days</p></div>
+      </a>
+      <a class="reel" href="https://www.instagram.com/p/DcP0mXiR-Gg/" target="_blank" rel="noopener">
+        <img src="images/himachal.jpg" alt="Snowy Himalayan peaks" loading="lazy">
+        <span class="play"><svg viewBox="0 0 16 16" fill="#fff"><path d="M4 2.500v11l9-5.500z"/></svg></span>
+        <div><small>Reel · plays</small><b>1.2 lakh+</b><p>Manali + Shimla with easy payment in parts</p></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap cgrid">
+    <div>
+      <div class="eyebrow">Book your journey</div>
+      <h2>Your dream trip starts here.</h2>
+      <p class="lede">Limited seats on every departure. Send your details and we'll reply on WhatsApp with dates, itinerary and the final price.</p>
+      <div class="lines">
+        <a href="tel:+918249261016"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg><span><small>Call</small>+91 82492 61016</span></a>
+        <a href="tel:+918328935279"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg><span><small>Call</small>+91 83289 35279</span></a>
+        <a href="https://wa.me/918249261016" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.300-4A8 8 0 118 18.700z"/><path d="M9 9.500c0 3 2.500 5.500 5.500 5.500"/></svg><span><small>WhatsApp</small>+91 82492 61016</span></a>
+        <a href="https://www.instagram.com/open_sky_travels/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="4" width="16" height="16" rx="4.500"/><circle cx="12" cy="12" r="3.600"/><circle cx="16.600" cy="7.400" r=".6" fill="currentColor"/></svg><span><small>Instagram</small>@open_sky_travels</span></a>
+        <a href="https://www.facebook.com/openskytravels" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 8h2.500V4.500H14A3.500 3.500 0 0010.500 8v2.500H8V14h2.500v6H14v-6h2.500l.5-3.500h-3V8z"/></svg><span><small>Facebook</small>Open Sky Travels</span></a>
+      </div>
+    </div>
+
+    <form id="enquiry" novalidate>
+      <label>Your name<input name="name" required autocomplete="name" placeholder="Full name"></label>
+      <label>Phone<input name="phone" required inputmode="tel" autocomplete="tel" placeholder="10-digit mobile"></label>
+      <label class="full">Destination
+        <select name="trip" id="trip">
+          <option>Kashmir</option>
+          <option>Shimla · Kullu · Manali</option>
+          <option>Amritsar</option>
+          <option>Honeymoon trip</option>
+          <option>Flights / Hotels / Cabs only</option>
+          <option>Somewhere else</option>
+        </select>
+      </label>
+      <label>Travellers<input name="people" type="number" min="1" value="2"></label>
+      <label>Travel month<input name="when" placeholder="e.g. January"></label>
+      <label class="full">Anything else?<textarea name="msg" placeholder="Budget, starting city, special requests…"></textarea></label>
+      <button class="btn btn-wa full" type="submit">Send enquiry on WhatsApp</button>
+      <p class="full" id="sent" role="status">Opens WhatsApp with your details filled in — just press send.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top">Open Sky Travels</a>
+    <span>Travel more. Worry less. · +91 82492 61016 · +91 83289 35279</span>
+    <span>Photos: <a href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a> contributors</span>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/918249261016?text=Hi%20Open%20Sky%20Travels%2C%20I%20want%20to%20plan%20a%20trip." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.300-4A8 8 0 118 18.700z"/><path d="M9 9.500c0 3 2.500 5.500 5.500 5.500"/></svg>
+</a>
+
+<script>
+const WA = "https://wa.me/918249261016?text=";
+const inr = n => "₹" + n.toLocaleString("en-IN");
+
+// nav background on scroll
+const nav = document.getElementById("nav");
+const onScroll = () => nav.classList.toggle("solid", scrollY > innerHeight * 0.6);
+addEventListener("scroll", onScroll, {passive:true}); onScroll();
+
+// budget planner
+let count = 2;
+const opts = [...document.querySelectorAll(".opt")];
+function render(){
+  const o = opts.find(b => b.getAttribute("aria-pressed") === "true");
+  const price = +o.dataset.price, total = price * count;
+  document.getElementById("count").textContent = count;
+  document.getElementById("calc").textContent = count + " × " + inr(price);
+  document.getElementById("total").textContent = inr(total);
+  document.getElementById("wa-budget").href = WA + encodeURIComponent(
+    `Hi Open Sky Travels, I'd like a quote for ${o.dataset.name} for ${count} traveller${count>1?"s":""}. (Website estimate: ${inr(total)})`);
+}
+opts.forEach(b => b.addEventListener("click", () => {
+  opts.forEach(x => x.setAttribute("aria-pressed", x === b)); render();
+}));
+document.getElementById("minus").onclick = () => { count = Math.max(1, count - 1); render(); };
+document.getElementById("plus").onclick  = () => { count = Math.min(50, count + 1); render(); };
+render();
+
+// "Enquire" buttons preselect the destination
+document.querySelectorAll("[data-pick]").forEach(a => a.addEventListener("click", () => {
+  document.getElementById("trip").value = a.dataset.pick;
+}));
+
+// enquiry -> WhatsApp
+document.getElementById("enquiry").addEventListener("submit", e => {
+  e.preventDefault();
+  const f = e.target, d = Object.fromEntries(new FormData(f)), note = document.getElementById("sent");
+  if (!d.name.trim() || d.phone.replace(/\D/g,"").length < 10) {
+    note.textContent = "Please add your name and a 10-digit phone number.";
+    note.style.color = "#b3261e"; return;
+  }
+  const text = [
+    "Hi Open Sky Travels, I'd like to enquire about a trip.",
+    "Name: " + d.name.trim(),
+    "Phone: " + d.phone.trim(),
+    "Destination: " + d.trip,
+    "Travellers: " + (d.people || "-"),
+    d.when.trim() && "Travel month: " + d.when.trim(),
+    d.msg.trim() && "Note: " + d.msg.trim()
+  ].filter(Boolean).join("\n");
+  const url = WA + encodeURIComponent(text);
+  note.style.color = "";
+  note.innerHTML = 'Your message is ready — <a href="' + url + '" target="_blank" rel="noopener"><b>open WhatsApp to send it</b></a>.';
+  const w = window.open(url, "_blank", "noopener");
+  if (!w) note.querySelector("a").focus();
+});
+</script>
+</body>
+</html>
