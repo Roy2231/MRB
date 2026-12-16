@@ -214,6 +214,58 @@
       "note": "CGL-focused discussion; many threads also apply to CHSL and other SSC exams."
     }
   ],
+  "studentPicks": {
+    "groups": [
+      {
+        "subject": "Maths",
+        "names": [
+          "Abhinay Maths (Abhinay Sharma)",
+          "Maths with Pawan Rao, geometry and mensuration",
+          "Gagan Pratap",
+          "Ramo Maths, shortcuts"
+        ]
+      },
+      {
+        "subject": "Reasoning",
+        "names": [
+          "Sigma Academy by Hemant",
+          "Swapnil Agarwal"
+        ]
+      },
+      {
+        "subject": "English",
+        "names": [
+          "Aman Vashishth, grammar",
+          "DK Dheeraj",
+          "StudyIQ"
+        ]
+      },
+      {
+        "subject": "General awareness",
+        "names": [
+          "Dr. Gaurav Garg (StudyIQ), static GK"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Which is the best YouTube channel for an SSC preparation?",
+        "url": "https://www.quora.com/Which-is-the-best-YouTube-channel-for-an-SSC-preparation",
+        "platform": "Quora"
+      },
+      {
+        "title": "Which is the best lecture on math for the SSC CGL on YouTube?",
+        "url": "https://www.quora.com/Which-is-the-best-lecture-on-math-for-the-SSC-CGL-on-YouTube",
+        "platform": "Quora"
+      },
+      {
+        "title": "What are the best YouTube channels to learn aptitude and reasoning for SSC CGL?",
+        "url": "https://www.quora.com/What-are-the-best-YouTube-channels-to-learn-aptitude-and-reasoning-for-SSC-CGL",
+        "platform": "Quora"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
   "tips": [
     "The syllabus overlaps almost fully with SSC CGL at a slightly lower level, so one set of notes and one teacher per subject is enough for both exams.",
     "Start typing practice on day one. 35 wpm in English or 30 wpm in Hindi takes weeks of daily practice and the test is compulsory for LDC/JSA.",

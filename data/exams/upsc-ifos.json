@@ -206,6 +206,69 @@
   "channels": [],
   "playlists": [],
   "communities": [],
+  "studentPicks": {
+    "groups": [
+      {
+        "subject": "Economy",
+        "names": [
+          "Mrunal Patel"
+        ]
+      },
+      {
+        "subject": "Geography",
+        "names": [
+          "Amit Sengupta",
+          "Geography lectures on Mrunal's channel",
+          "Sandeep sir (La Excellence), maps"
+        ]
+      },
+      {
+        "subject": "History",
+        "names": [
+          "Pratik Nayak's history lectures on Mrunal's channel",
+          "Vinay Lal's university lectures on Indian history"
+        ]
+      },
+      {
+        "subject": "Polity",
+        "names": [
+          "Samvidhaan (Rajya Sabha TV series on the Constitution)",
+          "Finology Legal",
+          "LawSimplified"
+        ]
+      },
+      {
+        "subject": "Current affairs",
+        "names": [
+          "OnlyIAS",
+          "Rau's IAS Daily News Simplified"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Which are the free best YouTube channels for UPSC preparation and guidance?",
+        "url": "https://www.quora.com/Which-are-the-free-best-YouTube-channels-for-UPSC-preparation-and-guidance-like-for-NCERT-current-GS-ANS-writing-etc",
+        "platform": "Quora"
+      },
+      {
+        "title": "Which is the best YouTube channel to study history for the UPSC?",
+        "url": "https://www.quora.com/Which-is-the-best-YouTube-channel-to-study-history-for-the-UPSC",
+        "platform": "Quora"
+      },
+      {
+        "title": "Which youtube channel should I use to learn polity for civil services?",
+        "url": "https://www.quora.com/Which-youtube-channel-should-I-use-to-learn-polity-for-civil-services",
+        "platform": "Quora"
+      },
+      {
+        "title": "Which websites and YouTube channels did you follow for the UPSC preparation?",
+        "url": "https://www.quora.com/Which-websites-and-YouTube-channels-did-you-follow-for-the-UPSC-preparation",
+        "platform": "Quora"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
   "tips": [
     "You must clear the Civil Services Prelims with a higher cut-off than CSE aspirants, so aim well above the expected CSE cut-off and give extra weight to environment and ecology.",
     "Pick the two optionals early. Forestry is taken by most candidates because the syllabus is compact; pair it with the subject from your degree, after checking the barred combinations.",

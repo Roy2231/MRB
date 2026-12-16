@@ -234,6 +234,65 @@
   "channels": [],
   "playlists": [],
   "communities": [],
+  "studentPicks": {
+    "groups": [
+      {
+        "subject": "Physics",
+        "names": [
+          "Physics Galaxy (Ashish Arora)",
+          "Physics Wallah (Alakh Pandey)",
+          "NV Sir"
+        ]
+      },
+      {
+        "subject": "Mathematics",
+        "names": [
+          "Mohit Tyagi",
+          "MC Sir (calculus)",
+          "3Blue1Brown (intuition)"
+        ]
+      },
+      {
+        "subject": "Chemistry",
+        "names": [
+          "Gabbar Singh Tutorials",
+          "Any Time Padhai (Vineet Khatri), organic",
+          "IITian Explains, organic and inorganic",
+          "Ajnish Gupta, organic"
+        ]
+      },
+      {
+        "subject": "All subjects",
+        "names": [
+          "Rao IIT Academy",
+          "Khan Academy"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Which YouTube channels provide good quality of lectures for JEE Main and Advanced?",
+        "url": "https://www.quora.com/Which-YouTube-channels-provide-good-quality-of-lectures-for-JEE-Main-and-Advanced",
+        "platform": "Quora"
+      },
+      {
+        "title": "Which YouTube channels have complete JEE courses like Mohit Tyagi has for maths?",
+        "url": "https://www.quora.com/Which-YouTube-channels-have-complete-JEE-Mains-Advance-courses-like-Mohit-Tyagi-has-for-maths-I-want-physics-and-chemistry",
+        "platform": "Quora"
+      },
+      {
+        "title": "What is the best YouTube channel to study physics and chemistry for the JEE Advanced level?",
+        "url": "https://www.quora.com/What-is-the-best-YouTube-channel-to-study-physics-and-chemistry-for-the-JEE-Advanced-level",
+        "platform": "Quora"
+      },
+      {
+        "title": "Which YouTube channel gives free video lectures of chemistry for the IIT JEE?",
+        "url": "https://www.quora.com/Which-YouTube-channel-gives-free-video-lectures-of-chemistry-for-the-IIT-JEE",
+        "platform": "Quora"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
   "tips": [
     "Finish NCERT first, especially for Chemistry. A large share of Inorganic and Organic questions can be answered straight from NCERT text, tables and reactions.",
     "The syllabus was trimmed in 2024. Download the current syllabus from the bulletin and strike out deleted topics before you plan, so you do not spend weeks on chapters that are no longer asked.",

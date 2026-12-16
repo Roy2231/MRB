@@ -376,6 +376,47 @@ export default async function ExamPage({ params }: Props) {
               ))}
             </ul>
           </div>
+          {exam.studentPicks && (
+            <div className="card mt-4 p-5">
+              <h3 className="text-lg font-bold">Teachers and channels students recommend</h3>
+              <p className="mt-1 text-[13px] text-ink-3">
+                Names that come up again and again in student answers on Quora, read on {exam.studentPicks.checked}.
+                Some answers are a few years old, so check the channel is still active. Each name opens a YouTube
+                search.
+              </p>
+              <dl className="mt-4 space-y-3">
+                {exam.studentPicks.groups.map((g) => (
+                  <div key={g.subject} className="flex flex-wrap items-baseline gap-2">
+                    <dt className="label w-full text-ink-2 sm:w-40">{g.subject}</dt>
+                    <dd className="flex flex-1 flex-wrap gap-2">
+                      {g.names.map((n) => (
+                        <a
+                          key={n}
+                          href={`https://www.youtube.com/results?search_query=${encodeURIComponent(n.split(",")[0])}`}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="chip"
+                        >
+                          {n}
+                        </a>
+                      ))}
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+              <p className="mt-4 text-[13px] text-ink-3">
+                Read from:{" "}
+                {exam.studentPicks.sources.map((s, i) => (
+                  <span key={s.url}>
+                    {i > 0 && " · "}
+                    <a href={s.url} target="_blank" rel="noopener noreferrer" className="link">
+                      {s.title}
+                    </a>
+                  </span>
+                ))}
+              </p>
+            </div>
+          )}
         </section>
       </div>
     </div>

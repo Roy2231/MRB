@@ -340,6 +340,57 @@
       "note": "Smaller subreddit where beginners ask how to start clerk and PO preparation."
     }
   ],
+  "studentPicks": {
+    "groups": [
+      {
+        "subject": "English",
+        "names": [
+          "Nimisha Bansal",
+          "Adda247",
+          "Oliveboard"
+        ]
+      },
+      {
+        "subject": "Quantitative aptitude",
+        "names": [
+          "Yashraj (IBPS Guide)",
+          "Amar Sir"
+        ]
+      },
+      {
+        "subject": "Reasoning",
+        "names": [
+          "Banking Chronicle, puzzles and seating arrangement",
+          "IBPS Guide",
+          "Meritshine"
+        ]
+      },
+      {
+        "subject": "All sections",
+        "names": [
+          "TalentSprint Bank and SSC Exam Tips"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "What is the best YouTube channel for the SBI PO/IBPS PO exam preparation?",
+        "url": "https://www.quora.com/What-is-the-best-YouTube-channel-for-the-SBI-PO-IBPS-PO-exam-preparation",
+        "platform": "Quora"
+      },
+      {
+        "title": "What are the best faculties for quants, reasoning, and English on YouTube for banking exams?",
+        "url": "https://www.quora.com/What-are-the-best-faculties-for-quants-reasoning-and-English-on-YouTube-for-banking-exams",
+        "platform": "Quora"
+      },
+      {
+        "title": "Which are the best YouTube channels for bank PO exams?",
+        "url": "https://www.quora.com/Which-are-the-best-YouTube-channels-for-bank-PO-exams",
+        "platform": "Quora"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
   "tips": [
     "Stick to one teacher per subject. Threads on r/bankingexam repeatedly name Kaushik Mohanty (Career Definer) for quant, Ankush Lamba or Saurav Singh for reasoning and Nimisha Bansal for English.",
     "Free playlists cover concepts, but mains qualifiers on Reddit say their selection came from mock tests and analysis. Oliveboard, Smartkeeda and Guidely are the mock platforms mentioned most often.",

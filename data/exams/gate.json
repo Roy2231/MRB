@@ -228,6 +228,49 @@
   "channels": [],
   "playlists": [],
   "communities": [],
+  "studentPicks": {
+    "groups": [
+      {
+        "subject": "All branches",
+        "names": [
+          "NPTEL (IIT faculty lectures)",
+          "Kreatryx"
+        ]
+      },
+      {
+        "subject": "Electronics and computer science",
+        "names": [
+          "Neso Academy, digital electronics"
+        ]
+      },
+      {
+        "subject": "Engineering maths",
+        "names": [
+          "ExamSolutions, probability and statistics"
+        ]
+      },
+      {
+        "subject": "Mechanical",
+        "names": [
+          "MechGuru",
+          "Exergic, short concept videos"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "What is the best conceptual YouTube channel for preparation of the GATE exam?",
+        "url": "https://www.quora.com/What-is-the-best-conceptual-YouTube-channel-for-preparation-of-the-GATE-exam-1",
+        "platform": "Quora"
+      },
+      {
+        "title": "What are the free video lectures available for gate and engineering preparation (ECE)?",
+        "url": "https://www.quora.com/What-are-the-free-video-lectures-available-for-gate-and-engineering-preparation-ECE",
+        "platform": "Quora"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
   "tips": [
     "General Aptitude and Engineering Mathematics together are worth about 28 marks in most papers and are the easiest marks to secure. Prepare them early and revise them weekly.",
     "Solve the last ten or more years of official papers for your subject topic by topic. Questions repeat in idea, and past papers show the depth expected far better than a syllabus list.",

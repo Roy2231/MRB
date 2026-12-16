@@ -54,6 +54,15 @@ export interface Community {
   note?: string;
 }
 
+/** What students recommend, read from public question-and-answer threads. */
+export interface StudentPicks {
+  groups: { subject: string; names: string[] }[];
+  /** The threads the names were read from. */
+  sources: { title: string; url: string; platform: "Quora" | "Reddit" | "Forum" }[];
+  /** ISO date the threads were read. */
+  checked: string;
+}
+
 export interface Question {
   q: string;
   /** Exactly four options. */
@@ -145,6 +154,8 @@ export interface Exam {
   channels: Channel[];
   playlists: Playlist[];
   communities: Community[];
+  /** Teachers and channels that students recommend in public threads, grouped by subject. */
+  studentPicks?: StudentPicks;
   /** 4-6 practical preparation tips. */
   tips: string[];
   /** ISO date the facts were last checked. */

@@ -215,6 +215,58 @@
       "note": "CGL-focused discussion; many threads also apply to CHSL and other SSC exams."
     }
   ],
+  "studentPicks": {
+    "groups": [
+      {
+        "subject": "Maths",
+        "names": [
+          "Abhinay Maths (Abhinay Sharma)",
+          "Maths with Pawan Rao, geometry and mensuration",
+          "Gagan Pratap",
+          "Ramo Maths, shortcuts"
+        ]
+      },
+      {
+        "subject": "Reasoning",
+        "names": [
+          "Sigma Academy by Hemant",
+          "Swapnil Agarwal"
+        ]
+      },
+      {
+        "subject": "English",
+        "names": [
+          "Aman Vashishth, grammar",
+          "DK Dheeraj",
+          "StudyIQ"
+        ]
+      },
+      {
+        "subject": "General awareness",
+        "names": [
+          "Dr. Gaurav Garg (StudyIQ), static GK"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Which is the best YouTube channel for an SSC preparation?",
+        "url": "https://www.quora.com/Which-is-the-best-YouTube-channel-for-an-SSC-preparation",
+        "platform": "Quora"
+      },
+      {
+        "title": "Which is the best lecture on math for the SSC CGL on YouTube?",
+        "url": "https://www.quora.com/Which-is-the-best-lecture-on-math-for-the-SSC-CGL-on-YouTube",
+        "platform": "Quora"
+      },
+      {
+        "title": "What are the best YouTube channels to learn aptitude and reasoning for SSC CGL?",
+        "url": "https://www.quora.com/What-are-the-best-YouTube-channels-to-learn-aptitude-and-reasoning-for-SSC-CGL",
+        "platform": "Quora"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
   "tips": [
     "Session I has no negative marking, so attempt all 40 questions. Session II has 1 mark negative, so attempt only what you are reasonably sure of.",
     "Final merit for MTS is decided on Session II marks, so General Awareness and English decide selection once you clear Session I.",

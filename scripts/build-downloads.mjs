@@ -213,6 +213,10 @@ function guideDoc(e) {
         return `<div class="res"><a href="${url}">${esc(p.title)}</a> <span class="small">(${esc(p.channel)}, ${esc(p.language)}${sub ? ", " + esc(sub) : ""})</span><span class="small">${url}</span></div>`;
       })
       .join("")}`;
+  if (e.studentPicks)
+    body += `<h2>Teachers and channels students recommend</h2><p class="small">From student answers on Quora, read on ${esc(e.studentPicks.checked)}. Search the name on YouTube and check the channel is still active.</p>${e.studentPicks.groups
+      .map((g) => `<p><b>${esc(g.subject)}:</b> ${esc(g.names.join("; "))}</p>`)
+      .join("")}`;
   if (e.communities.length)
     body += `<h2>Communities</h2>${e.communities.map((c) => `<div class="res"><a href="${esc(c.url)}">${esc(c.name)}</a> <span class="small">(${esc(c.platform)})</span></div>`).join("")}`;
   return page(`${e.name} exam guide`, body);

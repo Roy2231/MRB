@@ -189,6 +189,24 @@
   "channels": [],
   "playlists": [],
   "communities": [],
+  "studentPicks": {
+    "groups": [
+      {
+        "subject": "All sections",
+        "names": [
+          "Law School 101"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Are there any good YouTube channels for CLAT preparation?",
+        "url": "https://www.quora.com/Are-there-any-good-YouTube-channels-for-CLAT-preparation",
+        "platform": "Quora"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
   "tips": [
     "The paper is about 120 questions on roughly 20 or more passages in 120 minutes, so reading speed decides the score. Read an editorial and one long-form article every day and time yourself.",
     "In Legal Reasoning, answer only from the principle given in the passage, even if you know the real law says something different. Outside knowledge helps you read faster but must not replace the passage's rule.",

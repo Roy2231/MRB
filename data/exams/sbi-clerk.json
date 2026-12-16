@@ -317,6 +317,57 @@
       "note": "Smaller subreddit where beginners ask how to start clerk and PO preparation."
     }
   ],
+  "studentPicks": {
+    "groups": [
+      {
+        "subject": "English",
+        "names": [
+          "Nimisha Bansal",
+          "Adda247",
+          "Oliveboard"
+        ]
+      },
+      {
+        "subject": "Quantitative aptitude",
+        "names": [
+          "Yashraj (IBPS Guide)",
+          "Amar Sir"
+        ]
+      },
+      {
+        "subject": "Reasoning",
+        "names": [
+          "Banking Chronicle, puzzles and seating arrangement",
+          "IBPS Guide",
+          "Meritshine"
+        ]
+      },
+      {
+        "subject": "All sections",
+        "names": [
+          "TalentSprint Bank and SSC Exam Tips"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "What is the best YouTube channel for the SBI PO/IBPS PO exam preparation?",
+        "url": "https://www.quora.com/What-is-the-best-YouTube-channel-for-the-SBI-PO-IBPS-PO-exam-preparation",
+        "platform": "Quora"
+      },
+      {
+        "title": "What are the best faculties for quants, reasoning, and English on YouTube for banking exams?",
+        "url": "https://www.quora.com/What-are-the-best-faculties-for-quants-reasoning-and-English-on-YouTube-for-banking-exams",
+        "platform": "Quora"
+      },
+      {
+        "title": "Which are the best YouTube channels for bank PO exams?",
+        "url": "https://www.quora.com/Which-are-the-best-YouTube-channels-for-bank-PO-exams",
+        "platform": "Quora"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
   "tips": [
     "Prelims is about speed: 100 questions in 60 minutes with sectional timing. Reddit aspirants advise taking a mock almost every day in the last month and working on question selection rather than learning new tricks.",
     "Follow one teacher per subject. The names that come up most on r/bankingexam are Kaushik Mohanty for quant, Saurav Singh or Ankush Lamba for reasoning and Nimisha Bansal for English.",

@@ -364,6 +364,57 @@
       "note": "Smaller subreddit where beginners ask how to start clerk and PO preparation."
     }
   ],
+  "studentPicks": {
+    "groups": [
+      {
+        "subject": "English",
+        "names": [
+          "Nimisha Bansal",
+          "Adda247",
+          "Oliveboard"
+        ]
+      },
+      {
+        "subject": "Quantitative aptitude",
+        "names": [
+          "Yashraj (IBPS Guide)",
+          "Amar Sir"
+        ]
+      },
+      {
+        "subject": "Reasoning",
+        "names": [
+          "Banking Chronicle, puzzles and seating arrangement",
+          "IBPS Guide",
+          "Meritshine"
+        ]
+      },
+      {
+        "subject": "All sections",
+        "names": [
+          "TalentSprint Bank and SSC Exam Tips"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "What is the best YouTube channel for the SBI PO/IBPS PO exam preparation?",
+        "url": "https://www.quora.com/What-is-the-best-YouTube-channel-for-the-SBI-PO-IBPS-PO-exam-preparation",
+        "platform": "Quora"
+      },
+      {
+        "title": "What are the best faculties for quants, reasoning, and English on YouTube for banking exams?",
+        "url": "https://www.quora.com/What-are-the-best-faculties-for-quants-reasoning-and-English-on-YouTube-for-banking-exams",
+        "platform": "Quora"
+      },
+      {
+        "title": "Which are the best YouTube channels for bank PO exams?",
+        "url": "https://www.quora.com/Which-are-the-best-YouTube-channels-for-bank-PO-exams",
+        "platform": "Quora"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
   "tips": [
     "Pick one teacher per subject and finish that playlist instead of hopping between channels. On r/bankingexam the usual picks are Kaushik Mohanty (Career Definer) for quant, Ankush Lamba or Saurav Singh for reasoning and Nimisha Bansal for English.",
     "YouTube playlists teach concepts but do not give enough practice on their own. Aspirants who cleared mains say they paired videos with daily sectional tests and full-length mocks on platforms such as Oliveboard, Smartkeeda or Guidely.",

@@ -192,6 +192,51 @@
   "channels": [],
   "playlists": [],
   "communities": [],
+  "studentPicks": {
+    "groups": [
+      {
+        "subject": "Physics",
+        "names": [
+          "Physics Wallah (Alakh Pandey)",
+          "Physics Galaxy (Ashish Arora)"
+        ]
+      },
+      {
+        "subject": "Chemistry",
+        "names": [
+          "Physics Wallah",
+          "Any Time Padhai (Vineet Khatri), organic",
+          "Arvind Arora (Vedantu)"
+        ]
+      },
+      {
+        "subject": "Biology",
+        "names": [
+          "Biomentors Classes Online",
+          "Dr. Sachin Kapur",
+          "Ritu Rattewal, NCERT-based biology"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "What is the best YouTube channel for NEET preparations?",
+        "url": "https://www.quora.com/What-is-the-best-YouTube-channel-for-NEET-preparations",
+        "platform": "Quora"
+      },
+      {
+        "title": "Which YouTube channel or teachers are best for free coaching for the NEET?",
+        "url": "https://www.quora.com/Which-YouTube-channel-or-teachers-are-best-for-free-coaching-for-the-NEET",
+        "platform": "Quora"
+      },
+      {
+        "title": "What is the best YouTube channel for chemistry and biology for the NEET?",
+        "url": "https://www.quora.com/What-is-the-best-YouTube-channel-for-chemistry-and-biology-for-the-NEET",
+        "platform": "Quora"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
   "tips": [
     "Treat NCERT Biology (Classes 11 and 12) as the primary text and read it line by line several times. Biology carries half the paper (360 of 720 marks) and most questions can be traced to NCERT statements, diagrams and tables.",
     "Check the NMC syllabus before starting a chapter. Several older NCERT chapters were dropped from the syllabus and a few topics outside the rationalised NCERT were kept, so an old coaching module can mislead you.",

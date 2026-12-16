@@ -145,6 +145,40 @@
   "channels": [],
   "playlists": [],
   "communities": [],
+  "studentPicks": {
+    "groups": [
+      {
+        "subject": "All sections",
+        "names": [
+          "2IIM CAT",
+          "Rodha, concept building",
+          "iQuanta",
+          "Elite Grid",
+          "CATKing"
+        ]
+      },
+      {
+        "subject": "Quant and DILR",
+        "names": [
+          "Anastasis Shankar",
+          "Aptitude Jab, DILR"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "What are some of the best YouTube channels dedicated to CAT preparation?",
+        "url": "https://www.quora.com/What-are-some-of-the-best-YouTube-channels-dedicated-to-CAT-preparation",
+        "platform": "Quora"
+      },
+      {
+        "title": "What are best YouTube free channels for CAT preparation?",
+        "url": "https://www.quora.com/What-are-best-YouTube-free-channels-for-CAT-preparation",
+        "platform": "Quora"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
   "tips": [
     "Practise Decision Making from actual past XAT papers. There is no theory to learn; you learn how XLRI weighs ethics, fairness and practicality by reviewing the official answers.",
     "Plan around the unattempted-question penalty. Know the free limit for your year and decide in mocks how many questions you will leave.",

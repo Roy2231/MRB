@@ -102,6 +102,14 @@ for (const [file, e] of exams) {
   (e.communities ?? []).forEach((c, i) => {
     if (!isStr(c.name) || !isUrl(c.url) || !PLATFORMS.includes(c.platform)) err(file, `communities[${i}] malformed`);
   });
+  if (e.studentPicks) {
+    const sp = e.studentPicks;
+    if (!Array.isArray(sp.groups) || !sp.groups.length || !sp.groups.every((g) => isStr(g.subject) && Array.isArray(g.names) && g.names.length && g.names.every(isStr)))
+      err(file, "studentPicks.groups malformed");
+    if (!Array.isArray(sp.sources) || !sp.sources.length || !sp.sources.every((s) => isStr(s.title) && isUrl(s.url) && isStr(s.platform)))
+      err(file, "studentPicks.sources malformed");
+    if (!isStr(sp.checked)) err(file, "studentPicks.checked missing");
+  }
   if (!Array.isArray(e.channels) || !Array.isArray(e.communities)) err(file, "channels and communities must be arrays");
   if (!Array.isArray(e.tips) || !e.tips.every(isStr)) err(file, "tips must be strings");
 }

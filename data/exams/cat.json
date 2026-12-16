@@ -156,6 +156,40 @@
   "channels": [],
   "playlists": [],
   "communities": [],
+  "studentPicks": {
+    "groups": [
+      {
+        "subject": "All sections",
+        "names": [
+          "2IIM CAT",
+          "Rodha, concept building",
+          "iQuanta",
+          "Elite Grid",
+          "CATKing"
+        ]
+      },
+      {
+        "subject": "Quant and DILR",
+        "names": [
+          "Anastasis Shankar",
+          "Aptitude Jab, DILR"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "What are some of the best YouTube channels dedicated to CAT preparation?",
+        "url": "https://www.quora.com/What-are-some-of-the-best-YouTube-channels-dedicated-to-CAT-preparation",
+        "platform": "Quora"
+      },
+      {
+        "title": "What are best YouTube free channels for CAT preparation?",
+        "url": "https://www.quora.com/What-are-best-YouTube-free-channels-for-CAT-preparation",
+        "platform": "Quora"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
   "tips": [
     "CAT has no published syllabus. Work through the last five or six years of actual CAT papers, slot by slot, before spending time on harder unofficial material.",
     "In DILR the skill is choosing sets. Spend the first few minutes reading all sets and start with the two you find most approachable; solving two or three sets fully is usually enough for a strong percentile.",

@@ -259,6 +259,58 @@
       "note": "Smaller subreddit for people starting SSC preparation."
     }
   ],
+  "studentPicks": {
+    "groups": [
+      {
+        "subject": "Maths",
+        "names": [
+          "Abhinay Maths (Abhinay Sharma)",
+          "Maths with Pawan Rao, geometry and mensuration",
+          "Gagan Pratap",
+          "Ramo Maths, shortcuts"
+        ]
+      },
+      {
+        "subject": "Reasoning",
+        "names": [
+          "Sigma Academy by Hemant",
+          "Swapnil Agarwal"
+        ]
+      },
+      {
+        "subject": "English",
+        "names": [
+          "Aman Vashishth, grammar",
+          "DK Dheeraj",
+          "StudyIQ"
+        ]
+      },
+      {
+        "subject": "General awareness",
+        "names": [
+          "Dr. Gaurav Garg (StudyIQ), static GK"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Which is the best YouTube channel for an SSC preparation?",
+        "url": "https://www.quora.com/Which-is-the-best-YouTube-channel-for-an-SSC-preparation",
+        "platform": "Quora"
+      },
+      {
+        "title": "Which is the best lecture on math for the SSC CGL on YouTube?",
+        "url": "https://www.quora.com/Which-is-the-best-lecture-on-math-for-the-SSC-CGL-on-YouTube",
+        "platform": "Quora"
+      },
+      {
+        "title": "What are the best YouTube channels to learn aptitude and reasoning for SSC CGL?",
+        "url": "https://www.quora.com/What-are-the-best-YouTube-channels-to-learn-aptitude-and-reasoning-for-SSC-CGL",
+        "platform": "Quora"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
   "tips": [
     "Pick one teacher or channel per subject and stay with it. Threads on r/SSCCGL warn against losing time by switching between teachers.",
     "Tier I only qualifies you; rank comes from Tier II. Prepare maths and English to Tier II depth from the start instead of treating the tiers separately.",
