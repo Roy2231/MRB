@@ -112,3 +112,66 @@ export function downloadFor(kind: DownloadKind, slug: string): Download | null {
   const kb = Math.max(1, Math.round(fs.statSync(file).size / 1024));
   return { href: `/downloads/${kind}/${slug}.pdf`, size: kb >= 1000 ? `${(kb / 1024).toFixed(1)} MB` : `${kb} KB` };
 }
+
+export interface SourceSite {
+  host: string;
+  /** Publisher name as written in the data, e.g. "NCERT". */
+  name: string;
+  /** Number of links on the site that point to it. */
+  links: number;
+}
+
+const officialHost = /(\.gov\.in|\.nic\.in|\.ac\.in|\.edu\.in|\.res\.in|\.gov)$/;
+
+/** Every website the site links to, counted from the data, split into official bodies and other sites. */
+export function sourceSites() {
+  const { exams, subjects } = load();
+  const byHost = new Map<string, { names: Map<string, number>; links: number }>();
+  const add = (url: string, name: string) => {
+    let host: string;
+    try {
+      host = new URL(url).hostname.replace(/^www\./, "");
+    } catch {
+      return;
+    }
+    const entry = byHost.get(host) ?? { names: new Map(), links: 0 };
+    entry.links++;
+    entry.names.set(name, (entry.names.get(name) ?? 0) + 1);
+    byHost.set(host, entry);
+  };
+  for (const e of exams) {
+    add(e.officialSite, e.conductingBody);
+    [...e.resources, ...(e.samplePapers ?? [])].forEach((r) => add(r.url, r.source));
+  }
+  for (const s of subjects) s.resources.forEach((r) => add(r.url, r.source));
+  const all: SourceSite[] = [...byHost.entries()]
+    .map(([host, v]) => ({
+      host,
+      name: [...v.names.entries()].sort((a, b) => b[1] - a[1])[0][0],
+      links: v.links,
+    }))
+    .sort((a, b) => b.links - a.links || a.host.localeCompare(b.host));
+  return {
+    official: all.filter((s) => officialHost.test(s.host)),
+    other: all.filter((s) => !officialHost.test(s.host)),
+  };
+}
+
+/** YouTube channels whose playlists or channel pages are linked, with how many playlists each has here. */
+export function sourceChannels() {
+  const { exams, subjects } = load();
+  const map = new Map<string, { name: string; url: string; playlists: Set<string> }>();
+  const touch = (name: string, url: string) => {
+    const key = name.toLowerCase();
+    if (!map.has(key)) map.set(key, { name, url, playlists: new Set() });
+    return map.get(key)!;
+  };
+  for (const e of exams) {
+    e.channels.forEach((c) => touch(c.name, c.url));
+    e.playlists.forEach((p) => touch(p.channel, p.channelUrl).playlists.add(p.playlistId));
+  }
+  for (const s of subjects) s.playlists.forEach((p) => touch(p.channel, p.channelUrl).playlists.add(p.playlistId));
+  return [...map.values()]
+    .map((c) => ({ name: c.name, url: c.url, playlists: c.playlists.size }))
+    .sort((a, b) => b.playlists - a.playlists || a.name.localeCompare(b.name));
+}

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { sourceChannels, sourceSites } from "@/lib/data";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -60,7 +61,61 @@ function PiFormula() {
   );
 }
 
+const steps = [
+  "Exam facts (pattern, eligibility, stages, syllabus) are taken from the conducting body's notification and website, and from summaries of them on education news sites when the official page could not be opened. Each exam page shows the date it was last checked.",
+  "Books, PDFs and courses are found by searching the web for each exam and subject, then linked at the original publisher. We keep only pages that are free to open.",
+  "Previous-year and sample papers are linked from the conducting body where it publishes them, and otherwise from free pages on preparation sites.",
+  "YouTube playlists are picked per subject from channels that students and preparation guides recommend, and are played from the creator's own channel.",
+  "Students send us resources through the Share a resource form. We check each one before adding it.",
+  "The revision notes, practice questions, sample papers and exam guide PDFs are written and built for this site from the material above.",
+];
+
+const reading = [
+  "Robert Kanigel, The Man Who Knew Infinity: A Life of the Genius Ramanujan (1991).",
+  "G. H. Hardy, Ramanujan: Twelve Lectures on Subjects Suggested by His Life and Work (1940).",
+  "S. Ramanujan, \"Modular equations and approximations to π\", Quarterly Journal of Mathematics 45 (1914), the paper with the 1/π series.",
+];
+
+type Site = { host: string; name: string; links: number };
+
+function SiteRows({ sites }: { sites: Site[] }) {
+  return (
+    <ul className="grid gap-x-6 text-[14px] sm:grid-cols-2">
+      {sites.map((s) => (
+        <li key={s.host} className="flex items-baseline justify-between gap-3 border-b border-edge py-2">
+          <span className="min-w-0">
+            <a href={`https://${s.host}/`} target="_blank" rel="noopener noreferrer" className="link font-semibold">
+              {s.host}
+            </a>
+            <span className="block truncate text-[12.5px] text-ink-3">{s.name}</span>
+          </span>
+          <span className="num shrink-0 text-ink-3">{s.links}</span>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+/** The most-linked sites, with the rest behind a "show all" toggle. */
+function SiteList({ sites }: { sites: Site[] }) {
+  const top = sites.slice(0, 12);
+  const rest = sites.slice(12);
+  return (
+    <div className="mt-3">
+      <SiteRows sites={top} />
+      {rest.length > 0 && (
+        <details>
+          <summary className="link mt-3 cursor-pointer text-[14px] font-semibold">Show {rest.length} more</summary>
+          <SiteRows sites={rest} />
+        </details>
+      )}
+    </div>
+  );
+}
+
 export default function AboutPage() {
+  const { official, other } = sourceSites();
+  const channels = sourceChannels();
   return (
     <div className="max-w-3xl">
       <h1 className="text-4xl font-extrabold md:text-5xl">About & sources</h1>
@@ -128,6 +183,69 @@ export default function AboutPage() {
           </section>
         ))}
       </div>
+
+      <h2 id="references" className="mt-10 scroll-mt-24 text-2xl font-extrabold">
+        References: where everything comes from
+      </h2>
+      <section className="card mt-4 p-5 md:p-7">
+        <h3 className="text-lg font-extrabold">How the material is collected</h3>
+        <ol className="mt-3 list-decimal space-y-2 ps-5 text-ink-2">
+          {steps.map((t) => (
+            <li key={t.slice(0, 24)}>{t}</li>
+          ))}
+        </ol>
+      </section>
+      <section className="card mt-3 p-5 md:p-7">
+        <h3 className="text-lg font-extrabold">
+          Official and government websites <span className="num text-ink-3">{official.length}</span>
+        </h3>
+        <p className="mt-1 text-[14px] text-ink-3">
+          Conducting bodies, government portals and public institutions. The number is how many links on this site point
+          there.
+        </p>
+        <SiteList sites={official} />
+      </section>
+      <section className="card mt-3 p-5 md:p-7">
+        <h3 className="text-lg font-extrabold">
+          Other websites <span className="num text-ink-3">{other.length}</span>
+        </h3>
+        <p className="mt-1 text-[14px] text-ink-3">
+          Institutes, free learning platforms, preparation sites and news sites. Their free pages are linked; all
+          content there belongs to its publisher.
+        </p>
+        <SiteList sites={other} />
+      </section>
+      <section className="card mt-3 p-5 md:p-7">
+        <h3 className="text-lg font-extrabold">
+          YouTube channels <span className="num text-ink-3">{channels.length}</span>
+        </h3>
+        <p className="mt-1 text-[14px] text-ink-3">Videos stay on YouTube and belong to their creators.</p>
+        <ul className="mt-3 flex flex-wrap gap-2">
+          {channels.map((c) => (
+            <li key={c.name}>
+              <a href={c.url} target="_blank" rel="noopener noreferrer" className="chip">
+                {c.name}
+                {c.playlists > 0 && <span className="num text-ink-3">{c.playlists}</span>}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+      <section className="card mt-3 p-5 md:p-7">
+        <h3 className="text-lg font-extrabold">Further reading on Ramanujan</h3>
+        <ul className="mt-3 list-disc space-y-1.5 ps-5 text-ink-2">
+          {reading.map((r) => (
+            <li key={r.slice(0, 24)}>{r}</li>
+          ))}
+        </ul>
+        <p className="mt-3 text-[14px] text-ink-3">
+          Is something of yours linked here that should not be, or credited wrongly? Tell us through the{" "}
+          <Link href="/contribute/" className="link">
+            Share a resource
+          </Link>{" "}
+          form and we will fix or remove it.
+        </p>
+      </section>
     </div>
   );
 }
