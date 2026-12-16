@@ -25,12 +25,12 @@ export default function VideosPage() {
         ...p,
         subject: s?.slug,
         subjectName: s?.name ?? e.name,
-        color: s ? subjectColor(s.slug) : (getCategory(e.category)?.color ?? "amber"),
+        color: s ? subjectColor(s.slug) : (getCategory(e.category)?.color ?? "lilac"),
       });
     }
   return (
     <div>
-      <h1 className="text-4xl font-semibold md:text-5xl">Video library</h1>
+      <h1 className="text-4xl font-extrabold md:text-5xl">Video library</h1>
       <p className="mt-3 mb-8 max-w-2xl text-ink-2">
         Hand-picked YouTube playlists from the channels students recommend most. Play them here or open them on
         YouTube.

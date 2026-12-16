@@ -3,7 +3,9 @@
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { GraduationCap, Menu, Moon, Search, Sun, X } from "lucide-react";
+import {
+  BookOpen, ChevronRight, FileText, Home, Info, LayoutGrid, Menu, Moon, PlayCircle, Search, Star, Sun, X,
+} from "lucide-react";
 import { CategoryIcon } from "./icons";
 import { site } from "@/lib/site";
 
@@ -25,20 +27,25 @@ export interface SearchItem {
 }
 
 const mainNav = [
-  { href: "/exams/", label: "Exams" },
-  { href: "/subjects/", label: "Subjects & notes" },
-  { href: "/videos/", label: "Videos" },
-  { href: "/sample-papers/", label: "Sample papers" },
-  { href: "/saved/", label: "Saved" },
+  { href: "/", label: "Home", icon: Home },
+  { href: "/exams/", label: "All exams", icon: LayoutGrid },
+  { href: "/subjects/", label: "Subjects & notes", icon: BookOpen },
+  { href: "/videos/", label: "Video library", icon: PlayCircle },
+  { href: "/sample-papers/", label: "Sample papers", icon: FileText },
+  { href: "/saved/", label: "Saved", icon: Star },
+  { href: "/about/", label: "About & sources", icon: Info },
 ];
 
 function Logo() {
   return (
     <Link href="/" className="flex items-center gap-2.5" aria-label={`${site.name} home`}>
-      <span className="grid size-9 place-items-center rounded-xl bg-primary text-[var(--primary-ink)]">
-        <GraduationCap className="size-5" aria-hidden strokeWidth={2.2} />
+      <span className="grid size-7 grid-cols-2 gap-[3px] rounded-lg bg-ink p-[4px]">
+        <span className="rounded-[2px] bg-[var(--lilac)]" />
+        <span className="rounded-[2px] bg-[var(--mint)]" />
+        <span className="rounded-[2px] bg-[var(--sky)]" />
+        <span className="rounded-[2px] bg-[var(--peach)]" />
       </span>
-      <span className="font-display text-[22px] leading-none font-semibold">{site.name}</span>
+      <span className="font-display text-[18px] font-extrabold tracking-tight">{site.name}</span>
     </Link>
   );
 }
@@ -68,7 +75,7 @@ function SearchDialog({ items, onClose }: { items: SearchItem[]; onClose: () => 
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-start justify-center bg-[#0c1430]/55 p-4 pt-[12vh] backdrop-blur-sm"
+      className="fixed inset-0 z-50 flex items-start justify-center bg-black/40 p-4 pt-[12vh] backdrop-blur-sm"
       onClick={onClose}
       role="dialog"
       aria-modal="true"
@@ -120,7 +127,7 @@ function SearchDialog({ items, onClose }: { items: SearchItem[]; onClose: () => 
                   i === active ? "bg-hover" : ""
                 }`}
               >
-                <span className="tile size-8 rounded-lg text-[11px] font-bold">{r.kind[0]}</span>
+                <span className="tile size-7 text-[10px] font-bold">{r.kind[0]}</span>
                 <span className="min-w-0 flex-1">
                   <span className="block truncate text-sm font-bold">{r.title}</span>
                   <span className="block truncate text-xs text-ink-3">{r.sub}</span>
@@ -130,6 +137,125 @@ function SearchDialog({ items, onClose }: { items: SearchItem[]; onClose: () => 
             </li>
           ))}
         </ul>
+      </div>
+    </div>
+  );
+}
+
+function Sidebar({
+  nav,
+  pathname,
+  onSearch,
+  onNavigate,
+}: {
+  nav: NavCategory[];
+  pathname: string;
+  onSearch: () => void;
+  onNavigate?: () => void;
+}) {
+  const currentExam = pathname.startsWith("/exams/") ? pathname.split("/")[2] : "";
+  const currentCat =
+    (pathname.startsWith("/category/") && pathname.split("/")[2]) ||
+    nav.find((c) => c.exams.some((e) => e.slug === currentExam))?.slug ||
+    "";
+  const [open, setOpen] = useState<string>(currentCat);
+  useEffect(() => setOpen(currentCat), [currentCat]);
+
+  return (
+    <div className="flex h-full flex-col">
+      <div className="flex h-[var(--header)] shrink-0 items-center px-4">
+        <Logo />
+      </div>
+      <div className="flex-1 overflow-y-auto px-3 pb-6">
+        <button
+          onClick={onSearch}
+          className="mb-3 flex h-10 w-full items-center gap-2.5 rounded-lg border border-edge bg-surface px-3 text-sm font-semibold text-ink-2 shadow-[var(--sh-sm)] hover:bg-surface-2"
+        >
+          <Search className="size-4" aria-hidden />
+          <span className="flex-1 text-left">Search</span>
+          <span className="kbd max-md:hidden">Ctrl K</span>
+        </button>
+        <nav aria-label="Main">
+          <ul className="space-y-0.5">
+            {mainNav.map((n) => {
+              const on = n.href === "/" ? pathname === "/" : pathname.startsWith(n.href);
+              return (
+                <li key={n.href}>
+                  <Link
+                    href={n.href}
+                    onClick={onNavigate}
+                    aria-current={on ? "page" : undefined}
+                    className={`flex h-9 items-center gap-2.5 rounded-lg px-3 text-sm font-bold ${
+                      on ? "bg-ink text-paper" : "hover:bg-hover"
+                    }`}
+                  >
+                    <n.icon className="size-[17px]" aria-hidden strokeWidth={2.2} />
+                    {n.label}
+                  </Link>
+                </li>
+              );
+            })}
+          </ul>
+        </nav>
+        <p className="label mt-6 mb-2 px-3">Exams</p>
+        <nav aria-label="Exam categories">
+          <ul className="space-y-0.5">
+            {nav.map((c) => {
+              const isOpen = open === c.slug;
+              const onCat = currentCat === c.slug;
+              return (
+                <li key={c.slug} className={`c-${c.color}`}>
+                  <div
+                    className={`flex items-center rounded-lg ${
+                      onCat ? "tint border border-edge-strong" : "border border-transparent hover:bg-hover"
+                    }`}
+                  >
+                    <Link
+                      href={`/category/${c.slug}/`}
+                      onClick={onNavigate}
+                      className="flex h-9 min-w-0 flex-1 items-center gap-2.5 ps-2.5 text-sm font-bold"
+                    >
+                      <span className="tile size-[22px] rounded-md">
+                        <CategoryIcon name={c.icon} className="size-3.5" />
+                      </span>
+                      <span className="truncate">{c.short}</span>
+                    </Link>
+                    <span className="num text-[11px] text-ink-3">{c.exams.length}</span>
+                    <button
+                      onClick={() => setOpen(isOpen ? "" : c.slug)}
+                      aria-expanded={isOpen}
+                      aria-label={`${isOpen ? "Hide" : "Show"} ${c.name} exams`}
+                      className="grid size-9 place-items-center"
+                    >
+                      <ChevronRight
+                        className={`size-4 transition-transform ${isOpen ? "rotate-90" : ""}`}
+                        aria-hidden
+                      />
+                    </button>
+                  </div>
+                  {isOpen && (
+                    <ul className="my-1 ms-[21px] border-s border-edge ps-3">
+                      {c.exams.map((e) => (
+                        <li key={e.slug}>
+                          <Link
+                            href={`/exams/${e.slug}/`}
+                            onClick={onNavigate}
+                            aria-current={currentExam === e.slug ? "page" : undefined}
+                            className={`block truncate rounded-md px-2 py-1.5 text-[13px] font-semibold ${
+                              currentExam === e.slug ? "bg-hover text-ink" : "text-ink-2 hover:text-ink"
+                            }`}
+                          >
+                            {e.name}
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                </li>
+              );
+            })}
+          </ul>
+        </nav>
       </div>
     </div>
   );
@@ -146,13 +272,8 @@ export default function Shell({
 }) {
   const pathname = usePathname();
   const [searching, setSearching] = useState(false);
-  const [menu, setMenu] = useState(false);
+  const [drawer, setDrawer] = useState(false);
   const [dark, setDark] = useState(false);
-  const currentExam = pathname.startsWith("/exams/") ? pathname.split("/")[2] : "";
-  const currentCat =
-    (pathname.startsWith("/category/") && pathname.split("/")[2]) ||
-    nav.find((c) => c.exams.some((e) => e.slug === currentExam))?.slug ||
-    "";
 
   useEffect(() => {
     setDark(document.documentElement.dataset.theme === "dark");
@@ -166,7 +287,7 @@ export default function Shell({
     return () => window.removeEventListener("keydown", onKey);
   }, []);
 
-  useEffect(() => setMenu(false), [pathname]);
+  useEffect(() => setDrawer(false), [pathname]);
 
   function toggleTheme() {
     const next = dark ? "light" : "dark";
@@ -181,149 +302,87 @@ export default function Shell({
     <>
       <a
         href="#main"
-        className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:rounded-md focus:bg-primary focus:px-3 focus:py-2 focus:text-white"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:rounded-md focus:bg-ink focus:px-3 focus:py-2 focus:text-paper"
       >
         Skip to content
       </a>
-      <header className="no-print sticky top-0 z-30 border-b border-edge bg-surface/90 backdrop-blur">
-        <div className="mx-auto flex h-[var(--header)] max-w-[1240px] items-center gap-3 px-4 md:px-8">
-          <Logo />
-          <nav aria-label="Main" className="ms-6 max-lg:hidden">
-            <ul className="flex items-center gap-1">
-              {mainNav.map((n) => {
-                const on = pathname.startsWith(n.href);
-                return (
-                  <li key={n.href}>
-                    <Link
-                      href={n.href}
-                      aria-current={on ? "page" : undefined}
-                      className={`relative flex h-10 items-center rounded-full px-3.5 text-sm font-semibold ${
-                        on ? "bg-surface-2 text-ink" : "text-ink-2 hover:bg-hover hover:text-ink"
-                      }`}
-                    >
-                      {n.label}
-                    </Link>
-                  </li>
-                );
-              })}
-            </ul>
-          </nav>
+      <aside className="no-print fixed inset-y-0 start-0 z-30 w-[var(--sidebar)] border-e border-edge bg-paper-2 max-lg:hidden">
+        <Sidebar nav={nav} pathname={pathname} onSearch={() => setSearching(true)} />
+      </aside>
+
+      {drawer && (
+        <div className="fixed inset-0 z-40 lg:hidden" role="dialog" aria-modal="true" aria-label="Menu">
+          <div className="absolute inset-0 bg-black/40" onClick={() => setDrawer(false)} />
+          <div className="absolute inset-y-0 start-0 w-[min(86vw,300px)] border-e border-edge bg-paper-2 shadow-[var(--sh-lg)]">
+            <button
+              onClick={() => setDrawer(false)}
+              className="absolute end-2 top-2.5 grid size-9 place-items-center rounded-lg hover:bg-hover"
+              aria-label="Close menu"
+            >
+              <X className="size-5" aria-hidden />
+            </button>
+            <Sidebar
+              nav={nav}
+              pathname={pathname}
+              onSearch={() => {
+                setDrawer(false);
+                setSearching(true);
+              }}
+              onNavigate={() => setDrawer(false)}
+            />
+          </div>
+        </div>
+      )}
+
+      <div className="shell-main lg:ps-[var(--sidebar)]">
+        <header className="no-print sticky top-0 z-20 flex h-[var(--header)] items-center gap-2 border-b border-edge bg-paper/90 px-4 backdrop-blur md:px-8">
+          <button
+            onClick={() => setDrawer(true)}
+            className="-ms-2 grid size-10 place-items-center rounded-lg hover:bg-hover lg:hidden"
+            aria-label="Open menu"
+          >
+            <Menu className="size-5" aria-hidden />
+          </button>
+          <div className="lg:hidden">
+            <Logo />
+          </div>
+          <p className="label max-lg:hidden">{site.tagline}</p>
           <div className="ms-auto flex items-center gap-2">
+            <span className="chip max-sm:hidden">
+              <span className="size-2 rounded-full bg-[var(--mint)] ring-1 ring-black/20" />
+              Free, no sign-up
+            </span>
             <button
               onClick={() => setSearching(true)}
-              className="flex h-10 items-center gap-2.5 rounded-full border border-edge-strong bg-paper px-3.5 text-sm font-semibold text-ink-3 hover:text-ink max-sm:size-10 max-sm:justify-center max-sm:px-0"
-              aria-label="Search exams and subjects"
+              className="grid size-10 place-items-center rounded-lg border border-edge bg-surface hover:bg-surface-2 lg:hidden"
+              aria-label="Search"
             >
-              <Search className="size-4" aria-hidden />
-              <span className="max-sm:hidden md:min-w-[150px] md:text-left">Search exams…</span>
-              <span className="kbd max-md:hidden">Ctrl K</span>
+              <Search className="size-[18px]" aria-hidden />
             </button>
             <button
               onClick={toggleTheme}
-              className="grid size-10 place-items-center rounded-full border border-edge-strong hover:bg-hover"
+              className="grid size-10 place-items-center rounded-lg border border-edge bg-surface hover:bg-surface-2"
               aria-label={dark ? "Switch to light theme" : "Switch to dark theme"}
             >
               {dark ? <Sun className="size-[18px]" aria-hidden /> : <Moon className="size-[18px]" aria-hidden />}
             </button>
-            <button
-              onClick={() => setMenu(!menu)}
-              className="grid size-10 place-items-center rounded-full border border-edge-strong hover:bg-hover lg:hidden"
-              aria-label={menu ? "Close menu" : "Open menu"}
-              aria-expanded={menu}
-            >
-              {menu ? <X className="size-5" aria-hidden /> : <Menu className="size-5" aria-hidden />}
-            </button>
           </div>
-        </div>
-        {menu && (
-          <nav aria-label="Mobile" className="border-t border-edge px-4 py-3 lg:hidden">
-            <ul className="grid gap-1">
-              {mainNav.map((n) => (
-                <li key={n.href}>
-                  <Link
-                    href={n.href}
-                    className={`flex h-11 items-center rounded-xl px-3 text-[15px] font-semibold ${
-                      pathname.startsWith(n.href) ? "bg-surface-2" : "hover:bg-hover"
-                    }`}
-                  >
-                    {n.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </nav>
-        )}
-      </header>
-
-      <nav aria-label="Exam categories" className="no-print border-b border-edge bg-paper-2">
-        <ul className="mx-auto flex max-w-[1240px] gap-1 overflow-x-auto px-4 py-2 md:px-8">
-          {nav.map((c) => {
-            const on = currentCat === c.slug;
-            return (
-              <li key={c.slug} className={`c-${c.color} shrink-0`}>
-                <Link
-                  href={`/category/${c.slug}/`}
-                  aria-current={on ? "page" : undefined}
-                  className={`flex h-9 items-center gap-2 rounded-full px-3 text-[13px] font-semibold whitespace-nowrap ${
-                    on ? "bg-surface text-ink shadow-[var(--sh-sm)]" : "text-ink-2 hover:bg-hover hover:text-ink"
-                  }`}
-                >
-                  <span className="tile size-5 rounded-md">
-                    <CategoryIcon name={c.icon} className="size-3" />
-                  </span>
-                  {c.name}
-                  <span className="num text-ink-4">{c.exams.length}</span>
-                </Link>
-              </li>
-            );
-          })}
-        </ul>
-      </nav>
-
-      <main id="main" className="mx-auto w-full max-w-[1240px] px-4 pt-8 pb-24 md:px-8 md:pt-10">
-        {children}
-      </main>
-
-      <footer className="no-print bg-[var(--navy)] px-4 py-12 text-[#a9b2d2] md:px-8">
-        <div className="mx-auto grid max-w-[1240px] gap-8 md:grid-cols-[1.4fr_1fr_1fr]">
-          <div>
-            <p className="font-display text-2xl font-semibold text-white">{site.name}</p>
-            <p className="mt-2 max-w-sm text-sm">
-              {site.tagline}. Links go to official bodies and the original publishers. No copyrighted books are
-              hosted here.
+        </header>
+        <main id="main" className="mx-auto w-full max-w-[1180px] px-4 pt-8 pb-24 md:px-8 md:pt-10">
+          {children}
+        </main>
+        <footer className="no-print border-t border-edge px-4 py-8 text-sm text-ink-3 md:px-8">
+          <div className="mx-auto flex max-w-[1180px] flex-wrap items-center justify-between gap-3">
+            <p>
+              {site.name} links to free material from official bodies and the original publishers. It hosts no
+              copyrighted books.
             </p>
+            <Link href="/about/" className="link font-semibold text-ink-2">
+              About & sources
+            </Link>
           </div>
-          <div>
-            <p className="text-xs font-bold tracking-widest text-white uppercase">Study</p>
-            <ul className="mt-3 space-y-2 text-sm">
-              {mainNav.map((n) => (
-                <li key={n.href}>
-                  <Link href={n.href} className="hover:text-white">
-                    {n.label}
-                  </Link>
-                </li>
-              ))}
-              <li>
-                <Link href="/about/" className="hover:text-white">
-                  About & sources
-                </Link>
-              </li>
-            </ul>
-          </div>
-          <div>
-            <p className="text-xs font-bold tracking-widest text-white uppercase">Categories</p>
-            <ul className="mt-3 space-y-2 text-sm">
-              {nav.map((c) => (
-                <li key={c.slug}>
-                  <Link href={`/category/${c.slug}/`} className="hover:text-white">
-                    {c.name}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </div>
-      </footer>
+        </footer>
+      </div>
 
       {searching && <SearchDialog items={search} onClose={() => setSearching(false)} />}
     </>

@@ -1,0 +1,352 @@
+{
+  "slug": "indian-economy",
+  "name": "Indian Economy",
+  "description": "Basic economics and the Indian economy for SSC, banking, railway and defence exams: national income, money and banking, inflation, the budget, taxation and the external sector. Rates and figures change, so the notes stress concepts and stable facts.",
+  "topics": [
+    {
+      "name": "Basic Concepts",
+      "points": [
+        "Microeconomics studies individual units (consumer, firm, price of a good); macroeconomics studies the economy as a whole (national income, inflation, employment).",
+        "Adam Smith, author of The Wealth of Nations (1776), is called the father of economics; J. M. Keynes is associated with modern macroeconomics.",
+        "Sectors: primary (agriculture, mining, fishing), secondary (manufacturing, construction), tertiary (services). Services contribute the largest share of India's GDP, while agriculture employs the largest share of workers.",
+        "India is a mixed economy: the public and private sectors exist side by side.",
+        "Law of demand: other things being equal, demand falls when the price rises. Exceptions include Giffen goods and Veblen (status) goods.",
+        "Opportunity cost is the value of the next best alternative given up.",
+        "Engel's law: as income rises, the proportion spent on food falls. Gresham's law: bad money drives good money out of circulation."
+      ]
+    },
+    {
+      "name": "National Income",
+      "points": [
+        "GDP is the money value of all final goods and services produced within a country's domestic territory in a year.",
+        "GNP = GDP + net factor income from abroad. NDP = GDP − depreciation. NNP = GNP − depreciation.",
+        "Factor cost = market price − indirect taxes + subsidies. NNP at factor cost is called National Income.",
+        "GDP = GVA at basic prices + taxes on products − subsidies on products.",
+        "Real GDP is measured at constant (base-year) prices and nominal GDP at current prices. GDP deflator = (nominal GDP ÷ real GDP) × 100.",
+        "National income in India is estimated by the National Statistics Office (NSO) under the Ministry of Statistics and Programme Implementation.",
+        "Dadabhai Naoroji made the first estimate of India's national income; V. K. R. V. Rao made the first scientific estimate.",
+        "The base year of the GDP series is revised periodically (2011–12 was used for many years); check the current base year before the exam."
+      ]
+    },
+    {
+      "name": "Planning and Economic Reforms",
+      "points": [
+        "The Planning Commission was set up in 1950 with the Prime Minister as chairman; it was replaced by NITI Aayog on 1 January 2015.",
+        "First Five-Year Plan (1951–56): Harrod–Domar model, priority to agriculture. Second Plan (1956–61): Mahalanobis model, priority to heavy industry.",
+        "Plan holiday: 1966–69 (three annual plans). Rolling Plan: 1978–80. The Twelfth Plan (2012–17) was the last five-year plan.",
+        "The National Development Council was set up in 1952 to approve the plans.",
+        "The Bombay Plan (1944) was prepared by leading industrialists; the People's Plan was by M. N. Roy and the Gandhian Plan by S. N. Agarwal.",
+        "The 1991 reforms (liberalisation, privatisation, globalisation) were introduced when P. V. Narasimha Rao was Prime Minister and Manmohan Singh Finance Minister, after a balance of payments crisis.",
+        "NITI Aayog: the Prime Minister is chairperson; its Governing Council includes all Chief Ministers and Lieutenant Governors of union territories."
+      ]
+    },
+    {
+      "name": "Money and Banking",
+      "points": [
+        "The Reserve Bank of India was set up on 1 April 1935 under the RBI Act 1934 on the recommendation of the Hilton Young Commission; nationalised on 1 January 1949; headquarters in Mumbai.",
+        "The RBI issues all currency notes except the one-rupee note, which is issued by the Ministry of Finance and signed by the Finance Secretary. Coins are issued by the Government of India.",
+        "Repo rate: the rate at which the RBI lends short-term funds to banks. Reverse repo: the rate at which it absorbs funds from banks. Bank rate: the rate for long-term lending without collateral.",
+        "CRR: the share of a bank's deposits kept as cash with the RBI (no interest is paid). SLR: the share kept by the bank itself in cash, gold or approved securities.",
+        "To control inflation the RBI raises the repo rate, CRR or SLR, or sells government securities (open market operations).",
+        "The Monetary Policy Committee has six members and is chaired by the RBI Governor; the inflation target is 4% with a tolerance band of ±2%, measured by CPI.",
+        "Nationalisation: 14 banks in 1969 and 6 in 1980. Regional Rural Banks began in 1975; NABARD was set up in 1982.",
+        "Money supply: M1 (narrow money) = currency with the public + demand deposits + other deposits with the RBI; M3 (broad money) = M1 + time deposits with banks. A loan becomes a non-performing asset when it is overdue for more than 90 days."
+      ]
+    },
+    {
+      "name": "Inflation",
+      "points": [
+        "Inflation is a sustained rise in the general price level; deflation is a sustained fall; disinflation is a fall in the rate of inflation.",
+        "Demand-pull inflation comes from excess demand; cost-push inflation comes from higher costs of production such as wages and raw materials.",
+        "Stagflation is high inflation together with stagnant growth and high unemployment.",
+        "CPI (retail inflation) is compiled by the NSO and is the RBI's target measure; WPI is compiled by the Office of the Economic Adviser in the Department for Promotion of Industry and Internal Trade and does not cover services.",
+        "Core inflation excludes food and fuel, whose prices are volatile.",
+        "Inflation helps debtors and hurts creditors and people on fixed incomes.",
+        "The Phillips curve shows an inverse short-run relationship between inflation and unemployment."
+      ]
+    },
+    {
+      "name": "Budget and Fiscal Policy",
+      "points": [
+        "The Union Budget is the Annual Financial Statement under Article 112. It has been presented on 1 February since 2017, when the Railway Budget was also merged with it.",
+        "The financial year runs from 1 April to 31 March.",
+        "Revenue deficit = revenue expenditure − revenue receipts.",
+        "Fiscal deficit = total expenditure − (revenue receipts + non-debt capital receipts); it equals the government's total borrowing requirement.",
+        "Primary deficit = fiscal deficit − interest payments.",
+        "Funds: Consolidated Fund of India (Article 266; all revenues and loans, spending needs Parliament's approval), Contingency Fund (Article 267; for unforeseen expenditure), Public Account (Article 266(2)).",
+        "The Fiscal Responsibility and Budget Management Act was passed in 2003 to set limits on deficits.",
+        "R. K. Shanmukham Chetty presented the first budget of independent India in November 1947."
+      ]
+    },
+    {
+      "name": "Taxation and GST",
+      "points": [
+        "Direct taxes are paid by the person on whom they are levied (income tax, corporation tax); indirect taxes can be passed on to others (GST, customs duty).",
+        "The Central Board of Direct Taxes administers direct taxes; the Central Board of Indirect Taxes and Customs administers GST and customs.",
+        "GST was introduced on 1 July 2017 through the 101st Constitutional Amendment. It is a destination-based tax on consumption.",
+        "Components: CGST and SGST on supplies within a state; IGST on inter-state supplies and imports.",
+        "The GST Council (Article 279A) is chaired by the Union Finance Minister and includes the finance ministers of the states.",
+        "Alcohol for human consumption is outside GST; petroleum products such as petrol and diesel are not yet under it.",
+        "A progressive tax takes a higher percentage as income rises; a regressive tax falls more heavily on lower incomes. Cesses and surcharges are not shared with the states.",
+        "GST rate slabs have been revised over time; confirm the current slabs from the GST Council or CBIC before the exam."
+      ]
+    },
+    {
+      "name": "Poverty, Unemployment and Human Development",
+      "points": [
+        "Poverty estimation committees: Lakdawala, Tendulkar (2009) and Rangarajan (2014). NITI Aayog publishes the National Multidimensional Poverty Index.",
+        "The Lorenz curve shows the distribution of income; the Gini coefficient measures inequality (0 = perfect equality, 1 = perfect inequality).",
+        "Disguised unemployment: more people work than are needed, so the marginal product of the extra workers is zero; common in Indian agriculture.",
+        "Seasonal unemployment occurs in off-seasons; frictional when people move between jobs; structural when skills do not match the jobs available; cyclical during a business downturn.",
+        "Employment data come from the Periodic Labour Force Survey (PLFS) of the NSO.",
+        "The Human Development Index is published by the UNDP and is based on life expectancy, education and per capita income; it was devised by Mahbub ul Haq with Amartya Sen.",
+        "Demographic dividend: the growth potential that arises when the working-age share of the population is large."
+      ]
+    },
+    {
+      "name": "Agriculture and Industry",
+      "points": [
+        "Minimum Support Prices are recommended by the Commission for Agricultural Costs and Prices (CACP) and approved by the Cabinet Committee on Economic Affairs.",
+        "For sugarcane the Centre announces a Fair and Remunerative Price (FRP) instead of an MSP.",
+        "The Food Corporation of India (set up in 1965) procures and stores food grains for the public distribution system.",
+        "The Green Revolution of the 1960s used high-yielding varieties of wheat and rice; M. S. Swaminathan led it in India and Norman Borlaug is regarded as its global pioneer.",
+        "Industrial Policy Resolution 1956 gave the public sector the leading role; the New Industrial Policy of 1991 ended most industrial licensing.",
+        "Eight core industries: coal, crude oil, natural gas, refinery products, fertilisers, steel, cement and electricity.",
+        "NABARD is the apex institution for agricultural and rural credit; SIDBI serves micro, small and medium enterprises."
+      ]
+    },
+    {
+      "name": "External Sector",
+      "points": [
+        "The balance of payments records all transactions with the rest of the world: the current account (goods, services, income, transfers) and the capital account (investment and loans).",
+        "Balance of trade = exports of goods − imports of goods.",
+        "Devaluation is an official cut in a currency's value under a fixed exchange rate; depreciation is a fall caused by market forces. Both make exports cheaper and imports costlier.",
+        "The rupee is fully convertible on the current account and partly convertible on the capital account.",
+        "FEMA (1999) replaced FERA (1973). FDI is long-term investment with management interest; FPI is investment in shares and bonds without control.",
+        "India's foreign exchange reserves consist of foreign currency assets, gold, Special Drawing Rights and the reserve position in the IMF.",
+        "The IMF and the World Bank were created at Bretton Woods in 1944. The WTO replaced GATT on 1 January 1995 and is based in Geneva. Special Drawing Rights are issued by the IMF."
+      ]
+    },
+    {
+      "name": "Financial Markets and Insurance",
+      "points": [
+        "The money market deals in short-term funds (up to one year): Treasury bills (91, 182 and 364 days), commercial paper, certificates of deposit and call money.",
+        "The capital market deals in long-term funds: shares, debentures and bonds. The primary market is for new issues (IPOs); the secondary market is for trading existing securities.",
+        "SEBI was set up in 1988 and given statutory powers in 1992; it regulates the securities market and is headquartered in Mumbai.",
+        "The BSE (1875) is Asia's oldest stock exchange; its index is the Sensex (30 shares). The NSE's index is the Nifty 50.",
+        "A bull expects prices to rise; a bear expects them to fall.",
+        "IRDAI regulates insurance and PFRDA regulates pensions. The Life Insurance Corporation was set up in 1956.",
+        "Treasury bills are issued by the central government at a discount and redeemed at face value; they carry no separate interest payment."
+      ]
+    }
+  ],
+  "playlists": [
+    {
+      "title": "Win26 Economy Updates for UPSC 2027-28 Prelims and Mains",
+      "channel": "Mrunal Patel",
+      "channelUrl": "https://www.youtube.com/@TheMrunalPatel",
+      "playlistId": "PLAMBum9_RkuOMrwd4A1h3DzcHFYyr_xDR",
+      "language": "Hinglish",
+      "note": "Latest update series on banking, budget, taxation and other economy topics; UPSC-oriented."
+    },
+    {
+      "title": "BES17: Budget & Economic Survey 2017, Economics Theory & Current Affairs",
+      "channel": "Mrunal Patel",
+      "channelUrl": "https://www.youtube.com/@TheMrunalPatel",
+      "playlistId": "PLAMBum9_RkuOeHdtr8dm0n7qAvPJkaXsv",
+      "language": "Hinglish",
+      "note": "Older lecture series; the theory portions (banking, budget, balance of payments) are still useful, the data is dated."
+    }
+  ],
+  "resources": [
+    {
+      "title": "NCERT textbooks (Classes I–XII), free PDFs",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Economics textbooks for Classes 9–10, 'Indian Economic Development' (Class 11) and 'Introductory Macroeconomics' (Class 12)."
+    }
+  ],
+  "questions": [
+    {
+      "q": "Net National Product (NNP) is obtained from Gross National Product (GNP) by subtracting:",
+      "options": [
+        "Indirect taxes",
+        "Depreciation",
+        "Subsidies",
+        "Net factor income from abroad"
+      ],
+      "answer": 1,
+      "explanation": "NNP = GNP − depreciation (consumption of fixed capital).",
+      "topic": "National Income"
+    },
+    {
+      "q": "If nominal GDP is ₹220 lakh crore and real GDP is ₹200 lakh crore, what is the GDP deflator?",
+      "options": [
+        "110",
+        "105",
+        "90.9",
+        "120"
+      ],
+      "answer": 0,
+      "explanation": "GDP deflator = (nominal GDP ÷ real GDP) × 100 = 220/200 × 100 = 110.",
+      "topic": "National Income"
+    },
+    {
+      "q": "NITI Aayog replaced the Planning Commission in which year?",
+      "options": [
+        "2012",
+        "2014",
+        "2017",
+        "2015"
+      ],
+      "answer": 3,
+      "explanation": "NITI Aayog was formed on 1 January 2015 by a resolution of the Union Cabinet.",
+      "topic": "Planning and Economic Reforms"
+    },
+    {
+      "q": "The Second Five-Year Plan was based on the model of:",
+      "options": [
+        "Harrod and Domar",
+        "Gadgil",
+        "P. C. Mahalanobis",
+        "Ashok Rudra"
+      ],
+      "answer": 2,
+      "explanation": "The Second Plan (1956–61) followed the Mahalanobis model, which stressed heavy industry.",
+      "topic": "Planning and Economic Reforms"
+    },
+    {
+      "q": "In which year was the Reserve Bank of India nationalised?",
+      "options": [
+        "1935",
+        "1949",
+        "1947",
+        "1969"
+      ],
+      "answer": 1,
+      "explanation": "The RBI was set up in 1935 and nationalised on 1 January 1949.",
+      "topic": "Money and Banking"
+    },
+    {
+      "q": "The one-rupee note in India is issued by:",
+      "options": [
+        "Ministry of Finance",
+        "Reserve Bank of India",
+        "State Bank of India",
+        "NITI Aayog"
+      ],
+      "answer": 0,
+      "explanation": "One-rupee notes are issued by the Ministry of Finance and carry the Finance Secretary's signature; all other notes are issued by the RBI.",
+      "topic": "Money and Banking"
+    },
+    {
+      "q": "Cash Reserve Ratio (CRR) refers to the share of a bank's deposits that it must:",
+      "options": [
+        "Keep with itself as gold",
+        "Invest in government securities",
+        "Lend to the priority sector",
+        "Keep with the RBI in cash"
+      ],
+      "answer": 3,
+      "explanation": "CRR is the portion of net demand and time liabilities kept as cash with the RBI. Holdings of gold and government securities count towards SLR.",
+      "topic": "Money and Banking"
+    },
+    {
+      "q": "A situation of high inflation combined with stagnant growth and high unemployment is called:",
+      "options": [
+        "Deflation",
+        "Disinflation",
+        "Stagflation",
+        "Reflation"
+      ],
+      "answer": 2,
+      "explanation": "Stagflation = stagnation + inflation.",
+      "topic": "Inflation"
+    },
+    {
+      "q": "Fiscal deficit minus interest payments equals:",
+      "options": [
+        "Revenue deficit",
+        "Primary deficit",
+        "Budget deficit",
+        "Effective revenue deficit"
+      ],
+      "answer": 1,
+      "explanation": "Primary deficit = fiscal deficit − interest payments; it shows borrowing needs excluding the cost of past debt.",
+      "topic": "Budget and Fiscal Policy"
+    },
+    {
+      "q": "If a government's total expenditure is ₹50 lakh crore, its revenue receipts are ₹30 lakh crore and its non-debt capital receipts are ₹4 lakh crore, what is the fiscal deficit?",
+      "options": [
+        "₹16 lakh crore",
+        "₹20 lakh crore",
+        "₹24 lakh crore",
+        "₹34 lakh crore"
+      ],
+      "answer": 0,
+      "explanation": "Fiscal deficit = total expenditure − (revenue receipts + non-debt capital receipts) = 50 − 34 = ₹16 lakh crore.",
+      "topic": "Budget and Fiscal Policy"
+    },
+    {
+      "q": "The Goods and Services Tax was introduced through which constitutional amendment?",
+      "options": [
+        "100th",
+        "103rd",
+        "102nd",
+        "101st"
+      ],
+      "answer": 3,
+      "explanation": "The Constitution (101st Amendment) Act, 2016 enabled GST, which was rolled out on 1 July 2017.",
+      "topic": "Taxation and GST"
+    },
+    {
+      "q": "Disguised unemployment in India is found mainly in:",
+      "options": [
+        "Information technology",
+        "Heavy industry",
+        "Agriculture",
+        "Banking"
+      ],
+      "answer": 2,
+      "explanation": "In agriculture more family members work on a farm than are needed, so removing some would not reduce output.",
+      "topic": "Poverty, Unemployment and Human Development"
+    },
+    {
+      "q": "The Gini coefficient is a measure of:",
+      "options": [
+        "Inflation",
+        "Income inequality",
+        "Fiscal deficit",
+        "Literacy"
+      ],
+      "answer": 1,
+      "explanation": "It measures inequality in the distribution of income or wealth, from 0 (perfect equality) to 1 (perfect inequality).",
+      "topic": "Poverty, Unemployment and Human Development"
+    },
+    {
+      "q": "Minimum Support Prices for crops are recommended by:",
+      "options": [
+        "Commission for Agricultural Costs and Prices",
+        "Food Corporation of India",
+        "NABARD",
+        "NITI Aayog"
+      ],
+      "answer": 0,
+      "explanation": "The CACP recommends MSPs; the Cabinet Committee on Economic Affairs approves them.",
+      "topic": "Agriculture and Industry"
+    },
+    {
+      "q": "Which of the following is an instrument of the money market?",
+      "options": [
+        "Equity share",
+        "Debenture",
+        "Twenty-year government bond",
+        "Treasury bill"
+      ],
+      "answer": 3,
+      "explanation": "Treasury bills are short-term instruments with a maturity of up to 364 days; the others are capital market instruments.",
+      "topic": "Financial Markets and Insurance"
+    }
+  ]
+}

@@ -29,7 +29,7 @@ export default async function ExamPage({ params }: Props) {
   const exam = getExam((await params).slug);
   if (!exam) notFound();
   const cat = getCategory(exam.category);
-  const color = cat?.color ?? "amber";
+  const color = cat?.color ?? "lilac";
   const subjects = exam.subjects.map(getSubject).filter((s) => s !== undefined);
 
   // Group the exam's own playlists by subject; untagged ones are exam-specific.
@@ -112,7 +112,7 @@ export default async function ExamPage({ params }: Props) {
             </a>
           </div>
         </div>
-        <h1 className="mt-5 text-4xl font-semibold md:text-6xl">{exam.name}</h1>
+        <h1 className="mt-5 text-4xl font-extrabold md:text-6xl">{exam.name}</h1>
         <p className="mt-2 text-lg font-semibold text-ink-2">{exam.fullName}</p>
       </header>
 
@@ -300,13 +300,13 @@ export default async function ExamPage({ params }: Props) {
             {paperCount > 0 && (
               <div className="hero mb-4 flex flex-wrap items-center justify-between gap-5 p-6 md:p-8">
                 <div>
-                  <p className="font-display text-2xl font-semibold md:text-3xl">{exam.name} timed sample paper</p>
+                  <p className="font-display text-2xl font-extrabold md:text-3xl">{exam.name} timed sample paper</p>
                   <p className="mt-2 text-ink-2">
                     {paperCount} questions across this exam’s subjects, with a timer, negative marking and every answer
                     explained.
                   </p>
                 </div>
-                <Link href={`/exams/${exam.slug}/sample-paper/`} className="btn btn-saffron">
+                <Link href={`/exams/${exam.slug}/sample-paper/`} className="btn btn-dark">
                   Take the paper <ArrowRight className="size-4" aria-hidden />
                 </Link>
               </div>

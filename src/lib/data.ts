@@ -30,7 +30,11 @@ function load() {
   const categories = JSON.parse(
     fs.readFileSync(path.join(dataDir, "categories.json"), "utf8"),
   ) as Category[];
-  const exams = readDir<Exam>("exams").sort((a, b) => a.number - b.number);
+  // Order exams by category, then by their sort key, and give each a running number for display.
+  const order = new Map(categories.map((c, i) => [c.slug as string, i]));
+  const exams = readDir<Exam>("exams")
+    .sort((a, b) => (order.get(a.category) ?? 99) - (order.get(b.category) ?? 99) || a.number - b.number)
+    .map((e, i) => ({ ...e, number: i + 1 }));
   const subjects = readDir<Subject>("subjects").sort((a, b) => a.name.localeCompare(b.name));
   cache = { categories, exams, subjects };
   return cache;
@@ -47,7 +51,7 @@ export const examsUsing = (subject: string) =>
   load().exams.filter((e) => e.subjects.includes(subject));
 
 // Subjects have no category of their own, so give each a stable colour from the palette.
-const palette = ["blue", "rose", "emerald", "violet", "amber", "pink", "teal", "orange", "sky", "lime"];
+const palette = ["sky", "coral", "lime", "lilac", "lemon", "rose", "mint", "peach", "aqua", "sand"];
 export function subjectColor(slug: string) {
   const i = load().subjects.findIndex((s) => s.slug === slug);
   return palette[(i < 0 ? 0 : i) % palette.length];

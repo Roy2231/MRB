@@ -1,7 +1,7 @@
 import {
   Atom, BookOpen, Calculator, FlaskConical, Globe2, GraduationCap, Landmark, Languages, Leaf,
   Monitor, PiggyBank, Puzzle, Scale, ScrollText, Shield, Sigma, TrainFront, TrendingUp, Wrench,
-  Zap, Cpu, Building2, Newspaper, Baby, CircuitBoard, Microscope, type LucideIcon,
+  Zap, Cpu, Building2, Newspaper, Baby, CircuitBoard, Microscope, Cog, Stethoscope, Briefcase, Gavel, Dna, Receipt, Building, type LucideIcon,
 } from "lucide-react";
 
 const categoryIcons: Record<string, LucideIcon> = {
@@ -10,6 +10,11 @@ const categoryIcons: Record<string, LucideIcon> = {
   bank: PiggyBank,
   train: TrainFront,
   book: GraduationCap,
+  landmark2: Building,
+  cog: Cog,
+  stethoscope: Stethoscope,
+  briefcase: Briefcase,
+  scale: Gavel,
 };
 
 const subjectIcons: Record<string, LucideIcon> = {
@@ -37,6 +42,9 @@ const subjectIcons: Record<string, LucideIcon> = {
   "electronics-engineering": CircuitBoard,
   "computer-science": Cpu,
   "statistics-actuarial": Sigma,
+  biology: Dna,
+  "legal-aptitude": Gavel,
+  accountancy: Receipt,
 };
 
 export function CategoryIcon({ name, className }: { name: string; className?: string }) {

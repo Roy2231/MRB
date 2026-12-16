@@ -1,0 +1,407 @@
+{
+  "slug": "reasoning",
+  "name": "Reasoning",
+  "description": "Verbal, analytical and non-verbal reasoning for SSC, banking, railway and defence exams: series, coding, syllogism, puzzles, directions and figure-based questions.",
+  "topics": [
+    {
+      "name": "Analogy and Classification",
+      "points": [
+        "Find the exact relationship in the first pair (worker–tool, part–whole, cause–effect, country–capital, number pattern) and apply the same relationship to the second pair.",
+        "Number analogies usually use squares, cubes, ×n ± k, digit sums or digit products; test the simplest rule first.",
+        "Letter analogies: use positions A = 1 … Z = 26 and opposite letters (A–Z, B–Y, …, M–N). Opposite letters have positions that add up to 27.",
+        "Classification (odd one out): three options share a property; the fourth does not. Check primes, squares, cubes, vowels, categories.",
+        "If two rules both seem to work, choose the one that fits all the given pairs, not just one.",
+        "Remember EJOTY (5, 10, 15, 20, 25) for quick letter positions."
+      ]
+    },
+    {
+      "name": "Number and Letter Series",
+      "points": [
+        "Check differences first; if the differences form their own pattern, it is a two-tier series.",
+        "Common patterns: ×2 + 1, squares ± 1, cubes, n(n + 1), primes, alternating two series, Fibonacci-type sums.",
+        "If the numbers rise very fast, think of multiplication or powers; if slowly, think of addition.",
+        "Letter series: convert letters to numbers and treat each position (first letters, second letters) as a separate series.",
+        "Wrong-number series: find the rule from the terms that agree; the term breaking it is the answer.",
+        "Continuous-pattern series (such as a_bc_a_bc): try each option and look for a repeating block."
+      ]
+    },
+    {
+      "name": "Coding and Decoding",
+      "points": [
+        "Letter shifting: check for a constant shift (+1, −2), an alternating shift, or reversal of the word.",
+        "Opposite-letter coding: A↔Z, B↔Y, C↔X; the two positions add up to 27.",
+        "Number coding: sum of letter positions, product, or positions written side by side.",
+        "Sentence coding (bank exams): compare sentences that share a word to isolate each word's code.",
+        "Substitution: 'if sky is called sea' questions ask for the new name of the correct real-world answer.",
+        "Write the alphabet with positions once on rough paper; it saves time across the whole section."
+      ]
+    },
+    {
+      "name": "Blood Relations",
+      "points": [
+        "Draw a family tree: use one symbol for male and another for female, a horizontal line for siblings, a double line for a couple and vertical lines for generations.",
+        "Start from the person about whom most is known, and break 'pointing to a photograph' statements from the end backwards.",
+        "'Only son of my father' means the speaker himself (if male); 'only daughter of my mother' means the speaker herself (if female).",
+        "Paternal relations come from the father's side, maternal from the mother's side; do not assume gender from a name.",
+        "Coded relations (A + B means A is the father of B): decode each symbol and build the tree step by step.",
+        "Trap: 'A is the child of B' does not tell you A's gender."
+      ]
+    },
+    {
+      "name": "Direction and Distance",
+      "points": [
+        "Draw the standard compass: North up, East right. A right turn is clockwise, a left turn is anticlockwise.",
+        "Shortest distance for two perpendicular legs = √(a² + b²). Know the triples 3-4-5, 5-12-13, 8-15-17, 7-24-25.",
+        "Net displacement: add up north–south and east–west movements separately, then combine.",
+        "Shadows: in the morning (sunrise) shadows fall to the west; in the evening they fall to the east.",
+        "A person facing north has east on the right and west on the left; after turning 180° these are reversed.",
+        "The question may ask for the direction of the start from the end point, which is the opposite of the end from the start."
+      ]
+    },
+    {
+      "name": "Ranking, Order and Arrangement",
+      "points": [
+        "Total = rank from the top + rank from the bottom − 1 (same for left and right in a row).",
+        "If two people interchange positions, use the new rank of one and the old rank of the other to find the total.",
+        "Number of people between two persons = total − (sum of their ranks from opposite ends), when the ranks do not overlap.",
+        "Comparison chains: write A > B > C on one line and mark what is not determined.",
+        "Linear seating: fix whether people face north or south first; left and right swap when they face south.",
+        "Circular seating facing the centre: the right is anticlockwise and the left is clockwise; reversed if facing outward."
+      ]
+    },
+    {
+      "name": "Syllogism",
+      "points": [
+        "Use Venn diagrams and draw the minimum-overlap case; a conclusion follows only if it is true in every possible diagram.",
+        "'All A are B' gives 'Some A are B' and 'Some B are A', but not 'All B are A'.",
+        "'Some A are B' does not give 'Some A are not B'.",
+        "'No A is B' gives 'No B is A' and 'Some A are not B'.",
+        "Either–or case: two conclusions about the same pair that cannot both be decided and are complementary (Some + No, or All + Some not).",
+        "Possibility conclusions are true whenever the statements do not rule them out.",
+        "Ignore real-world knowledge; treat the statements as true even if they are absurd."
+      ]
+    },
+    {
+      "name": "Inequalities",
+      "points": [
+        "Combine statements only through a common term, and only when the signs point the same way (A > B ≥ C gives A > C).",
+        "Opposite signs block a conclusion: A > B < C tells nothing about A and C.",
+        "One strict sign anywhere in the chain makes the conclusion strict: A ≥ B > C gives A > C, never A ≥ C.",
+        "A ≥ B = C gives A ≥ C; if both A > C and A = C are offered as separate conclusions, the answer is 'either I or II'.",
+        "Coded inequalities: decode the symbols carefully first; errors nearly always come from wrong decoding.",
+        "'Neither follows' is common when the chain is broken; do not force a link."
+      ]
+    },
+    {
+      "name": "Puzzles and Seating Arrangement",
+      "points": [
+        "List the people and the variables, then draw a grid or line before reading the clues in detail.",
+        "Start with definite clues (fixed positions), then use relative clues; keep negative clues ('not next to') for elimination.",
+        "When a clue allows two positions, draw both cases and drop the one that later contradicts a clue.",
+        "Floor puzzles: write the floors bottom to top; 'above' does not mean 'immediately above' unless stated.",
+        "Circular and square tables: note who faces the centre and who faces outward before using left and right.",
+        "In bank mains, choose the puzzles with fewer variables first; a half-solved puzzle earns nothing."
+      ]
+    },
+    {
+      "name": "Clock and Calendar",
+      "points": [
+        "The hour hand moves 0.5° per minute and the minute hand 6° per minute; the relative speed is 5.5° per minute.",
+        "Angle between the hands at H hours M minutes = |30H − 5.5M|; if it exceeds 180°, subtract it from 360°.",
+        "The hands coincide 11 times in 12 hours and are at right angles 22 times in 12 hours.",
+        "Mirror image of a clock time = 11:60 − given time (for times between 12:00 and 1:00, use 23:60 − given time).",
+        "Odd days: an ordinary year has 1 odd day and a leap year 2; 100 years have 5, 200 have 3, 300 have 1 and 400 have 0.",
+        "Leap year: divisible by 4, but century years must be divisible by 400 (1900 was not a leap year; 2000 was).",
+        "The same date next year falls one weekday later, or two days later if 29 February lies in between."
+      ]
+    },
+    {
+      "name": "Non-Verbal Reasoning",
+      "points": [
+        "Mirror image: left and right are reversed, top and bottom stay. Water image: top and bottom are reversed, left and right stay.",
+        "Letters whose mirror images look the same: A, H, I, M, O, T, U, V, W, X, Y.",
+        "Paper folding and cutting: unfold step by step in reverse order, reflecting the cut across each fold line.",
+        "Standard dice: opposite faces add up to 7. If two views share one common face in the same position, the other faces can be compared directly.",
+        "Open dice (nets): alternate squares in a straight line are opposite faces.",
+        "Counting figures: label the smallest parts and count systematically (single parts, then combinations of two, three, and so on).",
+        "Embedded figures and figure completion: match the outline and orientation exactly; rotation is not allowed unless stated."
+      ]
+    },
+    {
+      "name": "Statement-Based Reasoning",
+      "points": [
+        "Statement and assumption: an assumption is something the speaker takes for granted; it is not stated but must be true for the statement to make sense.",
+        "Statement and conclusion: a conclusion must follow directly from the statement, without outside information.",
+        "Statement and argument: a strong argument is relevant, factual and directly related to the issue; opinions and vague appeals are weak.",
+        "Course of action: a valid action is practical and addresses the problem; extreme or unrelated actions do not follow.",
+        "Cause and effect: decide which event came first and whether both are effects of a common cause.",
+        "Words such as 'only', 'all', 'always' and 'definitely' usually make an assumption or conclusion too strong to follow."
+      ]
+    }
+  ],
+  "playlists": [
+    {
+      "title": "Complete Reasoning by Vikramjeet Sir",
+      "channel": "Rankers Gurukul",
+      "channelUrl": "https://www.youtube.com/rankersgurukul",
+      "playlistId": "PLXTyt_wUBqQ5blSVUAFNGDpHY0pKSPwzA",
+      "language": "Hindi",
+      "note": "Full reasoning course for SSC and railway exams, verbal and non-verbal."
+    },
+    {
+      "title": "Reasoning Book 2023 Edition",
+      "channel": "Reasoning By Piyush Varshney",
+      "channelUrl": "https://www.youtube.com/channel/UCyoOKrfVu89ZAGwYqQAyM8A",
+      "playlistId": "PL9zUT-wt5ugqOnjRo3tBes6aU_Jt2Gl9k",
+      "language": "Hindi",
+      "note": "Chapter-wise practice series built around the teacher's reasoning book."
+    },
+    {
+      "title": "1000 MCQs Reasoning Practice",
+      "channel": "Reasoning By Piyush Varshney",
+      "channelUrl": "https://www.youtube.com/channel/UCyoOKrfVu89ZAGwYqQAyM8A",
+      "playlistId": "PL9zUT-wt5ugqZpdf3pCs83MauKDZJS8Uz",
+      "language": "Hindi",
+      "note": "Mixed practice questions for SSC-level reasoning."
+    },
+    {
+      "title": "PYQs (Previous Year Questions)",
+      "channel": "Reasoning By Piyush Varshney",
+      "channelUrl": "https://www.youtube.com/channel/UCyoOKrfVu89ZAGwYqQAyM8A",
+      "playlistId": "PL9zUT-wt5ugqLPbJu_EZjhC7Y-yIMVkln",
+      "language": "Hindi",
+      "note": "Solved previous-year reasoning questions."
+    },
+    {
+      "title": "Calendar & Clock Reasoning",
+      "channel": "Reasoning By Piyush Varshney",
+      "channelUrl": "https://www.youtube.com/channel/UCyoOKrfVu89ZAGwYqQAyM8A",
+      "playlistId": "PL9zUT-wt5ugqGDnNtOSuKSK4Y9_ypz4_I",
+      "language": "Hindi",
+      "note": "Topic playlist on calendar and clock questions."
+    },
+    {
+      "title": "Analogy Reasoning",
+      "channel": "Reasoning By Piyush Varshney",
+      "channelUrl": "https://www.youtube.com/channel/UCyoOKrfVu89ZAGwYqQAyM8A",
+      "playlistId": "PL9zUT-wt5ugofRwKbL9Ik7MDReawGfgem",
+      "language": "Hindi",
+      "note": "Topic playlist on analogy."
+    },
+    {
+      "title": "Logical Reasoning Tutorial",
+      "channel": "CareerRide",
+      "channelUrl": "https://www.youtube.com/channel/UCjDHKp8AGNucJmEBMCk0NGg",
+      "playlistId": "PLpyc33gOcbVADMKqylI__O_O_RMeHTyNK",
+      "language": "English",
+      "note": "English-medium lessons on direction sense, blood relations, seating arrangement, clocks, coding-decoding, series, calendar and syllogism."
+    },
+    {
+      "title": "Coding and Decoding",
+      "channel": "TalentSprint Aptitude Prep",
+      "channelUrl": "https://www.youtube.com/channel/UC4HASgkb75MnG2kMbC-zQrQ",
+      "playlistId": "PLffLKBjSzxT_Mv_AkGOn6Oq2ey7WewBOh",
+      "language": "English",
+      "note": "English-medium topic playlist."
+    },
+    {
+      "title": "Number Series",
+      "channel": "TalentSprint Aptitude Prep",
+      "channelUrl": "https://www.youtube.com/channel/UC4HASgkb75MnG2kMbC-zQrQ",
+      "playlistId": "PLffLKBjSzxT9MqEG9TpJJXg-UxlYvB59k",
+      "language": "English",
+      "note": "English-medium topic playlist; number series carries good weight in bank and SSC exams."
+    },
+    {
+      "title": "Letter Series",
+      "channel": "TalentSprint Aptitude Prep",
+      "channelUrl": "https://www.youtube.com/channel/UC4HASgkb75MnG2kMbC-zQrQ",
+      "playlistId": "PLffLKBjSzxT8-HHLV_6Ey8YGin9dkw3V0",
+      "language": "English",
+      "note": "English-medium topic playlist."
+    }
+  ],
+  "resources": [],
+  "questions": [
+    {
+      "q": "Find the next term: 2, 6, 12, 20, 30, ?",
+      "options": [
+        "36",
+        "42",
+        "40",
+        "44"
+      ],
+      "answer": 1,
+      "explanation": "The differences are 4, 6, 8, 10, so the next difference is 12 and the term is 42 (pattern n(n + 1)).",
+      "topic": "Number and Letter Series"
+    },
+    {
+      "q": "Find the next term: 3, 7, 15, 31, 63, ?",
+      "options": [
+        "127",
+        "125",
+        "126",
+        "95"
+      ],
+      "answer": 0,
+      "explanation": "Each term is double the previous term plus 1: 63 × 2 + 1 = 127.",
+      "topic": "Number and Letter Series"
+    },
+    {
+      "q": "Find the next term: AZ, CX, EV, GT, ?",
+      "options": [
+        "HS",
+        "JQ",
+        "IS",
+        "IR"
+      ],
+      "answer": 3,
+      "explanation": "First letters move forward by two (A, C, E, G, I); second letters move back by two (Z, X, V, T, R).",
+      "topic": "Number and Letter Series"
+    },
+    {
+      "q": "If CAT is coded as 24, how is DOG coded in the same scheme?",
+      "options": [
+        "24",
+        "27",
+        "26",
+        "30"
+      ],
+      "answer": 2,
+      "explanation": "The code is the sum of letter positions: C + A + T = 3 + 1 + 20 = 24. D + O + G = 4 + 15 + 7 = 26.",
+      "topic": "Coding and Decoding"
+    },
+    {
+      "q": "In a certain code, ROAD is written as URDG. How is SWAN written in that code?",
+      "options": [
+        "VXDQ",
+        "VZDQ",
+        "UZDQ",
+        "VZCP"
+      ],
+      "answer": 1,
+      "explanation": "Each letter is moved three places forward: S→V, W→Z, A→D, N→Q.",
+      "topic": "Coding and Decoding"
+    },
+    {
+      "q": "Pointing to a man, a woman says, 'His mother is the only daughter of my mother.' How is the woman related to the man?",
+      "options": [
+        "Mother",
+        "Aunt",
+        "Sister",
+        "Grandmother"
+      ],
+      "answer": 0,
+      "explanation": "The only daughter of the woman's mother is the woman herself, so she is the man's mother.",
+      "topic": "Blood Relations"
+    },
+    {
+      "q": "Anil walks 6 km towards the north, then turns right and walks 8 km. How far is he from the starting point?",
+      "options": [
+        "2 km",
+        "12 km",
+        "14 km",
+        "10 km"
+      ],
+      "answer": 3,
+      "explanation": "The two legs are perpendicular, so distance = √(6² + 8²) = 10 km.",
+      "topic": "Direction and Distance"
+    },
+    {
+      "q": "In a row of students, Ravi is 12th from the left end and 19th from the right end. How many students are there in the row?",
+      "options": [
+        "29",
+        "31",
+        "30",
+        "32"
+      ],
+      "answer": 2,
+      "explanation": "Total = 12 + 19 − 1 = 30.",
+      "topic": "Ranking, Order and Arrangement"
+    },
+    {
+      "q": "Statements: All pens are books. Some books are bags. Conclusions: I. Some pens are bags. II. Some bags are books.",
+      "options": [
+        "Only I follows",
+        "Only II follows",
+        "Both I and II follow",
+        "Neither I nor II follows"
+      ],
+      "answer": 1,
+      "explanation": "'Some books are bags' converts to 'Some bags are books', so II follows. The bags that are books need not be pens, so I does not follow.",
+      "topic": "Syllogism"
+    },
+    {
+      "q": "Statement: A > B ≥ C = D < E. Conclusions: I. A > D. II. E > B.",
+      "options": [
+        "Only I follows",
+        "Only II follows",
+        "Both I and II follow",
+        "Neither I nor II follows"
+      ],
+      "answer": 0,
+      "explanation": "A > B ≥ C = D gives A > D. Between E and B the signs change direction (B ≥ D < E), so no relation can be drawn.",
+      "topic": "Inequalities"
+    },
+    {
+      "q": "What is the angle between the hour hand and the minute hand of a clock at 3:30?",
+      "options": [
+        "60°",
+        "75°",
+        "90°",
+        "105°"
+      ],
+      "answer": 1,
+      "explanation": "Angle = |30 × 3 − 5.5 × 30| = |90 − 165| = 75°.",
+      "topic": "Clock and Calendar"
+    },
+    {
+      "q": "If 1 January 2023 was a Sunday, what day of the week was 1 January 2024?",
+      "options": [
+        "Monday",
+        "Sunday",
+        "Tuesday",
+        "Saturday"
+      ],
+      "answer": 0,
+      "explanation": "2023 is an ordinary year with 365 days = 52 weeks + 1 odd day, so the day moves forward by one to Monday.",
+      "topic": "Clock and Calendar"
+    },
+    {
+      "q": "Find the odd one out: 27, 64, 125, 144, 216",
+      "options": [
+        "64",
+        "125",
+        "216",
+        "144"
+      ],
+      "answer": 3,
+      "explanation": "27, 64, 125 and 216 are the cubes of 3, 4, 5 and 6. 144 is a square (12²) but not a cube.",
+      "topic": "Analogy and Classification"
+    },
+    {
+      "q": "Book is related to Author in the same way as Statue is related to:",
+      "options": [
+        "Painter",
+        "Mason",
+        "Sculptor",
+        "Architect"
+      ],
+      "answer": 2,
+      "explanation": "An author creates a book; a sculptor creates a statue.",
+      "topic": "Analogy and Classification"
+    },
+    {
+      "q": "Five friends A, B, C, D and E sit in a row facing north. A sits at the left end and C sits in the middle. B sits immediately to the right of C. D does not sit at either end. Who sits at the right end?",
+      "options": [
+        "B",
+        "D",
+        "E",
+        "C"
+      ],
+      "answer": 2,
+      "explanation": "Positions from the left: A is 1st, C is 3rd, B is 4th. D is not at an end, so D is 2nd, leaving E at the right end (5th).",
+      "topic": "Puzzles and Seating Arrangement"
+    }
+  ]
+}

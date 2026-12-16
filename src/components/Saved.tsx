@@ -48,7 +48,7 @@ export function SaveButton({ slug, name }: { slug: string; name: string }) {
   const on = saved.includes(slug);
   return (
     <button onClick={() => toggle(slug)} aria-pressed={on} className="btn" aria-label={`${on ? "Remove" : "Save"} ${name}`}>
-      <Star className={`size-4 ${on ? "fill-saffron text-saffron" : ""}`} aria-hidden />
+      <Star className={`size-4 ${on ? "fill-[var(--lemon)]" : ""}`} aria-hidden />
       {on ? "Saved" : "Save exam"}
     </button>
   );
@@ -72,7 +72,7 @@ export function SavedExams({ exams, compact }: { exams: ExamSummary[]; compact?:
 
   if (!ready || mine.length === 0) {
     return (
-      <div className="dots rounded-[18px] border border-dashed border-edge-strong p-6 md:p-8">
+      <div className="stripes rounded-[18px] border border-dashed border-edge-strong p-6 md:p-8">
         <Star className="size-5" aria-hidden />
         <p className="mt-3 text-[17px] font-bold">No saved exams yet</p>
         <p className="mt-1 max-w-md text-sm text-ink-2">

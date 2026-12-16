@@ -1,0 +1,353 @@
+{
+  "slug": "geography",
+  "name": "Geography",
+  "description": "Physical, Indian and world geography for SSC, railway, banking and defence exams, with the map-based facts on India's rivers, mountains, climate, soils and resources that are asked most often.",
+  "topics": [
+    {
+      "name": "Solar System and the Earth",
+      "points": [
+        "Eight planets: Mercury is the smallest and nearest to the Sun; Venus is the hottest and brightest; Jupiter is the largest; Saturn has the lowest density; Neptune is the farthest.",
+        "Venus and Uranus rotate in the opposite direction to the other planets (east to west). Pluto was reclassified as a dwarf planet in 2006.",
+        "The mean Earth–Sun distance is about 149.6 million km (1 astronomical unit); sunlight takes about 8 minutes 20 seconds to reach the Earth.",
+        "The Earth's axis is tilted 23.5° from the perpendicular to its orbital plane; rotation causes day and night, and revolution with the tilt causes seasons.",
+        "Summer solstice: 21 June (longest day in the northern hemisphere); winter solstice: 22 December; equinoxes: 21 March and 23 September.",
+        "Perihelion (Earth nearest the Sun) is in early January; aphelion (farthest) is in early July.",
+        "Solar eclipse: the Moon comes between the Sun and the Earth (new moon). Lunar eclipse: the Earth comes between the Sun and the Moon (full moon)."
+      ]
+    },
+    {
+      "name": "Latitude, Longitude and Time",
+      "points": [
+        "Important parallels: Equator (0°), Tropic of Cancer (23.5° N), Tropic of Capricorn (23.5° S), Arctic Circle (66.5° N), Antarctic Circle (66.5° S).",
+        "The Earth turns 360° in 24 hours: 15° of longitude = 1 hour and 1° = 4 minutes.",
+        "Places to the east are ahead in time; places to the west are behind.",
+        "Indian Standard Time is based on 82.5° E (passing near Mirzapur, Uttar Pradesh) and is 5 hours 30 minutes ahead of GMT.",
+        "The Prime Meridian (0°) passes through Greenwich, London. The International Date Line roughly follows 180°; crossing it westward adds a day, eastward subtracts a day.",
+        "Latitudes are parallel circles that get smaller towards the poles; longitudes are semicircles of equal length that meet at the poles."
+      ]
+    },
+    {
+      "name": "Interior of the Earth, Rocks and Landforms",
+      "points": [
+        "Layers: crust (sial over sima), mantle and core (nife — nickel and iron). The outer core is liquid and the inner core is solid.",
+        "Discontinuities: Mohorovicic (crust–mantle) and Gutenberg (mantle–core).",
+        "Most abundant elements in the crust: oxygen, then silicon; aluminium is the most abundant metal.",
+        "Rocks: igneous (granite, basalt), sedimentary (sandstone, limestone, shale, coal) and metamorphic (marble from limestone, slate from shale, quartzite from sandstone, gneiss from granite).",
+        "Earthquakes: the focus is the point of origin and the epicentre lies directly above it on the surface. P waves are the fastest; S waves cannot travel through liquids.",
+        "Magnitude is measured on the Richter scale and intensity on the Mercalli scale. The Pacific 'Ring of Fire' has most of the world's active volcanoes.",
+        "Landforms: rivers form V-shaped valleys, meanders, ox-bow lakes and deltas; glaciers form U-shaped valleys and moraines; wind forms dunes and loess."
+      ]
+    },
+    {
+      "name": "Atmosphere and Climate",
+      "points": [
+        "Composition by volume: nitrogen about 78%, oxygen about 21%, argon about 0.93%, carbon dioxide about 0.04%.",
+        "Layers from the surface: troposphere (all weather), stratosphere (ozone layer; jet aircraft), mesosphere (coldest layer; meteors burn), thermosphere (contains the ionosphere, which reflects radio waves), exosphere.",
+        "Temperature falls with height in the troposphere at about 6.5 °C per km (the normal lapse rate).",
+        "Pressure belts: equatorial low (doldrums), subtropical highs (horse latitudes), subpolar lows and polar highs.",
+        "Planetary winds: trade winds, westerlies and polar easterlies. The Coriolis force deflects winds to the right in the northern hemisphere and to the left in the southern.",
+        "Local winds: Loo (north India), Chinook (Rockies), Foehn (Alps), Sirocco (Sahara to southern Europe), Mistral (France).",
+        "Tropical cyclones are called hurricanes in the Atlantic, typhoons in the western Pacific and willy-willies in Australia.",
+        "Isobars join places of equal pressure, isotherms equal temperature, isohyets equal rainfall."
+      ]
+    },
+    {
+      "name": "Oceans",
+      "points": [
+        "The Pacific is the largest and deepest ocean; the Mariana Trench (Challenger Deep) is the deepest point on Earth.",
+        "Average ocean salinity is about 35 parts per thousand; salinity is very high in enclosed seas such as the Dead Sea.",
+        "Tides are caused mainly by the Moon's gravity. Spring tides (highest) occur at new moon and full moon; neap tides occur at the first and third quarters.",
+        "Warm currents: Gulf Stream, Kuroshio, Brazil Current. Cold currents: Labrador, Humboldt (Peru), Benguela, California, Oyashio.",
+        "Rich fishing grounds form where warm and cold currents meet, for example the Grand Banks off Newfoundland.",
+        "El Niño is the abnormal warming of the eastern Pacific off Peru and is often associated with a weak Indian monsoon; La Niña is the opposite phase.",
+        "Features of the ocean floor: continental shelf, continental slope, abyssal plain, mid-ocean ridges and trenches."
+      ]
+    },
+    {
+      "name": "India: Location and Physical Features",
+      "points": [
+        "The mainland extends from 8°4' N to 37°6' N and from 68°7' E to 97°25' E; area about 3.28 million sq km, the seventh largest country.",
+        "The Tropic of Cancer passes through eight states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram.",
+        "India shares land borders with seven countries; the longest is with Bangladesh. Radcliffe Line — with Pakistan and Bangladesh; McMahon Line — with China in the east.",
+        "The coastline has long been given as about 7,516.6 km including the islands; a re-measured figure of about 11,099 km has been reported in recent official publications, so check which figure your exam source uses.",
+        "Himalayas: three parallel ranges — Himadri (Greater), Himachal (Lesser) and Shiwalik (Outer). Kanchenjunga (on the Sikkim–Nepal border) is usually given as India's highest peak; K2 lies in the Karakoram range in territory under Pakistan's control.",
+        "The Aravallis are among the oldest fold mountains in the world. Anamudi (Kerala) is the highest peak of peninsular India.",
+        "Passes: Nathu La (Sikkim), Shipki La (Himachal Pradesh), Zoji La (Ladakh–Kashmir), Bomdi La (Arunachal Pradesh).",
+        "Islands: the Ten Degree Channel separates the Andaman and Nicobar groups; Lakshadweep is of coral origin; Indira Point is the southernmost point of India."
+      ]
+    },
+    {
+      "name": "Rivers and Lakes of India",
+      "points": [
+        "The Ganga is formed at Devprayag by the Bhagirathi (from Gangotri) and the Alaknanda; it is India's longest river (about 2,525 km). The Yamuna is its largest tributary.",
+        "The Indus rises near Lake Mansarovar; its five Punjab tributaries are the Jhelum, Chenab, Ravi, Beas and Sutlej.",
+        "The Brahmaputra is called Tsangpo in Tibet, Dihang in Arunachal Pradesh and Jamuna in Bangladesh.",
+        "The Godavari (about 1,465 km) is the longest peninsular river and is called Dakshin Ganga. The Krishna rises at Mahabaleshwar and the Kaveri at Talakaveri in Kodagu.",
+        "The Narmada (from Amarkantak) and the Tapi flow west through rift valleys into the Arabian Sea and form estuaries, not deltas.",
+        "The Damodar was called the 'Sorrow of Bengal' and the Kosi the 'Sorrow of Bihar'. The Luni is an inland river of Rajasthan.",
+        "Lakes: Chilika (Odisha) is the largest brackish-water lagoon; Wular (Jammu and Kashmir) is among the largest freshwater lakes; Sambhar (Rajasthan) is the largest inland salt lake.",
+        "The Ganga–Brahmaputra delta (Sundarbans) is the largest delta in the world."
+      ]
+    },
+    {
+      "name": "Climate, Soils and Natural Vegetation of India",
+      "points": [
+        "India has a tropical monsoon climate. The south-west monsoon (June–September) normally reaches Kerala around 1 June and has two branches: Arabian Sea and Bay of Bengal.",
+        "The retreating (north-east) monsoon in October–December gives rain to the Tamil Nadu coast.",
+        "Western disturbances bring winter rain to north-west India, which helps the rabi wheat crop. Mawsynram in Meghalaya is among the wettest places on Earth.",
+        "Pre-monsoon showers: mango showers (Kerala and Karnataka), Kalbaisakhi or Nor'westers (West Bengal and Assam).",
+        "Soils: alluvial (most widespread; khadar is new and bhangar is old alluvium), black or regur (cotton; Deccan lava region), red (iron oxides), laterite (heavy rainfall and leaching), arid and mountain soils.",
+        "Vegetation: tropical evergreen (rainfall above 200 cm), tropical deciduous or monsoon forests (most widespread; sal and teak), thorn forests, montane forests and mangroves (sundari tree in the Sundarbans).",
+        "The leeward (eastern) side of the Western Ghats is a rain-shadow area."
+      ]
+    },
+    {
+      "name": "Agriculture, Minerals and Industries of India",
+      "points": [
+        "Kharif crops (sown with the monsoon, harvested in autumn): rice, maize, jowar, bajra, cotton, groundnut, soybean. Rabi crops (sown in winter, harvested in spring): wheat, barley, gram, mustard. Zaid (summer): watermelon, cucumber, fodder.",
+        "Revolutions: Green — food grains; White — milk (Operation Flood, Verghese Kurien); Blue — fish; Yellow — oilseeds; Golden — horticulture and honey.",
+        "Leading producers (traditionally): tea — Assam; coffee — Karnataka; jute — West Bengal; rubber — Kerala; sugarcane — Uttar Pradesh.",
+        "Coal: Jharia (Jharkhand) and Raniganj (West Bengal). Iron ore: Odisha, Chhattisgarh (Bailadila), Jharkhand and Karnataka.",
+        "Other minerals: mica — Koderma (Jharkhand); copper — Khetri (Rajasthan); gold — Kolar and Hutti (Karnataka); bauxite — Odisha.",
+        "Petroleum: Mumbai High (offshore), Assam (Digboi has India's oldest refinery) and Gujarat.",
+        "Steel plants: Jamshedpur (TISCO, 1907), Bhilai, Rourkela, Durgapur and Bokaro.",
+        "Annual production rankings change; for current figures rely on the latest official statistics."
+      ]
+    },
+    {
+      "name": "World Geography",
+      "points": [
+        "Continents by area: Asia, Africa, North America, South America, Antarctica, Europe, Australia.",
+        "Mount Everest (8,848.86 m) is the highest peak; the Nile is usually given as the longest river and the Amazon as the largest by volume; the Sahara is the largest hot desert.",
+        "Russia is the largest country by area and Vatican City the smallest.",
+        "Straits: Gibraltar (Mediterranean–Atlantic), Bering (Asia–North America), Malacca (Malay Peninsula–Sumatra), Hormuz (Persian Gulf–Gulf of Oman), Bab-el-Mandeb (Red Sea–Gulf of Aden), Palk (India–Sri Lanka).",
+        "Canals: Suez (Mediterranean–Red Sea, opened 1869); Panama (Atlantic–Pacific, opened 1914).",
+        "Grasslands: Prairies (North America), Pampas (Argentina), Steppes (Eurasia), Veld (South Africa), Downs (Australia), Savanna (Africa).",
+        "Lakes: Caspian Sea (largest lake), Lake Superior (largest freshwater lake by area), Baikal (deepest), Titicaca (highest navigable); the Dead Sea shore is the lowest land point."
+      ]
+    },
+    {
+      "name": "Population and Census of India",
+      "points": [
+        "The first census was conducted in 1872 and the first synchronous census in 1881; Census 2011 was the 15th.",
+        "Census 2011: population 121.08 crore; decadal growth 17.7%; density 382 persons per sq km; sex ratio 943 females per 1,000 males; literacy 74.04%.",
+        "Most populous state: Uttar Pradesh; least populous: Sikkim. Highest density among states: Bihar; lowest: Arunachal Pradesh.",
+        "Highest literacy: Kerala; lowest: Bihar. Highest sex ratio: Kerala; lowest among states: Haryana.",
+        "The census is conducted by the Registrar General and Census Commissioner of India under the Ministry of Home Affairs.",
+        "The census due in 2021 was postponed; check the official census website for its current schedule and reference date."
+      ]
+    },
+    {
+      "name": "Transport and Important Places",
+      "points": [
+        "National Highway 44 (Srinagar to Kanyakumari) is the longest national highway. The Golden Quadrilateral links Delhi, Mumbai, Chennai and Kolkata.",
+        "The first passenger train in India ran from Bombay to Thane in 1853. Indian Railways is organised into zones headed by general managers.",
+        "Major ports: Kandla (Deendayal Port) is a tidal port in Gujarat; Mumbai is a natural harbour; Jawaharlal Nehru Port (Nhava Sheva) is the largest container port among the government-owned major ports; Visakhapatnam is landlocked and deep; Kolkata is a riverine port on the Hooghly.",
+        "National Waterway 1 runs on the Ganga–Bhagirathi–Hooghly system between Prayagraj and Haldia.",
+        "Biosphere reserves: Nilgiri was the first in India (1986); others include Nanda Devi, Sundarbans and the Gulf of Mannar.",
+        "Project Tiger began in 1973 at Jim Corbett National Park; Project Elephant began in 1992."
+      ]
+    }
+  ],
+  "playlists": [
+    {
+      "title": "Geography",
+      "channel": "Parmar SSC",
+      "channelUrl": "https://www.youtube.com/@parmarssc",
+      "playlistId": "PLbQjvOjgnKR0LHeyMxUaJrEH4rJt-wFC4",
+      "language": "Hindi",
+      "note": "SSC-level Indian and world geography from the Parmar GK series."
+    }
+  ],
+  "resources": [
+    {
+      "title": "NCERT textbooks (Classes I–XII), free PDFs",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Geography textbooks for Classes 6–10, then 'Fundamentals of Physical Geography' and 'India: Physical Environment' (Class 11)."
+    }
+  ],
+  "questions": [
+    {
+      "q": "Which is the hottest planet in the solar system?",
+      "options": [
+        "Mercury",
+        "Venus",
+        "Mars",
+        "Jupiter"
+      ],
+      "answer": 1,
+      "explanation": "Venus is the hottest because its dense carbon dioxide atmosphere traps heat, although Mercury is closer to the Sun.",
+      "topic": "Solar System and the Earth"
+    },
+    {
+      "q": "When it is 12 noon at Greenwich (0°), what is the local time at a place on 90° E longitude?",
+      "options": [
+        "6:00 pm",
+        "3:00 pm",
+        "6:00 am",
+        "9:00 pm"
+      ],
+      "answer": 0,
+      "explanation": "90° × 4 minutes = 360 minutes = 6 hours. Places to the east are ahead, so the time is 6:00 pm.",
+      "topic": "Latitude, Longitude and Time"
+    },
+    {
+      "q": "Indian Standard Time is based on which meridian?",
+      "options": [
+        "80° E",
+        "77.5° E",
+        "85° E",
+        "82.5° E"
+      ],
+      "answer": 3,
+      "explanation": "IST is the local time of 82.5° E, which is 5 hours 30 minutes ahead of GMT.",
+      "topic": "Latitude, Longitude and Time"
+    },
+    {
+      "q": "Marble is the metamorphosed form of:",
+      "options": [
+        "Sandstone",
+        "Shale",
+        "Limestone",
+        "Granite"
+      ],
+      "answer": 2,
+      "explanation": "Limestone changes into marble under heat and pressure; sandstone gives quartzite and shale gives slate.",
+      "topic": "Interior of the Earth, Rocks and Landforms"
+    },
+    {
+      "q": "In which layer of the atmosphere is the ozone layer mainly found?",
+      "options": [
+        "Troposphere",
+        "Stratosphere",
+        "Mesosphere",
+        "Thermosphere"
+      ],
+      "answer": 1,
+      "explanation": "The ozone layer lies in the stratosphere and absorbs most of the Sun's ultraviolet radiation.",
+      "topic": "Atmosphere and Climate"
+    },
+    {
+      "q": "Spring tides occur on:",
+      "options": [
+        "New moon and full moon days",
+        "First and third quarter days",
+        "Only full moon days",
+        "Only new moon days"
+      ],
+      "answer": 0,
+      "explanation": "At new moon and full moon the Sun, Earth and Moon are in a line and their pulls combine to give the highest tides.",
+      "topic": "Oceans"
+    },
+    {
+      "q": "The Tropic of Cancer does NOT pass through which of these states?",
+      "options": [
+        "Rajasthan",
+        "Tripura",
+        "Mizoram",
+        "Odisha"
+      ],
+      "answer": 3,
+      "explanation": "It passes through Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram, but not Odisha.",
+      "topic": "India: Location and Physical Features"
+    },
+    {
+      "q": "The Ten Degree Channel separates:",
+      "options": [
+        "India and Sri Lanka",
+        "Lakshadweep and the Maldives",
+        "The Andaman Islands and the Nicobar Islands",
+        "Minicoy and the rest of Lakshadweep"
+      ],
+      "answer": 2,
+      "explanation": "The Ten Degree Channel lies between the Andaman group and the Nicobar group. The Palk Strait separates India and Sri Lanka.",
+      "topic": "India: Location and Physical Features"
+    },
+    {
+      "q": "Which is the longest river of peninsular India?",
+      "options": [
+        "Krishna",
+        "Godavari",
+        "Kaveri",
+        "Mahanadi"
+      ],
+      "answer": 1,
+      "explanation": "The Godavari, about 1,465 km long, is the longest peninsular river and is known as Dakshin Ganga.",
+      "topic": "Rivers and Lakes of India"
+    },
+    {
+      "q": "Which of these rivers flows westward into the Arabian Sea?",
+      "options": [
+        "Narmada",
+        "Krishna",
+        "Mahanadi",
+        "Godavari"
+      ],
+      "answer": 0,
+      "explanation": "The Narmada flows west through a rift valley into the Gulf of Khambhat; the other three flow east into the Bay of Bengal.",
+      "topic": "Rivers and Lakes of India"
+    },
+    {
+      "q": "Black soil (regur) is considered most suitable for growing:",
+      "options": [
+        "Tea",
+        "Rice",
+        "Jute",
+        "Cotton"
+      ],
+      "answer": 3,
+      "explanation": "Black soil retains moisture and is rich in lime and potash, which suits cotton; it is also called black cotton soil.",
+      "topic": "Climate, Soils and Natural Vegetation of India"
+    },
+    {
+      "q": "Winter rainfall in north-west India is caused mainly by:",
+      "options": [
+        "The south-west monsoon",
+        "The retreating monsoon",
+        "Western disturbances",
+        "Tropical cyclones"
+      ],
+      "answer": 2,
+      "explanation": "Western disturbances are temperate cyclones originating over the Mediterranean region that bring winter rain to north-west India.",
+      "topic": "Climate, Soils and Natural Vegetation of India"
+    },
+    {
+      "q": "Which of the following is a rabi crop?",
+      "options": [
+        "Rice",
+        "Wheat",
+        "Cotton",
+        "Jowar"
+      ],
+      "answer": 1,
+      "explanation": "Wheat is sown in winter and harvested in spring. Rice, jowar and cotton are kharif crops.",
+      "topic": "Agriculture, Minerals and Industries of India"
+    },
+    {
+      "q": "Which strait connects the Mediterranean Sea with the Atlantic Ocean?",
+      "options": [
+        "Strait of Gibraltar",
+        "Bering Strait",
+        "Strait of Hormuz",
+        "Strait of Malacca"
+      ],
+      "answer": 0,
+      "explanation": "The Strait of Gibraltar lies between Spain and Morocco and links the Mediterranean with the Atlantic.",
+      "topic": "World Geography"
+    },
+    {
+      "q": "According to Census 2011, what was the sex ratio of India (females per 1,000 males)?",
+      "options": [
+        "933",
+        "940",
+        "948",
+        "943"
+      ],
+      "answer": 3,
+      "explanation": "Census 2011 recorded 943 females per 1,000 males, up from 933 in 2001.",
+      "topic": "Population and Census of India"
+    }
+  ]
+}

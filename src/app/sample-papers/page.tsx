@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 export default function SamplePapersPage() {
   return (
     <div>
-      <h1 className="text-4xl font-semibold md:text-5xl">Sample papers</h1>
+      <h1 className="text-4xl font-extrabold md:text-5xl">Sample papers</h1>
       <p className="mt-3 mb-10 max-w-2xl text-ink-2">
         Take a timed sample paper on this site and see every answer explained, or open the official sample and
         previous-year papers from the conducting body.
@@ -27,7 +27,7 @@ export default function SamplePapersPage() {
                 <span className="tile size-9">
                   <CategoryIcon name={c.icon} className="size-[18px]" />
                 </span>
-                <h2 id={`sp-${c.slug}`} className="text-2xl font-semibold">
+                <h2 id={`sp-${c.slug}`} className="text-2xl font-extrabold">
                   {c.name}
                 </h2>
               </div>

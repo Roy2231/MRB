@@ -23,7 +23,7 @@ export default async function SamplePaperPage({ params }: Props) {
   const cat = getCategory(exam.category);
   const sections = samplePaperFor(exam);
   return (
-    <div className={`c-${cat?.color ?? "amber"}`}>
+    <div className={`c-${cat?.color ?? "lilac"}`}>
       <Breadcrumb
         items={[
           { href: "/", label: "Home" },
@@ -31,7 +31,7 @@ export default async function SamplePaperPage({ params }: Props) {
           { label: "Sample paper" },
         ]}
       />
-      <h1 className="text-4xl font-semibold md:text-5xl">{exam.name} sample paper</h1>
+      <h1 className="text-4xl font-extrabold md:text-5xl">{exam.name} sample paper</h1>
       <p className="mt-3 mb-8 max-w-2xl text-ink-2">A timed practice paper covering this exam’s subjects, with answers explained.</p>
       {sections.length === 0 ? (
         <p className="card p-8 text-center text-ink-2">

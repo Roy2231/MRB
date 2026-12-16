@@ -11,7 +11,7 @@ export default function SubjectsPage() {
   const subjects = getSubjects();
   return (
     <div>
-      <h1 className="text-4xl font-semibold md:text-5xl">Subjects & notes</h1>
+      <h1 className="text-4xl font-extrabold md:text-5xl">Subjects & notes</h1>
       <p className="mt-3 mb-8 max-w-2xl text-ink-2">
         Most exams share the same subjects. Each subject has topic-wise revision notes, playlists, free books and a
         question bank.

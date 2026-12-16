@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowRight, BookOpen, FileText, LayoutGrid, ListChecks, PlayCircle } from "lucide-react";
 import { CategoryIcon } from "@/components/icons";
+import { SubjectIcon } from "@/components/icons";
 import { SavedExams } from "@/components/Saved";
 import { ExamCard, SectionHeading, SubjectCard } from "@/components/ui";
 import { examsIn, getCategories, getExams, getSubjects, subjectColor, totals } from "@/lib/data";
@@ -16,9 +17,15 @@ export default function Home() {
     name: e.name,
     fullName: e.fullName,
     conductingBody: e.conductingBody,
-    color: colorOf[e.category]?.color ?? "amber",
+    color: colorOf[e.category]?.color ?? "lilac",
     icon: colorOf[e.category]?.icon ?? "book",
   }));
+  const popularSlugs = [
+    "upsc-cse", "jee-main", "neet-ug", "ssc-cgl", "cat", "gate", "sbi-po", "ibps-po", "rrb-ntpc", "nda-na",
+    "clat-ug", "cuet-ug", "ctet", "ugc-net", "jee-advanced", "ssc-chsl", "rrb-group-d", "cds", "neet-pg", "ibps-clerk",
+  ];
+  const popular = popularSlugs.map((slug) => summaries.find((e) => e.slug === slug)).filter((e) => e !== undefined);
+  const catName = Object.fromEntries(getExams().map((e) => [e.slug, colorOf[e.category]?.short ?? ""]));
   const stats = [
     { n: t.exams, label: "exams", icon: LayoutGrid },
     { n: t.playlists, label: "YouTube playlists", icon: PlayCircle },
@@ -29,66 +36,106 @@ export default function Home() {
 
   return (
     <div className="space-y-16">
-      <section className="hero px-6 py-10 md:px-12 md:py-16">
-        <p className="chip">
-          <span className="size-2 rounded-full bg-saffron" />
-          Free for every student. No sign-up.
-        </p>
-        <h1 className="mt-6 max-w-3xl text-[42px] font-semibold md:text-[68px]">
-          Everything you need to <em className="text-saffron">crack</em> your exam, in one place.
-        </h1>
-        <p className="mt-5 max-w-2xl text-[17px] text-ink-2">
-          Pick your exam and get its syllabus and pattern, the best YouTube playlists by subject, revision notes,
-          official and sample papers, and practice questions. Every link goes to the original free source.
-        </p>
-        <div className="mt-8 flex flex-wrap gap-3">
-          <Link href="/exams/" className="btn btn-saffron">
-            <LayoutGrid className="size-4" aria-hidden /> Find your exam
-          </Link>
-          <Link href="/sample-papers/" className="btn">
-            <FileText className="size-4" aria-hidden /> Sample papers
-          </Link>
-          <Link href="/videos/" className="btn">
-            <PlayCircle className="size-4" aria-hidden /> Video library
-          </Link>
+      <section className="grid items-start gap-8 lg:grid-cols-[1.1fr_0.9fr]">
+        <div>
+          <p className="chip">
+            <span className="size-2 rounded-full bg-[var(--mint)] ring-1 ring-black/20" />
+            Free for every student
+          </p>
+          <h1 className="mt-4 text-[40px] font-extrabold md:text-[58px]">
+            One exam.
+            <br />
+            Everything to <span className="rounded-lg bg-highlight px-2 whitespace-nowrap text-[#131a30]">study it.</span>
+          </h1>
+          <p className="mt-5 max-w-xl text-[17px] text-ink-2">
+            Pick your exam and get its syllabus, pattern, the best YouTube playlists by subject, revision notes,
+            official and sample papers, and practice questions in one place.
+          </p>
+          <p className="mt-2 max-w-xl text-ink-3">No sign-up, no fees. Every link goes to the original free source.</p>
+          <div className="mt-6 flex flex-wrap gap-2.5">
+            <Link href="/exams/" className="btn btn-dark">
+              <LayoutGrid className="size-4" aria-hidden /> Find your exam
+            </Link>
+            <Link href="/sample-papers/" className="btn">
+              <FileText className="size-4" aria-hidden /> Sample papers
+            </Link>
+            <Link href="/videos/" className="btn">
+              <PlayCircle className="size-4" aria-hidden /> Video library
+            </Link>
+          </div>
         </div>
-        <dl className="mt-12 grid grid-cols-2 gap-x-6 gap-y-6 border-t border-edge pt-8 sm:grid-cols-3 lg:grid-cols-5">
-          {stats.map((s) => (
-            <div key={s.label}>
-              <dd className="font-display num text-4xl font-semibold">{s.n}</dd>
-              <dt className="mt-1 flex items-center gap-1.5 text-[13px] font-semibold text-ink-3">
-                <s.icon className="size-3.5" aria-hidden /> {s.label}
-              </dt>
-            </div>
-          ))}
-        </dl>
+        <div className="card overflow-hidden">
+          <p className="label border-b border-edge px-5 py-3">What’s inside</p>
+          <ul className="divide-y divide-edge">
+            {stats.map((s) => (
+              <li key={s.label} className="flex items-center gap-4 px-5 py-3.5">
+                <s.icon className="size-[18px] text-ink-3" aria-hidden />
+                <span className="flex-1 font-semibold">{s.label}</span>
+                <span className="num text-2xl font-medium">{s.n}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
       </section>
 
       <section aria-labelledby="cats">
         <SectionHeading id="cats" title="Browse by category" href="/exams/" hrefLabel={`All ${t.exams} exams`} />
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {categories.map((c) => {
-            const list = examsIn(c.slug);
-            return (
-              <Link key={c.slug} href={`/category/${c.slug}/`} className={`c-${c.color} card press topline p-6 pt-7`}>
-                <div className="flex items-center gap-4">
-                  <span className="tile size-12">
-                    <CategoryIcon name={c.icon} className="size-6" />
-                  </span>
-                  <div>
-                    <p className="font-display text-[22px] leading-tight font-semibold">{c.name}</p>
-                    <p className="num text-[13px] font-semibold text-ink-3">{list.length} exams</p>
-                  </div>
-                </div>
-                <p className="mt-4 text-sm text-ink-2">{c.description}</p>
-                <p className="mt-4 line-clamp-1 text-[13px] font-semibold text-ink-3">
-                  {list.slice(0, 5).map((e) => e.name).join(" · ")}
-                </p>
-              </Link>
-            );
-          })}
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
+          {categories.map((c) => (
+            <Link key={c.slug} href={`/category/${c.slug}/`} className={`c-${c.color} card press p-4`}>
+              <div className="flex items-start justify-between">
+                <span className="tile size-10">
+                  <CategoryIcon name={c.icon} className="size-5" />
+                </span>
+                <span className="num text-xl font-medium">{examsIn(c.slug).length}</span>
+              </div>
+              <p className="mt-4 text-[15px] leading-tight font-bold">{c.name}</p>
+            </Link>
+          ))}
         </div>
       </section>
+
+      {popular.length > 0 && (
+        <section aria-labelledby="popular" className="grid gap-6 lg:grid-cols-[0.42fr_1fr]">
+          <div>
+            <p className="label">Top {popular.length}</p>
+            <h2 id="popular" className="mt-1 text-4xl font-extrabold md:text-5xl">Most popular</h2>
+            <p className="mt-3 max-w-xs text-ink-2">The exams most students prepare for. Open one to start.</p>
+          </div>
+          <ol className="card grid gap-x-8 p-2 sm:grid-cols-2">
+            {popular.map((e, i) => (
+              <li key={e.slug} className={`c-${e.color} border-b border-edge last:border-0 sm:[&:nth-last-child(2):nth-child(odd)]:border-0`}>
+                <Link href={`/exams/${e.slug}/`} className="flex items-center gap-3 rounded-lg px-3 py-2.5 hover:bg-hover">
+                  <span className="num w-7 text-lg text-ink-3">{String(i + 1).padStart(2, "0")}</span>
+                  <span className="tile size-8">
+                    <CategoryIcon name={e.icon} className="size-4" />
+                  </span>
+                  <span className="min-w-0">
+                    <span className="block truncate text-[15px] leading-tight font-bold">{e.name}</span>
+                    <span className="block text-xs text-ink-3">{catName[e.slug]}</span>
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ol>
+        </section>
+      )}
+
+      {subjects.length > 0 && (
+        <section aria-labelledby="quick">
+          <SectionHeading id="quick" title="Jump to a subject" />
+          <div className="flex flex-wrap gap-2">
+            {subjects.map((x) => (
+              <Link key={x.slug} href={`/subjects/${x.slug}/`} className={`c-${subjectColor(x.slug)} chip min-h-9 ps-1.5`}>
+                <span className="tile size-6 rounded-md">
+                  <SubjectIcon slug={x.slug} className="size-3.5" />
+                </span>
+                {x.name}
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
 
       <section aria-labelledby="saved">
         <SectionHeading id="saved" title="Your saved exams" />
@@ -103,10 +150,12 @@ export default function Home() {
             <div className="mb-5 flex flex-wrap items-end justify-between gap-4">
               <div>
                 <p className="label flex items-center gap-2">
-                  <span className="h-[3px] w-8 rounded-full bg-cat" />
+                  <span className="tile size-6 rounded-md">
+                    <CategoryIcon name={c.icon} className="size-3.5" />
+                  </span>
                   Category {c.number}
                 </p>
-                <h2 id={`h-${c.slug}`} className="mt-3 text-3xl font-semibold md:text-[40px]">
+                <h2 id={`h-${c.slug}`} className="mt-3 text-3xl font-extrabold md:text-[40px]">
                   {c.name}
                 </h2>
                 <p className="mt-2 max-w-xl text-ink-2">{c.description}</p>
@@ -116,7 +165,7 @@ export default function Home() {
               </Link>
             </div>
             <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-              {list.map((e) => (
+              {list.slice(0, 8).map((e) => (
                 <ExamCard key={e.slug} exam={e} color={c.color} icon={c.icon} />
               ))}
             </div>

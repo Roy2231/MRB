@@ -1,0 +1,259 @@
+{
+  "slug": "environment",
+  "name": "Environment & Ecology / EVS",
+  "description": "Ecology, biodiversity, pollution, climate change, conservation and environmental law, as asked in general awareness and general studies papers, plus the Environmental Studies (EVS) content tested in CTET and other teaching exams. Counts such as the number of Ramsar sites, tiger reserves or protected areas change often, so check the latest official figures.",
+  "topics": [
+    {
+      "name": "Ecology and Ecosystem Basics",
+      "points": [
+        "The term 'ecology' was coined by Ernst Haeckel (1866); 'ecosystem' by A.G. Tansley (1935).",
+        "Levels of organisation: organism → population → community → ecosystem → biome → biosphere.",
+        "An ecosystem has biotic components (producers, consumers, decomposers) and abiotic components (light, temperature, water, soil, air).",
+        "Habitat is where an organism lives (its 'address'); niche is its functional role (its 'profession'). Two species cannot occupy exactly the same niche for long (competitive exclusion).",
+        "Ecotone is the transition zone between two ecosystems (mangroves, estuaries, grassland-forest edge); the higher species richness there is called the edge effect.",
+        "Ecological succession: pioneer community → seral stages → climax community. Primary succession starts on bare rock (lichens are pioneers); secondary succession starts where soil already exists and is faster.",
+        "Species interactions: mutualism (+/+, lichens, mycorrhiza), commensalism (+/0, orchid on a tree), parasitism (+/−), predation (+/−), competition (−/−), amensalism (−/0).",
+        "A keystone species has a disproportionately large effect on its ecosystem (tiger, fig trees, elephants); an indicator species signals environmental quality (lichens indicate air pollution)."
+      ]
+    },
+    {
+      "name": "Food Chains, Energy Flow and Nutrient Cycles",
+      "points": [
+        "Food chain: producers (T1) → primary consumers/herbivores (T2) → secondary consumers (T3) → tertiary consumers. Interlinked food chains make a food web.",
+        "Grazing food chains start from green plants; detritus food chains start from dead organic matter.",
+        "Energy flow is unidirectional. Ten per cent law (Lindeman, 1942): only about 10% of energy passes to the next trophic level, so food chains rarely exceed 4-5 levels.",
+        "Pyramid of energy is always upright. Pyramid of biomass is inverted in aquatic ecosystems (phytoplankton vs zooplankton); pyramid of numbers is inverted for a tree ecosystem.",
+        "Gross primary productivity (GPP) is the total rate of photosynthesis; net primary productivity NPP = GPP − respiration loss. Tropical rainforests, estuaries and coral reefs are highly productive; deserts and the open ocean are least productive per unit area.",
+        "Gaseous cycles (reservoir in the atmosphere): carbon, nitrogen, oxygen, water. Sedimentary cycles (reservoir in rocks): phosphorus, sulphur.",
+        "Nitrogen cycle: fixation (Rhizobium in legume root nodules, Azotobacter, lightning) → nitrification (Nitrosomonas, Nitrobacter) → assimilation → ammonification → denitrification (Pseudomonas).",
+        "Biomagnification: concentration of persistent toxins (DDT, mercury) increases at each higher trophic level; bioaccumulation is build-up within one organism."
+      ]
+    },
+    {
+      "name": "Biomes and Biodiversity",
+      "points": [
+        "Major terrestrial biomes: tundra, taiga (boreal coniferous forest), temperate deciduous forest, tropical rainforest, savanna, temperate grassland (steppe, prairie, pampas, veld), desert.",
+        "Biodiversity has three levels: genetic, species and ecosystem diversity. The term was popularised by E.O. Wilson.",
+        "Alpha diversity is within a community, beta diversity between communities, gamma diversity over a whole landscape or region.",
+        "Biodiversity generally increases from the poles to the equator; tropical rainforests and coral reefs are the richest ecosystems.",
+        "India is one of 17 megadiverse countries, with about 2.4% of the world's land area and roughly 7-8% of recorded species.",
+        "Biodiversity hotspots (Norman Myers): at least 1,500 endemic vascular plant species and loss of at least 70% of original habitat. There are 36 globally; four include Indian territory: the Himalaya, the Western Ghats and Sri Lanka, Indo-Burma, and Sundaland (Nicobar Islands).",
+        "Endemic species are found only in one area (lion-tailed macaque and Nilgiri tahr in the Western Ghats). Invasive alien species in India include Lantana camara, Parthenium (congress grass) and water hyacinth.",
+        "Main threats to biodiversity ('evil quartet'): habitat loss and fragmentation, over-exploitation, alien species invasion, and co-extinctions."
+      ]
+    },
+    {
+      "name": "Biodiversity Conservation and Protected Areas in India",
+      "points": [
+        "In situ conservation (in natural habitat): national parks, wildlife sanctuaries, biosphere reserves, sacred groves. Ex situ (outside habitat): zoos, botanical gardens, seed banks, gene banks, cryopreservation.",
+        "IUCN (headquarters Gland, Switzerland) publishes the Red List. Categories: Extinct, Extinct in the Wild, Critically Endangered, Endangered, Vulnerable, Near Threatened, Least Concern, Data Deficient, Not Evaluated. The three 'threatened' categories are CR, EN and VU.",
+        "National parks give the strictest protection: no grazing or private rights; in wildlife sanctuaries some regulated activities may be allowed. Both are notified under the Wildlife (Protection) Act, 1972.",
+        "India's first national park was Hailey National Park (1936), now Jim Corbett National Park, Uttarakhand.",
+        "Biosphere reserves have core, buffer and transition zones. India has 18; the first was Nilgiri (1986). They come under UNESCO's Man and the Biosphere (MAB) programme.",
+        "Project Tiger began in 1973 (at Corbett); the National Tiger Conservation Authority (NTCA) runs it. Project Elephant began in 1992. The tiger census is held every four years.",
+        "State associations: one-horned rhinoceros - Kaziranga (Assam); Asiatic lion - Gir (Gujarat); Sangai deer - Keibul Lamjao, the floating national park (Manipur); wild ass - Little Rann of Kutch; Great Indian Bustard - Rajasthan (Desert National Park).",
+        "The National Board for Wildlife is chaired by the Prime Minister; the Wildlife (Protection) Amendment Act, 2022 reduced the number of schedules to four and gave effect to CITES."
+      ]
+    },
+    {
+      "name": "Pollution: Air, Water, Soil and Noise",
+      "points": [
+        "Primary pollutants are emitted directly (CO, SO₂, NOx, particulates); secondary pollutants form in the air (ozone, PAN, smog).",
+        "Classical (London) smog = smoke + fog + SO₂ in cool, humid conditions; photochemical (Los Angeles) smog = NOx + hydrocarbons + sunlight, forming ozone and PAN.",
+        "Acid rain has pH below 5.6 and is caused by SO₂ and NOx forming sulphuric and nitric acid; it damages marble (as at the Taj Mahal).",
+        "India's National Air Quality Index (2014) tracks eight pollutants: PM10, PM2.5, NO₂, SO₂, CO, O₃, NH₃ and Pb, in six colour-coded categories.",
+        "Water quality: high BOD (biochemical oxygen demand) means high organic pollution and low dissolved oxygen. Eutrophication is nutrient enrichment (nitrates, phosphates) causing algal blooms.",
+        "Pollution diseases: Minamata - mercury; itai-itai - cadmium; blue baby syndrome (methaemoglobinaemia) - nitrates; blackfoot disease - arsenic; fluorosis - fluoride; plumbism - lead.",
+        "Noise is measured in decibels (dB). E-waste contains lead, mercury and cadmium. Bioremediation uses microbes to clean up pollutants.",
+        "Fly ash comes from thermal power plants; the main gas in the 1984 Bhopal disaster was methyl isocyanate (MIC)."
+      ]
+    },
+    {
+      "name": "Climate Change and Ozone Depletion",
+      "points": [
+        "Greenhouse gases: carbon dioxide, methane, nitrous oxide, water vapour, ozone and fluorinated gases (HFCs, PFCs, SF₆, NF₃). Nitrogen, oxygen and argon are not greenhouse gases.",
+        "Methane sources: paddy fields, cattle (enteric fermentation), wetlands, landfills. Its global warming potential is many times that of CO₂ over 100 years.",
+        "Effects of global warming: melting glaciers, sea-level rise, extreme weather, ocean acidification and coral bleaching.",
+        "The ozone layer lies in the stratosphere and absorbs ultraviolet radiation; its thickness is measured in Dobson units. It is depleted by CFCs, halons and other chlorine and bromine compounds. The ozone hole was first reported over Antarctica.",
+        "Trap: ground-level (tropospheric) ozone is a pollutant; stratospheric ozone is protective. CFCs are both ozone-depleting and greenhouse gases; HFCs do not deplete ozone but are strong greenhouse gases.",
+        "The IPCC (1988, set up by UNEP and WMO) assesses climate science; it shared the 2007 Nobel Peace Prize.",
+        "Carbon sequestration stores carbon in forests, soils or underground. Carbon credit: one credit = one tonne of CO₂ equivalent. Blue carbon is carbon stored in mangroves, seagrasses and salt marshes.",
+        "India's commitments announced at COP26 (Glasgow, 2021) include net-zero emissions by 2070 and 500 GW of non-fossil power capacity by 2030; later NDC updates may revise the details."
+      ]
+    },
+    {
+      "name": "International Conventions and Organisations",
+      "points": [
+        "Stockholm Conference, 1972: first UN conference on the human environment; led to UNEP (headquarters Nairobi) and World Environment Day (5 June).",
+        "Rio Earth Summit, 1992: produced Agenda 21, the UNFCCC (climate), the CBD (biodiversity) and paved the way for the UNCCD (desertification, 1994).",
+        "Climate: Kyoto Protocol (adopted 1997, in force 2005; binding targets for developed countries); Paris Agreement (2015; hold warming well below 2 °C and pursue 1.5 °C, through nationally determined contributions).",
+        "Ozone: Vienna Convention (1985) and Montreal Protocol (1987); the Kigali Amendment (2016) phases down HFCs. International Ozone Day is 16 September.",
+        "Biodiversity: CBD with the Cartagena Protocol (biosafety, 2000) and Nagoya Protocol (access and benefit sharing, 2010); the Kunming-Montreal Global Biodiversity Framework (2022) includes the '30 by 30' target.",
+        "Ramsar Convention (1971, Ramsar, Iran): wetlands of international importance; World Wetlands Day is 2 February. The Montreux Record lists Ramsar sites under threat.",
+        "CITES (1973, Washington): regulates international trade in endangered species. CMS (Bonn Convention, 1979): migratory species.",
+        "Chemicals and waste: Basel (1989, hazardous waste movement), Rotterdam (1998, prior informed consent), Stockholm (2001, persistent organic pollutants), Minamata (2013, mercury)."
+      ]
+    },
+    {
+      "name": "Environmental Laws and Institutions in India",
+      "points": [
+        "Constitution: Article 48A (Directive Principle: the State shall protect the environment, forests and wildlife) and Article 51A(g) (fundamental duty of citizens), both added by the 42nd Amendment, 1976. Article 21 has been read to include the right to a clean environment.",
+        "Key Acts: Wildlife (Protection) Act 1972; Water (Prevention and Control of Pollution) Act 1974; Forest (Conservation) Act 1980; Air (Prevention and Control of Pollution) Act 1981; Environment (Protection) Act 1986; Biological Diversity Act 2002; Forest Rights Act 2006; National Green Tribunal Act 2010.",
+        "The Environment (Protection) Act, 1986 is the umbrella law, passed after the Bhopal gas tragedy; EIA notifications and Coastal Regulation Zone rules are issued under it.",
+        "The Central Pollution Control Board (CPCB) was set up in 1974 under the Water Act; state boards work alongside it.",
+        "The National Green Tribunal (2010) has its principal bench in New Delhi and aims to dispose of cases within six months.",
+        "The National Biodiversity Authority is at Chennai; the Wildlife Institute of India and the Forest Survey of India are at Dehradun; the Botanical and Zoological Surveys of India are headquartered in Kolkata.",
+        "The India State of Forest Report is published every two years by the Forest Survey of India. Madhya Pradesh has the largest forest area; the National Forest Policy (1988) aims for 33% of land under forest or tree cover.",
+        "Movements: Chipko (1973, Uttarakhand; Sunderlal Bahuguna, Gaura Devi, Chandi Prasad Bhatt), Appiko (1983, Karnataka), Silent Valley (Kerala), Narmada Bachao Andolan (Medha Patkar), Bishnoi movement (Rajasthan, 1730, Amrita Devi)."
+      ]
+    },
+    {
+      "name": "Natural Resources, Energy and Sustainable Development",
+      "points": [
+        "Renewable resources: solar, wind, hydro, biomass, geothermal, tidal. Non-renewable: coal, petroleum, natural gas, nuclear fuels.",
+        "Sustainable development (Brundtland Report 'Our Common Future', 1987): meeting present needs without compromising the ability of future generations to meet theirs.",
+        "The 17 Sustainable Development Goals (2015-2030) replaced the 8 Millennium Development Goals.",
+        "The International Solar Alliance (launched 2015 by India and France) is headquartered at Gurugram, Haryana.",
+        "Biofuels: bioethanol from sugarcane molasses and grains; biodiesel from Jatropha and used cooking oil. Biogas is mainly methane.",
+        "Water conservation: rainwater harvesting; traditional systems include johads and baolis (Rajasthan, north India), kuls (Himachal Pradesh), bamboo drip irrigation (Meghalaya), and eris or tanks (Tamil Nadu).",
+        "Waste management follows the 3Rs: reduce, reuse, recycle. Composting and vermicomposting (earthworms) convert biodegradable waste into manure.",
+        "Soil conservation: contour ploughing, terrace farming, shelter belts, crop rotation and mulching. Desertification and soil erosion are worsened by deforestation and overgrazing."
+      ]
+    },
+    {
+      "name": "Wetlands, Mangroves, Coral Reefs and Forests of India",
+      "points": [
+        "Wetlands are transitional lands between terrestrial and aquatic systems and act as natural 'kidneys' and flood buffers. India's first Ramsar sites (1981) were Chilika Lake (Odisha) and Keoladeo National Park (Rajasthan). The total number of Indian Ramsar sites keeps rising: check the current count.",
+        "The Sundarbans (West Bengal and Bangladesh) is the largest mangrove forest in the world and the only mangrove habitat of the tiger. Mangroves have pneumatophores (breathing roots) and show vivipary.",
+        "Coral reefs are built by coral polyps living in symbiosis with zooxanthellae algae; they need warm, shallow, clear saline water. In India: Gulf of Kutch, Gulf of Mannar, Lakshadweep (atolls) and the Andaman and Nicobar Islands.",
+        "Coral bleaching occurs when stressed corals (warm water, pollution) expel their algae.",
+        "Forest types of India (Champion and Seth): tropical evergreen (Western Ghats, north-east, Andamans), tropical deciduous or monsoon forests (the most widespread), thorn forests, montane forests and mangroves.",
+        "Sacred groves are community-protected forest patches (Meghalaya, Western Ghats, Rajasthan's orans).",
+        "Estuaries, where rivers meet the sea, are among the most productive ecosystems; Chilika is the largest brackish water lagoon in India.",
+        "Important days: World Wetlands Day 2 February; World Wildlife Day 3 March; International Day of Forests 21 March; World Water Day 22 March; Earth Day 22 April; International Day for Biological Diversity 22 May; World Environment Day 5 June; International Tiger Day 29 July; Ozone Day 16 September."
+      ]
+    },
+    {
+      "name": "EVS for Teaching Exams (CTET and State TETs)",
+      "points": [
+        "At the primary stage (classes 3-5) EVS integrates science, social science and environmental education; in classes 1-2 it is taught through language and mathematics rather than as a separate subject.",
+        "The NCERT EVS syllabus is organised around six themes: Family and Friends (relationships, work and play, animals, plants), Food, Shelter, Water, Travel, and Things We Make and Do.",
+        "The approach is child-centred and thematic: start from the child's immediate environment and move from the known to the unknown, the concrete to the abstract, the local to the global.",
+        "Preferred methods: observation, discussion, field visits, surveys, simple experiments, projects, stories and group work, rather than rote learning of definitions.",
+        "EVS textbooks pose real-life questions and narratives to connect school learning with life outside and to respect diversity (of families, food, occupations).",
+        "Assessment should be continuous and based on observation, portfolios, projects and oral work, checking process skills (observing, classifying, questioning, experimenting) rather than recall alone.",
+        "Content facts often asked from NCERT EVS: animals' senses (ants follow smell trails, snakes sense vibrations, silkworm moths detect smell from far away, sloths sleep about 17 hours a day), regional houses (stilt houses in Assam, houseboats in Kashmir), and traditional water systems.",
+        "Maps and directions, festivals, crops and local foods, and community helpers are also recurring content areas."
+      ]
+    }
+  ],
+  "playlists": [],
+  "resources": [],
+  "questions": [
+    {
+      "q": "The 'ten per cent law' of energy transfer between trophic levels was proposed by:",
+      "options": ["A.G. Tansley", "Ernst Haeckel", "Raymond Lindeman", "Charles Elton"],
+      "answer": 2,
+      "explanation": "Lindeman (1942) stated that only about 10% of the energy at one trophic level is passed to the next. Tansley coined 'ecosystem' and Haeckel coined 'ecology'.",
+      "topic": "Food Chains, Energy Flow and Nutrient Cycles"
+    },
+    {
+      "q": "Which ecological pyramid is always upright?",
+      "options": ["Pyramid of numbers", "Pyramid of biomass", "Pyramid of energy", "None of these"],
+      "answer": 2,
+      "explanation": "Energy always decreases at each successive trophic level, so the pyramid of energy can never be inverted. Pyramids of numbers and biomass can be inverted in some ecosystems.",
+      "topic": "Food Chains, Energy Flow and Nutrient Cycles"
+    },
+    {
+      "q": "In a grassland food chain 'grass → grasshopper → frog → snake', the frog is a:",
+      "options": ["Producer", "Primary consumer", "Secondary consumer", "Tertiary consumer"],
+      "answer": 2,
+      "explanation": "Grass is the producer, the grasshopper (herbivore) is the primary consumer, the frog that eats it is the secondary consumer, and the snake is the tertiary consumer.",
+      "topic": "Food Chains, Energy Flow and Nutrient Cycles"
+    },
+    {
+      "q": "The transition zone between two adjacent ecosystems is called:",
+      "options": ["Ecotone", "Ecological niche", "Biome", "Ecotype"],
+      "answer": 0,
+      "explanation": "An ecotone is the zone of junction between two ecosystems, such as a mangrove or estuary; it often has more species than either side (edge effect).",
+      "topic": "Ecology and Ecosystem Basics"
+    },
+    {
+      "q": "How many of the world's recognised biodiversity hotspots include Indian territory?",
+      "options": ["2", "3", "4", "6"],
+      "answer": 2,
+      "explanation": "Four: the Himalaya, the Western Ghats and Sri Lanka, Indo-Burma, and Sundaland (which includes the Nicobar Islands).",
+      "topic": "Biomes and Biodiversity"
+    },
+    {
+      "q": "Which of the following is an example of in situ conservation?",
+      "options": ["Seed bank", "Zoological park", "National park", "Botanical garden"],
+      "answer": 2,
+      "explanation": "In situ conservation protects species in their natural habitat (national parks, sanctuaries, biosphere reserves). Seed banks, zoos and botanical gardens are ex situ methods.",
+      "topic": "Biodiversity Conservation and Protected Areas in India"
+    },
+    {
+      "q": "India's first national park, established in 1936, is now known as:",
+      "options": ["Kaziranga National Park", "Jim Corbett National Park", "Kanha National Park", "Gir National Park"],
+      "answer": 1,
+      "explanation": "It was set up as Hailey National Park in 1936 in present-day Uttarakhand and later renamed Jim Corbett National Park. Project Tiger was launched there in 1973.",
+      "topic": "Biodiversity Conservation and Protected Areas in India"
+    },
+    {
+      "q": "Minamata disease is caused by poisoning from:",
+      "options": ["Lead", "Cadmium", "Arsenic", "Mercury"],
+      "answer": 3,
+      "explanation": "Minamata disease (Japan) resulted from methylmercury in fish. Cadmium causes itai-itai and arsenic causes blackfoot disease.",
+      "topic": "Pollution: Air, Water, Soil and Noise"
+    },
+    {
+      "q": "A high biochemical oxygen demand (BOD) value of a water sample indicates:",
+      "options": ["Very clean water", "High organic pollution", "High dissolved oxygen", "High salinity"],
+      "answer": 1,
+      "explanation": "BOD is the oxygen microbes need to decompose organic matter. More organic waste means a higher BOD and less dissolved oxygen for aquatic life.",
+      "topic": "Pollution: Air, Water, Soil and Noise"
+    },
+    {
+      "q": "Which of the following is NOT a greenhouse gas?",
+      "options": ["Carbon dioxide", "Methane", "Nitrous oxide", "Nitrogen"],
+      "answer": 3,
+      "explanation": "Nitrogen (N₂), the most abundant gas in the atmosphere, does not absorb infrared radiation. Nitrous oxide (N₂O) is a greenhouse gas.",
+      "topic": "Climate Change and Ozone Depletion"
+    },
+    {
+      "q": "The ozone layer that shields the Earth from ultraviolet radiation is located mainly in the:",
+      "options": ["Troposphere", "Stratosphere", "Mesosphere", "Thermosphere"],
+      "answer": 1,
+      "explanation": "Most atmospheric ozone lies in the stratosphere, roughly 15-35 km above the surface.",
+      "topic": "Climate Change and Ozone Depletion"
+    },
+    {
+      "q": "The Montreal Protocol (1987) deals with:",
+      "options": ["Trade in endangered species", "Conservation of wetlands", "Substances that deplete the ozone layer", "Movement of hazardous waste"],
+      "answer": 2,
+      "explanation": "The Montreal Protocol phases out ozone-depleting substances such as CFCs. CITES covers trade in endangered species, Ramsar covers wetlands and Basel covers hazardous waste.",
+      "topic": "International Conventions and Organisations"
+    },
+    {
+      "q": "The Ramsar Convention is related to the conservation of:",
+      "options": ["Deserts", "Wetlands", "Coral reefs", "Mountains"],
+      "answer": 1,
+      "explanation": "The Convention on Wetlands was signed at Ramsar, Iran, in 1971. World Wetlands Day is observed on 2 February.",
+      "topic": "International Conventions and Organisations"
+    },
+    {
+      "q": "The National Green Tribunal (NGT) of India was established in:",
+      "options": ["1986", "2002", "2006", "2010"],
+      "answer": 3,
+      "explanation": "The NGT was set up under the National Green Tribunal Act, 2010 for speedy disposal of environmental cases. 1986 is the year of the Environment (Protection) Act and 2002 that of the Biological Diversity Act.",
+      "topic": "Environmental Laws and Institutions in India"
+    },
+    {
+      "q": "According to the NCERT approach to EVS at the primary stage, which activity is most appropriate for teaching the theme 'Water'?",
+      "options": ["Asking children to memorise the definition of the water cycle", "Dictating notes on sources of water", "Asking children to survey and discuss how water is collected, used and wasted in their homes and neighbourhood", "Giving a written test on the chemical formula of water"],
+      "answer": 2,
+      "explanation": "Primary EVS is child-centred and starts from the child's own environment: surveys, observation and discussion build understanding better than rote memorisation.",
+      "topic": "EVS for Teaching Exams (CTET and State TETs)"
+    }
+  ]
+}

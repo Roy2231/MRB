@@ -1,0 +1,360 @@
+{
+  "slug": "indian-polity",
+  "name": "Indian Polity",
+  "description": "The Constitution of India and the working of the Union, state and local governments, as asked in SSC, railway, banking and defence exams. Articles, amendments and schedules account for most questions.",
+  "topics": [
+    {
+      "name": "Making of the Constitution",
+      "points": [
+        "The Constituent Assembly was set up in 1946 under the Cabinet Mission Plan. Its first meeting was on 9 December 1946 with Sachchidananda Sinha as temporary president; Rajendra Prasad was elected president on 11 December.",
+        "Jawaharlal Nehru moved the Objectives Resolution on 13 December 1946; it later became the basis of the Preamble.",
+        "The Drafting Committee was set up on 29 August 1947 with B. R. Ambedkar as chairman. B. N. Rau was the constitutional adviser.",
+        "The Constitution was adopted on 26 November 1949 and came fully into force on 26 January 1950. The task took 2 years, 11 months and 18 days.",
+        "The original Constitution had 395 articles, 22 parts and 8 schedules; there are now 12 schedules.",
+        "The Government of India Act 1935 is the largest single source of the Constitution.",
+        "The Assembly adopted the national flag on 22 July 1947 and the national anthem and song on 24 January 1950."
+      ]
+    },
+    {
+      "name": "Sources, Preamble and Salient Features",
+      "points": [
+        "From Britain: parliamentary government, rule of law, single citizenship, writs, bicameralism. From the USA: Fundamental Rights, judicial review, independence of the judiciary, impeachment of the President.",
+        "From Ireland: Directive Principles, method of electing the President, nomination to the Rajya Sabha. From Canada: federation with a strong Centre, residuary powers with the Centre.",
+        "From Australia: Concurrent List, joint sitting. From Germany (Weimar): suspension of Fundamental Rights during emergency. From the USSR: Fundamental Duties. From South Africa: procedure for amendment.",
+        "The Preamble declares India a Sovereign, Socialist, Secular, Democratic Republic and secures Justice, Liberty, Equality and Fraternity.",
+        "The words 'Socialist', 'Secular' and 'Integrity' were added by the 42nd Amendment (1976), the only time the Preamble has been amended.",
+        "Kesavananda Bharati case (1973): the Preamble is part of the Constitution and Parliament cannot alter the 'basic structure'.",
+        "India is federal in form with a unitary bias: single Constitution, single citizenship, integrated judiciary, all-India services and emergency powers."
+      ]
+    },
+    {
+      "name": "Fundamental Rights",
+      "points": [
+        "Part III, Articles 12–35. Six groups: Right to Equality (14–18), Right to Freedom (19–22), Right against Exploitation (23–24), Freedom of Religion (25–28), Cultural and Educational Rights (29–30), Right to Constitutional Remedies (32).",
+        "Article 14 — equality before law; 15 — no discrimination on grounds of religion, race, caste, sex or place of birth; 16 — equal opportunity in public employment; 17 — abolition of untouchability; 18 — abolition of titles.",
+        "Article 19 guarantees six freedoms (speech, assembly, association, movement, residence, profession). Article 21 — life and personal liberty; 21A — free and compulsory education for ages 6–14 (86th Amendment, 2002).",
+        "Articles 23 and 24 prohibit human trafficking, forced labour and the employment of children below 14 in factories and hazardous work.",
+        "Article 32 was called the 'heart and soul' of the Constitution by Ambedkar. Writs: habeas corpus, mandamus, prohibition, certiorari, quo warranto. High Courts issue writs under Article 226.",
+        "The Right to Property was removed from the Fundamental Rights by the 44th Amendment (1978) and is now a legal right under Article 300A.",
+        "Articles 15, 16, 19, 29 and 30 are available only to citizens.",
+        "During a national emergency Article 19 is automatically suspended (on grounds of war or external aggression); Articles 20 and 21 can never be suspended."
+      ]
+    },
+    {
+      "name": "Directive Principles and Fundamental Duties",
+      "points": [
+        "Directive Principles of State Policy: Part IV, Articles 36–51; they are not enforceable by courts but are fundamental in the governance of the country.",
+        "Key articles: 39A — free legal aid; 40 — village panchayats; 44 — uniform civil code; 45 — early childhood care and education; 48A — protection of the environment; 50 — separation of the judiciary from the executive; 51 — international peace.",
+        "Fundamental Duties: Part IVA, Article 51A, added by the 42nd Amendment (1976) on the recommendation of the Swaran Singh Committee.",
+        "There were 10 duties originally; the 11th (to provide opportunities for education to a child aged 6–14) was added by the 86th Amendment (2002).",
+        "Fundamental Duties apply only to citizens and are not directly enforceable by courts.",
+        "Fundamental Rights are justiciable and largely negative (limits on the State); Directive Principles are non-justiciable and positive (directions to the State)."
+      ]
+    },
+    {
+      "name": "President and Vice-President",
+      "points": [
+        "The President (Article 52) is elected by an electoral college of the elected members of both Houses of Parliament and of the Legislative Assemblies of the states, Delhi and Puducherry, by proportional representation with a single transferable vote.",
+        "Qualifications: citizen of India, at least 35 years old, qualified to be a member of the Lok Sabha. Term: 5 years; eligible for re-election. The oath is administered by the Chief Justice of India.",
+        "Impeachment (Article 61): for 'violation of the Constitution'; can start in either House and needs a two-thirds majority of the total membership of each House.",
+        "Powers: pardon (Article 72), ordinances when Parliament is not in session (Article 123), and seeking the Supreme Court's advisory opinion (Article 143).",
+        "Emergency provisions: national emergency (Article 352), President's Rule in a state (Article 356), financial emergency (Article 360, never proclaimed).",
+        "Veto: absolute, suspensive and pocket veto; the President cannot withhold assent to a constitutional amendment bill.",
+        "The Vice-President is elected by members of both Houses (including nominated members), is ex-officio Chairman of the Rajya Sabha, and is removed by a Rajya Sabha resolution agreed to by the Lok Sabha."
+      ]
+    },
+    {
+      "name": "Prime Minister and Council of Ministers",
+      "points": [
+        "Article 74: a Council of Ministers headed by the Prime Minister aids and advises the President, who acts on that advice.",
+        "Article 75: the Prime Minister is appointed by the President; other ministers are appointed on the Prime Minister's advice; the Council is collectively responsible to the Lok Sabha.",
+        "The total number of ministers cannot exceed 15% of the strength of the Lok Sabha (91st Amendment, 2003).",
+        "A minister who is not a member of either House must become one within six months.",
+        "Three ranks: Cabinet Ministers, Ministers of State and Deputy Ministers. The word 'Cabinet' entered the Constitution (Article 352) through the 44th Amendment.",
+        "The Attorney General (Article 76) is the first law officer of the Union and can take part in the proceedings of Parliament without a vote."
+      ]
+    },
+    {
+      "name": "Parliament",
+      "points": [
+        "Parliament consists of the President, the Rajya Sabha and the Lok Sabha (Article 79).",
+        "Lok Sabha: 543 elected seats at present; term 5 years; minimum age 25. Nomination of Anglo-Indian members ended with the 104th Amendment.",
+        "Rajya Sabha: maximum 250 members, of whom 12 are nominated by the President; present strength 245; a permanent House with one-third of members retiring every two years; term 6 years; minimum age 30.",
+        "Money Bill (Article 110): introduced only in the Lok Sabha on the President's recommendation; the Rajya Sabha must return it within 14 days; the Speaker's decision on whether a bill is a Money Bill is final.",
+        "Joint sitting (Article 108) is presided over by the Speaker; it is not available for Money Bills or constitutional amendment bills.",
+        "The gap between two sessions cannot exceed six months. The quorum is one-tenth of the total membership of the House.",
+        "Question Hour is normally the first hour of a sitting; Zero Hour follows it and is not mentioned in the Rules of Procedure.",
+        "The 106th Amendment (2023) provides for one-third reservation for women in the Lok Sabha and state assemblies, to take effect after the next delimitation."
+      ]
+    },
+    {
+      "name": "Judiciary",
+      "points": [
+        "The Supreme Court (Article 124) came into being on 26 January 1950, replacing the Federal Court. Sanctioned strength: the Chief Justice of India and 33 other judges.",
+        "Supreme Court judges retire at 65 and High Court judges at 62.",
+        "A judge is removed by an order of the President after an address by each House, supported by a majority of the total membership and two-thirds of members present and voting, on the ground of proved misbehaviour or incapacity.",
+        "Jurisdiction: original (Article 131), writ (Article 32), appellate, advisory (Article 143). The Supreme Court is a court of record (Article 129) and can review its own judgments (Article 137).",
+        "Judicial review lets courts strike down laws that violate the Constitution. Public interest litigation was pioneered in India by Justices P. N. Bhagwati and V. R. Krishna Iyer.",
+        "High Courts (Article 214): there are 25 High Courts; a common High Court can serve two or more states. High Courts supervise subordinate courts under Article 227."
+      ]
+    },
+    {
+      "name": "State Government",
+      "points": [
+        "The Governor (Article 153) is appointed by the President (Article 155) and holds office during the President's pleasure; minimum age 35.",
+        "The Governor can grant pardons (Article 161) and issue ordinances (Article 213), and can reserve a bill for the President's consideration (Article 200).",
+        "The Chief Minister is appointed by the Governor (Article 164); the Council of Ministers is collectively responsible to the Legislative Assembly.",
+        "A Legislative Assembly has between 60 and 500 members, with a few smaller states as exceptions. Six states have a Legislative Council: Uttar Pradesh, Bihar, Maharashtra, Karnataka, Andhra Pradesh and Telangana.",
+        "A Legislative Council can be created or abolished by Parliament if the state assembly passes a resolution by a special majority (Article 169).",
+        "The Advocate General (Article 165) is the highest law officer of a state.",
+        "Seventh Schedule: the Union List, State List and Concurrent List divide law-making powers; residuary powers lie with Parliament (Article 248)."
+      ]
+    },
+    {
+      "name": "Local Self-Government",
+      "points": [
+        "The Balwant Rai Mehta Committee (1957) recommended three-tier Panchayati Raj; Rajasthan was the first state to adopt it, at Nagaur on 2 October 1959.",
+        "The Ashok Mehta Committee (1977) recommended a two-tier system.",
+        "73rd Amendment (1992): added Part IX (Articles 243–243O) and the Eleventh Schedule with 29 subjects; in force from 24 April 1993.",
+        "74th Amendment (1992): added Part IXA on municipalities and the Twelfth Schedule with 18 subjects.",
+        "Features: five-year term, direct elections, not less than one-third of seats reserved for women, minimum age of 21 to contest.",
+        "State Election Commission (Article 243K) conducts local body elections; State Finance Commission (Article 243I) is constituted every five years.",
+        "The Gram Sabha consists of all registered voters of a village and is the foundation of the Panchayati Raj system."
+      ]
+    },
+    {
+      "name": "Constitutional and Other Bodies",
+      "points": [
+        "Election Commission of India (Article 324): conducts elections to Parliament, state legislatures and the offices of President and Vice-President.",
+        "Comptroller and Auditor General (Article 148): audits the accounts of the Union and the states; term of 6 years or up to age 65.",
+        "Union Public Service Commission (Article 315): members serve for 6 years or up to age 65.",
+        "Finance Commission (Article 280): constituted by the President every five years to recommend the sharing of taxes between the Centre and the states.",
+        "GST Council (Article 279A) is chaired by the Union Finance Minister. National Commissions: Scheduled Castes (Article 338), Scheduled Tribes (338A), Backward Classes (338B).",
+        "Statutory or executive bodies, not constitutional: NITI Aayog (2015, by a Cabinet resolution), National Human Rights Commission (1993 Act), Central Vigilance Commission, Central Information Commission, Lokpal.",
+        "A constitutional body is created by the Constitution itself; a statutory body is created by an Act of Parliament."
+      ]
+    },
+    {
+      "name": "Amendments and Schedules",
+      "points": [
+        "Article 368 lays down the amendment procedure: some provisions need a special majority of Parliament, and some also need ratification by at least half of the state legislatures.",
+        "1st (1951) — added the Ninth Schedule; 7th (1956) — reorganisation of states; 42nd (1976) — the 'mini-Constitution'; 44th (1978) — reversed many changes of the 42nd and removed the right to property from Part III.",
+        "52nd (1985) — anti-defection law and the Tenth Schedule; 61st (1989) — voting age lowered from 21 to 18; 73rd and 74th (1992) — local bodies; 86th (2002) — right to education.",
+        "101st (2016) — Goods and Services Tax; 102nd (2018) — constitutional status for the National Commission for Backward Classes; 103rd (2019) — 10% reservation for economically weaker sections.",
+        "Schedules: First — states and union territories; Second — salaries; Third — oaths; Fourth — Rajya Sabha seats; Fifth — scheduled areas; Sixth — tribal areas of Assam, Meghalaya, Tripura and Mizoram.",
+        "Seventh — Union, State and Concurrent Lists; Eighth — 22 languages; Ninth — land reform and other protected laws; Tenth — anti-defection; Eleventh — panchayats; Twelfth — municipalities.",
+        "Education and forests were moved from the State List to the Concurrent List by the 42nd Amendment."
+      ]
+    }
+  ],
+  "playlists": [
+    {
+      "title": "Polity",
+      "channel": "Parmar SSC",
+      "channelUrl": "https://www.youtube.com/@parmarssc",
+      "playlistId": "PLbQjvOjgnKR0dZp_bY2DX1FfG-yMD2olJ",
+      "language": "Hindi",
+      "note": "SSC-level polity revision series from the Parmar GK series."
+    },
+    {
+      "title": "Complete Polity for UPSC 2026",
+      "channel": "StudyIQ IAS",
+      "channelUrl": "https://www.youtube.com/channel/UCrC8mOqJQpoB7NuIMKIS6rQ",
+      "playlistId": "PLpuxPG4TUOR4Q3Xl7Bq28Dy8wOWHp0C8J",
+      "language": "Hinglish",
+      "videoCount": 53,
+      "note": "Full polity course by Prashant Tiwari, from the making of the Constitution to Panchayati Raj; UPSC depth."
+    }
+  ],
+  "resources": [
+    {
+      "title": "NCERT textbooks (Classes I–XII), free PDFs",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Political science textbooks: 'Democratic Politics' (Classes 9–10) and 'Indian Constitution at Work' (Class 11)."
+    }
+  ],
+  "questions": [
+    {
+      "q": "Who was the chairman of the Drafting Committee of the Constituent Assembly?",
+      "options": [
+        "Rajendra Prasad",
+        "B. R. Ambedkar",
+        "Jawaharlal Nehru",
+        "B. N. Rau"
+      ],
+      "answer": 1,
+      "explanation": "B. R. Ambedkar chaired the Drafting Committee set up on 29 August 1947. Rajendra Prasad was president of the Assembly and B. N. Rau its constitutional adviser.",
+      "topic": "Making of the Constitution"
+    },
+    {
+      "q": "The Directive Principles of State Policy were borrowed from the constitution of:",
+      "options": [
+        "Ireland",
+        "USA",
+        "Canada",
+        "Australia"
+      ],
+      "answer": 0,
+      "explanation": "The Directive Principles were taken from the Irish Constitution.",
+      "topic": "Sources, Preamble and Salient Features"
+    },
+    {
+      "q": "Which of these words was NOT added to the Preamble by the 42nd Amendment?",
+      "options": [
+        "Socialist",
+        "Secular",
+        "Integrity",
+        "Republic"
+      ],
+      "answer": 3,
+      "explanation": "The 42nd Amendment (1976) added 'Socialist', 'Secular' and 'Integrity'. 'Republic' was in the original Preamble.",
+      "topic": "Sources, Preamble and Salient Features"
+    },
+    {
+      "q": "Which Article of the Constitution abolishes untouchability?",
+      "options": [
+        "Article 14",
+        "Article 15",
+        "Article 17",
+        "Article 21"
+      ],
+      "answer": 2,
+      "explanation": "Article 17 abolishes untouchability and forbids its practice in any form.",
+      "topic": "Fundamental Rights"
+    },
+    {
+      "q": "By which amendment did the Right to Property cease to be a Fundamental Right?",
+      "options": [
+        "42nd",
+        "44th",
+        "52nd",
+        "61st"
+      ],
+      "answer": 1,
+      "explanation": "The 44th Amendment (1978) removed it from Part III and made it a legal right under Article 300A.",
+      "topic": "Fundamental Rights"
+    },
+    {
+      "q": "Which writ literally means 'to have the body'?",
+      "options": [
+        "Habeas corpus",
+        "Certiorari",
+        "Mandamus",
+        "Quo warranto"
+      ],
+      "answer": 0,
+      "explanation": "Habeas corpus orders a person who has detained another to produce the detainee before the court.",
+      "topic": "Fundamental Rights"
+    },
+    {
+      "q": "The Fundamental Duties were added on the recommendation of which committee?",
+      "options": [
+        "Ashok Mehta Committee",
+        "Balwant Rai Mehta Committee",
+        "Sarkaria Commission",
+        "Swaran Singh Committee"
+      ],
+      "answer": 3,
+      "explanation": "The Swaran Singh Committee recommended them and they were added by the 42nd Amendment in 1976.",
+      "topic": "Directive Principles and Fundamental Duties"
+    },
+    {
+      "q": "Which Article lays down the procedure for the impeachment of the President?",
+      "options": [
+        "Article 56",
+        "Article 72",
+        "Article 61",
+        "Article 123"
+      ],
+      "answer": 2,
+      "explanation": "Article 61 provides for impeachment for violation of the Constitution. Article 72 deals with pardons and Article 123 with ordinances.",
+      "topic": "President and Vice-President"
+    },
+    {
+      "q": "A Money Bill is defined in which Article of the Constitution?",
+      "options": [
+        "Article 108",
+        "Article 110",
+        "Article 112",
+        "Article 123"
+      ],
+      "answer": 1,
+      "explanation": "Article 110 defines a Money Bill; Article 108 deals with joint sittings and Article 112 with the Annual Financial Statement.",
+      "topic": "Parliament"
+    },
+    {
+      "q": "What is the maximum permissible gap between two sessions of Parliament?",
+      "options": [
+        "Six months",
+        "Four months",
+        "Three months",
+        "One year"
+      ],
+      "answer": 0,
+      "explanation": "Under Article 85 not more than six months may pass between the last sitting of one session and the first sitting of the next.",
+      "topic": "Parliament"
+    },
+    {
+      "q": "At what age does a judge of the Supreme Court retire?",
+      "options": [
+        "60 years",
+        "62 years",
+        "70 years",
+        "65 years"
+      ],
+      "answer": 3,
+      "explanation": "Supreme Court judges retire at 65; High Court judges retire at 62.",
+      "topic": "Judiciary"
+    },
+    {
+      "q": "The Eleventh Schedule of the Constitution lists how many subjects for panchayats?",
+      "options": [
+        "18",
+        "22",
+        "29",
+        "97"
+      ],
+      "answer": 2,
+      "explanation": "The Eleventh Schedule, added by the 73rd Amendment, has 29 subjects; the Twelfth Schedule has 18 for municipalities.",
+      "topic": "Local Self-Government"
+    },
+    {
+      "q": "The Finance Commission is constituted under which Article?",
+      "options": [
+        "Article 148",
+        "Article 280",
+        "Article 315",
+        "Article 324"
+      ],
+      "answer": 1,
+      "explanation": "Article 280 provides for the Finance Commission. Article 148 concerns the CAG, 315 the Public Service Commissions and 324 the Election Commission.",
+      "topic": "Constitutional and Other Bodies"
+    },
+    {
+      "q": "Which constitutional amendment lowered the voting age from 21 to 18 years?",
+      "options": [
+        "61st",
+        "44th",
+        "52nd",
+        "42nd"
+      ],
+      "answer": 0,
+      "explanation": "The 61st Amendment (1989) amended Article 326 to lower the voting age to 18.",
+      "topic": "Amendments and Schedules"
+    },
+    {
+      "q": "The anti-defection provisions are contained in which Schedule?",
+      "options": [
+        "Eighth",
+        "Ninth",
+        "Twelfth",
+        "Tenth"
+      ],
+      "answer": 3,
+      "explanation": "The Tenth Schedule was added by the 52nd Amendment in 1985.",
+      "topic": "Amendments and Schedules"
+    }
+  ]
+}

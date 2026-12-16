@@ -1,12 +1,13 @@
 import type { Metadata, Viewport } from "next";
-import { Fraunces, Plus_Jakarta_Sans } from "next/font/google";
+import { DM_Mono, DM_Sans, Outfit } from "next/font/google";
 import "./globals.css";
 import Shell, { type NavCategory, type SearchItem } from "@/components/Shell";
 import { examsIn, getCategories, getExams, getSubjects, subjectColor } from "@/lib/data";
 import { site } from "@/lib/site";
 
-const body = Plus_Jakarta_Sans({ variable: "--font-body", subsets: ["latin"] });
-const heading = Fraunces({ variable: "--font-heading", subsets: ["latin"] });
+const body = DM_Sans({ variable: "--font-body", subsets: ["latin"] });
+const heading = Outfit({ variable: "--font-heading", subsets: ["latin"] });
+const code = DM_Mono({ variable: "--font-code", subsets: ["latin"], weight: ["400", "500"] });
 
 export const metadata: Metadata = {
   title: { default: `${site.name}: ${site.tagline}`, template: `%s | ${site.name}` },
@@ -14,8 +15,8 @@ export const metadata: Metadata = {
 };
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
-    { media: "(prefers-color-scheme: dark)", color: "#0a1022" },
+    { media: "(prefers-color-scheme: light)", color: "#f4f6fa" },
+    { media: "(prefers-color-scheme: dark)", color: "#0f1424" },
   ],
 };
 
@@ -39,7 +40,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       title: e.name,
       sub: e.fullName,
       kind: "Exam" as const,
-      color: colorOf[e.category] ?? "amber",
+      color: colorOf[e.category] ?? "lilac",
       keywords: `${e.name} ${e.fullName} ${e.conductingBody}`.toLowerCase(),
     })),
     ...getSubjects().map((s) => ({
@@ -63,7 +64,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html
       lang="en"
-      className={`${body.variable} ${heading.variable} antialiased`}
+      className={`${body.variable} ${heading.variable} ${code.variable} antialiased`}
       suppressHydrationWarning
     >
       <head>

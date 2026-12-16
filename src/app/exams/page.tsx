@@ -17,12 +17,12 @@ export default function ExamsPage() {
     fullName: e.fullName,
     conductingBody: e.conductingBody,
     category: e.category,
-    color: by[e.category]?.color ?? "amber",
+    color: by[e.category]?.color ?? "lilac",
     icon: by[e.category]?.icon ?? "book",
   }));
   return (
     <div>
-      <h1 className="text-4xl font-semibold md:text-5xl">All exams</h1>
+      <h1 className="text-4xl font-extrabold md:text-5xl">All exams</h1>
       <p className="mt-3 mb-8 max-w-2xl text-ink-2">
         Open an exam for its pattern, syllabus, subject-wise playlists, notes, official papers and practice questions.
       </p>

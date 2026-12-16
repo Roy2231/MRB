@@ -1,0 +1,408 @@
+{
+  "slug": "quantitative-aptitude",
+  "name": "Quantitative Aptitude",
+  "description": "Arithmetic, algebra, geometry, trigonometry and data interpretation as tested in SSC, banking, railway and defence exams. Speed comes from knowing the standard formulas and practising timed questions.",
+  "topics": [
+    {
+      "name": "Number System, HCF and LCM",
+      "points": [
+        "Divisibility: by 3 or 9 if the digit sum is divisible by 3 or 9; by 4 if the last two digits are; by 8 if the last three digits are; by 11 if (sum of digits in odd places − sum in even places) is 0 or a multiple of 11.",
+        "Product of two numbers = HCF × LCM. This holds for two numbers only, not three.",
+        "HCF of fractions = HCF of numerators ÷ LCM of denominators; LCM of fractions = LCM of numerators ÷ HCF of denominators.",
+        "Unit digits repeat in cycles: 2, 3, 7, 8 have a cycle of 4; 4 and 9 a cycle of 2; 0, 1, 5, 6 never change.",
+        "If N = a^p × b^q × c^r (prime factors), the number of factors is (p+1)(q+1)(r+1).",
+        "Sum of first n natural numbers = n(n+1)/2; of their squares = n(n+1)(2n+1)/6; of their cubes = [n(n+1)/2]².",
+        "Remainders: find the smallest power that leaves remainder 1 (e.g. 2³ = 8 leaves 1 on division by 7) and reduce the exponent.",
+        "Trap: 1 is neither prime nor composite; 2 is the only even prime."
+      ]
+    },
+    {
+      "name": "Percentages",
+      "points": [
+        "x% of y = y% of x. Learn fraction equivalents: 12.5% = 1/8, 16.67% = 1/6, 20% = 1/5, 25% = 1/4, 33.33% = 1/3, 37.5% = 3/8.",
+        "Successive changes of a% and b% give a net change of a + b + ab/100 % (use negative signs for decreases).",
+        "If a price rises by r%, consumption must fall by r/(100 + r) × 100% to keep expenditure unchanged; if the price falls by r%, consumption can rise by r/(100 − r) × 100%.",
+        "If A is r% more than B, then B is r/(100 + r) × 100% less than A.",
+        "Percentage change = (new − old)/old × 100. The base is always the original value.",
+        "An increase of x% followed by a decrease of x% gives a net loss of x²/100 %.",
+        "Trap: percentage points are not percentages. A rise from 10% to 12% is 2 percentage points but a 20% increase."
+      ]
+    },
+    {
+      "name": "Profit, Loss and Discount",
+      "points": [
+        "Profit % and loss % are always calculated on cost price (CP) unless the question says otherwise; discount % is always on marked price (MP).",
+        "SP = CP × (100 + profit%)/100 = MP × (100 − discount%)/100.",
+        "Successive discounts of a% and b% equal a single discount of a + b − ab/100 %.",
+        "If two articles are sold at the same SP, one at x% profit and the other at x% loss, there is always a net loss of x²/100 %.",
+        "CP of x articles = SP of y articles: profit % = (x − y)/y × 100.",
+        "Dishonest dealer using false weight: gain % = error/(true weight − error) × 100.",
+        "Markup % and discount % link: MP/CP = (100 + profit%)/(100 − discount%)."
+      ]
+    },
+    {
+      "name": "Simple and Compound Interest",
+      "points": [
+        "SI = P × R × T/100. Amount = P + SI.",
+        "CI amount = P(1 + R/100)^T. For half-yearly compounding use rate R/2 and time 2T; for quarterly use R/4 and 4T.",
+        "Difference between CI and SI for 2 years = P(R/100)²; for 3 years = P(R/100)²(3 + R/100).",
+        "A sum doubles at simple interest in 100/R years. Under compound interest the 'rule of 72' gives roughly 72/R years.",
+        "If a sum becomes n times in t years at CI, it becomes n^k times in kt years.",
+        "Equal annual instalment x for a loan P at CI for 2 years: P = x/(1 + r) + x/(1 + r)², with r = R/100.",
+        "Trap: SI is the same every year; CI for each year is calculated on the previous year's amount."
+      ]
+    },
+    {
+      "name": "Ratio, Proportion, Mixture and Partnership",
+      "points": [
+        "If a : b = c : d then ad = bc. Mean proportional of a and b is √(ab); third proportional of a and b is b²/a.",
+        "To combine a : b and b : c, make the b terms equal before joining them into a : b : c.",
+        "Alligation: (quantity of cheaper)/(quantity of dearer) = (dearer price − mean price)/(mean price − cheaper price).",
+        "Repeated replacement: quantity of original liquid left = initial × (1 − x/V)^n, where x is replaced n times from volume V.",
+        "Partnership: profit is shared in the ratio of capital × time for each partner.",
+        "When only one ingredient is added (say water), the quantity of the other ingredient (milk) stays fixed; use that to set up the equation."
+      ]
+    },
+    {
+      "name": "Average and Ages",
+      "points": [
+        "Average = sum of observations ÷ number of observations. Average of an arithmetic progression = (first + last)/2.",
+        "If every observation is increased (or multiplied) by k, the average increases (or is multiplied) by k.",
+        "When a new member joins and the average changes: new value = new average ± (change in average × old count), or simply compare the old and new totals.",
+        "Average speed for equal distances at speeds a and b = 2ab/(a + b), not (a + b)/2.",
+        "Average of first n natural numbers = (n + 1)/2; of first n even numbers = n + 1; of first n odd numbers = n.",
+        "Ages: the difference between two ages never changes; the ratio does. Write present ages as multiples of the ratio and add or subtract years on both."
+      ]
+    },
+    {
+      "name": "Time and Work, Pipes and Cisterns",
+      "points": [
+        "If A finishes a job in a days, A's one-day work is 1/a. A and B together take ab/(a + b) days.",
+        "LCM method: take total work = LCM of the given days; efficiency = total work ÷ days. It avoids fractions.",
+        "Men × days × hours ÷ work is constant: M1 D1 H1 / W1 = M2 D2 H2 / W2.",
+        "Efficiency and time are inversely proportional: if A is twice as efficient as B, A takes half the time.",
+        "Wages are shared in the ratio of work done (efficiency × days worked).",
+        "Pipes: treat an outlet or leak as negative work. Net rate = sum of inlet rates − sum of outlet rates.",
+        "Trap: when workers leave or join midway, calculate the work completed up to that point first."
+      ]
+    },
+    {
+      "name": "Time, Speed and Distance",
+      "points": [
+        "Distance = speed × time. 1 km/h = 5/18 m/s and 1 m/s = 18/5 km/h.",
+        "Relative speed: add the speeds for opposite directions, subtract for the same direction.",
+        "A train crossing a pole covers its own length; crossing a platform or another train it covers the sum of the two lengths.",
+        "Boats: downstream speed = b + s, upstream speed = b − s; boat speed b = (down + up)/2, stream speed s = (down − up)/2.",
+        "For the same distance, speed and time are inversely proportional: if speed becomes a/b of the original, time becomes b/a.",
+        "Circular track of length L: two runners meet every L/(relative speed) seconds; they meet at the starting point after the LCM of their lap times.",
+        "Races: 'A beats B by x m' means that when A finishes, B is x m behind."
+      ]
+    },
+    {
+      "name": "Algebra",
+      "points": [
+        "(a ± b)² = a² ± 2ab + b²; a² − b² = (a + b)(a − b); (a + b)² − (a − b)² = 4ab.",
+        "a³ ± b³ = (a ± b)(a² ∓ ab + b²); (a ± b)³ = a³ ± b³ ± 3ab(a ± b).",
+        "a³ + b³ + c³ − 3abc = (a + b + c)(a² + b² + c² − ab − bc − ca). If a + b + c = 0 then a³ + b³ + c³ = 3abc.",
+        "If x + 1/x = k then x² + 1/x² = k² − 2 and x³ + 1/x³ = k³ − 3k.",
+        "Quadratic ax² + bx + c = 0: sum of roots = −b/a, product of roots = c/a, discriminant D = b² − 4ac (D ≥ 0 for real roots).",
+        "Laws of indices: a^m × a^n = a^(m+n); (a^m)^n = a^(mn); a⁰ = 1 (a ≠ 0); a^(−n) = 1/a^n.",
+        "Quick check: substitute simple values (0, 1, 2) into the options when the identity is hard to spot, avoiding values that make a denominator zero."
+      ]
+    },
+    {
+      "name": "Geometry and Mensuration",
+      "points": [
+        "Triangle: angles add up to 180°; exterior angle = sum of the two opposite interior angles; the sum of any two sides is greater than the third.",
+        "Area of a triangle = ½ × base × height = √[s(s − a)(s − b)(s − c)]; equilateral triangle area = (√3/4)a², height = (√3/2)a.",
+        "Centres: centroid divides each median 2 : 1; inradius r = area/s; circumradius R = abc/(4 × area). In a right triangle R = hypotenuse/2.",
+        "Circle: the angle at the centre is twice the angle at the circumference on the same arc; the angle in a semicircle is 90°; tangent ⟂ radius; tangents from an external point are equal.",
+        "Polygon with n sides: sum of interior angles = (n − 2) × 180°; each exterior angle of a regular polygon = 360°/n; number of diagonals = n(n − 3)/2.",
+        "2D: circle area πr², circumference 2πr; sector area (θ/360)πr²; rhombus area ½ d1 d2; trapezium area ½ (sum of parallel sides) × height.",
+        "3D: cylinder volume πr²h, CSA 2πrh; cone volume ⅓πr²h, CSA πrl with l = √(r² + h²); sphere volume (4/3)πr³, surface 4πr²; hemisphere volume (2/3)πr³, total surface 3πr².",
+        "If every linear dimension is multiplied by k, area is multiplied by k² and volume by k³."
+      ]
+    },
+    {
+      "name": "Trigonometry",
+      "points": [
+        "sin θ = P/H, cos θ = B/H, tan θ = P/B (P perpendicular, B base, H hypotenuse).",
+        "Standard values: sin 0°, 30°, 45°, 60°, 90° = 0, 1/2, 1/√2, √3/2, 1; cos takes the same values in reverse order; tan = 0, 1/√3, 1, √3, undefined.",
+        "Identities: sin²θ + cos²θ = 1; 1 + tan²θ = sec²θ; 1 + cot²θ = cosec²θ.",
+        "Complementary angles: sin(90° − θ) = cos θ, tan(90° − θ) = cot θ, sec(90° − θ) = cosec θ.",
+        "If sec θ + tan θ = x then sec θ − tan θ = 1/x (and likewise for cosec θ and cot θ).",
+        "Maximum of a sin θ + b cos θ is √(a² + b²) and the minimum is −√(a² + b²).",
+        "Heights and distances: angle of elevation is measured upward and angle of depression downward from the horizontal; draw the right triangle and use tan."
+      ]
+    },
+    {
+      "name": "Data Interpretation and Statistics",
+      "points": [
+        "Read the title, units and footnotes before calculating; most mistakes come from a missed 'in thousands' or 'in ₹ lakh'.",
+        "Pie chart: 360° = 100%, so 1% = 3.6° and 18° = 5%.",
+        "Use approximation and fraction equivalents; compare ratios by cross-multiplication instead of long division.",
+        "Percentage growth = (later value − earlier value)/earlier value × 100.",
+        "Mean = sum ÷ n; median = middle value after sorting (average of the two middle values if n is even); mode = most frequent value.",
+        "For moderately skewed data, the empirical relation is mode = 3 × median − 2 × mean.",
+        "Range = largest − smallest. Adding a constant to all values leaves the standard deviation unchanged; multiplying by k multiplies it by |k|."
+      ]
+    }
+  ],
+  "playlists": [
+    {
+      "title": "Maths YouTube Free Batch",
+      "channel": "Gagan Pratap Maths",
+      "channelUrl": "https://www.youtube.com/@gaganpratapmaths",
+      "playlistId": "PLdOORLf1GKKMbFjEgVH6T26jM1lL9EteB",
+      "language": "Hindi",
+      "note": "Free chapter-wise maths classes aimed at SSC and railway exams."
+    },
+    {
+      "title": "Complete Free Practice Batch by Gagan Pratap Sir",
+      "channel": "Gagan Pratap Maths",
+      "channelUrl": "https://www.youtube.com/@gaganpratapmaths",
+      "playlistId": "PLdOORLf1GKKPeTvy3yJkKzMJaJPooDxth",
+      "language": "Hindi",
+      "note": "Practice sessions for SSC, railway and state exams once the concepts are done."
+    },
+    {
+      "title": "Complete Maths Chapterwise by Aditya Ranjan Sir",
+      "channel": "Rankers Gurukul",
+      "channelUrl": "https://www.youtube.com/rankersgurukul",
+      "playlistId": "PLXTyt_wUBqQ6HKqMu1ICqs98IdVpTzKd7",
+      "language": "Hindi",
+      "note": "Chapter-by-chapter maths course for SSC-type exams."
+    },
+    {
+      "title": "Foundation Batch Mission 2024 by Aditya Ranjan Sir",
+      "channel": "Rankers Gurukul",
+      "channelUrl": "https://www.youtube.com/rankersgurukul",
+      "playlistId": "PLXTyt_wUBqQ4L2aZ3DlVrCAV3i682Ey2e",
+      "language": "Hindi",
+      "note": "Maths foundation course from basics for SSC, railway, CDS and police exams."
+    },
+    {
+      "title": "101 Golden Concepts by Aditya Ranjan Sir",
+      "channel": "Rankers Gurukul",
+      "channelUrl": "https://www.youtube.com/rankersgurukul",
+      "playlistId": "PLXTyt_wUBqQ7k3gMGtnAM1jPtQfKvJl0l",
+      "language": "Hindi",
+      "note": "Short concept-focused videos; useful for revision."
+    },
+    {
+      "title": "Algebra by Aditya Sir",
+      "channel": "Rankers Gurukul",
+      "channelUrl": "https://www.youtube.com/rankersgurukul",
+      "playlistId": "PLXTyt_wUBqQ70VbLkOriAU8FlCZ47XnzB",
+      "language": "Hindi",
+      "note": "Algebra for SSC advanced maths."
+    },
+    {
+      "title": "Quantitative Aptitude Tutorials",
+      "channel": "CareerRide",
+      "channelUrl": "https://www.youtube.com/channel/UCjDHKp8AGNucJmEBMCk0NGg",
+      "playlistId": "PLpyc33gOcbVA4qXMoQ5vmhefTruk5t9lt",
+      "language": "English",
+      "note": "English-medium topic tutorials with shortcuts; suits bank, SSC and placement aptitude tests."
+    },
+    {
+      "title": "Time and Work",
+      "channel": "TalentSprint Aptitude Prep",
+      "channelUrl": "https://www.youtube.com/channel/UC4HASgkb75MnG2kMbC-zQrQ",
+      "playlistId": "PLffLKBjSzxT8SYrGMTH3dPtcuznn157oY",
+      "language": "English",
+      "note": "English-medium lessons on time and work with bank-exam questions; one of the channel's topic-wise playlists."
+    }
+  ],
+  "resources": [
+    {
+      "title": "NCERT textbooks (Classes I–XII), free PDFs",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Mathematics textbooks for Classes 8–10 cover the arithmetic, algebra, geometry, mensuration and trigonometry tested in SSC and railway exams."
+    }
+  ],
+  "questions": [
+    {
+      "q": "What is the remainder when 2^100 is divided by 7?",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "6"
+      ],
+      "answer": 1,
+      "explanation": "2³ = 8 leaves remainder 1 on division by 7. 2^100 = (2³)^33 × 2, so the remainder is 1 × 2 = 2.",
+      "topic": "Number System, HCF and LCM"
+    },
+    {
+      "q": "The HCF and LCM of two numbers are 12 and 360. If one number is 72, what is the other?",
+      "options": [
+        "60",
+        "54",
+        "48",
+        "84"
+      ],
+      "answer": 0,
+      "explanation": "Product of two numbers = HCF × LCM, so the other number = 12 × 360 ÷ 72 = 60.",
+      "topic": "Number System, HCF and LCM"
+    },
+    {
+      "q": "The price of sugar rises by 25%. By what percentage must a family reduce its consumption so that its expenditure on sugar does not change?",
+      "options": [
+        "30%",
+        "25%",
+        "16.67%",
+        "20%"
+      ],
+      "answer": 3,
+      "explanation": "Reduction = r/(100 + r) × 100 = 25/125 × 100 = 20%.",
+      "topic": "Percentages"
+    },
+    {
+      "q": "The population of a town increases by 10% in the first year and by 20% in the second year. What is the net percentage increase over the two years?",
+      "options": [
+        "30%",
+        "31%",
+        "32%",
+        "33%"
+      ],
+      "answer": 2,
+      "explanation": "Net change = 10 + 20 + (10 × 20)/100 = 32%. Check: 100 → 110 → 132.",
+      "topic": "Percentages"
+    },
+    {
+      "q": "A shopkeeper marks an article 25% above its cost price of ₹800 and allows a discount of 12%. What is his profit percentage?",
+      "options": [
+        "8%",
+        "10%",
+        "12%",
+        "13%"
+      ],
+      "answer": 1,
+      "explanation": "Marked price = ₹1,000. Selling price = 88% of 1,000 = ₹880. Profit = ₹80 on ₹800 = 10%.",
+      "topic": "Profit, Loss and Discount"
+    },
+    {
+      "q": "What is the difference between the compound interest (compounded annually) and the simple interest on ₹5,000 for 2 years at 8% per annum?",
+      "options": [
+        "₹32",
+        "₹24",
+        "₹16",
+        "₹40"
+      ],
+      "answer": 0,
+      "explanation": "Difference for 2 years = P(R/100)² = 5,000 × 0.08² = ₹32.",
+      "topic": "Simple and Compound Interest"
+    },
+    {
+      "q": "A 60-litre mixture contains milk and water in the ratio 2 : 1. How much water must be added to make the ratio 1 : 2?",
+      "options": [
+        "40 litres",
+        "50 litres",
+        "80 litres",
+        "60 litres"
+      ],
+      "answer": 3,
+      "explanation": "Milk = 40 L, water = 20 L. For 1 : 2 with 40 L milk, water must be 80 L, so 60 L is added.",
+      "topic": "Ratio, Proportion, Mixture and Partnership"
+    },
+    {
+      "q": "The average of five numbers is 27. When one number is removed, the average of the remaining four is 25. Which number was removed?",
+      "options": [
+        "29",
+        "33",
+        "35",
+        "37"
+      ],
+      "answer": 2,
+      "explanation": "Total of five = 135; total of four = 100. Removed number = 135 − 100 = 35.",
+      "topic": "Average and Ages"
+    },
+    {
+      "q": "A can finish a job in 12 days and B in 18 days. Working together, in how many days will they finish it?",
+      "options": [
+        "6 days",
+        "7 1/5 days",
+        "7 1/2 days",
+        "9 days"
+      ],
+      "answer": 1,
+      "explanation": "One-day work = 1/12 + 1/18 = 5/36. Time = 36/5 = 7 1/5 days.",
+      "topic": "Time and Work, Pipes and Cisterns"
+    },
+    {
+      "q": "A train 150 m long runs at 54 km/h. How long does it take to cross a platform 300 m long?",
+      "options": [
+        "30 seconds",
+        "25 seconds",
+        "20 seconds",
+        "36 seconds"
+      ],
+      "answer": 0,
+      "explanation": "Speed = 54 × 5/18 = 15 m/s. Distance = 150 + 300 = 450 m. Time = 450/15 = 30 s.",
+      "topic": "Time, Speed and Distance"
+    },
+    {
+      "q": "A boat covers 24 km downstream in 2 hours and the same distance upstream in 3 hours. What is the speed of the stream?",
+      "options": [
+        "1 km/h",
+        "4 km/h",
+        "3 km/h",
+        "2 km/h"
+      ],
+      "answer": 3,
+      "explanation": "Downstream speed = 12 km/h, upstream speed = 8 km/h. Stream speed = (12 − 8)/2 = 2 km/h.",
+      "topic": "Time, Speed and Distance"
+    },
+    {
+      "q": "If x + 1/x = 3, what is the value of x³ + 1/x³?",
+      "options": [
+        "24",
+        "21",
+        "18",
+        "27"
+      ],
+      "answer": 2,
+      "explanation": "x³ + 1/x³ = k³ − 3k = 27 − 9 = 18.",
+      "topic": "Algebra"
+    },
+    {
+      "q": "The sides of a triangle are 9 cm, 12 cm and 15 cm. What is its circumradius?",
+      "options": [
+        "6 cm",
+        "7.5 cm",
+        "8 cm",
+        "10 cm"
+      ],
+      "answer": 1,
+      "explanation": "9² + 12² = 15², so the triangle is right-angled. Circumradius = hypotenuse/2 = 7.5 cm.",
+      "topic": "Geometry and Mensuration"
+    },
+    {
+      "q": "What is the curved surface area of a cylinder of radius 7 cm and height 10 cm? (Take π = 22/7)",
+      "options": [
+        "440 cm²",
+        "220 cm²",
+        "748 cm²",
+        "1,540 cm²"
+      ],
+      "answer": 0,
+      "explanation": "CSA = 2πrh = 2 × 22/7 × 7 × 10 = 440 cm².",
+      "topic": "Geometry and Mensuration"
+    },
+    {
+      "q": "If sin θ + cos θ = √2 and θ is acute, what is the value of tan θ + cot θ?",
+      "options": [
+        "1",
+        "√2",
+        "2√2",
+        "2"
+      ],
+      "answer": 3,
+      "explanation": "Squaring gives 1 + 2 sin θ cos θ = 2, so sin θ cos θ = 1/2. tan θ + cot θ = 1/(sin θ cos θ) = 2 (θ = 45°).",
+      "topic": "Trigonometry"
+    }
+  ]
+}

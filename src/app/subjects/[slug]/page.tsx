@@ -47,7 +47,7 @@ export default async function SubjectPage({ params }: Props) {
         <span className="tile size-11">
           <SubjectIcon slug={s.slug} className="size-[22px]" />
         </span>
-        <h1 className="mt-5 text-4xl font-semibold md:text-6xl">{s.name}</h1>
+        <h1 className="mt-5 text-4xl font-extrabold md:text-6xl">{s.name}</h1>
         <p className="mt-3 max-w-2xl text-[17px] text-ink-2">{s.description}</p>
         {exams.length > 0 && (
           <div className="mt-5 flex flex-wrap items-center gap-2">

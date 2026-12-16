@@ -25,7 +25,7 @@ export default function PlaylistCard({ playlist, color }: { playlist: Playlist; 
       <div className="flex flex-1 gap-3 p-4">
         <button
           onClick={() => setPlaying(!playing)}
-          className="tile dots size-12 shrink-0 rounded-[10px] transition-transform hover:scale-105"
+          className="tile stripes size-12 shrink-0 rounded-[10px] transition-transform hover:scale-105"
           aria-label={playing ? `Close player: ${playlist.title}` : `Play playlist here: ${playlist.title}`}
         >
           {playing ? <X className="size-5" aria-hidden /> : <Play className="size-5 translate-x-px fill-current" aria-hidden />}

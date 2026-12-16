@@ -70,7 +70,7 @@ export default function SamplePaper({
     return (
       <div className="grid gap-6 lg:grid-cols-[1.3fr_1fr]">
         <div className="card p-6 md:p-8">
-          <h2 className="text-2xl font-semibold">Before you start</h2>
+          <h2 className="text-2xl font-extrabold">Before you start</h2>
           <ul className="mt-4 space-y-3 text-ink-2">
             {[
               `${total} multiple-choice questions in ${sections.length} sections, ${Math.round(duration / 60)} minutes.`,
@@ -129,7 +129,7 @@ export default function SamplePaper({
       <div className="space-y-8">
         <div className="hero p-7 md:p-10">
           <p className="label">Your result · {examName} sample paper</p>
-          <p className="font-display num mt-3 text-6xl font-semibold md:text-7xl">
+          <p className="font-display num mt-3 text-6xl font-extrabold md:text-7xl">
             {score % 1 ? score.toFixed(2) : score}
             <span className="text-ink-4"> / {total}</span>
           </p>
@@ -137,7 +137,7 @@ export default function SamplePaper({
             {right} correct · {wrong} wrong · {total - right - wrong} unanswered · {pct}%
           </p>
           <div className="no-print mt-6 flex flex-wrap gap-3">
-            <button onClick={start} className="btn btn-saffron">
+            <button onClick={start} className="btn btn-dark">
               <RotateCcw className="size-4" aria-hidden /> Retake
             </button>
             <button onClick={() => window.print()} className="btn">
@@ -175,7 +175,7 @@ export default function SamplePaper({
           </table>
         </div>
         <div>
-          <h2 className="mb-4 text-2xl font-semibold">Answers and explanations</h2>
+          <h2 className="mb-4 text-2xl font-extrabold">Answers and explanations</h2>
           <ol className="space-y-3">
             {flat.map((q, i) => {
               const a = answers[i];
@@ -253,12 +253,12 @@ export default function SamplePaper({
                     onClick={() => setAnswers(answers.map((a, i) => (i === at ? (on ? null : oi) : a)))}
                     aria-pressed={on}
                     className={`flex min-h-12 w-full items-center gap-3 rounded-xl border px-4 py-2.5 text-left font-semibold ${
-                      on ? "border-primary bg-[color-mix(in_srgb,var(--primary)_10%,var(--surface))]" : "border-edge-strong hover:bg-surface-2"
+                      on ? "border-accent bg-[color-mix(in_srgb,var(--accent)_10%,var(--surface))]" : "border-edge-strong hover:bg-surface-2"
                     }`}
                   >
                     <span
                       className={`num grid size-7 shrink-0 place-items-center rounded-full text-xs ${
-                        on ? "bg-primary text-[var(--primary-ink)]" : "border border-edge-strong"
+                        on ? "bg-accent text-[var(--accent-ink)]" : "border border-edge-strong"
                       }`}
                     >
                       {letters[oi]}
@@ -286,7 +286,7 @@ export default function SamplePaper({
                   Next <ArrowRight className="size-4" aria-hidden />
                 </button>
               ) : (
-                <button className="btn btn-saffron" onClick={submit}>
+                <button className="btn btn-dark" onClick={submit}>
                   Submit paper
                 </button>
               )}
@@ -305,9 +305,9 @@ export default function SamplePaper({
                   const i = first + k;
                   const cls =
                     i === at
-                      ? "bg-primary text-[var(--primary-ink)] border-primary"
+                      ? "bg-accent text-[var(--accent-ink)] border-accent"
                       : flags[i]
-                        ? "bg-saffron text-[#1a1205] border-transparent"
+                        ? "bg-[var(--lemon)] text-[#131a30] border-transparent"
                         : answers[i] !== null
                           ? "bg-[var(--good-soft)] border-good"
                           : "border-edge-strong hover:bg-surface-2";
@@ -327,7 +327,7 @@ export default function SamplePaper({
             </div>
           );
         })}
-        <p className="mt-4 border-t border-edge pt-3 text-xs text-ink-3">Green: answered · Orange: flagged</p>
+        <p className="mt-4 border-t border-edge pt-3 text-xs text-ink-3">Green: answered · Yellow: flagged</p>
       </aside>
     </div>
   );

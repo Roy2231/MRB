@@ -18,7 +18,7 @@ export function SectionHeading({
 }) {
   return (
     <div className="mb-4 flex items-center gap-4">
-      <h2 id={id} className="text-[26px] font-semibold md:text-[30px]">
+      <h2 id={id} className="text-[22px] font-extrabold md:text-2xl">
         {title}
         {count !== undefined && <span className="num ms-2 text-base font-normal text-ink-3">{count}</span>}
       </h2>
@@ -44,15 +44,15 @@ export function ExamCard({
   return (
     <Link
       href={`/exams/${exam.slug}/`}
-      className={`c-${color} card press topline group flex min-h-[150px] flex-col p-5 pt-6`}
+      className={`c-${color} card press group flex min-h-[132px] flex-col p-4`}
     >
       <div className="flex items-center justify-between">
-        <span className="tile tile-soft size-10">
-          <CategoryIcon name={icon} className="size-5" />
+        <span className="tile size-8">
+          <CategoryIcon name={icon} className="size-4" />
         </span>
-        <span className="num text-xs font-semibold text-ink-4">No. {exam.number}</span>
+        <span className="num text-xs text-ink-4">{String(exam.number).padStart(2, "0")}</span>
       </div>
-      <h3 className="font-display mt-4 text-[21px] font-semibold">{exam.name}</h3>
+      <h3 className="mt-3 text-[17px] font-bold">{exam.name}</h3>
       <p className="mt-1 line-clamp-2 text-[13px] leading-snug text-ink-3">{exam.fullName}</p>
       <p className="mt-auto flex items-center justify-between pt-3 text-xs font-semibold text-ink-2">
         <span className="truncate">{exam.conductingBody}</span>
@@ -109,7 +109,7 @@ export function ResourceList({ resources }: { resources: Resource[] }) {
               rel="noopener noreferrer"
               className="group flex items-start gap-3 px-4 py-3.5 hover:bg-hover"
             >
-              <span className="tile tile-soft mt-0.5 size-9">
+              <span className="tile mt-0.5 size-8">
                 <m.icon className="size-[18px]" aria-hidden />
               </span>
               <span className="min-w-0 flex-1">

@@ -102,6 +102,11 @@ export interface SyllabusBlock {
 }
 
 export type CategorySlug =
+  | "civil-services"
+  | "engineering"
+  | "medical"
+  | "management-commerce"
+  | "law-liberal-arts"
   | "defence"
   | "ssc-central"
   | "banking-insurance"
@@ -110,7 +115,7 @@ export type CategorySlug =
 
 export interface Exam {
   slug: string;
-  /** Position in the top-100 list (57-100 for the categories present so far). */
+  /** Sort key within the whole list; the site shows a running number computed from the final order. */
   number: number;
   /** Short name, e.g. "SSC CGL". */
   name: string;

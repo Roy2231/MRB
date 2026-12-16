@@ -1,0 +1,353 @@
+{
+  "slug": "indian-history",
+  "name": "Indian History",
+  "description": "Ancient, medieval and modern Indian history as asked in SSC, railway, banking and defence exams, with the freedom movement carrying the most weight.",
+  "topics": [
+    {
+      "name": "Indus Valley Civilisation",
+      "points": [
+        "A Bronze Age urban civilisation; its mature phase is dated to about 2600–1900 BCE. Harappa was excavated by Daya Ram Sahni (1921) and Mohenjodaro by R. D. Banerji (1922).",
+        "Known for grid-pattern town planning, burnt-brick houses, covered drains and a citadel with a lower town.",
+        "Sites: Mohenjodaro — Great Bath and Great Granary; Lothal (Gujarat) — dockyard; Kalibangan (Rajasthan) — ploughed field and fire altars; Dholavira (Gujarat) — water reservoirs; Rakhigarhi (Haryana) — among the largest sites.",
+        "Economy: agriculture (wheat, barley; earliest known cotton growers), trade with Mesopotamia, standard weights and measures, seals of steatite.",
+        "Religion: Mother Goddess figurines, the 'Pashupati' seal, worship of trees and animals; no temples have been found.",
+        "The script is pictographic and still undeciphered. Iron was not known; the horse is not clearly attested.",
+        "Dholavira was inscribed as a UNESCO World Heritage Site in 2021."
+      ]
+    },
+    {
+      "name": "Vedic Age",
+      "points": [
+        "Rigveda is the oldest Veda: 1,028 hymns in 10 mandalas. The Gayatri Mantra is in the third mandala; the Purusha Sukta (tenth mandala) first mentions the four varnas.",
+        "Samaveda — melodies and chants (the root of Indian music); Yajurveda — sacrificial formulas; Atharvaveda — charms and spells.",
+        "Early Vedic people lived in the Sapta Sindhu region; society was pastoral and tribal, and the cow was the main measure of wealth.",
+        "Assemblies: Sabha and Samiti. The Battle of the Ten Kings was fought on the river Parushni (Ravi).",
+        "Later Vedic period: move to the Ganga–Yamuna doab, use of iron, settled agriculture, larger kingdoms and a more rigid varna system.",
+        "The Upanishads (Vedanta) contain philosophical thought; 'Satyameva Jayate' comes from the Mundaka Upanishad.",
+        "Important gods: Indra (most hymns in the Rigveda), Agni and Varuna; in the later Vedic age Prajapati, Vishnu and Rudra gained importance."
+      ]
+    },
+    {
+      "name": "Buddhism and Jainism",
+      "points": [
+        "Gautama Buddha: born at Lumbini (Sakya clan), enlightenment at Bodh Gaya, first sermon at Sarnath (Dharmachakra Pravartana), death at Kushinagar (Mahaparinirvana).",
+        "Teachings: Four Noble Truths, the Eightfold Path and the Middle Path. The Tripitakas (Vinaya, Sutta, Abhidhamma) are in Pali.",
+        "Buddhist councils: first at Rajagriha (under Ajatashatru), second at Vaishali (Kalashoka), third at Pataliputra (Ashoka), fourth in Kashmir (Kanishka), after which the Mahayana–Hinayana division became clear.",
+        "Mahavira, the 24th Tirthankara, was born at Kundagrama near Vaishali and died at Pavapuri. Rishabhanatha was the first Tirthankara and Parshvanatha the 23rd.",
+        "Jain teachings: Triratna (right faith, right knowledge, right conduct) and five vows — non-violence, truth, non-stealing, non-possession and celibacy (the last added by Mahavira).",
+        "Jainism split into Svetambara (white-clad) and Digambara (sky-clad) sects; Jain texts (Agamas) were written in Prakrit.",
+        "Symbols of the Buddha's life: lotus and bull (birth), horse (renunciation), bodhi tree (enlightenment), wheel (first sermon), stupa (death)."
+      ]
+    },
+    {
+      "name": "Mauryan Empire",
+      "points": [
+        "Chandragupta Maurya overthrew the Nandas around 321 BCE with the help of Chanakya (Kautilya), author of the Arthashastra.",
+        "He defeated Seleucus Nicator; the Greek ambassador Megasthenes stayed at his court and wrote Indica. The capital was Pataliputra.",
+        "Bindusara, his son, was known to the Greeks as Amitrochates (Amitraghata).",
+        "Ashoka fought the Kalinga War in about 261 BCE (described in Major Rock Edict XIII), then adopted the policy of Dhamma and sent missions abroad, including to Sri Lanka.",
+        "Ashoka's inscriptions are mostly in Prakrit in the Brahmi script; they were deciphered by James Prinsep in 1837.",
+        "The Lion Capital of the Sarnath pillar is the source of India's National Emblem.",
+        "The last Mauryan ruler, Brihadratha, was killed by his general Pushyamitra Shunga around 185 BCE."
+      ]
+    },
+    {
+      "name": "Gupta Age and Early Medieval Kingdoms",
+      "points": [
+        "Chandragupta I began the Gupta era in 319–320 CE. Samudragupta's conquests are recorded in the Allahabad Pillar inscription (Prayag Prashasti) composed by Harisena.",
+        "Chandragupta II (Vikramaditya): the Chinese pilgrim Fa-Hien visited India in his reign; Kalidasa is associated with his court.",
+        "Kumaragupta I is credited with founding Nalanda University. Science: Aryabhata (Aryabhatiya) and Varahamihira (Brihat Samhita).",
+        "Harshavardhana (606–647 CE) ruled from Kannauj; Hiuen Tsang visited his court and Banabhatta wrote the Harshacharita. He was checked by Pulakeshin II of the Chalukyas on the Narmada.",
+        "Pallavas built the shore temple and rathas at Mahabalipuram; the Rashtrakuta king Krishna I built the Kailasa temple at Ellora.",
+        "Cholas: Rajaraja I built the Brihadeshwara temple at Thanjavur; Rajendra I took the title Gangaikonda. The Uttaramerur inscriptions describe Chola village self-government.",
+        "Sangam literature in Tamil describes the early Chera, Chola and Pandya kingdoms."
+      ]
+    },
+    {
+      "name": "Delhi Sultanate",
+      "points": [
+        "Muhammad Ghori lost the First Battle of Tarain (1191) to Prithviraj Chauhan and won the Second (1192). The Sultanate lasted from 1206 to 1526.",
+        "Order of dynasties: Mamluk (Slave), Khalji, Tughlaq, Sayyid, Lodi.",
+        "Mamluk: Qutbuddin Aibak began the Qutb Minar and Iltutmish completed it; Iltutmish introduced the silver tanka and the iqta system; Razia was the first woman ruler of Delhi; Balban followed a 'blood and iron' policy.",
+        "Alauddin Khalji: market control and price regulation, branding of horses (dagh) and descriptive rolls of soldiers (chehra); his general Malik Kafur led the southern campaigns.",
+        "Muhammad bin Tughlaq shifted the capital from Delhi to Daulatabad and introduced token currency; the traveller Ibn Battuta visited his court.",
+        "Firoz Shah Tughlaq built canals and founded towns such as Firozabad and Hisar. Timur invaded in 1398.",
+        "Sikandar Lodi founded Agra. Ibrahim Lodi was defeated by Babur in the First Battle of Panipat (1526)."
+      ]
+    },
+    {
+      "name": "Mughal Empire",
+      "points": [
+        "Babur: First Battle of Panipat (1526) against Ibrahim Lodi, Khanwa (1527) against Rana Sanga, Ghaghra (1529) against the Afghans. His memoir, the Baburnama, was written in Turki.",
+        "Humayun was defeated by Sher Shah Suri at Chausa (1539) and Kannauj (1540). Sher Shah issued the silver rupiya and improved the Grand Trunk Road.",
+        "Akbar: Second Battle of Panipat (1556) against Hemu; Haldighati (1576) against Maharana Pratap; mansabdari system; abolished jizya; Din-i-Ilahi (1582); Fatehpur Sikri and the Buland Darwaza.",
+        "Akbar's court: Abul Fazl wrote the Akbarnama and Ain-i-Akbari; Raja Todar Mal organised the land revenue (zabti/dahsala) system; Tansen and Birbal were among the Navratnas.",
+        "Jahangir: Captain William Hawkins and Sir Thomas Roe visited his court; Mughal painting reached its peak. Shah Jahan built the Taj Mahal, the Red Fort and the Jama Masjid in Delhi.",
+        "Aurangzeb reimposed jizya in 1679 and spent his last decades in the Deccan; he died in 1707, after which the empire declined.",
+        "Later events: Nadir Shah's invasion (1739); Third Battle of Panipat (1761) between the Marathas and Ahmad Shah Abdali."
+      ]
+    },
+    {
+      "name": "Regional Powers, Bhakti and Sufi Movements",
+      "points": [
+        "Vijayanagara was founded in 1336 by Harihara and Bukka; its capital was Hampi. Krishnadevaraya of the Tuluva dynasty wrote Amuktamalyada. The empire was defeated at Talikota in 1565.",
+        "The Bahmani kingdom was founded in 1347 by Alauddin Hasan Bahman Shah.",
+        "Shivaji was crowned Chhatrapati at Raigad in 1674; his council was the Ashtapradhan; Maratha revenue demands were chauth and sardeshmukhi.",
+        "Sikhism: Guru Nanak (born 1469) was the founder; Guru Arjan Dev compiled the Adi Granth; Guru Gobind Singh founded the Khalsa in 1699.",
+        "Bhakti saints: Ramanuja (Vishishtadvaita), Kabir (a disciple of Ramananda), Chaitanya (Bengal), Mirabai (Rajasthan), Tukaram and Namdev (Maharashtra). Adi Shankaracharya taught Advaita.",
+        "Sufism: the Chishti order was brought to India by Khwaja Moinuddin Chishti of Ajmer; Nizamuddin Auliya of Delhi was its best-known saint; Amir Khusrau was his disciple."
+      ]
+    },
+    {
+      "name": "European Arrival and British Expansion",
+      "points": [
+        "Vasco da Gama reached Calicut in 1498. The Portuguese were the first Europeans to arrive by sea and the last to leave (Goa, 1961).",
+        "The English East India Company was chartered in 1600 and set up its first factory at Surat; the French company was founded in 1664.",
+        "Battle of Plassey (1757): Robert Clive defeated Siraj-ud-Daulah. Battle of Buxar (1764): the Company defeated Mir Qasim, Shuja-ud-Daulah and Shah Alam II, and gained the Diwani of Bengal, Bihar and Orissa by the Treaty of Allahabad (1765).",
+        "Tipu Sultan died defending Srirangapatna in the Fourth Anglo-Mysore War (1799). The Third Anglo-Maratha War (1817–18) ended Maratha power.",
+        "Policies: Subsidiary Alliance (Lord Wellesley), Doctrine of Lapse (Lord Dalhousie), Permanent Settlement of Bengal (Lord Cornwallis, 1793), Ryotwari (Thomas Munro, Madras), Mahalwari (north India).",
+        "Governors-General: Warren Hastings — first Governor-General of Bengal; William Bentinck — first Governor-General of India, abolished sati in 1829; Lord Canning — last Governor-General and first Viceroy.",
+        "Dalhousie's period saw the first railway line (Bombay to Thane, 1853), the telegraph and Wood's Despatch on education (1854).",
+        "Lord Mountbatten was the last Viceroy and the first Governor-General of free India; C. Rajagopalachari was the only Indian Governor-General."
+      ]
+    },
+    {
+      "name": "Revolt of 1857 and Social Reform",
+      "points": [
+        "The revolt began at Meerut on 10 May 1857; the immediate cause was the greased cartridge of the Enfield rifle. Mangal Pandey had rebelled at Barrackpore in March 1857.",
+        "Leaders: Delhi — Bahadur Shah Zafar and Bakht Khan; Kanpur — Nana Saheb and Tantia Tope; Lucknow — Begum Hazrat Mahal; Jhansi — Rani Lakshmibai; Jagdishpur (Bihar) — Kunwar Singh.",
+        "Result: the Government of India Act 1858 ended Company rule and transferred power to the Crown; the office of Secretary of State for India was created.",
+        "Brahmo Samaj (1828) — Raja Ram Mohan Roy; Arya Samaj (1875) — Swami Dayanand Saraswati ('Back to the Vedas', Satyarth Prakash).",
+        "Ramakrishna Mission (1897) — Swami Vivekananda; Satyashodhak Samaj (1873) — Jyotiba Phule; Prarthana Samaj (1867) — Atmaram Pandurang.",
+        "Aligarh Movement — Sir Syed Ahmad Khan, who founded the Muhammadan Anglo-Oriental College in 1875.",
+        "Ishwar Chandra Vidyasagar's efforts led to the Hindu Widows' Remarriage Act of 1856."
+      ]
+    },
+    {
+      "name": "National Movement, 1885–1919",
+      "points": [
+        "The Indian National Congress was founded in 1885 at Bombay; A. O. Hume was its organiser and W. C. Bonnerjee its first president.",
+        "Partition of Bengal (1905, Lord Curzon) led to the Swadeshi and Boycott movement; the partition was annulled in 1911, when the capital shift from Calcutta to Delhi was also announced.",
+        "The Muslim League was founded at Dhaka in 1906. The Congress split into Moderates and Extremists at Surat in 1907.",
+        "Morley–Minto Reforms (1909) introduced separate electorates for Muslims.",
+        "1916: Lucknow Pact between the Congress and the Muslim League; Home Rule Leagues of Tilak and Annie Besant.",
+        "Gandhi returned from South Africa in 1915. Early satyagrahas: Champaran (1917), Ahmedabad mill strike and Kheda (1918).",
+        "1919: Rowlatt Act; Jallianwala Bagh massacre at Amritsar on 13 April; Montagu–Chelmsford Reforms introduced dyarchy in the provinces."
+      ]
+    },
+    {
+      "name": "Gandhian Era and Independence, 1920–1947",
+      "points": [
+        "Non-Cooperation Movement (1920–22) was withdrawn after the Chauri Chaura incident of February 1922. The Swaraj Party was formed in 1923 by C. R. Das and Motilal Nehru.",
+        "The Simon Commission (appointed 1927) had no Indian member and was boycotted. The Nehru Report came in 1928.",
+        "Lahore session, 1929 (president Jawaharlal Nehru): Purna Swaraj resolution; 26 January 1930 was observed as Independence Day.",
+        "Civil Disobedience began with the Dandi March (12 March – 6 April 1930). Gandhi–Irwin Pact (1931); Gandhi attended the Second Round Table Conference.",
+        "Communal Award and Poona Pact (1932, between Gandhi and Ambedkar). The Government of India Act 1935 provided provincial autonomy.",
+        "Quit India Movement was launched on 8 August 1942 at Bombay with the call 'Do or Die'. Subhas Chandra Bose led the Indian National Army.",
+        "Cabinet Mission (1946); Mountbatten Plan (3 June 1947); Indian Independence Act 1947; independence on 15 August 1947.",
+        "Revolutionaries: Bhagat Singh, Rajguru and Sukhdev were hanged on 23 March 1931; Chandrashekhar Azad led the Hindustan Socialist Republican Association."
+      ]
+    }
+  ],
+  "playlists": [
+    {
+      "title": "Spectrum Complete Book Series",
+      "channel": "StudyIQ IAS",
+      "channelUrl": "https://www.youtube.com/channel/UCrC8mOqJQpoB7NuIMKIS6rQ",
+      "playlistId": "PLpuxPG4TUOR5KVljxJIG5JIWsRKJ-y8Ey",
+      "language": "Hinglish",
+      "note": "Modern Indian history following the Spectrum book; UPSC depth, more than SSC needs but thorough."
+    }
+  ],
+  "resources": [
+    {
+      "title": "NCERT textbooks (Classes I–XII), free PDFs",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "History textbooks: 'Our Pasts' (Classes 6–8), 'India and the Contemporary World' (Classes 9–10) and 'Themes in Indian History' (Class 12)."
+    }
+  ],
+  "questions": [
+    {
+      "q": "The Great Bath of the Indus Valley Civilisation was found at:",
+      "options": [
+        "Harappa",
+        "Mohenjodaro",
+        "Lothal",
+        "Kalibangan"
+      ],
+      "answer": 1,
+      "explanation": "The Great Bath is in the citadel area of Mohenjodaro.",
+      "topic": "Indus Valley Civilisation"
+    },
+    {
+      "q": "Lothal, the Harappan site with a dockyard, is located in which present-day state?",
+      "options": [
+        "Gujarat",
+        "Haryana",
+        "Rajasthan",
+        "Punjab"
+      ],
+      "answer": 0,
+      "explanation": "Lothal lies near the Gulf of Khambhat in Gujarat.",
+      "topic": "Indus Valley Civilisation"
+    },
+    {
+      "q": "Which Veda is the oldest?",
+      "options": [
+        "Samaveda",
+        "Yajurveda",
+        "Atharvaveda",
+        "Rigveda"
+      ],
+      "answer": 3,
+      "explanation": "The Rigveda, with 1,028 hymns in 10 mandalas, is the earliest of the four Vedas.",
+      "topic": "Vedic Age"
+    },
+    {
+      "q": "Where did Gautama Buddha deliver his first sermon?",
+      "options": [
+        "Bodh Gaya",
+        "Kushinagar",
+        "Sarnath",
+        "Lumbini"
+      ],
+      "answer": 2,
+      "explanation": "The first sermon (Dharmachakra Pravartana) was delivered at the deer park in Sarnath, near Varanasi.",
+      "topic": "Buddhism and Jainism"
+    },
+    {
+      "q": "The Fourth Buddhist Council was held under the patronage of:",
+      "options": [
+        "Ashoka",
+        "Kanishka",
+        "Ajatashatru",
+        "Harsha"
+      ],
+      "answer": 1,
+      "explanation": "The Fourth Council was held in Kashmir under the Kushana ruler Kanishka.",
+      "topic": "Buddhism and Jainism"
+    },
+    {
+      "q": "Megasthenes was an ambassador at the court of:",
+      "options": [
+        "Chandragupta Maurya",
+        "Ashoka",
+        "Chandragupta II",
+        "Harshavardhana"
+      ],
+      "answer": 0,
+      "explanation": "Megasthenes was sent by Seleucus Nicator to the court of Chandragupta Maurya and wrote Indica.",
+      "topic": "Mauryan Empire"
+    },
+    {
+      "q": "Who composed the Prayag Prashasti (Allahabad Pillar inscription) of Samudragupta?",
+      "options": [
+        "Kalidasa",
+        "Banabhatta",
+        "Ravikirti",
+        "Harisena"
+      ],
+      "answer": 3,
+      "explanation": "Harisena, Samudragupta's court poet, composed the inscription. Ravikirti wrote the Aihole inscription of Pulakeshin II.",
+      "topic": "Gupta Age and Early Medieval Kingdoms"
+    },
+    {
+      "q": "Which Sultan of Delhi introduced token currency?",
+      "options": [
+        "Alauddin Khalji",
+        "Firoz Shah Tughlaq",
+        "Muhammad bin Tughlaq",
+        "Balban"
+      ],
+      "answer": 2,
+      "explanation": "Muhammad bin Tughlaq issued bronze and copper token coins in place of silver; the experiment failed because of forgery.",
+      "topic": "Delhi Sultanate"
+    },
+    {
+      "q": "The Battle of Khanwa (1527) was fought between Babur and:",
+      "options": [
+        "Ibrahim Lodi",
+        "Rana Sanga",
+        "Hemu",
+        "Sher Shah Suri"
+      ],
+      "answer": 1,
+      "explanation": "Babur defeated Rana Sanga of Mewar at Khanwa in 1527.",
+      "topic": "Mughal Empire"
+    },
+    {
+      "q": "Who wrote the Ain-i-Akbari?",
+      "options": [
+        "Abul Fazl",
+        "Badauni",
+        "Faizi",
+        "Todar Mal"
+      ],
+      "answer": 0,
+      "explanation": "The Ain-i-Akbari is the third part of Abul Fazl's Akbarnama.",
+      "topic": "Mughal Empire"
+    },
+    {
+      "q": "The Vijayanagara Empire was founded by:",
+      "options": [
+        "Krishnadevaraya",
+        "Alauddin Hasan Bahman Shah",
+        "Deva Raya II",
+        "Harihara and Bukka"
+      ],
+      "answer": 3,
+      "explanation": "Harihara and Bukka of the Sangama dynasty founded Vijayanagara in 1336.",
+      "topic": "Regional Powers, Bhakti and Sufi Movements"
+    },
+    {
+      "q": "In which year was the Battle of Buxar fought?",
+      "options": [
+        "1757",
+        "1761",
+        "1764",
+        "1765"
+      ],
+      "answer": 2,
+      "explanation": "Buxar was fought in 1764; Plassey was in 1757 and the Treaty of Allahabad followed in 1765.",
+      "topic": "European Arrival and British Expansion"
+    },
+    {
+      "q": "The Doctrine of Lapse is associated with which Governor-General?",
+      "options": [
+        "Lord Wellesley",
+        "Lord Dalhousie",
+        "Lord Cornwallis",
+        "Lord Canning"
+      ],
+      "answer": 1,
+      "explanation": "Lord Dalhousie (1848–56) used the Doctrine of Lapse to annex states such as Satara, Jhansi and Nagpur.",
+      "topic": "European Arrival and British Expansion"
+    },
+    {
+      "q": "Who was the first president of the Indian National Congress?",
+      "options": [
+        "W. C. Bonnerjee",
+        "Dadabhai Naoroji",
+        "A. O. Hume",
+        "Surendranath Banerjee"
+      ],
+      "answer": 0,
+      "explanation": "W. C. Bonnerjee presided over the first session at Bombay in 1885; A. O. Hume was the organiser.",
+      "topic": "National Movement, 1885–1919"
+    },
+    {
+      "q": "At which session did the Indian National Congress adopt the Purna Swaraj resolution?",
+      "options": [
+        "Calcutta, 1928",
+        "Lucknow, 1916",
+        "Karachi, 1931",
+        "Lahore, 1929"
+      ],
+      "answer": 3,
+      "explanation": "The Lahore session of December 1929, presided over by Jawaharlal Nehru, declared complete independence as the goal.",
+      "topic": "Gandhian Era and Independence, 1920–1947"
+    }
+  ]
+}

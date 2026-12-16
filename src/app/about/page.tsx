@@ -33,11 +33,11 @@ const blocks = [
 export default function AboutPage() {
   return (
     <div className="max-w-3xl">
-      <h1 className="text-4xl font-semibold md:text-5xl">About & sources</h1>
+      <h1 className="text-4xl font-extrabold md:text-5xl">About & sources</h1>
       <div className="mt-8 space-y-3">
         {blocks.map((b) => (
           <section key={b.h} className="card p-5">
-            <h2 className="text-lg font-semibold">{b.h}</h2>
+            <h2 className="text-lg font-extrabold">{b.h}</h2>
             <p className="mt-2 text-ink-2">{b.p}</p>
           </section>
         ))}

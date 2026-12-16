@@ -1,0 +1,339 @@
+{
+  "slug": "english",
+  "name": "English Language",
+  "description": "Grammar, vocabulary and comprehension for SSC, banking, railway and defence exams. Most questions test a small set of rules through error spotting, fill in the blanks, sentence improvement and reading passages.",
+  "topics": [
+    {
+      "name": "Nouns, Pronouns and Articles",
+      "points": [
+        "Uncountable nouns take a singular verb and no plural form: advice, information, furniture, luggage, scenery, news, equipment, poetry.",
+        "Some nouns look plural but are singular (mathematics, physics, news, measles); some are always plural (scissors, trousers, spectacles, thanks).",
+        "Pronoun case: use the object form after a preposition or verb ('between you and me', 'let him and me go').",
+        "Order of pronouns: 2-3-1 for normal statements (you, he and I); 1-2-3 when admitting a fault (I, you and he).",
+        "'A' or 'an' depends on sound, not spelling: an hour, an honest man, an MLA; a university, a European, a one-rupee note.",
+        "Use 'the' for unique things, superlatives, rivers, oceans, mountain ranges, newspapers and holy books; no article before most proper nouns, languages, meals and games.",
+        "Relative pronouns: 'who' for people, 'which' for things, 'that' after superlatives and words such as all, any, only, the same."
+      ]
+    },
+    {
+      "name": "Subject-Verb Agreement",
+      "points": [
+        "Two subjects joined by 'and' take a plural verb, unless they refer to one person or idea ('Bread and butter is my breakfast').",
+        "With 'either…or', 'neither…nor' and 'not only…but also', the verb agrees with the subject nearest to it.",
+        "With 'as well as', 'along with', 'together with', 'besides' and 'in addition to', the verb agrees with the first subject.",
+        "Each, every, either, neither, everyone, someone, nobody and 'one of the + plural noun' take a singular verb.",
+        "'A number of' takes a plural verb; 'the number of' takes a singular verb.",
+        "Collective nouns (team, jury, committee) are singular when acting as one unit and plural when the members act separately.",
+        "In 'one of the + plural noun + who/that', the verb in the relative clause is plural ('one of the boys who play')."
+      ]
+    },
+    {
+      "name": "Tenses",
+      "points": [
+        "Simple present: habits, facts and timetables. Present continuous: actions going on now. Stative verbs (know, believe, own, love) are not normally used in the continuous.",
+        "Present perfect links the past to the present and is not used with a finished-time word: say 'I saw him yesterday', not 'I have seen him yesterday'.",
+        "Present perfect continuous with 'since' (a point of time) and 'for' (a period): 'I have been working here since 2015 / for ten years'.",
+        "Past perfect marks the earlier of two past actions: 'The train had left before we reached the station.'",
+        "In time and condition clauses, use the present tense for the future: 'I will call you when he comes' (not 'will come').",
+        "'It is high time' and 'I wish' are followed by the past tense: 'It is time we left.'"
+      ]
+    },
+    {
+      "name": "Prepositions and Conjunctions",
+      "points": [
+        "Time: 'at' for a point (at 5 pm, at night), 'on' for days and dates, 'in' for months, years and longer periods.",
+        "'Since' goes with a point of time, 'for' with a period; 'by' means not later than; 'within' means before the end of a period.",
+        "'Between' is used for two, 'among' for more than two; 'beside' means next to, 'besides' means in addition to.",
+        "Fixed prepositions: good at, afraid of, fond of, angry with (a person), angry at (a thing), prefer to, senior to, superior to, congratulate on, die of (a disease).",
+        "Words that take no preposition: discuss, enter (a room), reach, resemble, order, await, comprise.",
+        "Correct pairs: either…or, neither…nor, not only…but also, both…and, hardly/scarcely…when, no sooner…than, though…yet.",
+        "'Unless' and 'until' are already negative and do not take 'not'; 'lest' is followed by 'should'."
+      ]
+    },
+    {
+      "name": "Active and Passive Voice",
+      "points": [
+        "The object of the active sentence becomes the subject of the passive; the verb becomes 'be' + past participle (V3).",
+        "Tense patterns: writes → is written; is writing → is being written; has written → has been written; wrote → was written; was writing → was being written; will write → will be written.",
+        "The perfect continuous and future continuous tenses are normally not changed into the passive.",
+        "Modals: can/may/must + be + V3 ('It must be done').",
+        "Imperatives: 'Close the door' → 'Let the door be closed'; requests use 'You are requested to…'.",
+        "Questions keep the question form: 'Who wrote this?' → 'By whom was this written?'",
+        "Intransitive verbs (sleep, go, die, arrive) have no passive form."
+      ]
+    },
+    {
+      "name": "Direct and Indirect Speech",
+      "points": [
+        "When the reporting verb is in the past, the tense moves one step back: is → was, has → had, will → would, can → could; simple past → past perfect.",
+        "No tense change if the reporting verb is in the present or future, or if the statement is a universal truth.",
+        "Change pronouns by the SON rule: first person follows the Subject of the reporting verb, second person follows the Object, third person shows No change.",
+        "Time and place words: now → then, today → that day, tomorrow → the next day, yesterday → the previous day, here → there, this → that, ago → before.",
+        "Yes/no questions use 'asked if/whether'; wh-questions keep the question word; both take statement word order with no question mark.",
+        "Commands and requests use 'told/ordered/requested + to + verb'; negative commands use 'not to'.",
+        "Exclamations use 'exclaimed with joy/sorrow/surprise that…'; 'said to' becomes 'told' in statements."
+      ]
+    },
+    {
+      "name": "Adjectives, Adverbs and Conditionals",
+      "points": [
+        "Use the comparative for two and the superlative for more than two; never use double comparatives ('more better').",
+        "Senior, junior, superior, inferior, prior, prefer and preferable take 'to', not 'than'.",
+        "'Fewer' is for countable nouns, 'less' for uncountable; 'elder/eldest' for family members, 'older/oldest' in general.",
+        "Compare like with like: 'The climate of Shimla is better than that of Delhi.'",
+        "Sentences beginning with a negative adverb (hardly, scarcely, never, seldom, no sooner) take inversion: 'Hardly had he arrived when…'.",
+        "Conditionals: first — If + present, will + V1; second — If + past, would + V1; third — If + had + V3, would have + V3.",
+        "In unreal conditions 'were' is used with all subjects: 'If I were you…'."
+      ]
+    },
+    {
+      "name": "Error Spotting and Sentence Improvement",
+      "points": [
+        "Check in order: subject-verb agreement, tense, pronoun, preposition, article, then word form and parallelism.",
+        "Superfluous words: return back, repeat again, revert back, cousin brother, 'suppose if', 'reason is because', 'equally as good'.",
+        "Question tags: a positive statement takes a negative tag and vice versa; 'I am' takes 'aren't I?'; 'Let us' takes 'shall we?'.",
+        "Parallelism: items in a list must share one grammatical form ('reading, writing and swimming').",
+        "After 'look forward to', 'be used to', 'with a view to' and 'object to', use the -ing form.",
+        "Causative verbs: make/let + object + V1; get + object + V3 ('I got my car repaired').",
+        "'One of', 'each of', 'either of' and 'none of' are followed by a plural noun."
+      ]
+    },
+    {
+      "name": "Vocabulary: Synonyms, Antonyms and Spelling",
+      "points": [
+        "Learn words in groups by root: bene (good), mal (bad), omni (all), phil (love), mis/miso (hate), chron (time), anthrop (human).",
+        "Read the whole sentence for the tone (positive or negative) before choosing a synonym; eliminate options of the wrong part of speech.",
+        "Commonly confused pairs: affect/effect, principal/principle, stationary/stationery, complement/compliment, advice/advise, loose/lose, desert/dessert.",
+        "Spelling rule: 'i before e except after c' (believe, receive), with exceptions such as seize and weird.",
+        "Frequently misspelt: accommodation, committee, occurrence, embarrass, privilege, separate, maintenance, questionnaire, entrepreneur.",
+        "Revise the previous years' words of your target exam; SSC repeats vocabulary from earlier papers."
+      ]
+    },
+    {
+      "name": "Idioms, Phrases and One-Word Substitution",
+      "points": [
+        "Idioms: 'a bolt from the blue' — a sudden shock; 'to beat about the bush' — to avoid the main point; 'once in a blue moon' — very rarely; 'to burn the midnight oil' — to work late into the night.",
+        "More idioms: 'at the eleventh hour' — at the last moment; 'to let the cat out of the bag' — to reveal a secret; 'a white elephant' — a costly but useless possession; 'to turn a deaf ear' — to ignore.",
+        "Phrasal verbs: call off (cancel), put off (postpone), give up (stop), look after (take care of), look into (investigate), turn down (reject), bring up (raise).",
+        "People: omniscient (knows everything), omnipotent (all-powerful), atheist (does not believe in God), philanthropist (loves mankind), misanthrope (hates mankind), bibliophile (loves books).",
+        "Government: democracy (by the people), autocracy (by one person), oligarchy (by a few), bureaucracy (by officials), plutocracy (by the rich), anarchy (absence of government).",
+        "Killing words end in -cide: homicide (human), patricide (father), matricide (mother), fratricide (brother), regicide (king), genocide (a people).",
+        "Others: posthumous (after death), inevitable (cannot be avoided), illegible (cannot be read), ambiguous (having more than one meaning), contemporary (of the same time)."
+      ]
+    },
+    {
+      "name": "Reading Comprehension and Cloze Test",
+      "points": [
+        "Skim the questions first, then read the passage; mark names, dates and contrast words (but, however, although).",
+        "Answer from the passage only; an option that is true in real life but not stated or implied in the passage is wrong.",
+        "Main idea and title questions: the answer must cover the whole passage, not one paragraph.",
+        "Inference questions: choose the option that must be true from the text; avoid extreme words such as 'always' and 'never'.",
+        "Vocabulary-in-context: substitute each option into the sentence and check the meaning and tone.",
+        "Cloze test: read the full passage once before filling any blank; use grammar (article, preposition, tense) and collocation to eliminate options."
+      ]
+    },
+    {
+      "name": "Para Jumbles and Sentence Completion",
+      "points": [
+        "Find the opening sentence: it introduces the topic and does not start with a pronoun or a connector such as 'but', 'however' or 'therefore'.",
+        "Look for mandatory pairs: a noun followed by its pronoun, a full name followed by a short form, a cause followed by its effect.",
+        "Use chronology and connectors (firstly, then, moreover, finally) to fix the order of the middle sentences.",
+        "The closing sentence usually concludes, summarises or gives a result.",
+        "Check the options: once one pair is certain, eliminate every option that breaks it.",
+        "Fill in the blanks: decide the part of speech needed, then test the options for meaning and collocation ('heavy rain', not 'strong rain')."
+      ]
+    }
+  ],
+  "playlists": [],
+  "resources": [
+    {
+      "title": "NCERT textbooks (Classes I–XII), free PDFs",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "English textbooks and supplementary readers for Classes 9–12 give graded reading practice for comprehension passages."
+    }
+  ],
+  "questions": [
+    {
+      "q": "Choose the correct verb: 'Neither the teacher nor the students ___ present in the hall.'",
+      "options": [
+        "was",
+        "were",
+        "is",
+        "has been"
+      ],
+      "answer": 1,
+      "explanation": "With 'neither…nor' the verb agrees with the nearer subject, 'students', which is plural.",
+      "topic": "Subject-Verb Agreement"
+    },
+    {
+      "q": "Choose the correct verb: 'Each of the boys ___ given a prize yesterday.'",
+      "options": [
+        "was",
+        "have been",
+        "were",
+        "are"
+      ],
+      "answer": 0,
+      "explanation": "'Each of' takes a singular verb, and 'yesterday' requires the past tense: 'was given'.",
+      "topic": "Subject-Verb Agreement"
+    },
+    {
+      "q": "Fill in the blank: 'I ___ in this city since 2015.'",
+      "options": [
+        "am living",
+        "live",
+        "was living",
+        "have been living"
+      ],
+      "answer": 3,
+      "explanation": "'Since' with a point of time needs the present perfect continuous for an action that began in the past and is still going on.",
+      "topic": "Tenses"
+    },
+    {
+      "q": "Fill in the blanks: 'He is ___ honest man who teaches at ___ university.'",
+      "options": [
+        "a, an",
+        "an, an",
+        "an, a",
+        "a, a"
+      ],
+      "answer": 2,
+      "explanation": "'Honest' begins with a vowel sound (silent h), so 'an'; 'university' begins with a consonant 'yoo' sound, so 'a'.",
+      "topic": "Nouns, Pronouns and Articles"
+    },
+    {
+      "q": "Fill in the blank: 'She is very good ___ mathematics.'",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "with"
+      ],
+      "answer": 1,
+      "explanation": "The fixed expression is 'good at' a subject or skill.",
+      "topic": "Prepositions and Conjunctions"
+    },
+    {
+      "q": "Fill in the blank: 'He has been absent ___ Monday.'",
+      "options": [
+        "since",
+        "from",
+        "for",
+        "by"
+      ],
+      "answer": 0,
+      "explanation": "Monday is a point of time, so 'since' is used with the perfect tense; 'for' is used with a period.",
+      "topic": "Prepositions and Conjunctions"
+    },
+    {
+      "q": "Change into the passive voice: 'They are building a bridge.'",
+      "options": [
+        "A bridge is built by them.",
+        "A bridge was being built by them.",
+        "A bridge has been built by them.",
+        "A bridge is being built by them."
+      ],
+      "answer": 3,
+      "explanation": "Present continuous active (are building) becomes 'is/are being + V3' in the passive.",
+      "topic": "Active and Passive Voice"
+    },
+    {
+      "q": "Change into indirect speech: He said, 'I am tired.'",
+      "options": [
+        "He said that he is tired.",
+        "He said that I am tired.",
+        "He said that he was tired.",
+        "He told that he was tired."
+      ],
+      "answer": 2,
+      "explanation": "The reporting verb is in the past, so 'am' becomes 'was' and 'I' becomes 'he'. 'Told' needs an object, so the last option is wrong.",
+      "topic": "Direct and Indirect Speech"
+    },
+    {
+      "q": "Identify the part with an error: 'One of my friend (A) / lives in Delhi (B) / and works in a bank. (C) / No error (D)'",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "explanation": "'One of' is followed by a plural noun: 'One of my friends'. The verb 'lives' is correctly singular.",
+      "topic": "Error Spotting and Sentence Improvement"
+    },
+    {
+      "q": "Choose the synonym of ABUNDANT.",
+      "options": [
+        "Scarce",
+        "Plentiful",
+        "Costly",
+        "Distant"
+      ],
+      "answer": 1,
+      "explanation": "'Abundant' means existing in large quantities, i.e. plentiful. 'Scarce' is its antonym.",
+      "topic": "Vocabulary: Synonyms, Antonyms and Spelling"
+    },
+    {
+      "q": "Choose the antonym of BENEVOLENT.",
+      "options": [
+        "Malevolent",
+        "Kind",
+        "Generous",
+        "Charitable"
+      ],
+      "answer": 0,
+      "explanation": "'Benevolent' means well-meaning and kind; 'malevolent' means wishing harm to others.",
+      "topic": "Vocabulary: Synonyms, Antonyms and Spelling"
+    },
+    {
+      "q": "Choose the correctly spelt word.",
+      "options": [
+        "Accomodation",
+        "Acommodation",
+        "Accommodasion",
+        "Accommodation"
+      ],
+      "answer": 3,
+      "explanation": "'Accommodation' has a double c and a double m.",
+      "topic": "Vocabulary: Synonyms, Antonyms and Spelling"
+    },
+    {
+      "q": "Give one word for: 'A person who knows everything.'",
+      "options": [
+        "Omnipotent",
+        "Omnipresent",
+        "Omniscient",
+        "Omnivorous"
+      ],
+      "answer": 2,
+      "explanation": "Omniscient = all-knowing. Omnipotent = all-powerful; omnipresent = present everywhere; omnivorous = eating all kinds of food.",
+      "topic": "Idioms, Phrases and One-Word Substitution"
+    },
+    {
+      "q": "What does the idiom 'to beat about the bush' mean?",
+      "options": [
+        "To work very hard",
+        "To avoid coming to the main point",
+        "To defeat someone easily",
+        "To search everywhere"
+      ],
+      "answer": 1,
+      "explanation": "The idiom means to talk around a subject without coming to the point.",
+      "topic": "Idioms, Phrases and One-Word Substitution"
+    },
+    {
+      "q": "Fill in the blank: 'If I ___ a bird, I would fly to you.'",
+      "options": [
+        "were",
+        "was",
+        "am",
+        "had been"
+      ],
+      "answer": 0,
+      "explanation": "An unreal present condition (second conditional) uses 'were' with all subjects.",
+      "topic": "Adjectives, Adverbs and Conditionals"
+    }
+  ]
+}
