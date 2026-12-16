@@ -5,8 +5,8 @@ import { ArrowRight } from "lucide-react";
 import { SubjectIcon } from "@/components/icons";
 import PlaylistCard from "@/components/PlaylistCard";
 import Quiz from "@/components/Quiz";
-import { Breadcrumb, ResourceList, SectionHeading } from "@/components/ui";
-import { examsUsing, getSubject, getSubjects, subjectColor } from "@/lib/data";
+import { Breadcrumb, DownloadButton, ResourceList, SectionHeading } from "@/components/ui";
+import { downloadFor, examsUsing, getSubject, getSubjects, subjectColor } from "@/lib/data";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -44,9 +44,17 @@ export default async function SubjectPage({ params }: Props) {
         ]}
       />
       <header className="hero p-6 md:p-9">
-        <span className="tile size-11">
-          <SubjectIcon slug={s.slug} className="size-[22px]" />
-        </span>
+        <div className="flex flex-wrap items-start justify-between gap-4">
+          <span className="tile size-11">
+            <SubjectIcon slug={s.slug} className="size-[22px]" />
+          </span>
+          <DownloadButton
+            file={downloadFor("notes", s.slug)}
+            label="Download notes"
+            name={`${s.slug}-notes.pdf`}
+            className="btn btn-dark"
+          />
+        </div>
         <h1 className="mt-5 text-4xl font-extrabold md:text-6xl">{s.name}</h1>
         <p className="mt-3 max-w-2xl text-[17px] text-ink-2">{s.description}</p>
         {exams.length > 0 && (

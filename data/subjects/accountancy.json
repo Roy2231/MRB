@@ -1,0 +1,374 @@
+{
+  "slug": "accountancy",
+  "name": "Accountancy & Commerce",
+  "description": "Class 11-12 commerce and CA Foundation level accounting, with the basics of business law and business economics, as tested in CA Foundation, CSEET and CS Executive, and CMA Foundation. Marks come from knowing the formats and rules exactly and practising numerical problems by hand.",
+  "topics": [
+    {
+      "name": "Accounting Principles and Concepts",
+      "points": [
+        "Accounting is the process of identifying, recording, classifying, summarising and communicating financial transactions. Book-keeping is only the recording part.",
+        "Business entity concept: the business is separate from its owner, so capital is shown as a liability of the business and personal expenses of the owner are drawings.",
+        "Going concern: the business is assumed to continue for the foreseeable future, which is why fixed assets are shown at cost less depreciation and not at realisable value.",
+        "Accrual concept: revenue and expenses are recognised when earned or incurred, not when cash is received or paid. Matching concept: expenses are matched with the revenue of the same period.",
+        "Conservatism (prudence): anticipate no profit but provide for all possible losses. Examples: stock valued at cost or net realisable value, whichever is lower; provision for doubtful debts.",
+        "Money measurement: only transactions measurable in money are recorded. Cost concept: assets are recorded at purchase price. Dual aspect: every transaction has two equal effects.",
+        "Consistency: the same accounting policies are followed from year to year. Materiality: only significant items need separate disclosure. Full disclosure: all material facts must be reported.",
+        "Fundamental accounting assumptions under AS 1: going concern, consistency and accrual. If they are followed, no specific disclosure is needed."
+      ]
+    },
+    {
+      "name": "Accounting Equation and Rules of Debit and Credit",
+      "points": [
+        "Accounting equation: Assets = Liabilities + Capital. It always balances after every transaction.",
+        "Capital at end = Opening capital + Additional capital + Profit − Drawings. Used to find profit from incomplete records (statement of affairs method).",
+        "Traditional rules. Personal account: debit the receiver, credit the giver. Real account: debit what comes in, credit what goes out. Nominal account: debit all expenses and losses, credit all incomes and gains.",
+        "Modern rules: increase in assets and expenses is debited; increase in liabilities, capital and revenue is credited. Decreases are the opposite.",
+        "Capital account, drawings account, debtors, creditors, bank and outstanding expenses are personal accounts. Goodwill, cash, stock and machinery are real accounts. Rent, salary and discount are nominal accounts.",
+        "Capital expenditure gives benefit over several years (purchase or installation of an asset). Revenue expenditure benefits only the current year (repairs, salaries). Wages paid for installing machinery are capital expenditure.",
+        "Deferred revenue expenditure is revenue in nature but its benefit spreads over a few years, for example heavy advertising to launch a product."
+      ]
+    },
+    {
+      "name": "Journal, Ledger and Trial Balance",
+      "points": [
+        "Journal is the book of original (prime) entry; recording is called journalising. Ledger is the principal book; transferring entries to it is called posting.",
+        "Subsidiary books: cash book, purchases book (credit purchases of goods only), sales book (credit sales of goods only), purchases returns book, sales returns book, bills receivable book, bills payable book and journal proper.",
+        "Cash book is both a journal and a ledger. A cash column can never show a credit balance; a bank column can (overdraft). A contra entry affects both cash and bank columns.",
+        "Petty cash under the imprest system: the petty cashier starts each period with a fixed float and is reimbursed the exact amount spent.",
+        "Trade discount is deducted in the invoice and not recorded in the books. Cash discount is allowed for prompt payment and is recorded (discount allowed is an expense, discount received is an income).",
+        "Goods withdrawn by the owner: Drawings A/c Dr, To Purchases A/c. Goods given as charity or free samples: Charity/Advertisement A/c Dr, To Purchases A/c.",
+        "Trial balance lists debit and credit balances of all ledger accounts to check arithmetical accuracy. Agreement of the trial balance is not conclusive proof of accuracy.",
+        "Usual debit balances: assets, expenses, losses, drawings, purchases, sales returns. Usual credit balances: liabilities, capital, incomes, gains, sales, purchases returns."
+      ]
+    },
+    {
+      "name": "Bank Reconciliation and Rectification of Errors",
+      "points": [
+        "A bank reconciliation statement explains the difference between the bank balance as per cash book and as per pass book on a given date. It is a statement, not an account.",
+        "A debit balance in the cash book (bank column) is a favourable balance and appears as a credit balance in the pass book. An overdraft is a credit balance in the cash book and a debit balance in the pass book.",
+        "Starting from the cash book debit balance: add cheques issued but not yet presented, direct deposits by customers and interest credited by the bank; deduct cheques deposited but not yet collected, bank charges and dishonoured cheques not yet recorded.",
+        "Errors not disclosed by the trial balance: errors of complete omission, errors of principle, compensating errors, recording a wrong amount in the original book, and posting to a wrong account on the correct side.",
+        "Errors disclosed by the trial balance (one-sided errors): wrong totalling of a subsidiary book, posting to the wrong side, posting a wrong amount to one account, omitting to post one aspect.",
+        "Error of principle: treating capital expenditure as revenue or the reverse, for example debiting furniture purchased to the purchases account.",
+        "Suspense account is opened to make the trial balance agree temporarily. One-sided errors are rectified through it; two-sided errors are rectified by a journal entry without it.",
+        "Errors found after the final accounts are prepared are rectified through the Profit and Loss Adjustment account so that the current year's profit is not distorted."
+      ]
+    },
+    {
+      "name": "Depreciation, Provisions and Reserves",
+      "points": [
+        "Depreciation is the systematic allocation of the depreciable amount of a tangible fixed asset over its useful life. Land normally does not depreciate. Depletion applies to wasting assets such as mines; amortisation applies to intangibles.",
+        "Straight line method: annual depreciation = (Cost − Scrap value) ÷ Useful life. The amount is the same every year and the asset can be reduced to zero or scrap value.",
+        "Written down value (diminishing balance) method: depreciation is a fixed percentage of the opening book value, so the charge falls every year and the book value never becomes zero.",
+        "Cost of an asset includes purchase price plus freight, installation and other costs needed to bring it into use.",
+        "Profit or loss on sale of an asset = Sale proceeds − Book value on the date of sale (cost less accumulated depreciation).",
+        "A provision is a charge against profit for a known liability or loss whose amount is uncertain (provision for doubtful debts, provision for depreciation). It must be made even when there is a loss.",
+        "A reserve is an appropriation of profit to strengthen the financial position (general reserve). A capital reserve is created out of capital profits and is not available for dividend.",
+        "A secret reserve is not disclosed in the balance sheet; it arises by undervaluing assets or overstating liabilities."
+      ]
+    },
+    {
+      "name": "Final Accounts and Adjustments",
+      "points": [
+        "Trading account shows gross profit or loss: Gross profit = Net sales − Cost of goods sold. Cost of goods sold = Opening stock + Net purchases + Direct expenses − Closing stock.",
+        "Direct expenses (wages, carriage inwards, freight, factory power, import duty) go to the trading account. Indirect expenses (salaries, rent, carriage outwards, bad debts, depreciation) go to the profit and loss account.",
+        "The balance sheet is a statement, not an account, showing assets and liabilities on a particular date. Closing stock is valued at cost or net realisable value, whichever is lower.",
+        "Outstanding expenses: add to the expense and show as a current liability. Prepaid expenses: deduct from the expense and show as a current asset.",
+        "Accrued income: add to the income and show as an asset. Income received in advance: deduct from the income and show as a liability.",
+        "Closing stock given only in adjustments is credited to the trading account and shown as an asset. If it appears inside the trial balance it is shown only in the balance sheet.",
+        "New provision for doubtful debts is calculated on debtors after deducting further bad debts. Interest on capital is an expense for the business; interest on drawings is an income.",
+        "Not-for-profit organisations prepare a Receipts and Payments account (a summary of the cash book), an Income and Expenditure account (like a profit and loss account, on accrual basis) and a balance sheet."
+      ]
+    },
+    {
+      "name": "Bills of Exchange and Special Transactions",
+      "points": [
+        "A bill of exchange is an unconditional written order by the drawer directing the drawee to pay a certain sum to a specified person. It has three parties: drawer, drawee (acceptor) and payee.",
+        "A promissory note is an unconditional written promise to pay, with two parties: maker and payee. It needs no acceptance.",
+        "Three days of grace are added to the due date of a time bill. If the maturity date is a public holiday, the bill falls due on the preceding business day.",
+        "For the drawer the bill is a bill receivable (asset); for the acceptor it is a bill payable (liability).",
+        "The holder can retain the bill till maturity, discount it with a bank, endorse it to a creditor or send it for collection. Noting charges on dishonour are ultimately borne by the drawee.",
+        "Consignment: the consignor sends goods to the consignee (agent) for sale; ownership stays with the consignor. Del credere commission is paid to the consignee for bearing the risk of bad debts.",
+        "Abnormal loss on consignment is valued at cost plus proportionate expenses and credited to the consignment account; normal loss is absorbed by the remaining units."
+      ]
+    },
+    {
+      "name": "Partnership Accounts",
+      "points": [
+        "Under the Indian Partnership Act, 1932, a partnership is the relation between persons who have agreed to share the profits of a business carried on by all or any of them acting for all.",
+        "In the absence of a partnership deed: profits are shared equally, no interest on capital, no interest on drawings, no salary or commission to partners, and interest on a partner's loan is allowed at 6% per annum.",
+        "Profit and Loss Appropriation account distributes net profit: interest on capital, salary, commission and share of profit. Interest on a partner's loan is a charge against profit, not an appropriation.",
+        "Interest on drawings when equal amounts are withdrawn every month for a year: 6.5 months if drawn at the beginning of each month, 6 months if in the middle, 5.5 months if at the end.",
+        "Fixed capital method keeps separate capital and current accounts; under the fluctuating method all adjustments go through the capital account.",
+        "Sacrificing ratio = Old ratio − New ratio (used on admission). Gaining ratio = New ratio − Old ratio (used on retirement or death).",
+        "Goodwill valuation methods: average profit, super profit (Super profit = Average profit − Normal profit) and capitalisation. Goodwill brought in by a new partner is credited to the sacrificing partners in the sacrificing ratio.",
+        "On reconstitution, a Revaluation account records changes in asset and liability values; its profit or loss goes to the old partners in the old ratio. On dissolution, a Realisation account is prepared."
+      ]
+    },
+    {
+      "name": "Company Accounts",
+      "points": [
+        "Share capital categories: authorised, issued, subscribed, called-up and paid-up. Reserve capital is the uncalled portion that can be called only on winding up.",
+        "Shares can be issued at par or at a premium. Under the Companies Act, 2013, shares cannot be issued at a discount except sweat equity shares (Section 53).",
+        "Securities premium (Section 52) can be used for issuing fully paid bonus shares, writing off preliminary expenses and share or debenture issue expenses, providing premium on redemption of preference shares or debentures, and buy-back of shares. It cannot be used to pay dividend.",
+        "Minimum application money is 5% of the nominal value of the share. Under Table F, interest on calls in arrears is up to 10% per annum and on calls in advance up to 12% per annum.",
+        "On forfeiture, share capital is debited with the amount called up and the amount already received is credited to Share Forfeiture account.",
+        "Forfeited shares can be reissued at a discount, but the discount cannot exceed the amount forfeited on those shares. The remaining balance in Share Forfeiture account is transferred to Capital Reserve.",
+        "Debentures are loan capital carrying fixed interest, which is a charge against profit. They can be issued at par, premium or discount and may be issued as collateral security.",
+        "Preference shares must be redeemable within 20 years (longer only for infrastructure projects). If redeemed out of profits, an equal nominal amount is transferred to Capital Redemption Reserve."
+      ]
+    },
+    {
+      "name": "Ratio Analysis",
+      "points": [
+        "Liquidity ratios. Current ratio = Current assets ÷ Current liabilities (ideal about 2:1). Quick (acid test) ratio = (Current assets − Inventory − Prepaid expenses) ÷ Current liabilities (ideal about 1:1).",
+        "Solvency ratios. Debt-equity ratio = Long-term debt ÷ Shareholders' funds. Proprietary ratio = Shareholders' funds ÷ Total assets. Interest coverage = Profit before interest and tax ÷ Interest.",
+        "Activity ratios. Inventory turnover = Cost of goods sold ÷ Average inventory. Trade receivables turnover = Net credit sales ÷ Average trade receivables. Trade payables turnover = Net credit purchases ÷ Average trade payables.",
+        "Average collection period = 365 (or 12 months) ÷ Trade receivables turnover ratio.",
+        "Profitability ratios. Gross profit ratio = Gross profit ÷ Net sales × 100. Net profit ratio = Net profit ÷ Net sales × 100. Operating ratio = (Cost of goods sold + Operating expenses) ÷ Net sales × 100.",
+        "Operating ratio + Operating profit ratio = 100%.",
+        "Return on investment (return on capital employed) = Profit before interest and tax ÷ Capital employed × 100. Earnings per share = Profit available to equity shareholders ÷ Number of equity shares.",
+        "Paying a current liability out of current assets improves a current ratio that is above 1 and worsens one that is below 1; a ratio of exactly 1 stays unchanged."
+      ]
+    },
+    {
+      "name": "Business Law Basics",
+      "points": [
+        "Indian Contract Act, 1872: a contract is an agreement enforceable by law. All contracts are agreements, but not all agreements are contracts.",
+        "Essentials of a valid contract: offer and acceptance, intention to create legal relations, lawful consideration, capacity of parties, free consent, lawful object, and not expressly declared void.",
+        "A person is competent to contract if of the age of majority (18 years), of sound mind and not disqualified by law. An agreement with a minor is void ab initio (Mohori Bibee v. Dharmodas Ghose).",
+        "Consent is not free when caused by coercion, undue influence, fraud, misrepresentation or mistake. In the first four cases the contract is voidable at the option of the aggrieved party.",
+        "Consideration may move from the promisee or any other person, and may be past, present or future. It need not be adequate but must be real and lawful.",
+        "Sale of Goods Act, 1930: in a sale, property in the goods passes immediately; in an agreement to sell, it passes at a future time or on a condition. A condition is essential to the main purpose of the contract; a warranty is collateral to it.",
+        "Indian Partnership Act, 1932: registration of a firm is optional, but an unregistered firm cannot sue third parties to enforce contractual rights. The maximum number of partners is 50 (prescribed under the Companies Act, 2013).",
+        "Companies Act, 2013: a private company needs at least 2 members and can have at most 200; a public company needs at least 7 members; a One Person Company has one member. A company is a separate legal entity (Salomon v. Salomon & Co.)."
+      ]
+    },
+    {
+      "name": "Business Economics",
+      "points": [
+        "Law of demand: other things remaining the same, quantity demanded falls as price rises. Exceptions include Giffen goods and Veblen (prestige) goods.",
+        "Price elasticity of demand = Percentage change in quantity demanded ÷ Percentage change in price. Greater than 1 is elastic, less than 1 inelastic, equal to 1 unitary.",
+        "A change in price causes a movement along the demand curve (expansion or contraction). A change in income, tastes or prices of related goods shifts the curve (increase or decrease in demand).",
+        "Law of variable proportions (short run): as more of a variable factor is added to fixed factors, marginal product first rises, then falls, then becomes negative. Returns to scale apply in the long run when all factors change.",
+        "Marginal cost curve cuts the average variable cost and average cost curves at their minimum points. Average fixed cost falls continuously as output rises.",
+        "Perfect competition: many buyers and sellers, homogeneous product, firm is a price taker, AR = MR = Price. Monopoly: single seller with no close substitutes. Oligopoly: few interdependent sellers.",
+        "Profit-maximising equilibrium of a firm: MR = MC, and MC cuts MR from below.",
+        "GDP is the value of final goods and services produced within the domestic territory in a year. GNP = GDP + Net factor income from abroad. NNP = GNP − Depreciation. National income is NNP at factor cost."
+      ]
+    }
+  ],
+  "playlists": [],
+  "resources": [
+    {
+      "title": "NCERT textbooks: Accountancy, Business Studies and Economics (Class 11-12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs. Accountancy Part 1 and 2 (Class 11) and Partnership and Company Accounts (Class 12) cover almost every topic here."
+    },
+    {
+      "title": "ICAI: Board of Studies study material",
+      "url": "https://www.icai.org/",
+      "source": "ICAI",
+      "type": "notes",
+      "note": "ICAI publishes the CA Foundation study material, revision test papers and mock test papers free through its BoS Knowledge Portal, reached from the Students section of this site."
+    },
+    {
+      "title": "ICMAI study materials (Syllabus 2022)",
+      "url": "https://icmai.in/ClntStudents/StudyMaterials",
+      "source": "ICMAI",
+      "type": "notes",
+      "note": "Free PDFs for CMA Foundation papers on financial and cost accounting, business laws, mathematics and statistics, and economics."
+    },
+    {
+      "title": "ICSI Syllabus 2022 (CSEET, Executive, Professional)",
+      "url": "https://www.icsi.edu/media/webmodules/Syllabus2022.pdf",
+      "source": "ICSI",
+      "type": "syllabus",
+      "note": "Paper-wise contents for the company secretary course, including the accounting and law papers."
+    }
+  ],
+  "questions": [
+    {
+      "q": "Which accounting concept is the basis for valuing closing stock at cost or net realisable value, whichever is lower?",
+      "options": [
+        "Going concern",
+        "Conservatism (prudence)",
+        "Money measurement",
+        "Business entity"
+      ],
+      "answer": 1,
+      "explanation": "Prudence says do not anticipate profits but provide for all probable losses, so stock is written down to net realisable value when that is below cost.",
+      "topic": "Accounting Principles and Concepts"
+    },
+    {
+      "q": "A trader starts business with cash of ₹50,000, buys furniture for ₹10,000 in cash and purchases goods worth ₹20,000 on credit. What are the total assets after these transactions?",
+      "options": [
+        "₹50,000",
+        "₹60,000",
+        "₹80,000",
+        "₹70,000"
+      ],
+      "answer": 3,
+      "explanation": "Cash 40,000 + Furniture 10,000 + Stock 20,000 = ₹70,000, which equals Capital 50,000 + Creditors 20,000.",
+      "topic": "Accounting Equation and Rules of Debit and Credit"
+    },
+    {
+      "q": "Wages paid for the installation of a new machine should be debited to:",
+      "options": [
+        "Machinery account",
+        "Wages account",
+        "Trading account",
+        "Repairs account"
+      ],
+      "answer": 0,
+      "explanation": "Installation cost is needed to bring the asset into use, so it is capital expenditure and is added to the cost of the machine.",
+      "topic": "Accounting Equation and Rules of Debit and Credit"
+    },
+    {
+      "q": "The proprietor takes goods costing ₹5,000 from the business for personal use. The correct journal entry is:",
+      "options": [
+        "Drawings A/c Dr, To Sales A/c",
+        "Capital A/c Dr, To Cash A/c",
+        "Drawings A/c Dr, To Purchases A/c",
+        "Purchases A/c Dr, To Drawings A/c"
+      ],
+      "answer": 2,
+      "explanation": "Goods withdrawn for personal use are drawings and reduce purchases at cost, so Drawings is debited and Purchases is credited.",
+      "topic": "Journal, Ledger and Trial Balance"
+    },
+    {
+      "q": "Which of the following errors will NOT be disclosed by the trial balance?",
+      "options": [
+        "The sales book is undercast by ₹1,000",
+        "Furniture purchased is debited to the purchases account",
+        "An amount is posted to the wrong side of an account",
+        "A ledger balance is omitted from the trial balance"
+      ],
+      "answer": 1,
+      "explanation": "This is an error of principle: the debit and credit amounts are equal, so the trial balance still agrees. The other three are one-sided errors that make it disagree.",
+      "topic": "Bank Reconciliation and Rectification of Errors"
+    },
+    {
+      "q": "The bank column of the cash book shows a debit balance of ₹10,000. Cheques of ₹2,000 issued have not yet been presented, and cheques of ₹1,500 deposited have not yet been collected. What is the balance as per the pass book?",
+      "options": [
+        "₹10,500",
+        "₹9,500",
+        "₹13,500",
+        "₹6,500"
+      ],
+      "answer": 0,
+      "explanation": "Pass book balance = 10,000 + 2,000 (not yet debited by the bank) − 1,500 (not yet credited by the bank) = ₹10,500.",
+      "topic": "Bank Reconciliation and Rectification of Errors"
+    },
+    {
+      "q": "A machine costs ₹1,00,000, has an estimated scrap value of ₹10,000 and a useful life of 5 years. What is the annual depreciation under the straight line method?",
+      "options": [
+        "₹20,000",
+        "₹22,000",
+        "₹18,000",
+        "₹10,000"
+      ],
+      "answer": 2,
+      "explanation": "(1,00,000 − 10,000) ÷ 5 = ₹18,000 per year.",
+      "topic": "Depreciation, Provisions and Reserves"
+    },
+    {
+      "q": "An asset bought for ₹50,000 is depreciated at 10% per annum on the written down value method. What is its book value at the end of the second year?",
+      "options": [
+        "₹40,000",
+        "₹45,000",
+        "₹41,000",
+        "₹40,500"
+      ],
+      "answer": 3,
+      "explanation": "Year 1: 50,000 − 5,000 = 45,000. Year 2: 45,000 − 4,500 = ₹40,500.",
+      "topic": "Depreciation, Provisions and Reserves"
+    },
+    {
+      "q": "Opening stock ₹20,000, purchases ₹80,000, direct expenses ₹10,000, sales ₹1,20,000 and closing stock ₹30,000. What is the gross profit?",
+      "options": [
+        "₹30,000",
+        "₹40,000",
+        "₹50,000",
+        "₹20,000"
+      ],
+      "answer": 1,
+      "explanation": "Cost of goods sold = 20,000 + 80,000 + 10,000 − 30,000 = 80,000. Gross profit = 1,20,000 − 80,000 = ₹40,000.",
+      "topic": "Final Accounts and Adjustments"
+    },
+    {
+      "q": "In the absence of a partnership deed, interest on a loan advanced by a partner to the firm is allowed at:",
+      "options": [
+        "6% per annum",
+        "5% per annum",
+        "12% per annum",
+        "No interest is allowed"
+      ],
+      "answer": 0,
+      "explanation": "Section 13 of the Indian Partnership Act, 1932 allows interest at 6% per annum on advances made by a partner beyond capital.",
+      "topic": "Partnership Accounts"
+    },
+    {
+      "q": "A and B share profits in the ratio 3:2. C is admitted for a one-fifth share, and A and B continue to share the remainder in their old ratio. What is the new profit-sharing ratio of A, B and C?",
+      "options": [
+        "3:2:1",
+        "12:8:5",
+        "2:2:1",
+        "9:6:5"
+      ],
+      "answer": 1,
+      "explanation": "Remaining share = 4/5. A = 4/5 × 3/5 = 12/25, B = 4/5 × 2/5 = 8/25, C = 1/5 = 5/25. Ratio 12:8:5.",
+      "topic": "Partnership Accounts"
+    },
+    {
+      "q": "Under Section 52 of the Companies Act, 2013, the securities premium account CANNOT be used for:",
+      "options": [
+        "Issuing fully paid bonus shares",
+        "Writing off preliminary expenses",
+        "Buy-back of the company's own shares",
+        "Paying dividend to shareholders"
+      ],
+      "answer": 3,
+      "explanation": "Section 52 lists the permitted uses (bonus shares, preliminary expenses, issue expenses, premium on redemption, buy-back). Paying dividend is not one of them.",
+      "topic": "Company Accounts"
+    },
+    {
+      "q": "Current assets are ₹3,00,000, including inventory of ₹1,00,000 and no prepaid expenses. Current liabilities are ₹1,50,000. What is the quick ratio?",
+      "options": [
+        "2:1",
+        "1.5:1",
+        "1.33:1",
+        "0.67:1"
+      ],
+      "answer": 2,
+      "explanation": "Quick assets = 3,00,000 − 1,00,000 = 2,00,000. Quick ratio = 2,00,000 ÷ 1,50,000 = 1.33:1.",
+      "topic": "Ratio Analysis"
+    },
+    {
+      "q": "Under the Indian Contract Act, 1872, an agreement entered into with a minor is:",
+      "options": [
+        "Void ab initio",
+        "Voidable at the option of the minor",
+        "Valid if the minor benefits",
+        "Illegal and punishable"
+      ],
+      "answer": 0,
+      "explanation": "A minor is not competent to contract (Section 11), and the Privy Council held in Mohori Bibee v. Dharmodas Ghose that such an agreement is void from the beginning.",
+      "topic": "Business Law Basics"
+    },
+    {
+      "q": "The price of a good rises by 10% and its quantity demanded falls by 20%. The price elasticity of demand (in absolute terms) is:",
+      "options": [
+        "0.5, so demand is inelastic",
+        "1, so demand is unitary elastic",
+        "2, so demand is elastic",
+        "20, so demand is perfectly elastic"
+      ],
+      "answer": 2,
+      "explanation": "Elasticity = 20% ÷ 10% = 2. A value greater than 1 means demand is elastic.",
+      "topic": "Business Economics"
+    }
+  ]
+}

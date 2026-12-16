@@ -40,3 +40,9 @@ To add an exam, add a file to `data/exams/` and run `npm run validate`. To add a
 - Set `lastVerified` when exam facts are re-checked against the official notification.
 
 The site name and tagline are set in `src/lib/site.ts`.
+
+## Downloads (PDF)
+
+`npm run downloads` builds the PDFs in `public/downloads/` from the JSON in `data/`:
+revision notes per subject, a printable sample paper with answers per exam, and an exam guide per exam.
+Run it after changing data and commit the result. It needs Playwright's Chromium; fonts are in `scripts/fonts/` (SIL Open Font License).

@@ -182,6 +182,13 @@
       "source": "NCERT",
       "type": "book",
       "note": "Select Class 11 or 12 and subject Physics (Parts I and II for each class). NDA, AFCAT EKT and Agniveer physics questions stay close to NCERT theory and examples."
+    },
+    {
+      "title": "NCERT Exemplar Problems (chapter-wise PDFs)",
+      "url": "https://ncert.nic.in/exemplar-problems.php?ln=en",
+      "source": "NCERT",
+      "type": "pdf",
+      "note": "Pick the class and subject, then download each chapter. Good for harder practice than the textbook exercises."
     }
   ],
   "questions": [

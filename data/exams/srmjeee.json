@@ -1,0 +1,156 @@
+{
+  "slug": "srmjeee",
+  "number": 26,
+  "name": "SRMJEEE",
+  "fullName": "SRM Joint Engineering Entrance Examination (UG)",
+  "category": "engineering",
+  "conductingBody": "SRM Institute of Science and Technology (SRMIST)",
+  "officialSite": "https://www.srmist.edu.in/",
+  "overview": "SRMJEEE (UG) is the entrance test for B.Tech programmes at SRM Institute of Science and Technology's campuses (Kattankulathur, Ramapuram, Vadapalani, Tiruchirappalli and Delhi-NCR) and at the group universities SRM University AP, SRM University Sonepat and SRM University Sikkim. Rank decides the counselling order for campus and branch.",
+  "frequency": "Once a year in multiple phases (three in 2026, reported for April, June and July). A candidate can take more than one phase.",
+  "mode": "Remote proctored online test taken from home on a computer in recent years, in English. Confirm the mode in the current brochure.",
+  "eligibility": {
+    "education": "Passed or appearing in Class 12 (10+2) with Physics, Chemistry and Mathematics; Biology or Biotechnology in place of Mathematics is accepted for some bio-related programmes. A minimum aggregate in the main subjects is required and differs by campus (60% for Kattankulathur in earlier brochures).",
+    "age": "No separate upper age limit is widely stated; check the current brochure.",
+    "other": "Indian nationals, NRIs and OCI/PIO holders can apply. Toppers of boards and of JEE Main have had direct-admission or scholarship routes in some years."
+  },
+  "stages": [
+    "Online application and choice of phase",
+    "Slot booking and mock test on the proctoring platform",
+    "SRMJEEE online test",
+    "Rank card",
+    "Online counselling and payment of fees to confirm campus and branch"
+  ],
+  "pattern": [
+    {
+      "name": "SRMJEEE (UG)",
+      "sections": "Physics (35), Chemistry (35), Mathematics or Biology (40), Aptitude (10) and English (5 in earlier years). Reports for 2026 give a total of 130 questions against 125 earlier; take the exact split from the official brochure.",
+      "questions": "125 to 130",
+      "marks": "1 mark per question",
+      "duration": "2 hours 30 minutes",
+      "negativeMarking": "None"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Physics",
+      "subject": "physics",
+      "topics": [
+        "Units and measurement, mechanics",
+        "Gravitation, mechanics of solids and fluids",
+        "Electrostatics",
+        "Current electricity",
+        "Magnetism and magnetic effects of current",
+        "Electromagnetic induction, alternating currents and electromagnetic waves",
+        "Optics",
+        "Dual nature of radiation and matter, atomic physics",
+        "Nuclear physics",
+        "Electronic devices"
+      ]
+    },
+    {
+      "section": "Chemistry",
+      "subject": "chemistry",
+      "topics": [
+        "Solutions",
+        "Electrochemistry",
+        "Chemical kinetics",
+        "d- and f-block elements",
+        "Coordination compounds",
+        "Haloalkanes and haloarenes",
+        "Alcohols, phenols and ethers",
+        "Aldehydes, ketones and carboxylic acids",
+        "Amines",
+        "Biomolecules"
+      ]
+    },
+    {
+      "section": "Mathematics",
+      "subject": "mathematics",
+      "topics": [
+        "Sets, relations and functions",
+        "Complex numbers and quadratic equations",
+        "Matrices and determinants",
+        "Permutations, combinations and binomial theorem",
+        "Sequences and series",
+        "Differential calculus and its applications",
+        "Integral calculus and differential equations",
+        "Coordinate geometry: lines, circles and conics",
+        "Vector algebra and three-dimensional geometry",
+        "Statistics, probability and trigonometry"
+      ]
+    },
+    {
+      "section": "Biology (in place of Mathematics for bio programmes)",
+      "subject": "biology",
+      "topics": [
+        "Diversity of living organisms",
+        "Structural organisation in plants and animals",
+        "Cell structure, biomolecules and cell division",
+        "Plant physiology",
+        "Human physiology",
+        "Reproduction",
+        "Genetics and evolution",
+        "Biology in human welfare and biotechnology",
+        "Ecology and environment"
+      ]
+    },
+    {
+      "section": "Aptitude",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Number system",
+        "Statistics",
+        "Percentage, profit and loss",
+        "Quadratic equations",
+        "Geometry",
+        "Arrangement and direction sense",
+        "Linear equations"
+      ]
+    },
+    {
+      "section": "English",
+      "subject": "english",
+      "topics": [
+        "Reading comprehension of short passages, lines of poems or dialogues",
+        "Questions drawn from the passage: meaning, inference and vocabulary",
+        "Grammar in context"
+      ]
+    }
+  ],
+  "subjects": [
+    "physics",
+    "chemistry",
+    "mathematics",
+    "biology",
+    "quantitative-aptitude",
+    "english"
+  ],
+  "resources": [
+    {
+      "title": "SRM Institute of Science and Technology",
+      "url": "https://www.srmist.edu.in/",
+      "source": "SRMIST",
+      "type": "official",
+      "note": "Admissions section has the SRMJEEE brochure, syllabus, model questions, application, phase dates and counselling notices."
+    },
+    {
+      "title": "NCERT textbooks (Classes 11 and 12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs of the Physics, Chemistry, Mathematics and Biology textbooks that the syllabus is built on."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "The paper is NCERT-level and direct. Thorough revision of Class 11 and 12 NCERT with formula recall is enough; JEE Advanced-style problem sets are unnecessary.",
+    "There is no negative marking, so answer every question.",
+    "If the test is remote proctored in your year, take the official mock, and check your camera, microphone, internet and room well before the slot. Technical or proctoring violations can cancel a test.",
+    "Use the earliest phase you are ready for. Counselling goes by rank, and popular branches at Kattankulathur fill at top ranks.",
+    "Read the syllabus PDF once: it lists selected units, not the whole of Classes 11 and 12, especially in Chemistry."
+  ],
+  "lastVerified": "2026-12-16"
+}

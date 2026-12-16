@@ -170,6 +170,13 @@
       "source": "Physics Wallah",
       "type": "website",
       "note": "Index page of PW's free YouTube lectures for RRB exams (maths, reasoning, general awareness, general science)."
+    },
+    {
+      "title": "SATHEE: free courses, mock tests and practice",
+      "url": "https://sathee.iitk.ac.in/",
+      "source": "IIT Kanpur and Ministry of Education",
+      "type": "course",
+      "note": "Free government-backed preparation portal with sections for JEE, NEET, SSC, IBPS, RRB, CLAT and CUET."
     }
   ],
   "channels": [

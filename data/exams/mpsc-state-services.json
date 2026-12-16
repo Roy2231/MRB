@@ -1,0 +1,255 @@
+{
+  "slug": "mpsc-state-services",
+  "number": 8,
+  "name": "MPSC State Services",
+  "fullName": "Maharashtra State Services (Rajyaseva) Examination, under the Maharashtra Gazetted Civil Services Combined Examination",
+  "category": "civil-services",
+  "conductingBody": "Maharashtra Public Service Commission (MPSC)",
+  "officialSite": "https://mpsc.gov.in/",
+  "overview": "The MPSC State Services (Rajyaseva) exam recruits Deputy Collectors, Deputy Superintendents of Police, Tahsildars, Assistant Commissioners of State Tax and other gazetted officers in Maharashtra. The Prelims is objective; the Mains moved from an objective format to a UPSC-style descriptive format with nine papers from the 2025 cycle.",
+  "frequency": "Once a year in principle; the prelims is held as the Maharashtra Gazetted Civil Services Combined Preliminary Examination. Mains dates have been rescheduled in recent cycles, so follow the commission's notices.",
+  "mode": "Offline: OMR-based Prelims, pen-and-paper descriptive Mains, in-person interview.",
+  "eligibility": {
+    "education": "Bachelor's degree in any discipline, or an equivalent qualification recognised by the Government of Maharashtra. Some posts need specific degrees or physical standards.",
+    "age": "Minimum 19 years. Upper limit 38 for the open category in recent advertisements, with relaxation for reserved categories, sportspersons, ex-servicemen and PwD candidates.",
+    "other": "Knowledge of Marathi (reading, writing and speaking) is required. Attempt limits by category have been introduced and revised by the commission; confirm in the current advertisement."
+  },
+  "stages": [
+    "Preliminary Examination: two objective papers (Paper II qualifying)",
+    "Main Examination: nine descriptive papers, seven counted for merit (1750 marks)",
+    "Interview / Personality Test (275 marks)",
+    "Final merit out of 2025 marks"
+  ],
+  "pattern": [
+    {
+      "name": "Prelims Paper I: General Studies",
+      "sections": "Current events, history of India and Maharashtra, geography of Maharashtra, India and the world, polity and governance, economic and social development, environment, general science.",
+      "questions": "100",
+      "marks": "200",
+      "duration": "2 hours",
+      "negativeMarking": "One-fourth of the marks for the question deducted per wrong answer"
+    },
+    {
+      "name": "Prelims Paper II: CSAT (qualifying)",
+      "sections": "Comprehension, interpersonal skills, reasoning, decision making, general mental ability, basic numeracy, data interpretation, Marathi and English comprehension. Minimum 33% needed.",
+      "questions": "80",
+      "marks": "200",
+      "duration": "2 hours",
+      "negativeMarking": "One-fourth deducted per wrong answer; decision-making questions carry no penalty"
+    },
+    {
+      "name": "Mains: Marathi and English (qualifying)",
+      "sections": "Two language papers, 25% needed in each, marks not counted.",
+      "questions": "Descriptive",
+      "marks": "300 each",
+      "duration": "3 hours each",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Mains: Essay",
+      "sections": "Essay paper, in Marathi or English.",
+      "questions": "Descriptive",
+      "marks": "250",
+      "duration": "3 hours",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Mains: General Studies I to IV",
+      "sections": "GS I: heritage, culture, history, geography and society. GS II: governance, constitution, polity, social justice, international relations. GS III: technology, economy, biodiversity, environment, security, disaster management. GS IV: ethics, integrity and aptitude. Maharashtra-specific content is included.",
+      "questions": "Descriptive",
+      "marks": "250 each (1000)",
+      "duration": "3 hours each",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Mains: Optional Subject Papers 1 and 2",
+      "sections": "One optional from the commission's list (about two dozen subjects including Marathi literature).",
+      "questions": "Descriptive",
+      "marks": "250 each (500)",
+      "duration": "3 hours each",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Interview / Personality Test",
+      "sections": "Board interview. Third-party sites disagree on the marks; the descriptive scheme as announced gives 275.",
+      "marks": "275 (confirm in the advertisement)"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "History and Culture (Prelims GS / Mains GS I)",
+      "subject": "indian-history",
+      "topics": [
+        "Ancient India: Indus Valley, Vedic age, Mauryas, Guptas",
+        "Medieval India: Delhi Sultanate, Mughals, Bhakti and Sufi movements",
+        "Modern India: British expansion, economic impact, 1857 revolt",
+        "Freedom struggle: Congress phases, Gandhian movements, revolutionaries",
+        "Social and religious reform movements",
+        "Indian art, architecture, literature and culture",
+        "Post-independence consolidation and reorganisation of states",
+        "Maharashtra: Marathas, social reformers (Phule, Shahu, Ambedkar, Agarkar, Karve), Samyukta Maharashtra movement, Maharashtra's saints and cultural heritage"
+      ]
+    },
+    {
+      "section": "Geography (Prelims GS / Mains GS I)",
+      "subject": "geography",
+      "topics": [
+        "Physical geography: geomorphology, climatology, oceanography",
+        "Physiography, drainage and climate of India",
+        "Soils, natural vegetation and wildlife",
+        "Agriculture, irrigation and cropping patterns",
+        "Minerals, energy resources and industries",
+        "Population, urbanisation and migration",
+        "World geography: continents, resources and important locations",
+        "Maharashtra: Sahyadri and Deccan plateau, rivers, Konkan, droughts, agriculture, minerals and industrial regions"
+      ]
+    },
+    {
+      "section": "Polity and Governance (Prelims GS / Mains GS II)",
+      "subject": "indian-polity",
+      "topics": [
+        "Making of the Constitution, Preamble and salient features",
+        "Fundamental Rights, Directive Principles and Fundamental Duties",
+        "Union and state executive, Parliament and state legislatures",
+        "Judiciary, judicial review and important judgments",
+        "Centre-state relations, federalism and emergency provisions",
+        "Constitutional and statutory bodies",
+        "Panchayati Raj and urban local bodies (73rd and 74th Amendments)",
+        "Governance, public policy, RTI and citizen charters",
+        "Administration of Maharashtra, local self-government and state legislation"
+      ]
+    },
+    {
+      "section": "Economy (Prelims GS / Mains GS III)",
+      "subject": "indian-economy",
+      "topics": [
+        "National income, growth and development indicators",
+        "Planning, NITI Aayog and economic reforms since 1991",
+        "Public finance: budget, taxation, GST, fiscal policy",
+        "Money, banking, RBI and monetary policy, inflation",
+        "Agriculture, industry, services and infrastructure",
+        "Poverty, unemployment, inclusion and welfare schemes",
+        "External sector: trade, balance of payments, international institutions",
+        "Maharashtra economy: Economic Survey of Maharashtra, cooperatives, agriculture and industry"
+      ]
+    },
+    {
+      "section": "Science, Technology, Environment and Disaster Management (Mains GS III)",
+      "subject": "general-science",
+      "topics": [
+        "Everyday physics, chemistry and biology (school level)",
+        "Human health, nutrition and diseases",
+        "Space, defence, nuclear and information technology",
+        "Biotechnology, nanotechnology and emerging technologies",
+        "Ecology, ecosystems and biodiversity",
+        "Climate change, pollution and environmental laws and conventions",
+        "Disaster management"
+      ]
+    },
+    {
+      "section": "Mains GS IV: Ethics, Integrity and Aptitude",
+      "topics": [
+        "Ethics and human interface: determinants and consequences of ethics",
+        "Attitude, aptitude and foundational values for civil service",
+        "Emotional intelligence",
+        "Contributions of moral thinkers and philosophers",
+        "Public service values, ethics in public administration",
+        "Probity in governance, transparency, codes of conduct",
+        "Case studies on the above"
+      ]
+    },
+    {
+      "section": "Prelims Paper II: CSAT",
+      "subject": "reasoning",
+      "topics": [
+        "Comprehension and interpersonal/communication skills",
+        "Logical reasoning and analytical ability",
+        "Decision making and problem solving",
+        "General mental ability",
+        "Basic numeracy: numbers, percentages, ratio, averages (Class 10 level)",
+        "Data interpretation: charts, graphs, tables, data sufficiency",
+        "Marathi and English language comprehension (Class 10/12 level)"
+      ]
+    },
+    {
+      "section": "Marathi and English (qualifying)",
+      "subject": "english",
+      "topics": [
+        "Essay",
+        "Comprehension of given passages",
+        "Precis writing",
+        "Translation between Marathi and English",
+        "Grammar and usage",
+        "Vocabulary"
+      ]
+    }
+  ],
+  "subjects": [
+    "indian-polity",
+    "indian-history",
+    "geography",
+    "indian-economy",
+    "general-science",
+    "environment",
+    "general-awareness",
+    "reasoning",
+    "quantitative-aptitude",
+    "english"
+  ],
+  "resources": [
+    {
+      "title": "MPSC official website",
+      "url": "https://mpsc.gov.in/",
+      "source": "MPSC",
+      "type": "official",
+      "note": "Advertisements, syllabus for the prelims and the revised descriptive mains, exam schedule, answer keys, results and previous question papers."
+    },
+    {
+      "title": "NCERT textbooks (Classes 6-12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs of the history, geography, polity, economics and science textbooks that form the base for General Studies."
+    },
+    {
+      "title": "UPSC previous year question papers",
+      "url": "https://upsc.gov.in/examinations/previous-question-papers",
+      "source": "UPSC",
+      "type": "previous-papers",
+      "note": "UPSC Civil Services papers are good extra practice for the General Studies portions that overlap with state exams."
+    },
+    {
+      "title": "Press Information Bureau",
+      "url": "https://www.pib.gov.in/",
+      "source": "Government of India",
+      "type": "website",
+      "note": "Official press releases on schemes, policies and reports; a primary source for current affairs."
+    },
+    {
+      "title": "Union Budget and Economic Survey",
+      "url": "https://www.indiabudget.gov.in/",
+      "source": "Ministry of Finance",
+      "type": "pdf",
+      "note": "Budget documents and the Economic Survey for the economy portions."
+    },
+    {
+      "title": "IGNOU eGyanKosh",
+      "url": "https://egyankosh.ac.in/",
+      "source": "IGNOU",
+      "type": "notes",
+      "note": "Free IGNOU course material; useful for history, polity, public administration, economics and optional subjects."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "The Mains is now descriptive and mirrors UPSC. Older MPSC material built for objective Mains papers is of limited use; practise written answers and use UPSC Mains papers for practice.",
+    "Maharashtra State Board textbooks (history, geography, civics) are still the best base for state-specific questions in both stages.",
+    "CSAT is qualifying at 33%. Clear it with regular practice, then put your time into GS Paper I, which alone decides the Prelims cut-off.",
+    "Decide the medium (Marathi or English) for the Mains early and write all practice answers in it; switching late costs speed.",
+    "Choose the optional by looking at the commission's syllabus and UPSC papers for the same subject, since the two are close.",
+    "Exam dates have been postponed more than once. Rely on the commission's website for the schedule rather than coaching announcements."
+  ],
+  "lastVerified": "2026-12-16"
+}

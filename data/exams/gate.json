@@ -1,0 +1,233 @@
+{
+  "slug": "gate",
+  "number": 19,
+  "name": "GATE",
+  "fullName": "Graduate Aptitude Test in Engineering",
+  "category": "engineering",
+  "conductingBody": "IISc Bengaluru and seven IITs in rotation, on behalf of the National Coordination Board-GATE, Ministry of Education (IIT Madras is the organising institute for GATE 2027)",
+  "officialSite": "https://gate2027.iitm.ac.in/",
+  "overview": "GATE tests undergraduate-level understanding of engineering, technology, science and some humanities subjects. A valid score is used for admission to M.Tech, M.E., M.S. and direct Ph.D. programmes at IITs, IISc, NITs and other institutes, usually with the Ministry of Education scholarship, and many public sector undertakings also shortlist through it. The official website changes each year with the organising institute.",
+  "frequency": "Once a year, over weekends in February. GATE 2027 is reported for 6, 7, 13, 14, 20 and 21 February 2027; confirm on the official site.",
+  "mode": "Computer-based test with an on-screen virtual calculator. All papers are in English.",
+  "eligibility": {
+    "education": "Currently in the third or a higher year of an undergraduate degree, or holding a completed government-approved degree in engineering, technology, architecture, science, commerce, arts or humanities. Certain professional society qualifications are also accepted; see the information brochure.",
+    "age": "No age limit.",
+    "other": "There is no limit on attempts. A candidate may take one paper, or two papers from the approved two-paper combinations. The score is valid for three years from the date of the result."
+  },
+  "stages": [
+    "Online application and choice of paper(s)",
+    "Computer-based test (one 3-hour paper per subject)",
+    "Response sheets, provisional answer keys and challenge window",
+    "Result and GATE score card (normalised marks for multi-session papers, score out of 1000)",
+    "Separate applications to institutes: CCMT counselling for NITs and IIITs, COAP for IIT and IISc offer rounds, or each institute's own process"
+  ],
+  "pattern": [
+    {
+      "name": "Standard paper (most engineering papers, e.g. CE, CS, EC, EE, ME)",
+      "sections": "General Aptitude (15 marks), Engineering Mathematics (about 13 marks) and the subject (about 72 marks). Question types: multiple-choice (MCQ), multiple-select (MSQ) and numerical-answer (NAT). Questions carry 1 or 2 marks.",
+      "questions": "65 (10 in General Aptitude, 55 in the subject part)",
+      "marks": "100",
+      "duration": "3 hours",
+      "negativeMarking": "MCQs only: one-third of a mark deducted for a wrong 1-mark question and two-thirds for a wrong 2-mark question. No negative marking and no partial credit for MSQ and NAT."
+    },
+    {
+      "name": "Papers without Engineering Mathematics (e.g. AR, CY, DA, EY, GG, MA, PH, ST)",
+      "sections": "General Aptitude (15 marks) and the subject (85 marks). Some of these papers have a common part and optional parts.",
+      "questions": "65",
+      "marks": "100",
+      "duration": "3 hours",
+      "negativeMarking": "Same as the standard paper"
+    },
+    {
+      "name": "Sectional papers: XE (Engineering Sciences), XH (Humanities and Social Sciences), XL (Life Sciences)",
+      "sections": "General Aptitude (15 marks), a compulsory section and optional sections chosen by the candidate. The number of optional sections and their marks are set out in the information brochure.",
+      "questions": "65 in recent years; confirm per paper",
+      "marks": "100",
+      "duration": "3 hours",
+      "negativeMarking": "Same as the standard paper"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "General Aptitude (common to all papers)",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Verbal aptitude: grammar, vocabulary, reading comprehension, narrative sequencing",
+        "Quantitative aptitude: data interpretation, ratios, percentages, powers and logarithms, permutations and combinations",
+        "Mensuration, geometry and elementary statistics and probability",
+        "Analytical aptitude: deduction and induction, analogy, numerical relations and reasoning",
+        "Spatial aptitude: transformation of shapes, paper folding and cutting, patterns in two and three dimensions"
+      ]
+    },
+    {
+      "section": "Engineering Mathematics (weight and topics vary by paper)",
+      "subject": "mathematics",
+      "topics": [
+        "Linear algebra: matrices, systems of equations, eigenvalues and eigenvectors",
+        "Calculus: limits, maxima and minima, integrals, vector calculus",
+        "Differential equations",
+        "Complex variables",
+        "Probability and statistics",
+        "Numerical methods",
+        "Discrete mathematics (CS paper)"
+      ]
+    },
+    {
+      "section": "Computer Science and Information Technology (CS)",
+      "subject": "computer-science",
+      "topics": [
+        "Digital logic",
+        "Computer organisation and architecture",
+        "Programming and data structures",
+        "Algorithms",
+        "Theory of computation",
+        "Compiler design",
+        "Operating systems",
+        "Databases",
+        "Computer networks"
+      ]
+    },
+    {
+      "section": "Mechanical Engineering (ME)",
+      "subject": "mechanical-engineering",
+      "topics": [
+        "Engineering mechanics and mechanics of materials",
+        "Theory of machines and vibrations",
+        "Machine design",
+        "Fluid mechanics",
+        "Heat transfer",
+        "Thermodynamics and applications",
+        "Engineering materials and manufacturing processes",
+        "Machining, metrology and computer-integrated manufacturing",
+        "Production planning, inventory control and operations research"
+      ]
+    },
+    {
+      "section": "Electrical Engineering (EE)",
+      "subject": "electrical-engineering",
+      "topics": [
+        "Electric circuits",
+        "Electromagnetic fields",
+        "Signals and systems",
+        "Electrical machines",
+        "Power systems",
+        "Control systems",
+        "Electrical and electronic measurements",
+        "Analog and digital electronics",
+        "Power electronics"
+      ]
+    },
+    {
+      "section": "Electronics and Communication Engineering (EC)",
+      "subject": "electronics-engineering",
+      "topics": [
+        "Networks, signals and systems",
+        "Electronic devices",
+        "Analog circuits",
+        "Digital circuits",
+        "Control systems",
+        "Communications",
+        "Electromagnetics"
+      ]
+    },
+    {
+      "section": "Civil Engineering (CE)",
+      "subject": "civil-engineering",
+      "topics": [
+        "Structural engineering: mechanics, structural analysis, concrete and steel structures",
+        "Construction materials and management",
+        "Geotechnical engineering: soil mechanics and foundation engineering",
+        "Water resources: fluid mechanics, hydraulics, hydrology and irrigation",
+        "Environmental engineering: water, wastewater, air pollution and solid waste",
+        "Transportation engineering",
+        "Geomatics engineering"
+      ]
+    },
+    {
+      "section": "Other papers",
+      "topics": [
+        "About 30 papers in all; the list for the year is on the official site",
+        "Examples: Data Science and Artificial Intelligence (DA), Chemical (CH), Instrumentation (IN), Aerospace (AE), Biotechnology (BT), Production and Industrial (PI)",
+        "Science papers: Physics (PH), Chemistry (CY), Mathematics (MA), Statistics (ST)",
+        "Architecture and Planning (AR), Humanities and Social Sciences (XH)",
+        "New or restructured papers are announced in the brochure; a Robotics and Automation paper is reported as new for 2027",
+        "Download the syllabus PDF for your paper from the official site"
+      ]
+    }
+  ],
+  "subjects": [
+    "mathematics",
+    "quantitative-aptitude",
+    "reasoning",
+    "computer-science",
+    "mechanical-engineering",
+    "electrical-engineering",
+    "electronics-engineering",
+    "civil-engineering"
+  ],
+  "resources": [
+    {
+      "title": "GATE 2027 official website",
+      "url": "https://gate2027.iitm.ac.in/",
+      "source": "IIT Madras",
+      "type": "official",
+      "note": "Application portal, important dates, eligibility, exam cities, two-paper combinations and results for GATE 2027."
+    },
+    {
+      "title": "GATE 2027 Information Brochure (PDF)",
+      "url": "https://gate2027.iitm.ac.in/static/doc/IB/GATE2027-IB.pdf",
+      "source": "IIT Madras",
+      "type": "pdf",
+      "note": "The official rules: eligibility, papers, question pattern, marking scheme and score calculation."
+    },
+    {
+      "title": "GATE 2027: test papers and syllabus",
+      "url": "https://gate2027.iitm.ac.in/exam_papers_and_syllabus",
+      "source": "IIT Madras",
+      "type": "syllabus",
+      "note": "Paper codes and the syllabus PDF for every paper."
+    },
+    {
+      "title": "GATE 2027: downloads",
+      "url": "https://gate2027.iitm.ac.in/download",
+      "source": "IIT Madras",
+      "type": "previous-papers",
+      "note": "Official downloads page; check here for previous years' question papers and answer keys."
+    },
+    {
+      "title": "NPTEL",
+      "url": "https://nptel.ac.in/",
+      "source": "IITs and IISc",
+      "type": "course",
+      "note": "Free full-semester video courses for nearly every GATE subject, taught by IIT and IISc faculty."
+    },
+    {
+      "title": "SWAYAM",
+      "url": "https://swayam.gov.in/",
+      "source": "Ministry of Education",
+      "type": "course",
+      "note": "Free online courses, including NPTEL courses with assignments."
+    }
+  ],
+  "samplePapers": [
+    {
+      "title": "GATE 2027 downloads page",
+      "url": "https://gate2027.iitm.ac.in/download",
+      "source": "IIT Madras",
+      "type": "previous-papers",
+      "note": "Official site's downloads section; previous question papers and keys are published by each year's organising institute."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "General Aptitude and Engineering Mathematics together are worth about 28 marks in most papers and are the easiest marks to secure. Prepare them early and revise them weekly.",
+    "Solve the last ten or more years of official papers for your subject topic by topic. Questions repeat in idea, and past papers show the depth expected far better than a syllabus list.",
+    "Practise with the on-screen virtual calculator, not a physical one. It is slower, and numerical-answer questions punish calculation slips because there are no options to check against.",
+    "MSQ and NAT questions have no negative marking, so always attempt them. For MCQs, skip when you cannot eliminate at least two options.",
+    "Use NPTEL lectures and standard textbooks for concepts, then keep short formula notes for each subject. The last month should be revision and full-length tests only.",
+    "Remember that the score is only the first step: each IIT, CCMT and COAP has its own application dates after the result. Note them when results come out."
+  ],
+  "lastVerified": "2026-12-16"
+}

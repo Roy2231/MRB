@@ -1,0 +1,251 @@
+{
+  "slug": "bpsc-cce",
+  "number": 7,
+  "name": "BPSC CCE",
+  "fullName": "Bihar Public Service Commission Integrated Combined Competitive Examination",
+  "category": "civil-services",
+  "conductingBody": "Bihar Public Service Commission (BPSC)",
+  "officialSite": "https://bpsc.bihar.gov.in/",
+  "overview": "The BPSC Combined Competitive Examination recruits to Bihar's state services, including Bihar Administrative Service (SDM / Senior Deputy Collector), Bihar Police Service (DSP), revenue, finance and other departmental officer posts. It has a single-paper objective Prelims, a descriptive Mains and an interview. The exams are numbered (70th, 71st, 72nd CCE and so on).",
+  "frequency": "Roughly once a year; each numbered CCE has its own notification and calendar.",
+  "mode": "Offline: OMR-based Prelims and pen-and-paper Mains (the optional paper is objective), in-person interview at Patna.",
+  "eligibility": {
+    "education": "Bachelor's degree in any discipline from a recognised university. A few posts ask for specific qualifications.",
+    "age": "Minimum 20, 21 or 22 years depending on the post. Upper limit 37 for unreserved men, 40 for unreserved women and BC/EBC, 42 for SC/ST, as per recent notifications.",
+    "other": "Attempt limits and the cut-off date for age are set in each notification; confirm there. Reservation benefits apply to Bihar-domiciled candidates."
+  },
+  "stages": [
+    "Preliminary Examination: one objective General Studies paper (screening)",
+    "Main Examination: qualifying General Hindi, two General Studies papers, Essay and a qualifying objective optional paper (900 merit marks)",
+    "Interview (120 marks)",
+    "Final merit out of 1020 marks"
+  ],
+  "pattern": [
+    {
+      "name": "Prelims: General Studies",
+      "sections": "General science, current events, history of India and Bihar, geography of India and Bihar, polity, economy and post-independence changes in Bihar's economy, national movement and Bihar's role, general mental ability. Questions have had five options in some cycles.",
+      "questions": "150",
+      "marks": "150",
+      "duration": "2 hours",
+      "negativeMarking": "Negative marking has applied in recent cycles (one-third of a mark per wrong answer reported); confirm in the current notification"
+    },
+    {
+      "name": "Mains: General Hindi (qualifying)",
+      "sections": "Essay, grammar, syntax and summarisation at secondary-school level. Minimum 30% needed; marks not counted.",
+      "questions": "Descriptive",
+      "marks": "100",
+      "duration": "3 hours",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Mains: General Studies Paper I",
+      "sections": "Modern history of India and Indian culture (with Bihar), current events of national and international importance, statistical analysis, graphs and diagrams.",
+      "questions": "Descriptive",
+      "marks": "300",
+      "duration": "3 hours",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Mains: General Studies Paper II",
+      "sections": "Indian polity, Indian economy and geography of India (with Bihar), role and impact of science and technology in India's development.",
+      "questions": "Descriptive",
+      "marks": "300",
+      "duration": "3 hours",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Mains: Essay",
+      "sections": "Essays from separate sections, including one usually tied to Bihar themes or sayings.",
+      "questions": "Descriptive",
+      "marks": "300",
+      "duration": "3 hours",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Mains: Optional Subject (qualifying)",
+      "sections": "One optional subject, tested through objective questions since the 68th CCE; qualifying only.",
+      "questions": "Objective",
+      "marks": "100",
+      "duration": "2 hours",
+      "negativeMarking": "As per notification"
+    },
+    {
+      "name": "Interview",
+      "sections": "Personality test by the commission's board.",
+      "marks": "120"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "History and National Movement (Prelims / Mains GS I)",
+      "subject": "indian-history",
+      "topics": [
+        "Ancient India: Indus Valley, Vedic age, Mauryas, Guptas",
+        "Medieval India: Delhi Sultanate, Mughals, Bhakti and Sufi movements",
+        "Modern India: British expansion, economic impact, 1857 revolt",
+        "Freedom struggle: Congress phases, Gandhian movements, revolutionaries",
+        "Social and religious reform movements",
+        "Indian art, architecture, literature and culture",
+        "Post-independence consolidation and reorganisation of states",
+        "Bihar: Magadha, Champaran Satyagraha, Santhal and Birsa movements, Quit India in Bihar, Mauryan and Pala art, Patna Kalam painting"
+      ]
+    },
+    {
+      "section": "Geography of India and Bihar (Prelims / Mains GS II)",
+      "subject": "geography",
+      "topics": [
+        "Physical geography: geomorphology, climatology, oceanography",
+        "Physiography, drainage and climate of India",
+        "Soils, natural vegetation and wildlife",
+        "Agriculture, irrigation and cropping patterns",
+        "Minerals, energy resources and industries",
+        "Population, urbanisation and migration",
+        "World geography: continents, resources and important locations",
+        "Bihar: rivers and floods, soils, agriculture, minerals after bifurcation, demographic profile"
+      ]
+    },
+    {
+      "section": "Indian Polity (Prelims / Mains GS II)",
+      "subject": "indian-polity",
+      "topics": [
+        "Making of the Constitution, Preamble and salient features",
+        "Fundamental Rights, Directive Principles and Fundamental Duties",
+        "Union and state executive, Parliament and state legislatures",
+        "Judiciary, judicial review and important judgments",
+        "Centre-state relations, federalism and emergency provisions",
+        "Constitutional and statutory bodies",
+        "Panchayati Raj and urban local bodies (73rd and 74th Amendments)",
+        "Governance, public policy, RTI and citizen charters",
+        "Political system and panchayati raj in Bihar"
+      ]
+    },
+    {
+      "section": "Indian Economy (Prelims / Mains GS II)",
+      "subject": "indian-economy",
+      "topics": [
+        "National income, growth and development indicators",
+        "Planning, NITI Aayog and economic reforms since 1991",
+        "Public finance: budget, taxation, GST, fiscal policy",
+        "Money, banking, RBI and monetary policy, inflation",
+        "Agriculture, industry, services and infrastructure",
+        "Poverty, unemployment, inclusion and welfare schemes",
+        "External sector: trade, balance of payments, international institutions",
+        "Bihar economy: Bihar Economic Survey, state budget, poverty, migration, state schemes"
+      ]
+    },
+    {
+      "section": "General Science and Science and Technology (Prelims / Mains GS II)",
+      "subject": "general-science",
+      "topics": [
+        "Everyday physics, chemistry and biology (school level)",
+        "Human health, nutrition and diseases",
+        "Space, defence, nuclear and information technology",
+        "Biotechnology, nanotechnology and emerging technologies",
+        "Ecology, ecosystems and biodiversity",
+        "Climate change, pollution and environmental laws and conventions",
+        "Disaster management"
+      ]
+    },
+    {
+      "section": "Statistical Analysis, Graphs and Diagrams (Mains GS I)",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Mean, median and mode",
+        "Bar graphs, pie charts and line graphs: reading and drawing",
+        "Frequency distributions and histograms",
+        "Percentages, ratios and growth rates from tables",
+        "Drawing conclusions and pointing out deficiencies in data"
+      ]
+    },
+    {
+      "section": "Current Events and General Mental Ability (Prelims / Mains GS I)",
+      "subject": "general-awareness",
+      "topics": [
+        "National and international current events",
+        "Government schemes, policies and reports",
+        "Awards, appointments, sports and important days",
+        "Science, environment and economy in the news",
+        "India's foreign relations, groupings and summits",
+        "Bihar current affairs and state government schemes"
+      ]
+    },
+    {
+      "section": "General Hindi (qualifying)",
+      "subject": "hindi",
+      "topics": [
+        "Nibandh (essay)",
+        "Vyakaran (grammar)",
+        "Vakya vinyas (syntax)",
+        "Sankshepan (summarisation)"
+      ]
+    }
+  ],
+  "subjects": [
+    "indian-polity",
+    "indian-history",
+    "geography",
+    "indian-economy",
+    "general-science",
+    "environment",
+    "general-awareness",
+    "reasoning",
+    "hindi",
+    "quantitative-aptitude"
+  ],
+  "resources": [
+    {
+      "title": "BPSC official website",
+      "url": "https://bpsc.bihar.gov.in/",
+      "source": "BPSC",
+      "type": "official",
+      "note": "Notifications, syllabus, exam calendar, answer keys and results. Applications are made through the commission's online portal linked from here."
+    },
+    {
+      "title": "NCERT textbooks (Classes 6-12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs of the history, geography, polity, economics and science textbooks that form the base for General Studies."
+    },
+    {
+      "title": "UPSC previous year question papers",
+      "url": "https://upsc.gov.in/examinations/previous-question-papers",
+      "source": "UPSC",
+      "type": "previous-papers",
+      "note": "UPSC Civil Services papers are good extra practice for the General Studies portions that overlap with state exams."
+    },
+    {
+      "title": "Press Information Bureau",
+      "url": "https://www.pib.gov.in/",
+      "source": "Government of India",
+      "type": "website",
+      "note": "Official press releases on schemes, policies and reports; a primary source for current affairs."
+    },
+    {
+      "title": "Union Budget and Economic Survey",
+      "url": "https://www.indiabudget.gov.in/",
+      "source": "Ministry of Finance",
+      "type": "pdf",
+      "note": "Budget documents and the Economic Survey for the economy portions."
+    },
+    {
+      "title": "IGNOU eGyanKosh",
+      "url": "https://egyankosh.ac.in/",
+      "source": "IGNOU",
+      "type": "notes",
+      "note": "Free IGNOU course material; useful for history, polity, public administration, economics and optional subjects."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "The Prelims is a single 150-question paper with a wide factual spread. Bihar-specific history, geography and economy, plus current affairs and science, decide the cut-off.",
+    "Check whether negative marking applies in your cycle before deciding how many questions to attempt; the rule has changed between exams.",
+    "Read the latest Bihar Economic Survey and state budget summary. Use their figures in Mains answers and the essay.",
+    "The statistics section in GS Paper I is the most scoring part of the Mains. Practise drawing graphs and computing averages neatly by hand.",
+    "The essay paper carries 300 marks, a third of the merit total. Practise essays on Bihar-related themes and proverbs, in the language you will write the exam in.",
+    "The optional is now a qualifying objective paper, so give it only the time needed to clear it and put the rest into GS and essay."
+  ],
+  "lastVerified": "2026-12-16"
+}

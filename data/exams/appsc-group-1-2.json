@@ -1,0 +1,256 @@
+{
+  "slug": "appsc-group-1-2",
+  "number": 14,
+  "name": "APPSC Group 1 / Group 2",
+  "fullName": "Andhra Pradesh Public Service Commission Group-I Services and Group-II Services Examinations",
+  "category": "civil-services",
+  "conductingBody": "Andhra Pradesh Public Service Commission (APPSC)",
+  "officialSite": "https://psc.ap.gov.in/",
+  "overview": "APPSC Group 1 recruits Deputy Collectors, Deputy Superintendents of Police, Assistant Commissioners of State Tax, Regional Transport Officers and similar posts in Andhra Pradesh. Group 2 fills executive posts such as Deputy Tahsildar, Municipal Commissioner Grade III and Sub-Registrar, and non-executive posts such as Assistant Section Officer. Both have a screening test and a Mains; the schemes have been revised several times.",
+  "frequency": "Held when the government notifies vacancies; not strictly annual. Check the APPSC website for current notifications.",
+  "mode": "Group 1: offline objective Prelims and descriptive Mains (answers written on paper or tablets, as the notification specifies). Group 2: objective screening test and Mains (OMR or computer-based as notified), plus a computer proficiency test.",
+  "eligibility": {
+    "education": "Bachelor's degree from a recognised university. Some Group 1 posts need specific degrees or physical standards.",
+    "age": "Generally 18 to 42 years on 1 July of the notification year, with lower upper limits for uniformed posts (for example DSP) and relaxation of 5 years for SC/ST/BC/EWS and more for PwD candidates. Confirm post-wise limits in the notification.",
+    "other": "Candidates must meet the local/non-local rules under the Presidential Order for zonal and multi-zonal posts. Group 2 selection also needs a pass in the Computer Proficiency Test."
+  },
+  "stages": [
+    "Group 1: Screening Test (Prelims) with two objective papers",
+    "Group 1: Main Examination with two qualifying language papers and five merit papers (750 marks), then interview where the notification provides for one",
+    "Group 2: Screening Test (150 marks), then Main Examination of two papers (300 marks)",
+    "Group 2: Computer Proficiency Test (qualifying) and certificate verification"
+  ],
+  "pattern": [
+    {
+      "name": "Group 1 Prelims Paper I: General Studies",
+      "sections": "History and culture, Constitution, polity, social justice and international relations, Indian and Andhra Pradesh economy and planning, geography.",
+      "questions": "120",
+      "marks": "120",
+      "duration": "2 hours",
+      "negativeMarking": "One-third of the marks for the question deducted per wrong answer"
+    },
+    {
+      "name": "Group 1 Prelims Paper II: General Aptitude",
+      "sections": "General mental ability, administrative and psychological abilities, science and technology, current events of regional, national and international importance.",
+      "questions": "120",
+      "marks": "120",
+      "duration": "2 hours",
+      "negativeMarking": "One-third of the marks for the question deducted per wrong answer"
+    },
+    {
+      "name": "Group 1 Mains: Telugu and English (qualifying)",
+      "sections": "Language papers of qualifying nature; marks not counted for ranking.",
+      "questions": "Descriptive",
+      "marks": "150 each",
+      "duration": "3 hours each",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Group 1 Mains Papers I-V",
+      "sections": "Paper I: General Essay. Paper II: History, Culture and Geography of India and Andhra Pradesh. Paper III: Polity, Constitution, Governance, Law and Ethics. Paper IV: Economy and Development of India and Andhra Pradesh. Paper V: Science, Technology and Environmental Issues.",
+      "questions": "Descriptive",
+      "marks": "150 each (750)",
+      "duration": "3 hours each",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Group 1 Interview",
+      "sections": "The state dropped interviews in 2021 and later restored one for Group 1; recent notifications carry 75 marks. Confirm in the current notification.",
+      "marks": "75 where applicable"
+    },
+    {
+      "name": "Group 2 Screening Test",
+      "sections": "General Studies and Mental Ability: Indian history, geography, Indian society, current affairs, mental ability.",
+      "questions": "150",
+      "marks": "150",
+      "duration": "2 hours 30 minutes",
+      "negativeMarking": "One-third of the marks for the question deducted per wrong answer"
+    },
+    {
+      "name": "Group 2 Mains",
+      "sections": "Paper I: Social and cultural history of Andhra Pradesh, and the Indian Constitution. Paper II: Indian and Andhra Pradesh economy, and science and technology. Each paper has 150 questions.",
+      "questions": "150 each",
+      "marks": "150 each (300)",
+      "duration": "2 hours 30 minutes each",
+      "negativeMarking": "One-third of the marks for the question deducted per wrong answer"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "History and Culture of India and Andhra Pradesh",
+      "subject": "indian-history",
+      "topics": [
+        "Ancient India: Indus Valley, Vedic age, Mauryas, Guptas",
+        "Medieval India: Delhi Sultanate, Mughals, Bhakti and Sufi movements",
+        "Modern India: British expansion, economic impact, 1857 revolt",
+        "Freedom struggle: Congress phases, Gandhian movements, revolutionaries",
+        "Social and religious reform movements",
+        "Indian art, architecture, literature and culture",
+        "Post-independence consolidation and reorganisation of states",
+        "Andhra Pradesh: Satavahanas, Ikshvakus, Eastern Chalukyas, Kakatiyas, Vijayanagara, social reform and the Andhra movement, formation of Andhra State and Andhra Pradesh"
+      ]
+    },
+    {
+      "section": "Geography of India and Andhra Pradesh",
+      "subject": "geography",
+      "topics": [
+        "Physical geography: geomorphology, climatology, oceanography",
+        "Physiography, drainage and climate of India",
+        "Soils, natural vegetation and wildlife",
+        "Agriculture, irrigation and cropping patterns",
+        "Minerals, energy resources and industries",
+        "Population, urbanisation and migration",
+        "World geography: continents, resources and important locations",
+        "Andhra Pradesh: Krishna and Godavari basins, coast, irrigation projects, minerals, natural hazards"
+      ]
+    },
+    {
+      "section": "Polity, Constitution, Governance, Law and Ethics",
+      "subject": "indian-polity",
+      "topics": [
+        "Making of the Constitution, Preamble and salient features",
+        "Fundamental Rights, Directive Principles and Fundamental Duties",
+        "Union and state executive, Parliament and state legislatures",
+        "Judiciary, judicial review and important judgments",
+        "Centre-state relations, federalism and emergency provisions",
+        "Constitutional and statutory bodies",
+        "Panchayati Raj and urban local bodies (73rd and 74th Amendments)",
+        "Governance, public policy, RTI and citizen charters",
+        "Basic knowledge of laws in India, ethics in public service, and the AP Reorganisation Act, 2014 and its consequences"
+      ]
+    },
+    {
+      "section": "Economy and Development of India and Andhra Pradesh",
+      "subject": "indian-economy",
+      "topics": [
+        "National income, growth and development indicators",
+        "Planning, NITI Aayog and economic reforms since 1991",
+        "Public finance: budget, taxation, GST, fiscal policy",
+        "Money, banking, RBI and monetary policy, inflation",
+        "Agriculture, industry, services and infrastructure",
+        "Poverty, unemployment, inclusion and welfare schemes",
+        "External sector: trade, balance of payments, international institutions",
+        "AP economy after bifurcation: state finances, agriculture, industrial policy, socio-economic survey of AP"
+      ]
+    },
+    {
+      "section": "Science, Technology and Environmental Issues",
+      "subject": "general-science",
+      "topics": [
+        "Everyday physics, chemistry and biology (school level)",
+        "Human health, nutrition and diseases",
+        "Space, defence, nuclear and information technology",
+        "Biotechnology, nanotechnology and emerging technologies",
+        "Ecology, ecosystems and biodiversity",
+        "Climate change, pollution and environmental laws and conventions",
+        "Disaster management",
+        "Energy management, ICT and e-governance initiatives of Andhra Pradesh"
+      ]
+    },
+    {
+      "section": "General Aptitude / Mental Ability",
+      "subject": "reasoning",
+      "topics": [
+        "Logical reasoning and analytical ability",
+        "Number series, coding-decoding",
+        "Problems on relations, shapes and their subsections",
+        "Basic numeracy: number system, ratio, percentage, averages, time and work, time and distance",
+        "Data interpretation: tables, charts, mean, median, mode, variance",
+        "Administrative and psychological abilities: decision making, empathy, emotional intelligence, social intelligence"
+      ]
+    },
+    {
+      "section": "Current Events of Regional, National and International Importance",
+      "subject": "general-awareness",
+      "topics": [
+        "National and international current events",
+        "Government schemes, policies and reports",
+        "Awards, appointments, sports and important days",
+        "Science, environment and economy in the news",
+        "India's foreign relations, groupings and summits",
+        "Andhra Pradesh government schemes and state-level developments"
+      ]
+    },
+    {
+      "section": "Telugu and English (qualifying, Group 1 Mains)",
+      "subject": "english",
+      "topics": [
+        "Essay",
+        "Elaboration of a given idea and precis writing",
+        "Comprehension",
+        "Formal speech and letter writing",
+        "Debate writing, report writing and dialogue writing",
+        "Translation between Telugu and English",
+        "Grammar"
+      ]
+    }
+  ],
+  "subjects": [
+    "indian-polity",
+    "indian-history",
+    "geography",
+    "indian-economy",
+    "general-science",
+    "environment",
+    "general-awareness",
+    "reasoning",
+    "quantitative-aptitude",
+    "english"
+  ],
+  "resources": [
+    {
+      "title": "APPSC official website",
+      "url": "https://psc.ap.gov.in/",
+      "source": "APPSC",
+      "type": "official",
+      "note": "Notifications, exam schedules, keys, results and previous question papers."
+    },
+    {
+      "title": "APPSC: syllabus for Group services",
+      "url": "https://portal-psc.ap.gov.in/HomePages/GroupsSyllabus",
+      "source": "APPSC",
+      "type": "syllabus",
+      "note": "The commission's portal page with the scheme and syllabus PDFs for Group 1, Group 2 and other group exams."
+    },
+    {
+      "title": "NCERT textbooks (Classes 6-12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs of the history, geography, polity, economics and science textbooks that form the base for General Studies."
+    },
+    {
+      "title": "UPSC previous year question papers",
+      "url": "https://upsc.gov.in/examinations/previous-question-papers",
+      "source": "UPSC",
+      "type": "previous-papers",
+      "note": "UPSC Civil Services papers are good extra practice for the General Studies portions that overlap with state exams."
+    },
+    {
+      "title": "Press Information Bureau",
+      "url": "https://www.pib.gov.in/",
+      "source": "Government of India",
+      "type": "website",
+      "note": "Official press releases on schemes, policies and reports; a primary source for current affairs."
+    },
+    {
+      "title": "Union Budget and Economic Survey",
+      "url": "https://www.indiabudget.gov.in/",
+      "source": "Ministry of Finance",
+      "type": "pdf",
+      "note": "Budget documents and the Economic Survey for the economy portions."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "APPSC has changed the Group 1 and Group 2 schemes more than once (number of Mains papers, interview, mode). Take the scheme only from the notification you are applying under.",
+    "Andhra Pradesh history, the bifurcation and its problems (AP Reorganisation Act), and the state economy are asked in every stage. Use the AP Socio-Economic Survey and Telugu Akademi books.",
+    "Group 1 Prelims Paper II mixes aptitude with science and current affairs. Practise it as a separate paper; both papers count for the cut-off.",
+    "Group 2 Mains is objective with 150 questions in 150 minutes per paper. Speed and factual recall on AP history, the Constitution and the economy matter most.",
+    "For Group 1 Mains, each paper has fixed sections; practise answers within the word limits and be ready for the tablet-based or paper-based mode stated in the notification.",
+    "Do not neglect the Computer Proficiency Test for Group 2: it is qualifying, but selection is withheld without it."
+  ],
+  "lastVerified": "2026-12-16"
+}

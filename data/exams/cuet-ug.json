@@ -143,6 +143,22 @@
       "source": "National Institute of Open Schooling",
       "type": "notes",
       "note": "Free senior secondary study material, a useful second source for domain subjects."
+    },
+    {
+      "title": "SATHEE: free courses, mock tests and practice",
+      "url": "https://sathee.iitk.ac.in/",
+      "source": "IIT Kanpur and Ministry of Education",
+      "type": "course",
+      "note": "Free government-backed preparation portal with sections for JEE, NEET, SSC, IBPS, RRB, CLAT and CUET."
+    }
+  ],
+  "samplePapers": [
+    {
+      "title": "NTA downloads: previous question papers",
+      "url": "https://nta.ac.in/Downloads",
+      "source": "National Testing Agency",
+      "type": "previous-papers",
+      "note": "Choose the exam, year and subject on the NTA downloads page."
     }
   ],
   "channels": [],

@@ -1,0 +1,163 @@
+{
+  "slug": "viteee",
+  "number": 25,
+  "name": "VITEEE",
+  "fullName": "VIT Engineering Entrance Examination",
+  "category": "engineering",
+  "conductingBody": "Vellore Institute of Technology (VIT)",
+  "officialSite": "https://viteee.vit.ac.in/",
+  "overview": "VITEEE is the entrance test for B.Tech programmes at VIT's campuses in Vellore, Chennai, Amaravati (VIT-AP) and Bhopal. Rank in the test decides the order of counselling, in which campus, branch and fee category are chosen together.",
+  "frequency": "Once a year, over several days of slots, usually in April.",
+  "mode": "Computer-based test at designated centres, in English. Candidates book their own slot.",
+  "eligibility": {
+    "education": "Passed or appearing in Class 12 (10+2) with Physics, Chemistry and Mathematics or Biology. A minimum aggregate of 60% in PCM or PCB has been required (50% for SC/ST candidates and those from Jammu and Kashmir, Ladakh and the north-eastern states). PCB candidates are eligible only for certain biology-related programmes.",
+    "age": "An upper age limit is set by date of birth each year (about 22 years in earlier brochures); check the current information brochure.",
+    "other": "Resident and non-resident Indians, PIO and OCI holders can apply. Foreign nationals apply through a separate direct route."
+  },
+  "stages": [
+    "Online application",
+    "Slot booking",
+    "VITEEE computer-based test",
+    "Result and rank",
+    "Online counselling in phases by rank, with choice of campus, programme and fee category"
+  ],
+  "pattern": [
+    {
+      "name": "VITEEE (MPCEA or BPCEA)",
+      "sections": "Mathematics or Biology (40), Physics (35), Chemistry (35), Aptitude (10) and English (5). All are multiple-choice questions.",
+      "questions": "125",
+      "marks": "500 under the revised 2026 scheme (4 marks per question); earlier 125 with 1 mark per question",
+      "duration": "2 hours 30 minutes",
+      "negativeMarking": "VIT revised the marking for 2026 to +4 for a correct answer and -1 for a wrong answer; before that there was no negative marking. Confirm the rule for your year on the official site."
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Mathematics",
+      "subject": "mathematics",
+      "topics": [
+        "Matrices and their applications",
+        "Trigonometry and complex numbers",
+        "Analytical geometry of two and three dimensions",
+        "Vector algebra",
+        "Differential calculus and its applications",
+        "Integral calculus and its applications",
+        "Differential equations",
+        "Probability distributions",
+        "Discrete mathematics"
+      ]
+    },
+    {
+      "section": "Physics",
+      "subject": "physics",
+      "topics": [
+        "Laws of motion, work, energy and power",
+        "Properties of matter",
+        "Electrostatics",
+        "Current electricity",
+        "Magnetic effects of electric current",
+        "Electromagnetic induction and alternating current",
+        "Optics",
+        "Dual nature of radiation and atomic physics",
+        "Nuclear physics",
+        "Semiconductor devices and their applications"
+      ]
+    },
+    {
+      "section": "Chemistry",
+      "subject": "chemistry",
+      "topics": [
+        "Atomic structure",
+        "p-, d- and f-block elements",
+        "Coordination chemistry and solid state chemistry",
+        "Thermodynamics, chemical equilibrium and chemical kinetics",
+        "Electrochemistry",
+        "Isomerism in organic compounds",
+        "Alcohols and ethers",
+        "Carbonyl compounds",
+        "Carboxylic acids and their derivatives",
+        "Organic nitrogen compounds and biomolecules"
+      ]
+    },
+    {
+      "section": "Biology (BPCEA candidates)",
+      "subject": "biology",
+      "topics": [
+        "Taxonomy",
+        "Cell and molecular biology",
+        "Reproduction",
+        "Genetics and evolution",
+        "Human health and diseases",
+        "Biochemistry",
+        "Plant physiology",
+        "Human physiology",
+        "Biotechnology and its applications",
+        "Biodiversity, ecology and environment"
+      ]
+    },
+    {
+      "section": "Aptitude",
+      "subject": "reasoning",
+      "topics": [
+        "Data interpretation",
+        "Data sufficiency",
+        "Syllogism",
+        "Number series, coding and decoding",
+        "Clocks, calendars and directions"
+      ]
+    },
+    {
+      "section": "English",
+      "subject": "english",
+      "topics": [
+        "Comprehension of short passages or lines of poems",
+        "English grammar",
+        "Pronunciation",
+        "Vocabulary at higher secondary level",
+        "Sentence correction"
+      ]
+    }
+  ],
+  "subjects": [
+    "mathematics",
+    "physics",
+    "chemistry",
+    "biology",
+    "reasoning",
+    "english"
+  ],
+  "resources": [
+    {
+      "title": "VITEEE official website",
+      "url": "https://viteee.vit.ac.in/",
+      "source": "VIT",
+      "type": "official",
+      "note": "Information brochure, syllabus, application, slot booking, results and counselling."
+    },
+    {
+      "title": "VIT blog: VITEEE 2026 new pattern",
+      "url": "https://blogs.vit.ac.in/viteee-2026-is-here-new-pattern-new-game/",
+      "source": "VIT",
+      "type": "website",
+      "note": "VIT's own post on the revised 2026 pattern and marking scheme."
+    },
+    {
+      "title": "NCERT textbooks (Classes 11 and 12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs of the Physics, Chemistry, Mathematics and Biology textbooks that the syllabus is built on."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "Speed decides the rank: 125 questions in 150 minutes is 72 seconds each. Take timed full tests and learn to move on from a stuck question.",
+    "With the +4/-1 scheme introduced for 2026, blind guessing now costs marks. Advice written for older VITEEE papers, which had no negative marking, no longer applies.",
+    "Questions are mostly NCERT and state-board level and formula-based. Keep a one-page formula sheet per chapter and revise it often.",
+    "Do not skip the 15 Aptitude and English questions. They are quick and need little preparation beyond a few practice sets.",
+    "Rank matters more for fee category than for getting a seat. Study the previous counselling's rank ranges for your target campus and branch before choosing."
+  ],
+  "lastVerified": "2026-12-16"
+}

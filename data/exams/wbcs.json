@@ -1,0 +1,249 @@
+{
+  "slug": "wbcs",
+  "number": 11,
+  "name": "WBCS (WBPSC)",
+  "fullName": "West Bengal Civil Service (Executive) etc. Examination",
+  "category": "civil-services",
+  "conductingBody": "West Bengal Public Service Commission (WBPSC / PSC, WB)",
+  "officialSite": "https://psc.wb.gov.in/",
+  "overview": "The WBCS (Exe.) etc. exam recruits to four groups of West Bengal services: Group A (WBCS Executive, revenue and allied services), Group B (West Bengal Police Service), Group C (services such as Joint BDO and Deputy Assistant Director of Consumer Affairs) and Group D (posts such as Inspector of Co-operative Societies). It has an objective Prelims, a Mains with both objective and descriptive papers, and a personality test.",
+  "frequency": "Notified roughly once a year, but the Prelims and Mains have often run well behind schedule. Check the commission's website for dates.",
+  "mode": "Offline: OMR-based Prelims; Mains with two descriptive language papers and four OMR-based papers (plus descriptive optional papers for Groups A and B); in-person personality test at Kolkata.",
+  "eligibility": {
+    "education": "Bachelor's degree from a recognised university.",
+    "age": "Generally 21 to 36 years on 1 January of the advertisement year for Groups A and C; Group B (West Bengal Police Service) starts at 20; Group D goes up to 39. Relaxation of 5 years for SC/ST and 3 years for OBC candidates of West Bengal.",
+    "other": "Ability to read, write and speak Bengali is required (not for candidates whose mother tongue is Nepali). Group B has physical standards. No cap on attempts within the age limit."
+  },
+  "stages": [
+    "Preliminary Examination: one objective paper (screening)",
+    "Main Examination: six compulsory papers for all groups, plus one optional subject (two papers) for Groups A and B",
+    "Personality Test (200 marks for Groups A and B, 150 for Group C, 100 for Group D)",
+    "Separate merit lists for each group"
+  ],
+  "pattern": [
+    {
+      "name": "Prelims: General Studies",
+      "sections": "Eight sections of 25 questions each: English composition; general science; current events of national and international importance; history of India; geography of India with special reference to West Bengal; Indian polity and economy; Indian national movement; general mental ability.",
+      "questions": "200",
+      "marks": "200",
+      "duration": "2 hours 30 minutes",
+      "negativeMarking": "One-third of a mark deducted per wrong answer"
+    },
+    {
+      "name": "Mains Paper I: Bengali / Hindi / Urdu / Nepali / Santali",
+      "sections": "Letter writing, drafting of report, precis, composition and translation from English.",
+      "questions": "Descriptive",
+      "marks": "200",
+      "duration": "3 hours",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Mains Paper II: English",
+      "sections": "Letter writing, drafting of report, precis, composition and translation from the chosen language.",
+      "questions": "Descriptive",
+      "marks": "200",
+      "duration": "3 hours",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Mains Papers III and IV: General Studies I and II",
+      "sections": "GS I: Indian history with emphasis on the national movement, geography of India with special reference to West Bengal. GS II: science and scientific and technological advancement, environment, general knowledge and current affairs.",
+      "questions": "200 each (MCQ)",
+      "marks": "200 each",
+      "duration": "3 hours each",
+      "negativeMarking": "Negative marking applies; rate as per the advertisement"
+    },
+    {
+      "name": "Mains Papers V and VI",
+      "sections": "Paper V: Constitution of India and Indian economy including the role and functions of the Reserve Bank of India. Paper VI: arithmetic and test of reasoning.",
+      "questions": "200 each (MCQ)",
+      "marks": "200 each",
+      "duration": "3 hours each",
+      "negativeMarking": "Negative marking applies; rate as per the advertisement"
+    },
+    {
+      "name": "Mains: Optional Subject (Groups A and B only)",
+      "sections": "One optional subject, two papers, descriptive, honours-degree standard.",
+      "questions": "Descriptive",
+      "marks": "200 each (400)",
+      "duration": "3 hours each",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Personality Test",
+      "sections": "Interview by the commission.",
+      "marks": "200 (Groups A and B), 150 (Group C), 100 (Group D)"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "English Composition (Prelims) and Language Papers (Mains)",
+      "subject": "english",
+      "topics": [
+        "Synonyms, antonyms, idioms and phrases",
+        "Vocabulary tests and phrasal verbs",
+        "Same word used as different parts of speech",
+        "Fill in the blanks with appropriate prepositions and articles",
+        "Letter writing and drafting of reports",
+        "Precis writing and composition",
+        "Translation between English and Bengali/Hindi/Urdu/Nepali/Santali"
+      ]
+    },
+    {
+      "section": "History of India and Indian National Movement",
+      "subject": "indian-history",
+      "topics": [
+        "Ancient India: Indus Valley, Vedic age, Mauryas, Guptas",
+        "Medieval India: Delhi Sultanate, Mughals, Bhakti and Sufi movements",
+        "Modern India: British expansion, economic impact, 1857 revolt",
+        "Freedom struggle: Congress phases, Gandhian movements, revolutionaries",
+        "Social and religious reform movements",
+        "Indian art, architecture, literature and culture",
+        "Post-independence consolidation and reorganisation of states",
+        "Bengal: Bengal Renaissance, partition of Bengal and Swadeshi movement, revolutionary movements in Bengal"
+      ]
+    },
+    {
+      "section": "Geography of India with special reference to West Bengal",
+      "subject": "geography",
+      "topics": [
+        "Physical geography: geomorphology, climatology, oceanography",
+        "Physiography, drainage and climate of India",
+        "Soils, natural vegetation and wildlife",
+        "Agriculture, irrigation and cropping patterns",
+        "Minerals, energy resources and industries",
+        "Population, urbanisation and migration",
+        "World geography: continents, resources and important locations",
+        "West Bengal: physiographic divisions, rivers, Sundarbans, climate, agriculture, tea and jute, industries"
+      ]
+    },
+    {
+      "section": "Constitution of India and Indian Polity",
+      "subject": "indian-polity",
+      "topics": [
+        "Making of the Constitution, Preamble and salient features",
+        "Fundamental Rights, Directive Principles and Fundamental Duties",
+        "Union and state executive, Parliament and state legislatures",
+        "Judiciary, judicial review and important judgments",
+        "Centre-state relations, federalism and emergency provisions",
+        "Constitutional and statutory bodies",
+        "Panchayati Raj and urban local bodies (73rd and 74th Amendments)",
+        "Governance, public policy, RTI and citizen charters"
+      ]
+    },
+    {
+      "section": "Indian Economy including the role and functions of the Reserve Bank of India",
+      "subject": "indian-economy",
+      "topics": [
+        "National income, growth and development indicators",
+        "Planning, NITI Aayog and economic reforms since 1991",
+        "Public finance: budget, taxation, GST, fiscal policy",
+        "Money, banking, RBI and monetary policy, inflation",
+        "Agriculture, industry, services and infrastructure",
+        "Poverty, unemployment, inclusion and welfare schemes",
+        "External sector: trade, balance of payments, international institutions",
+        "Centre-state financial relations, Finance Commission, planning process"
+      ]
+    },
+    {
+      "section": "General Science, Scientific and Technological Advancement, Environment",
+      "subject": "general-science",
+      "topics": [
+        "Everyday physics, chemistry and biology (school level)",
+        "Human health, nutrition and diseases",
+        "Space, defence, nuclear and information technology",
+        "Biotechnology, nanotechnology and emerging technologies",
+        "Ecology, ecosystems and biodiversity",
+        "Climate change, pollution and environmental laws and conventions",
+        "Disaster management"
+      ]
+    },
+    {
+      "section": "Arithmetic and Test of Reasoning / General Mental Ability",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Number system, LCM and HCF, simplification",
+        "Percentage, ratio and proportion, average",
+        "Profit and loss, simple and compound interest",
+        "Time and work, time and distance",
+        "Mensuration and basic algebra (Madhyamik standard)",
+        "Analytical reasoning: series, coding-decoding, blood relations, direction",
+        "Logical deduction, syllogism and statement-based questions",
+        "Data sufficiency and data interpretation"
+      ]
+    },
+    {
+      "section": "Current Events of National and International Importance / General Knowledge",
+      "subject": "general-awareness",
+      "topics": [
+        "National and international current events",
+        "Government schemes, policies and reports",
+        "Awards, appointments, sports and important days",
+        "Science, environment and economy in the news",
+        "India's foreign relations, groupings and summits",
+        "West Bengal current affairs and state schemes"
+      ]
+    }
+  ],
+  "subjects": [
+    "indian-polity",
+    "indian-history",
+    "geography",
+    "indian-economy",
+    "general-science",
+    "environment",
+    "general-awareness",
+    "reasoning",
+    "english",
+    "quantitative-aptitude"
+  ],
+  "resources": [
+    {
+      "title": "WBPSC official website",
+      "url": "https://psc.wb.gov.in/",
+      "source": "Public Service Commission, West Bengal",
+      "type": "official",
+      "note": "Advertisements, the scheme and syllabus of the WBCS (Exe.) etc. exam, schedules, results and question papers."
+    },
+    {
+      "title": "NCERT textbooks (Classes 6-12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs of the history, geography, polity, economics and science textbooks that form the base for General Studies."
+    },
+    {
+      "title": "UPSC previous year question papers",
+      "url": "https://upsc.gov.in/examinations/previous-question-papers",
+      "source": "UPSC",
+      "type": "previous-papers",
+      "note": "UPSC Civil Services papers are good extra practice for the General Studies portions that overlap with state exams."
+    },
+    {
+      "title": "Press Information Bureau",
+      "url": "https://www.pib.gov.in/",
+      "source": "Government of India",
+      "type": "website",
+      "note": "Official press releases on schemes, policies and reports; a primary source for current affairs."
+    },
+    {
+      "title": "Union Budget and Economic Survey",
+      "url": "https://www.indiabudget.gov.in/",
+      "source": "Ministry of Finance",
+      "type": "pdf",
+      "note": "Budget documents and the Economic Survey for the economy portions."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "The Prelims gives equal weight (25 questions) to eight sections. English, history, the national movement and general mental ability are the most predictable; secure these first.",
+    "Four of the six compulsory Mains papers are MCQ-based, so WBCS Mains is closer to an advanced objective test than to UPSC Mains. Practise large numbers of MCQs under time pressure.",
+    "Paper VI (arithmetic and reasoning) is the most scoring Mains paper. Daily practice at Madhyamik level maths can add a large margin.",
+    "Language papers are descriptive: practise report, letter, precis and translation formats by hand in both English and your chosen language.",
+    "Decide whether you are aiming for Groups A/B (optional required) or C/D only; the optional adds 400 marks and a lot of work.",
+    "The commission notified a revised UPSC-style descriptive Mains pattern and then deferred it. Before each cycle, check the advertisement to see which pattern applies."
+  ],
+  "lastVerified": "2026-12-16"
+}

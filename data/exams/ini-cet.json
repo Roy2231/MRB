@@ -1,0 +1,131 @@
+{
+  "slug": "ini-cet",
+  "number": 35,
+  "name": "INI-CET (AIIMS, JIPMER, PGIMER, NIMHANS)",
+  "fullName": "Institute of National Importance Combined Entrance Test",
+  "category": "medical",
+  "conductingBody": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+  "officialSite": "https://www.aiimsexams.ac.in/",
+  "overview": "INI-CET is the common entrance test for postgraduate medical and dental courses (MD, MS, MDS, and six-year DM and MCh) at the Institutes of National Importance: AIIMS New Delhi and the other AIIMS, JIPMER Puducherry, PGIMER Chandigarh, NIMHANS Bengaluru and SCTIMST Thiruvananthapuram. These seats are outside NEET PG, and AIIMS runs its own online seat allocation.",
+  "frequency": "Twice a year: for the January session (exam usually in November) and the July session (exam usually in May).",
+  "mode": "Computer-based test, English only, single shift.",
+  "eligibility": {
+    "education": "MBBS for MD/MS/DM (6 years)/MCh (6 years), or BDS for MDS, from a recognised institution, with the 12-month rotating internship completed by the cut-off date in the prospectus. Minimum aggregate marks in MBBS/BDS are prescribed (55% for General/EWS/OBC and 50% for SC/ST in recent prospectuses; confirm in the current one).",
+    "age": "No upper age limit.",
+    "other": "Registration with the NMC, DCI or a state council is required. Sponsored and foreign national candidates have separate rules in the prospectus."
+  },
+  "stages": [
+    "Online registration in two steps (basic registration, then generation of the exam unique code and final application)",
+    "Computer-based examination",
+    "Result with rank and percentile; a minimum percentile is needed to qualify (50th for General/EWS/sponsored and 45th for OBC/SC/ST/PwBD in recent prospectuses)",
+    "Online seat allocation rounds run by AIIMS, including an open round",
+    "Reporting and joining at the allotted institute"
+  ],
+  "pattern": [
+    {
+      "name": "INI-CET (single paper)",
+      "sections": "200 objective questions covering all MBBS subjects (or BDS subjects for MDS candidates). Question types include single best answer and multiple-correct/true-false style items, many based on images and clinical scenarios. Some coaching sources describe the paper as four time-bound sections of 50 questions; confirm in the current prospectus.",
+      "questions": "200",
+      "marks": "200",
+      "duration": "3 hours",
+      "negativeMarking": "+1 for a correct answer, one-third of a mark deducted for a wrong answer, 0 for unattempted"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Pre-clinical subjects",
+      "topics": [
+        "Anatomy",
+        "Physiology",
+        "Biochemistry",
+        "Embryology, histology and neuroanatomy",
+        "Applied and clinical correlations"
+      ]
+    },
+    {
+      "section": "Para-clinical subjects",
+      "topics": [
+        "Pathology",
+        "Pharmacology",
+        "Microbiology",
+        "Forensic Medicine and Toxicology",
+        "Community Medicine and biostatistics"
+      ]
+    },
+    {
+      "section": "Medicine and allied subjects",
+      "topics": [
+        "General Medicine",
+        "Paediatrics",
+        "Dermatology",
+        "Psychiatry",
+        "Emergency medicine"
+      ]
+    },
+    {
+      "section": "Surgery and allied subjects",
+      "topics": [
+        "General Surgery",
+        "Orthopaedics",
+        "Anaesthesiology",
+        "Radiology",
+        "Ophthalmology",
+        "ENT",
+        "Obstetrics and Gynaecology"
+      ]
+    },
+    {
+      "section": "MDS paper (for BDS graduates)",
+      "topics": [
+        "Basic sciences: anatomy, physiology, biochemistry, pathology, microbiology, pharmacology",
+        "Dental Anatomy and Dental Materials",
+        "Oral Pathology, Oral Medicine and Radiology",
+        "Conservative Dentistry, Prosthodontics, Periodontology and Orthodontics",
+        "Oral and Maxillofacial Surgery, Pedodontics and Public Health Dentistry"
+      ]
+    }
+  ],
+  "subjects": [],
+  "resources": [
+    {
+      "title": "AIIMS Examinations website",
+      "url": "https://www.aiimsexams.ac.in/",
+      "source": "AIIMS New Delhi",
+      "type": "official",
+      "note": "INI-CET prospectus, registration, admit card, result and seat allocation notices for both sessions."
+    },
+    {
+      "title": "National Medical Commission",
+      "url": "https://www.nmc.org.in/",
+      "source": "NMC",
+      "type": "syllabus",
+      "note": "Competency-based MBBS curriculum that the questions are drawn from."
+    },
+    {
+      "title": "INI-CET exam pattern summary",
+      "url": "https://medicine.careers360.com/articles/ini-cet-exam-pattern",
+      "source": "Careers360",
+      "type": "website",
+      "note": "Free explainer of question count, timing and marking; cross-check with the AIIMS prospectus."
+    },
+    {
+      "title": "INI-CET overview",
+      "url": "https://collegedunia.com/exams/ini-cet",
+      "source": "Collegedunia",
+      "type": "website",
+      "note": "Dates, participating institutes and cut-off summaries."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "Expect more multiple-correct and statement-based questions than in NEET PG. Practise reading every option as a separate true/false statement.",
+    "A wrong answer costs one-third of a mark against one mark for a right one, a steeper penalty than NEET PG's 1 against 4. Guess only when you can eliminate at least two options.",
+    "INI-CET rewards concept depth and recent advances. Revise basic sciences with clinical integration instead of memorising one-liners.",
+    "Image-based questions are frequent: histology and pathology slides, radiology, ECGs, instruments and clinical photographs. Keep an image bank and revise it.",
+    "Because the exam runs twice a year, use the May and November attempts as real checkpoints around your NEET PG preparation; the syllabus is the same.",
+    "Read the seat allocation rules before filling choices. The institute-wise seat matrix and the open round work differently from MCC counselling."
+  ],
+  "lastVerified": "2026-12-16"
+}

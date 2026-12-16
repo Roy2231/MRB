@@ -1,0 +1,219 @@
+{
+  "slug": "upsc-iss",
+  "number": 4,
+  "name": "UPSC Indian Statistical Service (ISS)",
+  "fullName": "Indian Statistical Service Examination",
+  "category": "civil-services",
+  "conductingBody": "Union Public Service Commission (UPSC)",
+  "officialSite": "https://upsc.gov.in/",
+  "overview": "UPSC holds this exam (jointly notified with the Indian Economic Service exam) to recruit Group A officers to the Indian Statistical Service, who run official statistics work in the Ministry of Statistics and Programme Implementation and other ministries. Selection is by six papers, two of them objective, and a viva voce.",
+  "frequency": "Once a year, subject to vacancies. The 2026 notification was issued in February 2026 with the written exam in June 2026.",
+  "mode": "Offline. Statistics I and II are objective (OMR); General English, General Studies and Statistics III and IV are descriptive pen-and-paper papers.",
+  "eligibility": {
+    "education": "Bachelor's degree with Statistics, Mathematical Statistics or Applied Statistics as one of the subjects, or a Master's degree in one of these subjects.",
+    "age": "21 to 30 years on 1 August of the exam year, with relaxation of 3 years for OBC, 5 years for SC/ST and others as per the notification.",
+    "other": "Attempt limits apply by category (6 for General/EWS in recent notifications; confirm in the current one)."
+  },
+  "stages": [
+    "Written examination: six papers, 1000 marks",
+    "Viva voce (200 marks)",
+    "Final merit out of 1200 marks, then medical examination"
+  ],
+  "pattern": [
+    {
+      "name": "General English",
+      "sections": "Essay, precis, comprehension and usage.",
+      "questions": "Descriptive",
+      "marks": "100",
+      "duration": "3 hours",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "General Studies",
+      "sections": "Current events, everyday science, Indian polity, history and geography.",
+      "questions": "Descriptive",
+      "marks": "100",
+      "duration": "3 hours",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Statistics I (Objective)",
+      "sections": "Probability, statistical methods, numerical analysis, computer application and data processing.",
+      "questions": "80",
+      "marks": "200",
+      "duration": "2 hours",
+      "negativeMarking": "Penalty for wrong answers as stated in the notification (UPSC's usual one-third deduction)"
+    },
+    {
+      "name": "Statistics II (Objective)",
+      "sections": "Linear models, statistical inference and hypothesis testing, official statistics.",
+      "questions": "80",
+      "marks": "200",
+      "duration": "2 hours",
+      "negativeMarking": "Penalty for wrong answers as stated in the notification (UPSC's usual one-third deduction)"
+    },
+    {
+      "name": "Statistics III (Descriptive)",
+      "sections": "Sampling techniques, econometrics, applied statistics. Short-answer and long-answer questions, with compulsory and optional parts.",
+      "questions": "Descriptive",
+      "marks": "200",
+      "duration": "3 hours",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Statistics IV (Descriptive)",
+      "sections": "Seven sections: operations research and reliability, demography and vital statistics, survival analysis and clinical trials, quality control, multivariate analysis, design and analysis of experiments, computing with C and R. Candidates answer from any two sections.",
+      "questions": "Descriptive",
+      "marks": "200",
+      "duration": "3 hours",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Viva voce",
+      "sections": "Interview on subject knowledge and suitability for the service.",
+      "marks": "200"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Statistics I: Probability, Statistical Methods and Numerical Analysis",
+      "subject": "statistics-actuarial",
+      "topics": [
+        "Probability: classical and axiomatic definitions, conditional probability, Bayes' theorem",
+        "Random variables, distribution functions, expectation, moment generating functions",
+        "Standard discrete and continuous distributions",
+        "Convergence, laws of large numbers and central limit theorem",
+        "Statistical methods: descriptive measures, correlation, regression, curve fitting",
+        "Sampling distributions: chi-square, t and F; order statistics",
+        "Numerical analysis: interpolation, numerical differentiation and integration",
+        "Computer application and data processing: basics, programming concepts, databases"
+      ]
+    },
+    {
+      "section": "Statistics II: Linear Models, Inference and Official Statistics",
+      "subject": "statistics-actuarial",
+      "topics": [
+        "Linear models: Gauss-Markov theorem, ANOVA, regression diagnostics",
+        "Estimation: unbiasedness, consistency, sufficiency, MVUE, maximum likelihood",
+        "Hypothesis testing: Neyman-Pearson lemma, UMP tests, likelihood ratio tests",
+        "Confidence intervals",
+        "Non-parametric tests and sequential analysis (SPRT)",
+        "Official statistics: national and international statistical systems, MoSPI, NSO",
+        "National accounts, population census, price and industrial statistics"
+      ]
+    },
+    {
+      "section": "Statistics III: Sampling, Econometrics and Applied Statistics",
+      "subject": "statistics-actuarial",
+      "topics": [
+        "Sampling techniques: SRS, stratified, systematic, cluster and multi-stage sampling",
+        "Ratio and regression estimators, PPS sampling, non-sampling errors",
+        "Econometrics: classical linear regression, heteroscedasticity, autocorrelation, multicollinearity",
+        "Simultaneous equation models and identification",
+        "Time series analysis: components, ARIMA models, forecasting",
+        "Index numbers: construction, tests, cost of living indices"
+      ]
+    },
+    {
+      "section": "Statistics IV: optional sections (choose two)",
+      "subject": "statistics-actuarial",
+      "topics": [
+        "Operations research and reliability",
+        "Demography and vital statistics",
+        "Survival analysis and clinical trials",
+        "Quality control",
+        "Multivariate analysis",
+        "Design and analysis of experiments",
+        "Computing with C and R"
+      ]
+    },
+    {
+      "section": "General English",
+      "subject": "english",
+      "topics": [
+        "Essay writing",
+        "Precis writing",
+        "Comprehension passages",
+        "Grammar and usage",
+        "Vocabulary"
+      ]
+    },
+    {
+      "section": "General Studies",
+      "subject": "general-awareness",
+      "topics": [
+        "Current events of national and international importance",
+        "Everyday science",
+        "Indian polity and the Constitution",
+        "History of India",
+        "Geography of India"
+      ]
+    }
+  ],
+  "subjects": [
+    "statistics-actuarial",
+    "mathematics",
+    "general-awareness",
+    "english",
+    "indian-polity",
+    "indian-economy"
+  ],
+  "resources": [
+    {
+      "title": "UPSC: Indian Economic Service / Indian Statistical Service Examination, 2026",
+      "url": "https://www.upsc.gov.in/examinations/Indian%20Economic%20Service%20-%20Indian%20Statistical%20Service%20Examination%2C%202026",
+      "source": "UPSC",
+      "type": "official",
+      "note": "Exam page with the notification (which contains the scheme and syllabus), timetable and results for the 2026 cycle."
+    },
+    {
+      "title": "UPSC previous year question papers",
+      "url": "https://upsc.gov.in/examinations/previous-question-papers",
+      "source": "UPSC",
+      "type": "previous-papers",
+      "note": "Official question papers of all UPSC examinations, filterable by year and exam."
+    },
+    {
+      "title": "Ministry of Statistics and Programme Implementation",
+      "url": "https://www.mospi.gov.in/",
+      "source": "MoSPI",
+      "type": "official",
+      "note": "Primary source for the official statistics portion: national accounts, surveys, price indices and the structure of the statistical system."
+    },
+    {
+      "title": "NPTEL courses",
+      "url": "https://nptel.ac.in/",
+      "source": "NPTEL",
+      "type": "course",
+      "note": "Free IIT courses on probability, statistical inference, regression, sampling and design of experiments."
+    },
+    {
+      "title": "e-PG Pathshala",
+      "url": "https://epgp.inflibnet.ac.in/",
+      "source": "INFLIBNET / UGC",
+      "type": "course",
+      "note": "Free postgraduate-level e-content in Statistics."
+    }
+  ],
+  "samplePapers": [
+    {
+      "title": "UPSC previous year question papers",
+      "url": "https://upsc.gov.in/examinations/previous-question-papers",
+      "source": "UPSC",
+      "type": "previous-papers",
+      "note": "Official question papers of all UPSC examinations, filterable by year and exam."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "Statistics I and II are objective with 80 questions in 120 minutes each. Practise timed sets; accuracy matters because wrong answers are penalised.",
+    "Decide your two Statistics IV sections early and prepare them in depth. Most candidates choose the sections that match their MSc electives.",
+    "For Statistics III, practise writing complete derivations and worked numerical answers; marks are given for steps.",
+    "Read MoSPI's website for the official statistics part: the structure of NSO, the major surveys, base years and how the key indices are compiled.",
+    "Solve the official papers of the last 8-10 years; the objective papers reuse standard question types.",
+    "General English and General Studies carry 200 marks together and need only light, regular preparation."
+  ],
+  "lastVerified": "2026-12-16"
+}

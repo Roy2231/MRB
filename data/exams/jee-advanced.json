@@ -1,0 +1,203 @@
+{
+  "slug": "jee-advanced",
+  "number": 18,
+  "name": "JEE Advanced",
+  "fullName": "Joint Entrance Examination (Advanced)",
+  "category": "engineering",
+  "conductingBody": "One of the seven zonal IITs in rotation, under the Joint Admission Board (IIT Delhi is reported as the organising institute for 2027)",
+  "officialSite": "https://jeeadv.ac.in/",
+  "overview": "JEE Advanced is the entrance examination for bachelor's, integrated master's and dual-degree programmes at the Indian Institutes of Technology. Only candidates who rank among the top qualifiers of JEE Main (2,50,000 in recent years, across categories) may sit it. A few other institutes such as IISc, IISERs and IIST have also used JEE Advanced ranks for admission.",
+  "frequency": "Once a year, usually on a Sunday in late May or early June. Third-party reports give 23 May 2027 for the 2027 exam; confirm on the official site.",
+  "mode": "Computer-based test. Paper 1 and Paper 2 are held on the same day and both are compulsory. Papers are in English and Hindi.",
+  "eligibility": {
+    "education": "Must have appeared for Class 12 or equivalent for the first time in the current year or the previous year, with Physics, Chemistry and Mathematics as compulsory subjects, and be among the top JEE Main (Paper 1) qualifiers in the candidate's category.",
+    "age": "An upper age limit applies with a five-year relaxation for SC, ST and PwD candidates. For 2027 the cut-off is reported as born on or after 1 October 2002 (1 October 1997 with relaxation). Confirm in the information brochure.",
+    "other": "Maximum of two attempts in two consecutive years. Candidates who have earlier been admitted to an IIT, or accepted an IIT seat, are generally not eligible. For IIT admission a Class 12 performance condition (75% aggregate, 65% for SC/ST/PwD, or top 20 percentile of the board) has also applied."
+  },
+  "stages": [
+    "Qualify JEE Main Paper 1 within the top-rank cut-off for your category",
+    "Register for JEE Advanced on the official site",
+    "Paper 1 and Paper 2 on the same day (both compulsory)",
+    "Rank list based on aggregate marks, subject to minimum marks in each subject and in aggregate",
+    "Architecture Aptitude Test (AAT) for those seeking B.Arch at IITs",
+    "Seat allocation through JoSAA"
+  ],
+  "pattern": [
+    {
+      "name": "Paper 1",
+      "sections": "Physics, Chemistry and Mathematics as three separate sections. Question types change from year to year and can include single-correct MCQs, one-or-more-correct MCQs with partial marking, numerical-answer questions, matching lists and paragraph-based questions.",
+      "questions": "Not fixed. Recent papers have had about 16 to 18 questions per subject.",
+      "marks": "Not fixed. Recent papers have carried 180 marks each; the total is known only on the question paper.",
+      "duration": "3 hours",
+      "negativeMarking": "Varies by question type. Single-correct and multiple-correct questions usually carry negative marks; numerical-answer questions often do not. The marking scheme is printed in the paper's instructions."
+    },
+    {
+      "name": "Paper 2",
+      "sections": "Same three subjects with a different mix of question types from Paper 1.",
+      "questions": "Not fixed",
+      "marks": "Not fixed (equal to Paper 1 in recent years)",
+      "duration": "3 hours",
+      "negativeMarking": "Varies by question type, as in Paper 1"
+    },
+    {
+      "name": "Architecture Aptitude Test (AAT)",
+      "sections": "Only for JEE Advanced qualifiers who want B.Arch at an IIT: freehand drawing, geometrical drawing, three-dimensional perception, imagination and aesthetic sensitivity, architectural awareness. It is qualifying; no separate rank is given.",
+      "duration": "3 hours"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Physics: Mechanics and Thermal Physics",
+      "subject": "physics",
+      "topics": [
+        "Units, dimensions and experimental methods (vernier, screw gauge, pendulum and others)",
+        "Kinematics, Newton's laws and friction",
+        "Work, energy, momentum and collisions",
+        "Rotational dynamics and rigid bodies",
+        "Gravitation",
+        "Elasticity, surface tension, viscosity and fluid mechanics",
+        "Simple harmonic motion, waves and sound",
+        "Heat transfer, calorimetry, kinetic theory and thermodynamics"
+      ]
+    },
+    {
+      "section": "Physics: Electricity, Magnetism, Optics and Modern Physics",
+      "subject": "physics",
+      "topics": [
+        "Electrostatics, Gauss's law and capacitance",
+        "Current electricity and circuits",
+        "Magnetic effects of current and moving charges",
+        "Electromagnetic induction, LR, RC and LC circuits, alternating current",
+        "Electromagnetic waves",
+        "Geometrical optics",
+        "Wave optics: interference, diffraction and polarisation",
+        "Photoelectric effect, Bohr model, nuclei and radioactivity"
+      ]
+    },
+    {
+      "section": "Chemistry: Physical",
+      "subject": "chemistry",
+      "topics": [
+        "Mole concept and stoichiometry",
+        "States of matter",
+        "Atomic structure and chemical bonding",
+        "Chemical thermodynamics",
+        "Chemical and ionic equilibrium",
+        "Electrochemistry",
+        "Chemical kinetics",
+        "Solid state, solutions and surface chemistry"
+      ]
+    },
+    {
+      "section": "Chemistry: Inorganic",
+      "subject": "chemistry",
+      "topics": [
+        "Classification of elements and periodicity",
+        "Hydrogen, s-block and p-block elements",
+        "d-block and f-block elements",
+        "Coordination compounds",
+        "Isolation of metals",
+        "Principles of qualitative analysis",
+        "Environmental chemistry"
+      ]
+    },
+    {
+      "section": "Chemistry: Organic",
+      "subject": "chemistry",
+      "topics": [
+        "Basic principles: hybridisation, isomerism, reaction intermediates",
+        "Alkanes, alkenes and alkynes",
+        "Benzene and electrophilic substitution",
+        "Phenols, alcohols and ethers",
+        "Aldehydes, ketones and carboxylic acids",
+        "Haloalkanes, haloarenes and amines",
+        "Biomolecules and polymers",
+        "Chemistry in everyday life and practical organic chemistry"
+      ]
+    },
+    {
+      "section": "Mathematics",
+      "subject": "mathematics",
+      "topics": [
+        "Sets, relations and functions",
+        "Algebra: complex numbers, quadratic equations, sequences, logarithms, binomial theorem",
+        "Permutations and combinations, probability and statistics",
+        "Matrices and determinants",
+        "Trigonometry and inverse trigonometric functions",
+        "Analytical geometry in two and three dimensions",
+        "Differential calculus",
+        "Integral calculus and differential equations",
+        "Vectors"
+      ]
+    }
+  ],
+  "subjects": [
+    "physics",
+    "chemistry",
+    "mathematics"
+  ],
+  "resources": [
+    {
+      "title": "JEE (Advanced) official website",
+      "url": "https://jeeadv.ac.in/",
+      "source": "IIT Joint Admission Board",
+      "type": "official",
+      "note": "Information brochure, syllabus, registration, admit card, answer keys and results. The site also carries an archive of past question papers."
+    },
+    {
+      "title": "JEE (Advanced) eligibility criteria",
+      "url": "https://jeeadv.ac.in/eligibility.html",
+      "source": "IIT Joint Admission Board",
+      "type": "official",
+      "note": "The official statement of the JEE Main rank cut-off, age limit, number of attempts and Class 12 conditions."
+    },
+    {
+      "title": "JoSAA: Joint Seat Allocation Authority",
+      "url": "https://josaa.nic.in/",
+      "source": "JoSAA",
+      "type": "official",
+      "note": "Seat allocation for IITs, with institute- and branch-wise opening and closing ranks of earlier years."
+    },
+    {
+      "title": "NCERT textbooks (Classes 11 and 12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs of the Physics, Chemistry, Mathematics and Biology textbooks that the syllabus is built on."
+    },
+    {
+      "title": "NPTEL",
+      "url": "https://nptel.ac.in/",
+      "source": "IITs and IISc",
+      "type": "course",
+      "note": "Free IIT lecture courses in physics, chemistry and mathematics for concepts that need more depth than school texts give."
+    },
+    {
+      "title": "SATHEE: free courses, mock tests and practice",
+      "url": "https://sathee.iitk.ac.in/",
+      "source": "IIT Kanpur and Ministry of Education",
+      "type": "course",
+      "note": "Free government-backed preparation portal with sections for JEE, NEET, SSC, IBPS, RRB, CLAT and CUET."
+    }
+  ],
+  "samplePapers": [
+    {
+      "title": "JEE Advanced previous-year questions (2009 onwards)",
+      "url": "https://sathee.iitk.ac.in/pyqs/jee-advanced",
+      "source": "SATHEE, IIT Kanpur",
+      "type": "previous-papers"
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "Do not expect a fixed pattern. The number of questions, question types and marking scheme change every year, so read the instructions for each section carefully before you answer anything.",
+    "Work through official past papers from the archive on the JEE Advanced site, both Paper 1 and Paper 2 of a year in one day, to build stamina for six hours of testing.",
+    "Partial marking in one-or-more-correct questions rewards caution: marking only the options you are sure of scores more than gambling on a full set.",
+    "Each subject has its own minimum mark for inclusion in the rank list. A strong aggregate cannot make up for one neglected subject, so keep all three above the safe line.",
+    "Prefer depth to coverage. Questions combine ideas from two or three chapters, so practise multi-concept problems instead of repeating single-formula drills.",
+    "You get only two attempts in consecutive years. Decide early whether a drop year is worth it, and do not accept an IIT seat casually, because that can end your eligibility."
+  ],
+  "lastVerified": "2026-12-16"
+}

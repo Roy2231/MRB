@@ -1,0 +1,148 @@
+{
+  "slug": "wbjee",
+  "number": 22,
+  "name": "WBJEE",
+  "fullName": "West Bengal Joint Entrance Examination",
+  "category": "engineering",
+  "conductingBody": "West Bengal Joint Entrance Examinations Board (WBJEEB)",
+  "officialSite": "https://wbjeeb.nic.in/",
+  "overview": "WBJEE is the state-level entrance test for undergraduate Engineering, Technology, Pharmacy and Architecture courses in universities, government colleges and self-financed institutes in West Bengal, including Jadavpur University. Candidates from other states can apply, but most seats in government institutions are reserved for West Bengal domiciles.",
+  "frequency": "Once a year, held on a single day, usually between late April and May.",
+  "mode": "Offline: multiple-choice questions answered on an OMR sheet. Question papers are in English and Bengali.",
+  "eligibility": {
+    "education": "Passed or appearing in Class 12 (10+2) with Physics and Mathematics as compulsory subjects along with Chemistry, Biotechnology, Biology, Computer Science or another listed subject, and English. A minimum aggregate in the three subjects is required (45% for general and 40% for reserved categories in earlier bulletins).",
+    "age": "At least 17 years old as on 31 December of the admission year. No upper age limit, except for Marine Engineering, where a limit applies.",
+    "other": "Architecture admission also needs a valid NATA or JEE Main Paper 2 score as per Council of Architecture norms. Domicile rules decide eligibility for state-quota seats."
+  },
+  "stages": [
+    "Online application",
+    "Paper I (Mathematics) and Paper II (Physics and Chemistry) on the same day",
+    "Model answer key and challenge window",
+    "Rank card: General Merit Rank (GMR) from both papers and Pharmacy Merit Rank (PMR) from Paper II only",
+    "Centralised online counselling by WBJEEB"
+  ],
+  "pattern": [
+    {
+      "name": "Paper I: Mathematics",
+      "sections": "Category 1: 50 questions of 1 mark, one option correct. Category 2: 15 questions of 2 marks, one option correct. Category 3: 10 questions of 2 marks, one or more options correct.",
+      "questions": "75",
+      "marks": "100",
+      "duration": "2 hours",
+      "negativeMarking": "Category 1: 1/4 mark deducted for a wrong answer. Category 2: 1/2 mark deducted. Category 3: no negative marking, but marking any wrong option gives zero; partial marks for correct options marked without any wrong one."
+    },
+    {
+      "name": "Paper II: Physics and Chemistry",
+      "sections": "Physics 40 and Chemistry 40 questions. In each subject: Category 1 has 30 questions (1 mark), Category 2 has 5 questions (2 marks) and Category 3 has 5 questions (2 marks).",
+      "questions": "80",
+      "marks": "100 (50 per subject)",
+      "duration": "2 hours",
+      "negativeMarking": "Same category-wise rules as Paper I"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Mathematics: Algebra",
+      "subject": "mathematics",
+      "topics": [
+        "Arithmetic, geometric and harmonic progressions",
+        "Logarithms",
+        "Complex numbers",
+        "Quadratic equations",
+        "Permutations and combinations, principle of mathematical induction",
+        "Binomial theorem",
+        "Matrices and determinants",
+        "Sets, relations and mappings",
+        "Statistics and probability"
+      ]
+    },
+    {
+      "section": "Mathematics: Trigonometry, Coordinate Geometry and Calculus",
+      "subject": "mathematics",
+      "topics": [
+        "Trigonometric functions, identities, equations and inverse functions",
+        "Straight lines, circles, parabola, ellipse and hyperbola",
+        "Three-dimensional geometry",
+        "Limits, continuity and differentiation",
+        "Applications of derivatives",
+        "Indefinite and definite integrals, area under curves",
+        "Differential equations",
+        "Vectors"
+      ]
+    },
+    {
+      "section": "Physics",
+      "subject": "physics",
+      "topics": [
+        "Units, dimensions and measurement",
+        "Kinematics and laws of motion",
+        "Work, energy, power and rotational motion",
+        "Gravitation and properties of solids and fluids",
+        "Thermodynamics and kinetic theory of gases",
+        "Oscillations and waves",
+        "Electrostatics and current electricity",
+        "Magnetic effects of current, electromagnetic induction and alternating current",
+        "Ray and wave optics",
+        "Dual nature of matter, atoms and nuclei",
+        "Semiconductor electronics"
+      ]
+    },
+    {
+      "section": "Chemistry",
+      "subject": "chemistry",
+      "topics": [
+        "Mole concept, atomic structure and chemical bonding",
+        "Thermodynamics, chemical and ionic equilibrium",
+        "Solutions, electrochemistry and chemical kinetics",
+        "Periodic table, p-block, d- and f-block elements",
+        "Coordination compounds",
+        "General organic chemistry and hydrocarbons",
+        "Haloalkanes, alcohols, phenols and ethers",
+        "Aldehydes, ketones, carboxylic acids and amines",
+        "Biomolecules",
+        "Chemistry of non-metallic and metallic elements",
+        "Chemistry in industry and environmental chemistry",
+        "Principles of qualitative analysis"
+      ]
+    }
+  ],
+  "subjects": [
+    "mathematics",
+    "physics",
+    "chemistry"
+  ],
+  "resources": [
+    {
+      "title": "WBJEEB official website",
+      "url": "https://wbjeeb.nic.in/",
+      "source": "WBJEEB",
+      "type": "official",
+      "note": "Information bulletin, syllabus, application, admit card, answer keys, rank cards and counselling notices. The board has also posted earlier years' question papers and keys here; look under the WBJEE section."
+    },
+    {
+      "title": "NCERT textbooks (Classes 11 and 12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs of the Physics, Chemistry, Mathematics and Biology textbooks that the syllabus is built on."
+    },
+    {
+      "title": "NPTEL",
+      "url": "https://nptel.ac.in/",
+      "source": "IITs and IISc",
+      "type": "course",
+      "note": "Free lectures for topics where you want more depth than the school texts."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "Mathematics alone is half the total and decides ties, so give it the most practice time. Speed matters: 75 questions in 120 minutes.",
+    "Plan by category. Do Category 1 quickly, then Category 2, and leave Category 3 for last since it has no negative marking but needs every marked option to be right.",
+    "In Category 3, mark only the options you are sure about. One wrong option makes the whole question zero, while correct options alone earn partial marks.",
+    "Practise filling OMR sheets with a pen under time pressure. A bubble cannot be changed once marked, so read the question fully before you mark.",
+    "Solve WBJEEB's own past papers. The style is formula-based and closer to the state Higher Secondary syllabus than to JEE Advanced.",
+    "If you want Pharmacy, remember that only Paper II counts for the Pharmacy Merit Rank."
+  ],
+  "lastVerified": "2026-12-16"
+}

@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Download } from "lucide-react";
 import { CategoryIcon } from "@/components/icons";
-import { examsIn, getCategories, officialPapersFor, samplePaperFor } from "@/lib/data";
+import { downloadFor, examsIn, getCategories, officialPapersFor, samplePaperFor } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "Sample papers",
@@ -14,7 +14,7 @@ export default function SamplePapersPage() {
     <div>
       <h1 className="text-4xl font-extrabold md:text-5xl">Sample papers</h1>
       <p className="mt-3 mb-10 max-w-2xl text-ink-2">
-        Take a timed sample paper on this site and see every answer explained, or open the official sample and
+        Take a timed sample paper on this site and see every answer explained, download it as a PDF to print, or open the official sample and
         previous-year papers from the conducting body.
       </p>
       <div className="space-y-12">
@@ -35,6 +35,7 @@ export default function SamplePapersPage() {
                 {exams.map((e) => {
                   const n = samplePaperFor(e).reduce((t, s) => t + s.questions.length, 0);
                   const official = officialPapersFor(e);
+                  const pdf = n ? downloadFor("papers", e.slug) : null;
                   return (
                     <li key={e.slug} className="flex flex-wrap items-center gap-x-4 gap-y-3 px-5 py-4">
                       <div className="min-w-[200px] flex-1">
@@ -49,6 +50,11 @@ export default function SamplePapersPage() {
                       {official[0] && (
                         <a href={official[0].url} target="_blank" rel="noopener noreferrer" className="btn min-h-9 px-4 text-[13px]">
                           Official papers <ArrowUpRight className="size-3.5" aria-hidden />
+                        </a>
+                      )}
+                      {pdf && (
+                        <a href={pdf.href} download={`${e.slug}-sample-paper.pdf`} className="btn min-h-9 px-4 text-[13px]">
+                          <Download className="size-3.5" aria-hidden /> PDF
                         </a>
                       )}
                       {n > 0 && (

@@ -1,0 +1,218 @@
+{
+  "slug": "upsc-ifos",
+  "number": 2,
+  "name": "UPSC Indian Forest Service (IFoS)",
+  "fullName": "Indian Forest Service Examination",
+  "category": "civil-services",
+  "conductingBody": "Union Public Service Commission (UPSC)",
+  "officialSite": "https://upsc.gov.in/",
+  "overview": "The Indian Forest Service Examination recruits officers to the Indian Forest Service, one of the three All India Services. Candidates are screened through the Civil Services Preliminary Examination and then sit a separate IFoS Main Examination with two general papers and two science or engineering optionals, followed by an interview.",
+  "frequency": "Once a year. It is notified along with the Civil Services Examination and shares its preliminary exam; the IFoS Main Examination is usually held towards the end of the year.",
+  "mode": "Offline: OMR-based Prelims (common with Civil Services), pen-and-paper descriptive Mains, in-person interview.",
+  "eligibility": {
+    "education": "Bachelor's degree with at least one of Animal Husbandry and Veterinary Science, Botany, Chemistry, Geology, Mathematics, Physics, Statistics or Zoology, or a Bachelor's degree in Agriculture, Forestry or Engineering.",
+    "age": "21 to 32 years on 1 August of the exam year, with relaxation of 3 years for OBC, 5 years for SC/ST and others as per the notification.",
+    "other": "Attempt limits are the same as for the Civil Services Examination (6 for General/EWS, 9 for OBC, no cap for SC/ST). Selected candidates must meet physical standards, including a walking test (25 km in 4 hours for men, 14 km in 4 hours for women) and medical fitness."
+  },
+  "stages": [
+    "Civil Services (Preliminary) Examination, used as the screening test (the IFoS cut-off is separate and usually higher)",
+    "Indian Forest Service (Main) Examination: six descriptive papers, 1400 marks",
+    "Interview / Personality Test (300 marks)",
+    "Medical examination and walking test"
+  ],
+  "pattern": [
+    {
+      "name": "Prelims Paper I: General Studies (common with CSE)",
+      "sections": "History, geography, polity, economy, environment, general science and current events.",
+      "questions": "100",
+      "marks": "200",
+      "duration": "2 hours",
+      "negativeMarking": "One-third of the marks for the question deducted per wrong answer"
+    },
+    {
+      "name": "Prelims Paper II: CSAT (qualifying, 33%)",
+      "sections": "Comprehension, reasoning, decision making, basic numeracy and data interpretation.",
+      "questions": "80",
+      "marks": "200",
+      "duration": "2 hours",
+      "negativeMarking": "One-third of the marks for the question deducted per wrong answer"
+    },
+    {
+      "name": "Mains Paper I: General English",
+      "sections": "Essay, comprehension, precis and usage, testing understanding of English and workmanlike use of words.",
+      "questions": "Descriptive",
+      "marks": "300",
+      "duration": "3 hours",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Mains Paper II: General Knowledge",
+      "sections": "Current events, everyday science, Indian history, geography, polity, economy and environment, in conventional (written) form.",
+      "questions": "Descriptive",
+      "marks": "300",
+      "duration": "3 hours",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Mains Papers III-VI: two optional subjects, two papers each",
+      "sections": "Choose two from: Agriculture, Agricultural Engineering, Animal Husbandry and Veterinary Science, Botany, Chemistry, Chemical Engineering, Civil Engineering, Forestry, Geology, Mathematics, Mechanical Engineering, Physics, Statistics, Zoology. Some pairs are barred (for example Agriculture with Forestry, Mathematics with Statistics, or two engineering subjects).",
+      "questions": "Descriptive",
+      "marks": "200 each (800)",
+      "duration": "3 hours each",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Interview / Personality Test",
+      "sections": "Board interview assessing suitability for the forest service.",
+      "marks": "300"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Prelims Paper I: General Studies",
+      "subject": "general-awareness",
+      "topics": [
+        "Current events of national and international importance",
+        "History of India and the national movement",
+        "Indian and world geography",
+        "Indian polity and governance",
+        "Economic and social development",
+        "Environmental ecology, biodiversity and climate change (weighted heavily in recent papers)",
+        "General science"
+      ]
+    },
+    {
+      "section": "Prelims Paper II: CSAT",
+      "subject": "reasoning",
+      "topics": [
+        "Comprehension and interpersonal/communication skills",
+        "Logical reasoning and analytical ability",
+        "Decision making and problem solving",
+        "General mental ability",
+        "Basic numeracy: numbers, percentages, ratio, averages (Class 10 level)",
+        "Data interpretation: charts, graphs, tables, data sufficiency"
+      ]
+    },
+    {
+      "section": "Mains Paper I: General English",
+      "subject": "english",
+      "topics": [
+        "Essay in English",
+        "Reading comprehension",
+        "Precis writing",
+        "Letter and report writing",
+        "Grammar and usage",
+        "Vocabulary"
+      ]
+    },
+    {
+      "section": "Mains Paper II: General Knowledge",
+      "subject": "general-awareness",
+      "topics": [
+        "Current events",
+        "Matters of everyday observation and science",
+        "Indian polity and the Constitution",
+        "History of India",
+        "Geography of India",
+        "Environment, forests and wildlife issues"
+      ]
+    },
+    {
+      "section": "Optional: Forestry (popular choice)",
+      "subject": "environment",
+      "topics": [
+        "Silviculture: general principles and systems",
+        "Silviculture of important Indian tree species and mangroves",
+        "Agroforestry, social forestry and joint forest management",
+        "Forest soils, soil conservation and watershed management",
+        "Environmental conservation and biodiversity",
+        "Tree improvement and seed technology",
+        "Forest management, mensuration, remote sensing and working plans",
+        "Forest ecology, ethnobotany, protection and wildlife biology",
+        "Forest economics, legislation and policy"
+      ]
+    },
+    {
+      "section": "Optional: science subjects (Botany, Zoology, Geology, Chemistry, Physics, Mathematics, Statistics)",
+      "subject": "biology",
+      "topics": [
+        "Each optional has two papers at honours-degree level",
+        "Botany: microbiology, plant diversity, physiology, genetics, ecology",
+        "Zoology: non-chordata and chordata, ecology, cell biology, genetics, physiology",
+        "Geology: general geology, structural geology, palaeontology, mineralogy, economic geology",
+        "Chemistry: physical, inorganic and organic chemistry",
+        "Mathematics: algebra, calculus, differential equations, mechanics, numerical analysis"
+      ]
+    }
+  ],
+  "subjects": [
+    "environment",
+    "general-awareness",
+    "geography",
+    "indian-polity",
+    "indian-history",
+    "indian-economy",
+    "general-science",
+    "english",
+    "biology",
+    "reasoning"
+  ],
+  "resources": [
+    {
+      "title": "UPSC official website",
+      "url": "https://upsc.gov.in/",
+      "source": "UPSC",
+      "type": "official",
+      "note": "The IFoS notification (issued with the Civil Services notification) carries the full Mains syllabus for every optional."
+    },
+    {
+      "title": "UPSC previous year question papers",
+      "url": "https://upsc.gov.in/examinations/previous-question-papers",
+      "source": "UPSC",
+      "type": "previous-papers",
+      "note": "Official question papers of all UPSC examinations, filterable by year and exam."
+    },
+    {
+      "title": "NCERT textbooks (Classes 6-12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs of the history, geography, polity, economics and science textbooks that form the base for General Studies."
+    },
+    {
+      "title": "IGNOU eGyanKosh",
+      "url": "https://egyankosh.ac.in/",
+      "source": "IGNOU",
+      "type": "notes",
+      "note": "Free IGNOU course material; useful for history, polity, public administration, economics and optional subjects."
+    },
+    {
+      "title": "NPTEL courses",
+      "url": "https://nptel.ac.in/",
+      "source": "NPTEL",
+      "type": "course",
+      "note": "Free university-level courses useful for the science and engineering optionals."
+    }
+  ],
+  "samplePapers": [
+    {
+      "title": "UPSC previous year question papers",
+      "url": "https://upsc.gov.in/examinations/previous-question-papers",
+      "source": "UPSC",
+      "type": "previous-papers",
+      "note": "Official question papers of all UPSC examinations, filterable by year and exam."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "You must clear the Civil Services Prelims with a higher cut-off than CSE aspirants, so aim well above the expected CSE cut-off and give extra weight to environment and ecology.",
+    "Pick the two optionals early. Forestry is taken by most candidates because the syllabus is compact; pair it with the subject from your degree, after checking the barred combinations.",
+    "General English and General Knowledge together carry 600 marks. Practise precis and essay writing by hand; these marks separate candidates with similar optional scores.",
+    "Work through the official IFoS Mains papers of the last several years for both optionals; questions and themes repeat.",
+    "The gap between the Prelims result and the IFoS Mains is short. Finish most optional preparation before the Prelims.",
+    "Start walking practice well before the interview stage; the walking test is mandatory for final appointment."
+  ],
+  "lastVerified": "2026-12-16"
+}

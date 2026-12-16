@@ -1,0 +1,149 @@
+{
+  "slug": "mht-cet",
+  "number": 23,
+  "name": "MHT CET",
+  "fullName": "Maharashtra Health and Technical Common Entrance Test",
+  "category": "engineering",
+  "conductingBody": "State Common Entrance Test Cell, Government of Maharashtra",
+  "officialSite": "https://cetcell.mahacet.org/",
+  "overview": "MHT CET is Maharashtra's entrance test for first-year B.E./B.Tech, B.Pharm, Pharm.D, agriculture and allied degree courses in the state's government, aided and private colleges. It is held separately for the PCM group (engineering) and the PCB group (pharmacy, agriculture and allied courses); admission follows through the Centralised Admission Process (CAP).",
+  "frequency": "Once a year, across many shifts between April and May. In 2026 the CET Cell is reported to have offered two sessions, with the better score used; confirm whether this continues in the current notice.",
+  "mode": "Computer-based test. The paper is available in English, Marathi and Urdu (Mathematics in English only in earlier years; confirm in the brochure).",
+  "eligibility": {
+    "education": "Passed or appearing in HSC (Class 12) or equivalent with Physics and Mathematics as compulsory subjects plus Chemistry, Biology or another listed subject for engineering; Physics, Chemistry and Biology for the PCB group. Minimum marks for admission are set in the CAP rules (45% for open and 40% for reserved categories in earlier years).",
+    "age": "No age limit.",
+    "other": "Maharashtra-domicile candidates compete for state seats; candidates from outside Maharashtra are eligible for All India seats. Category and home-university rules are in the CAP information brochure."
+  },
+  "stages": [
+    "Online registration with the State CET Cell",
+    "Computer-based test (PCM group and/or PCB group)",
+    "Answer key, objection window and percentile-based result (normalised across shifts)",
+    "Registration for the Centralised Admission Process (CAP)",
+    "Merit list, option form and seat allotment rounds"
+  ],
+  "pattern": [
+    {
+      "name": "PCM group (Engineering and Technology)",
+      "sections": "Two back-to-back 90-minute blocks. Block 1: Physics (50 questions, 1 mark each) and Chemistry (50 questions, 1 mark each). Block 2: Mathematics (50 questions, 2 marks each). You cannot go back to the first block after its time ends.",
+      "questions": "150",
+      "marks": "200",
+      "duration": "3 hours (180 minutes)",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "PCB group (Pharmacy, Agriculture and allied)",
+      "sections": "Block 1: Physics (50) and Chemistry (50), 1 mark each. Block 2: Biology (100 questions, 1 mark each).",
+      "questions": "200",
+      "marks": "200",
+      "duration": "3 hours (180 minutes)",
+      "negativeMarking": "None"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Physics",
+      "subject": "physics",
+      "topics": [
+        "Class 11 (about 20% weight): motion in a plane, laws of motion, gravitation, thermal properties of matter, sound, optics, electrostatics, semiconductors",
+        "Rotational dynamics",
+        "Mechanical properties of fluids",
+        "Kinetic theory of gases and radiation, thermodynamics",
+        "Oscillations, superposition of waves and wave optics",
+        "Electrostatics and current electricity",
+        "Magnetic fields due to electric current and magnetic materials",
+        "Electromagnetic induction and AC circuits",
+        "Dual nature of radiation and matter, structure of atoms and nuclei",
+        "Semiconductor devices"
+      ]
+    },
+    {
+      "section": "Chemistry",
+      "subject": "chemistry",
+      "topics": [
+        "Class 11 (about 20% weight): basic concepts, structure of atom, chemical bonding, redox reactions, states of matter, basic organic chemistry, hydrocarbons and others listed",
+        "Solid state",
+        "Solutions and ionic equilibria",
+        "Chemical thermodynamics",
+        "Electrochemistry and chemical kinetics",
+        "Elements of groups 16, 17 and 18; transition and inner transition elements",
+        "Coordination compounds",
+        "Halogen derivatives, alcohols, phenols and ethers",
+        "Aldehydes, ketones, carboxylic acids and amines",
+        "Biomolecules, polymer chemistry and green chemistry"
+      ]
+    },
+    {
+      "section": "Mathematics",
+      "subject": "mathematics",
+      "topics": [
+        "Class 11 (about 20% weight): trigonometry, straight line, circle, measures of dispersion, probability, complex numbers, permutations and combinations, functions, limits, continuity, conic sections",
+        "Mathematical logic",
+        "Matrices",
+        "Trigonometric functions",
+        "Pair of straight lines, vectors, line and plane",
+        "Linear programming",
+        "Differentiation and applications of derivatives",
+        "Indefinite and definite integration, applications",
+        "Differential equations",
+        "Probability distributions and binomial distribution"
+      ]
+    },
+    {
+      "section": "Biology (PCB group)",
+      "subject": "biology",
+      "topics": [
+        "Class 11 (about 20% weight): biomolecules, respiration and energy transfer, human nutrition, excretion and osmoregulation and others listed",
+        "Reproduction in lower and higher plants and animals",
+        "Inheritance and variation, molecular basis of inheritance",
+        "Origin and evolution of life",
+        "Plant water relations, plant growth and mineral nutrition",
+        "Respiration and circulation",
+        "Control and coordination",
+        "Human health and diseases, enhancement of food production",
+        "Biotechnology",
+        "Organisms and populations, ecosystems, biodiversity and conservation"
+      ]
+    }
+  ],
+  "subjects": [
+    "mathematics",
+    "physics",
+    "chemistry",
+    "biology"
+  ],
+  "resources": [
+    {
+      "title": "State CET Cell, Maharashtra",
+      "url": "https://cetcell.mahacet.org/",
+      "source": "State CET Cell, Government of Maharashtra",
+      "type": "official",
+      "note": "Notices, information brochure, syllabus, registration, hall tickets, answer keys, results and CAP rounds for MHT CET."
+    },
+    {
+      "title": "Balbharati e-textbooks",
+      "url": "https://ebalbharati.in/",
+      "source": "Maharashtra State Bureau of Textbook Production (Balbharati)",
+      "type": "book",
+      "note": "Free PDFs of the Maharashtra State Board Class 11 and 12 science and mathematics textbooks, which the MHT CET syllabus follows."
+    },
+    {
+      "title": "NCERT textbooks (Classes 11 and 12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs of the Physics, Chemistry, Mathematics and Biology textbooks that the syllabus is built on."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "Study from the Maharashtra State Board (Balbharati) textbooks. The paper is set on that syllabus, and many questions track textbook lines, solved examples and exercises.",
+    "Class 12 carries about 80% of the paper and Class 11 about 20%, limited to listed chapters. Get the Class 11 chapter list from the CET Cell syllabus notice and do only those.",
+    "Mathematics questions carry 2 marks each, so Mathematics is half the PCM total. Fifty questions in 90 minutes is tight; practise for speed and learn standard shortcuts.",
+    "There is no negative marking. Never leave a question blank, and keep the last few minutes of each 90-minute block to fill in guesses.",
+    "The two blocks are locked: once the Physics-Chemistry time ends you cannot return. Do not carry over a plan to revisit those answers later.",
+    "The result is a percentile normalised across shifts. Compare yourself using percentile cut-offs of earlier CAP rounds, not raw marks."
+  ],
+  "lastVerified": "2026-12-16"
+}

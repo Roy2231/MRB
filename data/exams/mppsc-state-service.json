@@ -1,0 +1,241 @@
+{
+  "slug": "mppsc-state-service",
+  "number": 10,
+  "name": "MPPSC State Service",
+  "fullName": "Madhya Pradesh State Service Examination",
+  "category": "civil-services",
+  "conductingBody": "Madhya Pradesh Public Service Commission (MPPSC)",
+  "officialSite": "https://mppsc.mp.gov.in/",
+  "overview": "The MPPSC State Service Examination recruits Deputy Collectors, Deputy Superintendents of Police, Naib Tehsildars, Chief Municipal Officers and other state service officers in Madhya Pradesh. It has a two-paper objective Prelims, six descriptive Mains papers and an interview. The marks scheme was revised around the 2025 cycle, so figures in older guides may be out of date.",
+  "frequency": "Once a year; the prelims is often held together with the State Forest Service preliminary exam.",
+  "mode": "Offline: OMR-based Prelims, pen-and-paper descriptive Mains, in-person interview at Indore.",
+  "eligibility": {
+    "education": "Bachelor's degree in any discipline from a recognised university.",
+    "age": "21 to 40 years for non-uniformed posts and up to 33 for uniformed posts on 1 January of the relevant year, with relaxation for reserved categories and women domiciled in Madhya Pradesh. Limits have been adjusted in some notifications; confirm in the current one.",
+    "other": "Uniformed posts (police, excise, jail, transport) have physical standards. No general cap on attempts within the age limit."
+  },
+  "stages": [
+    "Preliminary Examination: two objective papers (Paper II qualifying)",
+    "Main Examination: six descriptive papers",
+    "Interview",
+    "Final merit on Mains plus interview marks"
+  ],
+  "pattern": [
+    {
+      "name": "Prelims Paper I: General Studies",
+      "sections": "History, culture and literature of India and Madhya Pradesh; geography; Constitution and governance; economy; science and environment; current events; information and communication technology; tribes of MP.",
+      "questions": "100",
+      "marks": "200",
+      "duration": "2 hours",
+      "negativeMarking": "Traditionally none; some sources report a penalty for wrong answers from the 2025 cycle. Confirm in the current notification"
+    },
+    {
+      "name": "Prelims Paper II: General Aptitude Test (qualifying)",
+      "sections": "Comprehension, interpersonal skills, logical reasoning, decision making, general mental ability, basic numeracy, Hindi comprehension (Class 10 level).",
+      "questions": "100",
+      "marks": "200",
+      "duration": "2 hours",
+      "negativeMarking": "As for Paper I; confirm in the notification"
+    },
+    {
+      "name": "Mains: General Studies I to IV",
+      "sections": "GS I: history, culture and geography. GS II: Constitution, governance, political and administrative structure, security, social sector, education and health. GS III: science, technology, reasoning and data, emerging technology, energy, environment, economy. GS IV: philosophy, psychology, public administration, ethics, case studies, entrepreneurship.",
+      "questions": "Descriptive",
+      "marks": "Reported as 300 each for GS I-III and 200 for GS IV in recent schemes; confirm",
+      "duration": "3 hours each",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Mains: General Hindi and Grammar",
+      "sections": "Hindi grammar, comprehension, translation, precis and official writing.",
+      "questions": "Descriptive",
+      "marks": "200",
+      "duration": "3 hours",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Mains: Hindi Essay and Draft Writing",
+      "sections": "Essays and drafting of official documents.",
+      "questions": "Descriptive",
+      "marks": "100",
+      "duration": "2 hours",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Interview",
+      "sections": "Board interview. Mains total and interview marks have been reported as 1400 + 175 in the earlier scheme and 1500 + 185 after revision; take the figure from the current notification.",
+      "marks": "175 or 185 depending on the scheme in force"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "History and Culture of India and Madhya Pradesh (Prelims / Mains GS I)",
+      "subject": "indian-history",
+      "topics": [
+        "Ancient India: Indus Valley, Vedic age, Mauryas, Guptas",
+        "Medieval India: Delhi Sultanate, Mughals, Bhakti and Sufi movements",
+        "Modern India: British expansion, economic impact, 1857 revolt",
+        "Freedom struggle: Congress phases, Gandhian movements, revolutionaries",
+        "Social and religious reform movements",
+        "Indian art, architecture, literature and culture",
+        "Post-independence consolidation and reorganisation of states",
+        "Madhya Pradesh: major dynasties (Gondwana, Bundeli, Bagheli, Holkar, Scindia), freedom movement in MP, tribal personalities, art, architecture, festivals and literature"
+      ]
+    },
+    {
+      "section": "Geography of the World, India and Madhya Pradesh (Prelims / Mains GS I)",
+      "subject": "geography",
+      "topics": [
+        "Physical geography: geomorphology, climatology, oceanography",
+        "Physiography, drainage and climate of India",
+        "Soils, natural vegetation and wildlife",
+        "Agriculture, irrigation and cropping patterns",
+        "Minerals, energy resources and industries",
+        "Population, urbanisation and migration",
+        "World geography: continents, resources and important locations",
+        "Madhya Pradesh: Narmada and other rivers, forests, minerals, agriculture, national parks, water and disaster management"
+      ]
+    },
+    {
+      "section": "Constitution, Governance and Administrative Structure (Prelims / Mains GS II)",
+      "subject": "indian-polity",
+      "topics": [
+        "Making of the Constitution, Preamble and salient features",
+        "Fundamental Rights, Directive Principles and Fundamental Duties",
+        "Union and state executive, Parliament and state legislatures",
+        "Judiciary, judicial review and important judgments",
+        "Centre-state relations, federalism and emergency provisions",
+        "Constitutional and statutory bodies",
+        "Panchayati Raj and urban local bodies (73rd and 74th Amendments)",
+        "Governance, public policy, RTI and citizen charters",
+        "Political system of MP, tribal areas and PESA, security issues, social sector, education and health administration"
+      ]
+    },
+    {
+      "section": "Economy of India and Madhya Pradesh (Prelims / Mains GS III)",
+      "subject": "indian-economy",
+      "topics": [
+        "National income, growth and development indicators",
+        "Planning, NITI Aayog and economic reforms since 1991",
+        "Public finance: budget, taxation, GST, fiscal policy",
+        "Money, banking, RBI and monetary policy, inflation",
+        "Agriculture, industry, services and infrastructure",
+        "Poverty, unemployment, inclusion and welfare schemes",
+        "External sector: trade, balance of payments, international institutions",
+        "MP economy: agriculture, industry, state budget and schemes"
+      ]
+    },
+    {
+      "section": "Science, Technology and Environment (Prelims / Mains GS III)",
+      "subject": "general-science",
+      "topics": [
+        "Everyday physics, chemistry and biology (school level)",
+        "Human health, nutrition and diseases",
+        "Space, defence, nuclear and information technology",
+        "Biotechnology, nanotechnology and emerging technologies",
+        "Ecology, ecosystems and biodiversity",
+        "Climate change, pollution and environmental laws and conventions",
+        "Disaster management",
+        "Information and communication technology, e-governance, cyber security, artificial intelligence and robotics"
+      ]
+    },
+    {
+      "section": "Mains GS IV: Philosophy, Psychology, Public Administration and Ethics",
+      "topics": [
+        "Philosophers, thinkers and social reformers (Indian and Western)",
+        "Attitude, aptitude, emotional intelligence and individual differences",
+        "Human needs and motivation",
+        "Ethics and values in public administration",
+        "Corruption: types, causes, effects and remedies",
+        "Case studies",
+        "Entrepreneurship, start-ups and management basics"
+      ]
+    },
+    {
+      "section": "Prelims Paper II: General Aptitude Test",
+      "subject": "reasoning",
+      "topics": [
+        "Comprehension and interpersonal/communication skills",
+        "Logical reasoning and analytical ability",
+        "Decision making and problem solving",
+        "General mental ability",
+        "Basic numeracy: numbers, percentages, ratio, averages (Class 10 level)",
+        "Data interpretation: charts, graphs, tables, data sufficiency",
+        "Hindi language comprehension skills (Class 10 level)"
+      ]
+    },
+    {
+      "section": "General Hindi, Essay and Draft Writing (Mains)",
+      "subject": "hindi",
+      "topics": [
+        "Hindi grammar: sandhi, samas, synonyms, antonyms, idioms and proverbs",
+        "Sankshepan (precis) and pallavan (elaboration)",
+        "Translation between Hindi and English",
+        "Apathit gadyansh (unseen passage)",
+        "Essays on current, social and economic themes",
+        "Draft writing: official letters, circulars, notices, reports, press releases"
+      ]
+    }
+  ],
+  "subjects": [
+    "indian-polity",
+    "indian-history",
+    "geography",
+    "indian-economy",
+    "general-science",
+    "environment",
+    "general-awareness",
+    "reasoning",
+    "hindi",
+    "computer-awareness"
+  ],
+  "resources": [
+    {
+      "title": "MPPSC official website",
+      "url": "https://mppsc.mp.gov.in/",
+      "source": "MPPSC",
+      "type": "official",
+      "note": "Advertisements, the current exam scheme and unit-wise syllabus, answer keys, results and question papers."
+    },
+    {
+      "title": "NCERT textbooks (Classes 6-12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs of the history, geography, polity, economics and science textbooks that form the base for General Studies."
+    },
+    {
+      "title": "UPSC previous year question papers",
+      "url": "https://upsc.gov.in/examinations/previous-question-papers",
+      "source": "UPSC",
+      "type": "previous-papers",
+      "note": "UPSC Civil Services papers are good extra practice for the General Studies portions that overlap with state exams."
+    },
+    {
+      "title": "Press Information Bureau",
+      "url": "https://www.pib.gov.in/",
+      "source": "Government of India",
+      "type": "website",
+      "note": "Official press releases on schemes, policies and reports; a primary source for current affairs."
+    },
+    {
+      "title": "IGNOU eGyanKosh",
+      "url": "https://egyankosh.ac.in/",
+      "source": "IGNOU",
+      "type": "notes",
+      "note": "Free IGNOU course material; useful for history, polity, public administration, economics and optional subjects."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "Download the current notification and syllabus from the MPPSC site before planning: the marks per paper, interview marks and negative marking rule were revised recently and coaching sites still carry conflicting figures.",
+    "The Prelims syllabus is divided into ten units with roughly equal weight. Prepare all units, including ICT and the tribes of Madhya Pradesh, instead of only the UPSC-style core.",
+    "Madhya Pradesh content appears in nearly every unit. Use MP board textbooks and the state's Economic Survey for facts and figures.",
+    "Mains questions are unit-wise with very short, short and long answers. Cover every unit of every paper; leaving a unit costs fixed marks.",
+    "Two Hindi papers count for merit. Practise essay and official draft formats in Hindi even if you write GS in English.",
+    "Paper II of the Prelims is qualifying, so spend limited time on it once you clear mock tests comfortably."
+  ],
+  "lastVerified": "2026-12-16"
+}

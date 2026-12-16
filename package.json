@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "validate": "node scripts/validate-data.mjs"
+    "validate": "node scripts/validate-data.mjs",
+    "downloads": "node scripts/build-downloads.mjs"
   },
   "dependencies": {
     "lucide-react": "^1.93.0",

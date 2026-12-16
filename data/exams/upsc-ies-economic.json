@@ -1,0 +1,227 @@
+{
+  "slug": "upsc-ies-economic",
+  "number": 3,
+  "name": "UPSC Indian Economic Service (IES)",
+  "fullName": "Indian Economic Service Examination",
+  "category": "civil-services",
+  "conductingBody": "Union Public Service Commission (UPSC)",
+  "officialSite": "https://upsc.gov.in/",
+  "overview": "UPSC holds this exam (jointly notified with the Indian Statistical Service exam) to recruit Group A officers to the Indian Economic Service, who work as economic advisers and analysts in central ministries and bodies such as NITI Aayog. Selection is by six descriptive papers and a viva voce.",
+  "frequency": "Once a year, subject to vacancies. The 2026 notification was issued in February 2026 with the written exam in June 2026; a small number of posts is advertised each year.",
+  "mode": "Offline, pen-and-paper descriptive papers held over three days, followed by an in-person viva voce.",
+  "eligibility": {
+    "education": "Postgraduate degree in Economics, Applied Economics, Business Economics or Econometrics from a recognised university. Candidates in the final year can usually apply subject to conditions in the notification.",
+    "age": "21 to 30 years on 1 August of the exam year, with relaxation of 3 years for OBC, 5 years for SC/ST and others as per the notification.",
+    "other": "Attempt limits apply by category (6 for General/EWS in recent notifications; confirm in the current one)."
+  },
+  "stages": [
+    "Written examination: six papers, 1000 marks",
+    "Viva voce (200 marks)",
+    "Final merit out of 1200 marks, then medical examination"
+  ],
+  "pattern": [
+    {
+      "name": "General English",
+      "sections": "Essay, precis, comprehension and usage.",
+      "questions": "Descriptive",
+      "marks": "100",
+      "duration": "3 hours",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "General Studies",
+      "sections": "Current events, everyday science, Indian polity, history, geography and economy.",
+      "questions": "Descriptive",
+      "marks": "100",
+      "duration": "3 hours",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "General Economics I",
+      "sections": "Microeconomics (consumer demand, production, value, distribution, welfare) and quantitative methods (mathematical methods, statistics and econometrics).",
+      "questions": "Descriptive",
+      "marks": "200",
+      "duration": "3 hours",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "General Economics II",
+      "sections": "Macroeconomics, economic thought, growth and development, international economics, money, banking and finance.",
+      "questions": "Descriptive",
+      "marks": "200",
+      "duration": "3 hours",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "General Economics III",
+      "sections": "Public finance, environmental economics, industrial economics, state, market and planning.",
+      "questions": "Descriptive",
+      "marks": "200",
+      "duration": "3 hours",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Indian Economics",
+      "sections": "History of development and planning, budgeting and fiscal policy, poverty, unemployment, agriculture, industry, labour, foreign trade, money and banking, inflation.",
+      "questions": "Descriptive",
+      "marks": "200",
+      "duration": "3 hours",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Viva voce",
+      "sections": "Interview on subject knowledge, general awareness and suitability for the service.",
+      "marks": "200"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "General Economics I: Microeconomics and Quantitative Methods",
+      "subject": "indian-economy",
+      "topics": [
+        "Theory of consumer demand: cardinal, ordinal and revealed preference approaches",
+        "Theory of production and costs",
+        "Theory of value: perfect competition, monopoly, oligopoly, game theory",
+        "Theory of distribution",
+        "Welfare economics: Pareto optimality, market failure",
+        "Mathematical methods: calculus, optimisation, linear programming, input-output",
+        "Statistical and econometric methods: probability, sampling, estimation, regression, time series"
+      ]
+    },
+    {
+      "section": "General Economics II: Macroeconomics, Growth and International Economics",
+      "subject": "indian-economy",
+      "topics": [
+        "Economic thought: classical, Marxian, neoclassical, Keynesian",
+        "National income accounting",
+        "Theories of employment, output, inflation, money and finance",
+        "IS-LM, rational expectations and new classical macroeconomics",
+        "Financial and capital markets",
+        "Economic growth and development: Harrod-Domar, Solow, endogenous growth",
+        "International economics: trade theory, balance of payments, exchange rates, WTO",
+        "Global institutions"
+      ]
+    },
+    {
+      "section": "General Economics III: Public Finance, Environment and Industry",
+      "subject": "indian-economy",
+      "topics": [
+        "Public finance: taxation theory, public expenditure, public debt, fiscal federalism",
+        "Environmental economics: valuation, externalities, sustainable development",
+        "Climate change and international environmental agreements",
+        "Industrial economics: market structure, conduct and performance",
+        "State, market and planning: planning models, decentralisation"
+      ]
+    },
+    {
+      "section": "Indian Economics",
+      "subject": "indian-economy",
+      "topics": [
+        "History of development and planning",
+        "Budgeting and fiscal policy; federal finance and Finance Commissions",
+        "Poverty, unemployment and human development",
+        "Agriculture and rural development strategies",
+        "Urbanisation, migration and industrial policy",
+        "Labour and employment",
+        "Foreign trade and external sector reforms",
+        "Money, banking and inflation"
+      ]
+    },
+    {
+      "section": "General English",
+      "subject": "english",
+      "topics": [
+        "Essay writing",
+        "Precis writing",
+        "Comprehension passages",
+        "Grammar and usage",
+        "Vocabulary"
+      ]
+    },
+    {
+      "section": "General Studies",
+      "subject": "general-awareness",
+      "topics": [
+        "Current events of national and international importance",
+        "Everyday science",
+        "Indian polity and the Constitution",
+        "History of India",
+        "Geography of India",
+        "Indian economy basics"
+      ]
+    }
+  ],
+  "subjects": [
+    "indian-economy",
+    "statistics-actuarial",
+    "general-awareness",
+    "english",
+    "indian-polity",
+    "mathematics"
+  ],
+  "resources": [
+    {
+      "title": "UPSC: Indian Economic Service / Indian Statistical Service Examination, 2026",
+      "url": "https://www.upsc.gov.in/examinations/Indian%20Economic%20Service%20-%20Indian%20Statistical%20Service%20Examination%2C%202026",
+      "source": "UPSC",
+      "type": "official",
+      "note": "Exam page with the notification (which contains the scheme and syllabus), timetable and results for the 2026 cycle."
+    },
+    {
+      "title": "Indian Economic Service: aspirant corner",
+      "url": "https://ies.gov.in/aspirant-corner",
+      "source": "Indian Economic Service, Ministry of Finance",
+      "type": "official",
+      "note": "The service's own page for aspirants, with the exam scheme and information about the cadre."
+    },
+    {
+      "title": "UPSC previous year question papers",
+      "url": "https://upsc.gov.in/examinations/previous-question-papers",
+      "source": "UPSC",
+      "type": "previous-papers",
+      "note": "Official question papers of all UPSC examinations, filterable by year and exam."
+    },
+    {
+      "title": "Union Budget and Economic Survey",
+      "url": "https://www.indiabudget.gov.in/",
+      "source": "Ministry of Finance",
+      "type": "pdf",
+      "note": "Budget documents and the Economic Survey for the economy portions."
+    },
+    {
+      "title": "Reserve Bank of India publications",
+      "url": "https://www.rbi.org.in/",
+      "source": "RBI",
+      "type": "website",
+      "note": "Annual Report, Monetary Policy Reports and the Handbook of Statistics for the Indian Economics paper."
+    },
+    {
+      "title": "e-PG Pathshala",
+      "url": "https://epgp.inflibnet.ac.in/",
+      "source": "INFLIBNET / UGC",
+      "type": "course",
+      "note": "Free postgraduate-level e-content in Economics covering micro, macro, public finance and econometrics."
+    }
+  ],
+  "samplePapers": [
+    {
+      "title": "UPSC previous year question papers",
+      "url": "https://upsc.gov.in/examinations/previous-question-papers",
+      "source": "UPSC",
+      "type": "previous-papers",
+      "note": "Official question papers of all UPSC examinations, filterable by year and exam."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "The four economics papers carry 800 of 1000 written marks. Prepare them from standard postgraduate texts and your MA notes, and practise derivations and diagrams by hand.",
+    "Solve the official papers of the last 8-10 years; the question style (short notes plus long analytical questions) is consistent and topics recur.",
+    "For Indian Economics, read the latest Economic Survey, Budget documents and RBI Annual Report, and keep a sheet of current figures to quote in answers.",
+    "Do not ignore the quantitative methods part of Paper I; numerical questions in statistics and econometrics are scoring if practised.",
+    "General English and General Studies add 200 marks. A few weeks of precis and essay practice is enough, but skip it and you lose easy marks.",
+    "Vacancies are few, so the cut-off is high: aim to attempt every question in the economics papers rather than writing long answers to some."
+  ],
+  "lastVerified": "2026-12-16"
+}

@@ -1,0 +1,225 @@
+{
+  "slug": "jee-main",
+  "number": 17,
+  "name": "JEE Main",
+  "fullName": "Joint Entrance Examination (Main)",
+  "category": "engineering",
+  "conductingBody": "National Testing Agency (NTA)",
+  "officialSite": "https://jeemain.nta.nic.in/",
+  "overview": "JEE Main is the national entrance test for B.E./B.Tech, B.Arch and B.Planning admission to NITs, IIITs, other centrally funded technical institutes and many state and private colleges. It is also the screening test for JEE Advanced: only the top JEE Main rankers (2,50,000 in recent years) may sit the IIT entrance exam.",
+  "frequency": "Twice a year: Session 1 usually in January and Session 2 in April. A candidate may sit either or both, and the better NTA score is used for the rank.",
+  "mode": "Computer-based test at NTA centres. The Drawing test in Paper 2A (B.Arch) is done with pen and paper. Question papers are offered in English, Hindi and several regional languages.",
+  "eligibility": {
+    "education": "Passed Class 12 or equivalent in the current year or the two preceding years, or appearing in the current year. Physics and Mathematics are needed for B.E./B.Tech; subject requirements for B.Arch and B.Planning are in the bulletin.",
+    "age": "No age limit. Eligibility is tied to the year of passing Class 12, so a candidate effectively gets three consecutive years of attempts.",
+    "other": "For admission to NITs, IIITs and GFTIs through JoSAA, candidates have also needed 75% in Class 12 (65% for SC/ST) or a place in the top 20 percentile of their board. Confirm the current rule in the bulletin and the JoSAA business rules."
+  },
+  "stages": [
+    "Online application for Session 1 and/or Session 2",
+    "Computer-based test (Paper 1 for B.E./B.Tech, Paper 2A for B.Arch, Paper 2B for B.Planning)",
+    "NTA score (percentile) for each session; All India Rank from the better score after Session 2",
+    "Counselling and seat allotment through JoSAA/CSAB for NITs, IIITs and GFTIs",
+    "Top rankers become eligible to register for JEE Advanced"
+  ],
+  "pattern": [
+    {
+      "name": "Paper 1: B.E./B.Tech",
+      "sections": "Physics, Chemistry and Mathematics. Each subject has Section A with 20 multiple-choice questions and Section B with 5 numerical-value questions. All questions have been compulsory since 2025, when the optional questions in Section B were dropped.",
+      "questions": "75 (25 per subject)",
+      "marks": "300",
+      "duration": "3 hours",
+      "negativeMarking": "+4 for a correct answer and -1 for a wrong answer in recent bulletins, for both sections; confirm in the current bulletin"
+    },
+    {
+      "name": "Paper 2A: B.Arch",
+      "sections": "Mathematics (20 MCQs and 5 numerical), Aptitude Test (50 MCQs) and Drawing Test (2 questions, 100 marks, pen and paper).",
+      "questions": "77",
+      "marks": "400",
+      "duration": "3 hours",
+      "negativeMarking": "+4/-1 on the objective questions; none on the Drawing test"
+    },
+    {
+      "name": "Paper 2B: B.Planning",
+      "sections": "Mathematics (20 MCQs and 5 numerical), Aptitude Test (50 MCQs) and Planning-based questions (25 MCQs).",
+      "questions": "100",
+      "marks": "400",
+      "duration": "3 hours",
+      "negativeMarking": "+4/-1; confirm in the current bulletin"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Physics",
+      "subject": "physics",
+      "topics": [
+        "Units, dimensions and measurement",
+        "Kinematics and laws of motion",
+        "Work, energy, power and rotational motion",
+        "Gravitation and properties of solids and fluids",
+        "Thermodynamics and kinetic theory of gases",
+        "Oscillations and waves",
+        "Electrostatics and current electricity",
+        "Magnetic effects of current, electromagnetic induction and alternating current",
+        "Ray and wave optics",
+        "Dual nature of matter, atoms and nuclei",
+        "Semiconductor electronics",
+        "Experimental skills"
+      ]
+    },
+    {
+      "section": "Chemistry: Physical",
+      "subject": "chemistry",
+      "topics": [
+        "Some basic concepts in chemistry",
+        "Atomic structure",
+        "Chemical bonding and molecular structure",
+        "Chemical thermodynamics",
+        "Solutions",
+        "Equilibrium",
+        "Redox reactions and electrochemistry",
+        "Chemical kinetics"
+      ]
+    },
+    {
+      "section": "Chemistry: Inorganic and Organic",
+      "subject": "chemistry",
+      "topics": [
+        "Classification of elements and periodicity",
+        "p-block, d- and f-block elements",
+        "Coordination compounds",
+        "Purification and characterisation of organic compounds",
+        "Basic principles of organic chemistry",
+        "Hydrocarbons",
+        "Organic compounds containing halogens, oxygen and nitrogen",
+        "Biomolecules",
+        "Principles related to practical chemistry"
+      ]
+    },
+    {
+      "section": "Mathematics",
+      "subject": "mathematics",
+      "topics": [
+        "Sets, relations and functions",
+        "Complex numbers and quadratic equations",
+        "Sequences and series, binomial theorem",
+        "Permutations, combinations and probability",
+        "Matrices and determinants",
+        "Trigonometry and inverse trigonometric functions",
+        "Coordinate geometry: straight lines, circles and conics",
+        "Limits, continuity and differentiability",
+        "Applications of derivatives, integrals and differential equations",
+        "Vectors and three-dimensional geometry",
+        "Statistics"
+      ]
+    },
+    {
+      "section": "Aptitude Test (Paper 2A and 2B)",
+      "topics": [
+        "Awareness of persons, places, buildings and materials",
+        "Visualising three-dimensional objects from two-dimensional drawings",
+        "Visualising different sides of 3D objects",
+        "Analytical reasoning and mental ability (visual, numerical and verbal)",
+        "Three-dimensional perception: scale, proportion, building forms and elements",
+        "Colour, texture, harmony and contrast"
+      ]
+    },
+    {
+      "section": "Drawing Test (Paper 2A)",
+      "topics": [
+        "Sketching scenes and activities from memory",
+        "Urbanscapes and landscapes",
+        "Design and drawing of geometrical or abstract shapes and patterns in pencil",
+        "Transformation of forms: union, subtraction, rotation",
+        "Development of surfaces and volumes"
+      ]
+    },
+    {
+      "section": "Planning (Paper 2B)",
+      "subject": "general-awareness",
+      "topics": [
+        "General awareness: government programmes and schemes, development issues",
+        "Social sciences: nationalism, resources and development, democracy, the economy (Class 10 level)",
+        "Population, settlements and urbanisation",
+        "Thinking skills: comprehension, map reading, scale, distance and direction",
+        "Charts, graphs, tables and basic statistics"
+      ]
+    }
+  ],
+  "subjects": [
+    "physics",
+    "chemistry",
+    "mathematics",
+    "general-awareness"
+  ],
+  "resources": [
+    {
+      "title": "JEE (Main) official website",
+      "url": "https://jeemain.nta.nic.in/",
+      "source": "NTA",
+      "type": "official",
+      "note": "Information bulletin, syllabus, application form, city slips, admit cards, answer keys and results."
+    },
+    {
+      "title": "National Testing Agency",
+      "url": "https://nta.ac.in/",
+      "source": "NTA",
+      "type": "official",
+      "note": "Public notices for all NTA exams; question papers and answer keys of past sessions are released here and on the exam site."
+    },
+    {
+      "title": "JoSAA: Joint Seat Allocation Authority",
+      "url": "https://josaa.nic.in/",
+      "source": "JoSAA",
+      "type": "official",
+      "note": "Counselling for NITs, IIITs, GFTIs and IITs, with opening and closing ranks of earlier years."
+    },
+    {
+      "title": "NCERT textbooks (Classes 11 and 12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs of the Physics, Chemistry, Mathematics and Biology textbooks that the syllabus is built on."
+    },
+    {
+      "title": "NPTEL",
+      "url": "https://nptel.ac.in/",
+      "source": "IITs and IISc",
+      "type": "course",
+      "note": "Free lecture courses from IIT faculty; useful for a deeper treatment of topics you find weak."
+    },
+    {
+      "title": "SATHEE: free courses, mock tests and practice",
+      "url": "https://sathee.iitk.ac.in/",
+      "source": "IIT Kanpur and Ministry of Education",
+      "type": "course",
+      "note": "Free government-backed preparation portal with sections for JEE, NEET, SSC, IBPS, RRB, CLAT and CUET."
+    }
+  ],
+  "samplePapers": [
+    {
+      "title": "NTA downloads: previous question papers",
+      "url": "https://nta.ac.in/Downloads",
+      "source": "National Testing Agency",
+      "type": "previous-papers",
+      "note": "Choose the exam, year and subject on the NTA downloads page."
+    },
+    {
+      "title": "JEE previous-year questions",
+      "url": "https://sathee.iitk.ac.in/jee-pyq/",
+      "source": "SATHEE, IIT Kanpur",
+      "type": "previous-papers"
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "Finish NCERT first, especially for Chemistry. A large share of Inorganic and Organic questions can be answered straight from NCERT text, tables and reactions.",
+    "The syllabus was trimmed in 2024. Download the current syllabus from the bulletin and strike out deleted topics before you plan, so you do not spend weeks on chapters that are no longer asked.",
+    "Solve previous sessions' papers under a 3-hour timer. With several shifts every session there are many recent papers, and they show the real difficulty better than any guess paper.",
+    "Numerical-value questions now carry negative marking in recent bulletins, so do not treat Section B as free attempts. Check the marking rule for your year and guess only when you can eliminate.",
+    "Use Session 1 as a real attempt, not a trial. Many candidates lock a good percentile in January and use the months before April only to fix weak chapters.",
+    "Rank is decided on percentile within your shift, so do not compare raw marks across shifts. Aim at accuracy: 60 correct with few errors beats 70 attempts with many wrong."
+  ],
+  "lastVerified": "2026-12-16"
+}

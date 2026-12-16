@@ -1,0 +1,229 @@
+{
+  "slug": "other-state-psc",
+  "number": 16,
+  "name": "GPSC / HPSC / JPSC / UKPSC State Civil Services",
+  "fullName": "State Civil Services Examinations of Gujarat (GPSC), Haryana (HPSC), Jharkhand (JPSC) and Uttarakhand (UKPSC)",
+  "category": "civil-services",
+  "conductingBody": "Gujarat Public Service Commission, Haryana Public Service Commission, Jharkhand Public Service Commission and Uttarakhand Public Service Commission",
+  "officialSite": "https://www.upsc.gov.in/external-links/state-public-service-commissions",
+  "overview": "Each of these four commissions holds its own combined exam for the state's top administrative and police posts: GPSC's Gujarat Administrative Service Class 1 and Gujarat Civil Services Class 1 and 2, HPSC's HCS (Executive Branch) and Allied Services, JPSC's Combined Civil Services and UKPSC's Combined State Civil / Upper Subordinate Services (PCS). All four share the same three-stage design: an objective screening test, a descriptive Mains and an interview. This page covers the common structure; marks and papers differ by state and have been revised in recent years, so use each commission's notification for exact figures.",
+  "frequency": "Varies by state. GPSC and HPSC notify fairly regularly; JPSC and UKPSC cycles have been irregular, sometimes combining several years' vacancies in one notification.",
+  "mode": "Offline in all four states: OMR-based Prelims, pen-and-paper descriptive Mains, in-person interview.",
+  "eligibility": {
+    "education": "Bachelor's degree in any discipline from a recognised university for all four exams. Some posts ask for specific qualifications.",
+    "age": "Minimum 20 or 21 years depending on the state and post. Upper limits differ: around 35 for general candidates in Gujarat and Jharkhand, and 42 in Haryana and Uttarakhand under recent notifications, with relaxation for reserved categories and women as per state rules. Confirm in each notification.",
+    "other": "Language requirements apply: Gujarati (and Hindi) knowledge for GPSC, Hindi up to matric level for HPSC, and qualifying papers in Hindi and English or regional languages for JPSC and UKPSC. Reservation benefits are limited to candidates domiciled in the state."
+  },
+  "stages": [
+    "Preliminary Examination: objective General Studies paper(s), with a qualifying aptitude paper in some states (screening only)",
+    "Main Examination: descriptive papers covering language(s), essay, General Studies and, in some states, an optional subject",
+    "Interview / Personality Test",
+    "Final merit on Mains plus interview marks; document verification and medical examination"
+  ],
+  "pattern": [
+    {
+      "name": "GPSC (Gujarat): Class 1 and 2",
+      "sections": "Prelims: objective General Studies (two papers of 200 marks each in earlier cycles; revised to a single 200-mark paper in recent rules). Mains: descriptive papers in Gujarati, English, Essay and General Studies I to IV under the revised rules, followed by an interview. Confirm the current scheme in the advertisement.",
+      "duration": "Prelims papers of 2 to 3 hours; Mains papers of 3 hours each",
+      "negativeMarking": "Yes in the Prelims (0.25 or one-third per wrong answer, as the advertisement states)"
+    },
+    {
+      "name": "HPSC (Haryana): HCS (Ex. Br.) and Allied Services",
+      "sections": "Prelims: General Studies (100 questions, 100 marks) and a qualifying CSAT paper (100 questions, 33% needed). Mains: revised in 2023 to English including essay, Hindi including essay, and General Studies papers (the earlier scheme had one GS paper and an optional). Interview follows. Confirm papers and marks in the advertisement.",
+      "questions": "100 per Prelims paper",
+      "duration": "2 hours per Prelims paper; 3 hours per Mains paper",
+      "negativeMarking": "One-fourth of a mark deducted per wrong answer in the Prelims"
+    },
+    {
+      "name": "JPSC (Jharkhand): Combined Civil Services",
+      "sections": "Prelims: General Studies Paper I and Paper II (Jharkhand-specific general knowledge), 200 marks each, both counted. Mains: six papers totalling 1050 marks: General Hindi and General English (qualifying, 100), Language and Literature (150), Social Sciences: History and Geography (200), Indian Constitution, Polity, Public Administration and Good Governance (200), Indian Economy, Globalisation and Sustainable Development (200), General Sciences, Environment and Technology Development (200). Interview: 100 marks.",
+      "questions": "100 per Prelims paper",
+      "marks": "Prelims 400; Mains 1050; interview 100",
+      "duration": "2 hours per Prelims paper; 3 hours per Mains paper",
+      "negativeMarking": "None in the Prelims in past cycles; confirm in the advertisement"
+    },
+    {
+      "name": "UKPSC (Uttarakhand): Combined State Civil / Upper Subordinate Services",
+      "sections": "Prelims: General Studies (150 questions, 150 marks) and General Aptitude Test (100 questions, 150 marks, qualifying). Mains: descriptive papers in General Hindi, Essay and General Studies I to VI, with the last papers focused on Uttarakhand, under the scheme used in recent cycles. Interview follows. Confirm papers and marks in the advertisement.",
+      "duration": "2 hours per Prelims paper; 3 hours per Mains paper",
+      "negativeMarking": "One-fourth of the marks for the question deducted per wrong answer in the Prelims"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "History, Art and Culture (India and the state)",
+      "subject": "indian-history",
+      "topics": [
+        "Ancient India: Indus Valley, Vedic age, Mauryas, Guptas",
+        "Medieval India: Delhi Sultanate, Mughals, Bhakti and Sufi movements",
+        "Modern India: British expansion, economic impact, 1857 revolt",
+        "Freedom struggle: Congress phases, Gandhian movements, revolutionaries",
+        "Social and religious reform movements",
+        "Indian art, architecture, literature and culture",
+        "Post-independence consolidation and reorganisation of states",
+        "State history and culture: Gujarat (Solankis, Sultanate, Mahagujarat movement), Haryana (ancient sites, 1857, formation in 1966), Jharkhand (tribal revolts, Birsa Munda, statehood movement), Uttarakhand (Katyuri and Chand dynasties, Chipko and statehood movements)"
+      ]
+    },
+    {
+      "section": "Geography (India, world and the state)",
+      "subject": "geography",
+      "topics": [
+        "Physical geography: geomorphology, climatology, oceanography",
+        "Physiography, drainage and climate of India",
+        "Soils, natural vegetation and wildlife",
+        "Agriculture, irrigation and cropping patterns",
+        "Minerals, energy resources and industries",
+        "Population, urbanisation and migration",
+        "World geography: continents, resources and important locations",
+        "State geography: rivers, soils, minerals, forests, agriculture and demography of the state concerned"
+      ]
+    },
+    {
+      "section": "Indian Constitution, Polity and Governance",
+      "subject": "indian-polity",
+      "topics": [
+        "Making of the Constitution, Preamble and salient features",
+        "Fundamental Rights, Directive Principles and Fundamental Duties",
+        "Union and state executive, Parliament and state legislatures",
+        "Judiciary, judicial review and important judgments",
+        "Centre-state relations, federalism and emergency provisions",
+        "Constitutional and statutory bodies",
+        "Panchayati Raj and urban local bodies (73rd and 74th Amendments)",
+        "Governance, public policy, RTI and citizen charters",
+        "State political and administrative system, panchayati raj and local bodies in the state"
+      ]
+    },
+    {
+      "section": "Indian Economy and State Economy",
+      "subject": "indian-economy",
+      "topics": [
+        "National income, growth and development indicators",
+        "Planning, NITI Aayog and economic reforms since 1991",
+        "Public finance: budget, taxation, GST, fiscal policy",
+        "Money, banking, RBI and monetary policy, inflation",
+        "Agriculture, industry, services and infrastructure",
+        "Poverty, unemployment, inclusion and welfare schemes",
+        "External sector: trade, balance of payments, international institutions",
+        "State budget, economic survey, key sectors and welfare schemes of the state"
+      ]
+    },
+    {
+      "section": "General Science, Technology and Environment",
+      "subject": "general-science",
+      "topics": [
+        "Everyday physics, chemistry and biology (school level)",
+        "Human health, nutrition and diseases",
+        "Space, defence, nuclear and information technology",
+        "Biotechnology, nanotechnology and emerging technologies",
+        "Ecology, ecosystems and biodiversity",
+        "Climate change, pollution and environmental laws and conventions",
+        "Disaster management"
+      ]
+    },
+    {
+      "section": "Ethics, Integrity and Aptitude (Mains, where included)",
+      "topics": [
+        "Ethics and human interface: determinants and consequences of ethics",
+        "Attitude, aptitude and foundational values for civil service",
+        "Emotional intelligence",
+        "Contributions of moral thinkers and philosophers",
+        "Public service values, ethics in public administration",
+        "Probity in governance, transparency, codes of conduct",
+        "Case studies on the above"
+      ]
+    },
+    {
+      "section": "General Mental Ability / CSAT (Prelims)",
+      "subject": "reasoning",
+      "topics": [
+        "Comprehension and interpersonal/communication skills",
+        "Logical reasoning and analytical ability",
+        "Decision making and problem solving",
+        "General mental ability",
+        "Basic numeracy: numbers, percentages, ratio, averages (Class 10 level)",
+        "Data interpretation: charts, graphs, tables, data sufficiency"
+      ]
+    },
+    {
+      "section": "Language Papers (Mains)",
+      "subject": "hindi",
+      "topics": [
+        "Essay writing in the state language or Hindi and in English",
+        "Precis and comprehension",
+        "Official letter and report writing",
+        "Translation between the state language/Hindi and English",
+        "Grammar and vocabulary",
+        "Gujarati language paper for GPSC; Hindi papers for HPSC, JPSC and UKPSC; regional and tribal language options in JPSC"
+      ]
+    }
+  ],
+  "subjects": [
+    "indian-polity",
+    "indian-history",
+    "geography",
+    "indian-economy",
+    "general-science",
+    "environment",
+    "general-awareness",
+    "reasoning",
+    "hindi",
+    "english",
+    "quantitative-aptitude"
+  ],
+  "resources": [
+    {
+      "title": "Gujarat Public Service Commission (GPSC)",
+      "url": "https://gpsc.gujarat.gov.in/",
+      "source": "GPSC",
+      "type": "official",
+      "note": "Advertisements, syllabus, exam calendar, answer keys and results for Gujarat Administrative Service and Civil Services Class 1 and 2."
+    },
+    {
+      "title": "Haryana Public Service Commission (HPSC)",
+      "url": "https://hpsc.gov.in/",
+      "source": "HPSC",
+      "type": "official",
+      "note": "Advertisements, HCS scheme and syllabus, announcements and results."
+    },
+    {
+      "title": "Jharkhand Public Service Commission (JPSC)",
+      "url": "https://www.jpsc.gov.in/",
+      "source": "JPSC",
+      "type": "official",
+      "note": "Advertisements, syllabus and results for the Jharkhand Combined Civil Services exam."
+    },
+    {
+      "title": "Uttarakhand Public Service Commission (UKPSC)",
+      "url": "https://psc.uk.gov.in/",
+      "source": "UKPSC",
+      "type": "official",
+      "note": "Advertisements, syllabus, answer keys and results for the Uttarakhand PCS exam. The commission's older address was ukpsc.gov.in."
+    },
+    {
+      "title": "UPSC list of State Public Service Commissions",
+      "url": "https://www.upsc.gov.in/external-links/state-public-service-commissions",
+      "source": "UPSC",
+      "type": "official",
+      "note": "UPSC's own page of links to every state commission's website."
+    },
+    {
+      "title": "NCERT textbooks (Classes 6-12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs of the history, geography, polity, economics and science textbooks that form the base for General Studies."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "Start by downloading the latest advertisement and syllabus from the commission's own site. All four states have changed their Mains schemes in recent years, and third-party summaries often show the old one.",
+    "Roughly two-thirds of the General Studies syllabus is common with UPSC. Prepare that core from NCERTs and standard sources, then add a dedicated state module.",
+    "State-specific questions are the deciding factor: history, geography, economy, tribes, culture and schemes of the state. Use the state's economic survey, budget speech and state board textbooks.",
+    "Check which Prelims papers count. In JPSC both papers are scored; in HPSC and UKPSC the aptitude paper is qualifying only.",
+    "Language papers matter more than in UPSC. Practise Gujarati (GPSC) or Hindi (HPSC, JPSC, UKPSC) essay, precis and letter formats by hand.",
+    "JPSC and UKPSC cycles are irregular. If you are eligible for more than one state, plan around the commission that is actually notifying exams."
+  ],
+  "lastVerified": "2026-12-16"
+}

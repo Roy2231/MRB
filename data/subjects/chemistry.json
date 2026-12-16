@@ -186,6 +186,13 @@
       "source": "NCERT",
       "type": "book",
       "note": "Select Class 11 or 12 and subject Chemistry. Read class 9-10 Science as well for the NDA General Ability Test, which asks many basic chemistry questions."
+    },
+    {
+      "title": "NCERT Exemplar Problems (chapter-wise PDFs)",
+      "url": "https://ncert.nic.in/exemplar-problems.php?ln=en",
+      "source": "NCERT",
+      "type": "pdf",
+      "note": "Pick the class and subject, then download each chapter. Good for harder practice than the textbook exercises."
     }
   ],
   "questions": [

@@ -6,8 +6,8 @@ import { CategoryIcon, SubjectIcon } from "@/components/icons";
 import PlaylistCard from "@/components/PlaylistCard";
 import Quiz, { type QuizQuestion } from "@/components/Quiz";
 import { SaveButton } from "@/components/Saved";
-import { Breadcrumb, ResourceList, SectionHeading } from "@/components/ui";
-import { getCategory, getExam, getExams, getSubject, officialPapersFor, samplePaperFor, subjectColor } from "@/lib/data";
+import { Breadcrumb, DownloadButton, ResourceList, SectionHeading } from "@/components/ui";
+import { downloadFor, getCategory, getExam, getExams, getSubject, officialPapersFor, samplePaperFor, subjectColor } from "@/lib/data";
 import type { Playlist } from "@/lib/types";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -107,6 +107,7 @@ export default async function ExamPage({ params }: Props) {
           </div>
           <div className="flex flex-wrap gap-2">
             <SaveButton slug={exam.slug} name={exam.name} />
+            <DownloadButton file={downloadFor("guides", exam.slug)} label="Exam guide" name={`${exam.slug}-exam-guide.pdf`} />
             <a href={exam.officialSite} target="_blank" rel="noopener noreferrer" className="btn btn-dark">
               Official site <ExternalLink className="size-4" aria-hidden />
             </a>
@@ -306,9 +307,16 @@ export default async function ExamPage({ params }: Props) {
                     explained.
                   </p>
                 </div>
-                <Link href={`/exams/${exam.slug}/sample-paper/`} className="btn btn-dark">
-                  Take the paper <ArrowRight className="size-4" aria-hidden />
-                </Link>
+                <div className="flex flex-wrap gap-2">
+                  <DownloadButton
+                    file={downloadFor("papers", exam.slug)}
+                    label="Download"
+                    name={`${exam.slug}-sample-paper.pdf`}
+                  />
+                  <Link href={`/exams/${exam.slug}/sample-paper/`} className="btn btn-dark">
+                    Take the paper <ArrowRight className="size-4" aria-hidden />
+                  </Link>
+                </div>
               </div>
             )}
             {officialPapers.length > 0 && (

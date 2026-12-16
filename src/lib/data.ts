@@ -96,3 +96,19 @@ export function officialPapersFor(exam: Exam) {
   const seen = new Set<string>();
   return [...(exam.samplePapers ?? []), ...extra].filter((r) => !seen.has(r.url) && seen.add(r.url));
 }
+
+export type DownloadKind = "notes" | "papers" | "guides";
+
+export interface Download {
+  href: string;
+  /** Size as text, e.g. "120 KB". */
+  size: string;
+}
+
+/** A PDF built by scripts/build-downloads.mjs, if it exists in public/downloads. */
+export function downloadFor(kind: DownloadKind, slug: string): Download | null {
+  const file = path.join(process.cwd(), "public", "downloads", kind, `${slug}.pdf`);
+  if (!fs.existsSync(file)) return null;
+  const kb = Math.max(1, Math.round(fs.statSync(file).size / 1024));
+  return { href: `/downloads/${kind}/${slug}.pdf`, size: kb >= 1000 ? `${(kb / 1024).toFixed(1)} MB` : `${kb} KB` };
+}

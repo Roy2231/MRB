@@ -1,0 +1,237 @@
+{
+  "slug": "tnpsc-group-1-2",
+  "number": 12,
+  "name": "TNPSC Group 1 / Group 2",
+  "fullName": "Tamil Nadu Combined Civil Services Examination I (Group I Services) and Examination II (Group II and IIA Services)",
+  "category": "civil-services",
+  "conductingBody": "Tamil Nadu Public Service Commission (TNPSC)",
+  "officialSite": "https://www.tnpsc.gov.in/",
+  "overview": "TNPSC Group 1 recruits Deputy Collectors, Deputy Superintendents of Police, Assistant Commissioners (Commercial Taxes) and similar top state service posts in Tamil Nadu. Group 2 and 2A fill subordinate posts such as Sub Registrar, Deputy Commercial Tax Officer, Assistant Section Officer and various Assistant posts. Both have an objective Prelims and a Mains; Group 1 also has an interview.",
+  "frequency": "Both are announced in TNPSC's annual planner and are usually held once a year, subject to vacancies.",
+  "mode": "Offline OMR-based Prelims; descriptive pen-and-paper Mains (Group 2A Mains paper II is objective and has been held as a computer-based test in recent cycles).",
+  "eligibility": {
+    "education": "Bachelor's degree from a recognised university. A few posts need specific degrees (for example law or commerce) as listed in the notification.",
+    "age": "Group 1: minimum 21; upper limit 34 for 'Others' and 39 for SC, ST, MBC/DC, BC and BCM candidates and destitute widows in recent notifications. Group 2/2A: minimum 18 (higher for some posts); upper limit varies by post for 'Others' and there is generally no upper limit for reserved categories of Tamil Nadu. Confirm in the notification.",
+    "other": "Adequate knowledge of Tamil is required. The Tamil Eligibility Test in the Mains must be passed (40%) for the other papers to be evaluated. DSP and similar posts have physical standards."
+  },
+  "stages": [
+    "Group 1: Preliminary Examination (screening), Main Written Examination (Tamil eligibility paper plus three General Studies papers, 750 marks), Interview (100 marks)",
+    "Group 2: Preliminary Examination (screening), Main Examination (Tamil eligibility paper plus descriptive General Studies paper)",
+    "Group 2A: common Preliminary Examination, Main Examination (Tamil eligibility paper plus objective paper)",
+    "Certificate verification and counselling"
+  ],
+  "pattern": [
+    {
+      "name": "Group 1 Prelims: General Studies",
+      "sections": "General Studies (degree standard) 175 questions and Aptitude and Mental Ability (SSLC standard) 25 questions.",
+      "questions": "200",
+      "marks": "300",
+      "duration": "3 hours",
+      "negativeMarking": "None in the published scheme; confirm in the current notification"
+    },
+    {
+      "name": "Group 1 Mains Paper I: Tamil Eligibility Test",
+      "sections": "SSLC-standard descriptive Tamil paper: translation, precis, comprehension, essay, letter writing and Tamil language knowledge. Qualifying, 40 marks needed.",
+      "questions": "Descriptive",
+      "marks": "100",
+      "duration": "3 hours",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Group 1 Mains Papers II-IV: General Studies",
+      "sections": "Paper II: modern history of India and Indian culture, social issues in India and Tamil Nadu, general aptitude and mental ability. Paper III: Indian polity, emerging political trends affecting India, science and technology in development, Tamil society, culture and heritage. Paper IV: geography of India with reference to Tamil Nadu, environment, biodiversity and disaster management, Indian economy and its current trends.",
+      "questions": "Descriptive",
+      "marks": "250 each (750)",
+      "duration": "3 hours each",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Group 1 Interview",
+      "sections": "Oral test by the commission.",
+      "marks": "100"
+    },
+    {
+      "name": "Group 2/2A Prelims",
+      "sections": "General Tamil or General English (SSLC standard) 100 questions, General Studies (degree standard) 75 questions, Aptitude and Mental Ability 25 questions.",
+      "questions": "200",
+      "marks": "300",
+      "duration": "3 hours",
+      "negativeMarking": "None in the published scheme; confirm in the current notification"
+    },
+    {
+      "name": "Group 2 and 2A Mains",
+      "sections": "Paper I: Tamil Eligibility Test (descriptive, qualifying, 100 marks). Paper II for Group 2: General Studies, descriptive, 300 marks. Paper II for Group 2A: objective paper on General Studies, General Intelligence and Reasoning and language (General Tamil or General English), 300 marks. Recent notifications have no interview for Group 2 posts; confirm in the current one.",
+      "questions": "Descriptive (Group 2) / objective (Group 2A)",
+      "marks": "300 for merit",
+      "duration": "3 hours each paper"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "General Science",
+      "subject": "general-science",
+      "topics": [
+        "Scientific knowledge and scientific temper, power of reasoning",
+        "Nature of the universe, general scientific laws, mechanics",
+        "Elements and compounds, acids, bases, salts, fertilisers and pesticides",
+        "Main concepts of life science, classification of living organisms",
+        "Human diseases, nutrition and health",
+        "Environment and ecology",
+        "Latest inventions in science and technology"
+      ]
+    },
+    {
+      "section": "Geography of India",
+      "subject": "geography",
+      "topics": [
+        "Physical geography: geomorphology, climatology, oceanography",
+        "Physiography, drainage and climate of India",
+        "Soils, natural vegetation and wildlife",
+        "Agriculture, irrigation and cropping patterns",
+        "Minerals, energy resources and industries",
+        "Population, urbanisation and migration",
+        "World geography: continents, resources and important locations"
+      ]
+    },
+    {
+      "section": "History, Culture and Indian National Movement",
+      "subject": "indian-history",
+      "topics": [
+        "Ancient India: Indus Valley, Vedic age, Mauryas, Guptas",
+        "Medieval India: Delhi Sultanate, Mughals, Bhakti and Sufi movements",
+        "Modern India: British expansion, economic impact, 1857 revolt",
+        "Freedom struggle: Congress phases, Gandhian movements, revolutionaries",
+        "Social and religious reform movements",
+        "Indian art, architecture, literature and culture",
+        "Post-independence consolidation and reorganisation of states"
+      ]
+    },
+    {
+      "section": "Indian Polity",
+      "subject": "indian-polity",
+      "topics": [
+        "Making of the Constitution, Preamble and salient features",
+        "Fundamental Rights, Directive Principles and Fundamental Duties",
+        "Union and state executive, Parliament and state legislatures",
+        "Judiciary, judicial review and important judgments",
+        "Centre-state relations, federalism and emergency provisions",
+        "Constitutional and statutory bodies",
+        "Panchayati Raj and urban local bodies (73rd and 74th Amendments)",
+        "Governance, public policy, RTI and citizen charters"
+      ]
+    },
+    {
+      "section": "Indian Economy and Development Administration in Tamil Nadu",
+      "subject": "indian-economy",
+      "topics": [
+        "National income, growth and development indicators",
+        "Planning, NITI Aayog and economic reforms since 1991",
+        "Public finance: budget, taxation, GST, fiscal policy",
+        "Money, banking, RBI and monetary policy, inflation",
+        "Agriculture, industry, services and infrastructure",
+        "Poverty, unemployment, inclusion and welfare schemes",
+        "External sector: trade, balance of payments, international institutions",
+        "Tamil Nadu: human development indicators, social justice and welfare schemes, e-governance, achievements in education and health"
+      ]
+    },
+    {
+      "section": "History, Culture, Heritage and Socio-Political Movements in Tamil Nadu",
+      "subject": "indian-history",
+      "topics": [
+        "History of Tamil society, archaeological discoveries, Sangam literature",
+        "Thirukkural: significance, relevance to everyday life, humanism and values",
+        "Role of Tamil Nadu in the freedom struggle and early agitations against British rule",
+        "Role of women in the freedom struggle",
+        "Justice Party, Self-Respect Movement, Dravidian movement and rationalism",
+        "Contributions of Thanthai Periyar and Perarignar Anna"
+      ]
+    },
+    {
+      "section": "Aptitude and Mental Ability",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Simplification, percentage, HCF and LCM",
+        "Ratio and proportion",
+        "Simple interest and compound interest",
+        "Area and volume",
+        "Time and work",
+        "Logical reasoning, puzzles, dice, visual reasoning",
+        "Alphanumeric reasoning and number series"
+      ]
+    },
+    {
+      "section": "General Tamil / General English and Tamil Eligibility Test",
+      "subject": "english",
+      "topics": [
+        "Grammar",
+        "Vocabulary: synonyms, antonyms, word formation",
+        "Literature: prescribed prose and poetry, authors and literary works",
+        "Tamil scholars and their contributions to Tamil",
+        "Comprehension and precis",
+        "Translation between English and Tamil",
+        "Essay and letter writing (official and personal)"
+      ]
+    }
+  ],
+  "subjects": [
+    "general-science",
+    "indian-polity",
+    "indian-history",
+    "geography",
+    "indian-economy",
+    "quantitative-aptitude",
+    "reasoning",
+    "general-awareness",
+    "environment",
+    "english"
+  ],
+  "resources": [
+    {
+      "title": "TNPSC official website",
+      "url": "https://www.tnpsc.gov.in/",
+      "source": "TNPSC",
+      "type": "official",
+      "note": "Annual planner, notifications, syllabus, results and previous question papers with answer keys."
+    },
+    {
+      "title": "TNPSC Group 1 scheme of examination",
+      "url": "https://tnpsc.gov.in/English/scheme.html",
+      "source": "TNPSC",
+      "type": "syllabus",
+      "note": "Official page listing the papers, marks and duration."
+    },
+    {
+      "title": "TNPSC Group 2 / 2A revised scheme and syllabus (PDF)",
+      "url": "https://www.tnpsc.gov.in/static_pdf/syllabus/G2_Revised_Scheme_Syllabus.pdf",
+      "source": "TNPSC",
+      "type": "syllabus",
+      "note": "Official scheme and syllabus including the Tamil Eligibility Test. Check the latest notification for later changes."
+    },
+    {
+      "title": "TNPSC Group 2 / 2A notification 2024 (PDF)",
+      "url": "https://www.tnpsc.gov.in/Document/english/08_2024_English.pdf",
+      "source": "TNPSC",
+      "type": "pdf",
+      "note": "A full recent notification, useful to see post-wise age limits and the mains scheme for Group 2 and 2A."
+    },
+    {
+      "title": "NCERT textbooks (Classes 6-12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs of the history, geography, polity, economics and science textbooks that form the base for General Studies."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "Tamil Nadu State Board (Samacheer Kalvi) textbooks for Classes 6-12 are the base for both exams; a large share of Prelims questions can be traced to them.",
+    "In Group 2 Prelims the 100 language questions are half the paper. Pick General Tamil or General English early and aim for a near-full score there.",
+    "The units on Tamil Nadu's history, culture, Thirukkural and development administration are specific to TNPSC and are asked every year. Prepare them directly from the wording of the syllabus.",
+    "Aptitude and mental ability gives 25 predictable questions. Practise from past TNPSC papers, where the types repeat.",
+    "The Tamil Eligibility Test is only qualifying but is checked first. Practise translation, precis and letter writing in Tamil so it is not a risk.",
+    "For Group 1 Mains, practise writing within the marks-based word limits in the syllabus; answers are short and time is tight."
+  ],
+  "lastVerified": "2026-12-16"
+}

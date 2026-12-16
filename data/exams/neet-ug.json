@@ -1,0 +1,190 @@
+{
+  "slug": "neet-ug",
+  "number": 31,
+  "name": "NEET UG",
+  "fullName": "National Eligibility cum Entrance Test (Undergraduate)",
+  "category": "medical",
+  "conductingBody": "National Testing Agency (NTA), on behalf of the National Medical Commission and the Ministry of Health and Family Welfare",
+  "officialSite": "https://neet.nta.nic.in/",
+  "overview": "NEET UG is the single national entrance test for MBBS, BDS, AYUSH (BAMS, BHMS, BUMS, BSMS) and BVSc & AH seats in India, including AIIMS and JIPMER. It is also the qualifying exam for Indian students who want to study medicine abroad, and several B.Sc. Nursing admissions use its score. Seats are filled through All India Quota counselling by the Medical Counselling Committee and through state counselling.",
+  "frequency": "Once a year, usually on the first Sunday of May. In 2026 the 3 May exam was cancelled after an alleged paper leak and a re-exam was held on 21 June 2026 (as reported by news sources).",
+  "mode": "Offline, pen and paper (OMR sheet), single shift. Question paper offered in 13 languages including English, Hindi and major regional languages.",
+  "eligibility": {
+    "education": "Class 12 (or equivalent) with Physics, Chemistry, Biology/Biotechnology and English. Minimum aggregate in Physics, Chemistry and Biology: 50% for General/EWS, 45% for General-PwBD, 40% for SC/ST/OBC. Students appearing in Class 12 in the exam year can apply.",
+    "age": "At least 17 years old on 31 December of the admission year. There is no upper age limit at present.",
+    "other": "No limit on the number of attempts. Indian nationals, NRIs, OCIs, PIOs and foreign nationals can apply. Eligibility rules for open-school and additional-subject Biology candidates have changed in recent years, so check the current information bulletin."
+  },
+  "stages": [
+    "Single written examination (objective, OMR based)",
+    "All India Rank and percentile-based qualification (50th percentile for General/EWS, 40th for SC/ST/OBC, 45th for General-PwBD)",
+    "Counselling: 15% All India Quota, deemed/central universities, AIIMS and JIPMER through MCC; 85% state quota through state authorities",
+    "Document verification and admission at the allotted college"
+  ],
+  "pattern": [
+    {
+      "name": "NEET UG (single paper)",
+      "sections": "Physics (45 questions), Chemistry (45), Biology: Botany and Zoology (90). All questions are compulsory since 2025, when the optional Section B used from 2021 to 2024 was dropped. Coaching sites carried conflicting reports for 2026, so confirm in the current bulletin.",
+      "questions": "180",
+      "marks": "720",
+      "duration": "3 hours (180 minutes) as per the 2025 pattern; the 2026 re-exam slot was reported as 2 pm to 5:15 pm, so check the admit card and bulletin",
+      "negativeMarking": "+4 for a correct answer, -1 for a wrong answer, 0 for unattempted"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Physics",
+      "subject": "physics",
+      "topics": [
+        "Physics and measurement",
+        "Kinematics and laws of motion",
+        "Work, energy and power",
+        "Rotational motion and gravitation",
+        "Properties of solids and liquids, thermodynamics, kinetic theory of gases",
+        "Oscillations and waves",
+        "Electrostatics and current electricity",
+        "Magnetic effects of current, magnetism, electromagnetic induction and alternating currents",
+        "Electromagnetic waves and optics",
+        "Dual nature of matter and radiation, atoms and nuclei",
+        "Electronic devices",
+        "Experimental skills"
+      ]
+    },
+    {
+      "section": "Chemistry: Physical Chemistry",
+      "subject": "chemistry",
+      "topics": [
+        "Some basic concepts in chemistry (mole concept, stoichiometry)",
+        "Atomic structure",
+        "Chemical bonding and molecular structure",
+        "Chemical thermodynamics",
+        "Solutions",
+        "Equilibrium (chemical and ionic)",
+        "Redox reactions and electrochemistry",
+        "Chemical kinetics"
+      ]
+    },
+    {
+      "section": "Chemistry: Inorganic Chemistry",
+      "subject": "chemistry",
+      "topics": [
+        "Classification of elements and periodicity in properties",
+        "p-block elements",
+        "d- and f-block elements",
+        "Coordination compounds"
+      ]
+    },
+    {
+      "section": "Chemistry: Organic Chemistry",
+      "subject": "chemistry",
+      "topics": [
+        "Purification and characterisation of organic compounds",
+        "Some basic principles of organic chemistry",
+        "Hydrocarbons",
+        "Organic compounds containing halogens",
+        "Organic compounds containing oxygen (alcohols, phenols, ethers, aldehydes, ketones, carboxylic acids)",
+        "Organic compounds containing nitrogen",
+        "Biomolecules",
+        "Principles related to practical chemistry"
+      ]
+    },
+    {
+      "section": "Biology (Class 11 units)",
+      "subject": "biology",
+      "topics": [
+        "Diversity in the living world",
+        "Structural organisation in animals and plants",
+        "Cell structure and function",
+        "Plant physiology (photosynthesis, respiration, growth and development)",
+        "Human physiology (breathing, circulation, excretion, locomotion, neural and chemical coordination)"
+      ]
+    },
+    {
+      "section": "Biology (Class 12 units)",
+      "subject": "biology",
+      "topics": [
+        "Reproduction (flowering plants, human reproduction, reproductive health)",
+        "Genetics and evolution (inheritance, molecular basis of inheritance, evolution)",
+        "Biology and human welfare (health and disease, microbes in human welfare)",
+        "Biotechnology and its applications",
+        "Ecology and environment (organisms and populations, ecosystem, biodiversity and conservation)"
+      ]
+    }
+  ],
+  "subjects": [
+    "biology",
+    "chemistry",
+    "physics"
+  ],
+  "resources": [
+    {
+      "title": "NEET (UG) official website",
+      "url": "https://neet.nta.nic.in/",
+      "source": "NTA",
+      "type": "official",
+      "note": "Information bulletin, syllabus notice, application, admit card, answer key and result. The bulletin is the final word on pattern and eligibility."
+    },
+    {
+      "title": "National Testing Agency",
+      "url": "https://nta.ac.in/",
+      "source": "NTA",
+      "type": "official",
+      "note": "NTA's main site with public notices for all its exams."
+    },
+    {
+      "title": "National Medical Commission",
+      "url": "https://www.nmc.org.in/",
+      "source": "NMC",
+      "type": "syllabus",
+      "note": "NMC's Under Graduate Medical Education Board notifies the NEET UG syllabus; the rationalised syllabus has applied since NEET 2024."
+    },
+    {
+      "title": "Medical Counselling Committee (MCC)",
+      "url": "https://mcc.nic.in/",
+      "source": "MCC, DGHS",
+      "type": "official",
+      "note": "All India Quota counselling schedule, seat matrix and allotment results."
+    },
+    {
+      "title": "NCERT textbooks (Classes 11 and 12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs of the Physics, Chemistry and Biology textbooks that the syllabus is built on."
+    },
+    {
+      "title": "NEET exam pattern summary",
+      "url": "https://medicine.careers360.com/articles/neet-exam-pattern",
+      "source": "Careers360",
+      "type": "website",
+      "note": "Free explainer of the marking scheme and paper structure; cross-check with the NTA bulletin."
+    },
+    {
+      "title": "SATHEE: free courses, mock tests and practice",
+      "url": "https://sathee.iitk.ac.in/",
+      "source": "IIT Kanpur and Ministry of Education",
+      "type": "course",
+      "note": "Free government-backed preparation portal with sections for JEE, NEET, SSC, IBPS, RRB, CLAT and CUET."
+    }
+  ],
+  "samplePapers": [
+    {
+      "title": "NTA downloads: previous question papers",
+      "url": "https://nta.ac.in/Downloads",
+      "source": "National Testing Agency",
+      "type": "previous-papers",
+      "note": "Choose the exam, year and subject on the NTA downloads page."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "Treat NCERT Biology (Classes 11 and 12) as the primary text and read it line by line several times. Biology carries half the paper (360 of 720 marks) and most questions can be traced to NCERT statements, diagrams and tables.",
+    "Check the NMC syllabus before starting a chapter. Several older NCERT chapters were dropped from the syllabus and a few topics outside the rationalised NCERT were kept, so an old coaching module can mislead you.",
+    "Solve at least the last 10 years of NEET papers chapter-wise, then as full timed papers on an OMR sheet. Practise bubbling: a correct answer marked in the wrong row still costs you 5 marks.",
+    "With 180 questions in 180 minutes, aim to finish Biology in about 45 to 50 minutes and bank the time for Physics calculations.",
+    "For Physics and Physical Chemistry, keep a formula notebook and do timed numerical practice daily. For Inorganic Chemistry, memorise NCERT exceptions and trends rather than extra reference books.",
+    "Because of the -1 penalty, guess only when you can rule out at least two options; otherwise leave the question."
+  ],
+  "lastVerified": "2026-12-16"
+}

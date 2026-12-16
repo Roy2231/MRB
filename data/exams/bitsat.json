@@ -1,0 +1,183 @@
+{
+  "slug": "bitsat",
+  "number": 21,
+  "name": "BITSAT",
+  "fullName": "BITS Admission Test",
+  "category": "engineering",
+  "conductingBody": "Birla Institute of Technology and Science (BITS), Pilani",
+  "officialSite": "https://www.bitsadmission.com/",
+  "overview": "BITSAT is the computer-based test for admission to the integrated first-degree programmes (B.E., B.Pharm and M.Sc.) at the Pilani, K K Birla Goa and Hyderabad campuses of BITS Pilani. Admission is purely on the BITSAT score; there are no reservations, and first-rank holders of central and state boards have a separate direct-admission route.",
+  "frequency": "Once a year in two sessions, in recent years around April-May and May-June. A candidate may sit one or both; the better score is used.",
+  "mode": "Computer-based test at designated centres, in English only. Candidates book their own date and slot.",
+  "eligibility": {
+    "education": "Class 12 (10+2) with Physics, Chemistry and Mathematics for B.E. and M.Sc. programmes, or Physics, Chemistry and Biology for B.Pharm, with adequate proficiency in English. A minimum of 75% aggregate in the three science subjects and at least 60% in each of them has been required.",
+    "age": "No age limit is stated; eligibility depends on the year of passing Class 12.",
+    "other": "Only students appearing for Class 12 in the admission year or who passed it in the previous year are eligible. Students already studying at a BITS campus cannot appear."
+  },
+  "stages": [
+    "Online application and choice of session(s)",
+    "Slot booking and hall ticket",
+    "BITSAT computer-based test (Session 1 and/or Session 2)",
+    "Application for admission with Class 12 marks and programme preferences",
+    "Iterative admission rounds based on BITSAT score and preferences"
+  ],
+  "pattern": [
+    {
+      "name": "BITSAT",
+      "sections": "Part I Physics (30), Part II Chemistry (30), Part III English Proficiency (10) and Logical Reasoning (20), Part IV Mathematics, or Biology for B.Pharm candidates (40). No sectional time limit; you can move between parts.",
+      "questions": "130",
+      "marks": "390",
+      "duration": "3 hours",
+      "negativeMarking": "+3 for a correct answer, -1 for a wrong answer, 0 if unattempted"
+    },
+    {
+      "name": "Bonus questions",
+      "sections": "A candidate who answers all 130 questions with time left may choose to take 12 extra questions (from Physics, Chemistry, and Mathematics or Biology). Once you opt for them you cannot go back and change earlier answers.",
+      "questions": "12",
+      "marks": "36",
+      "duration": "Within the same 3 hours",
+      "negativeMarking": "+3/-1"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Part I: Physics",
+      "subject": "physics",
+      "topics": [
+        "Units, dimensions and measurement",
+        "Kinematics and laws of motion",
+        "Work, energy, power and rotational motion",
+        "Gravitation and properties of solids and fluids",
+        "Thermodynamics and kinetic theory of gases",
+        "Oscillations and waves",
+        "Electrostatics and current electricity",
+        "Magnetic effects of current, electromagnetic induction and alternating current",
+        "Ray and wave optics",
+        "Dual nature of matter, atoms and nuclei",
+        "Semiconductor electronics"
+      ]
+    },
+    {
+      "section": "Part II: Chemistry",
+      "subject": "chemistry",
+      "topics": [
+        "Mole concept, atomic structure and chemical bonding",
+        "Thermodynamics, chemical and ionic equilibrium",
+        "Solutions, electrochemistry and chemical kinetics",
+        "Periodic table, p-block, d- and f-block elements",
+        "Coordination compounds",
+        "General organic chemistry and hydrocarbons",
+        "Haloalkanes, alcohols, phenols and ethers",
+        "Aldehydes, ketones, carboxylic acids and amines",
+        "Biomolecules",
+        "Surface chemistry, polymers and chemistry in everyday life where listed in the brochure"
+      ]
+    },
+    {
+      "section": "Part III (a): English Proficiency",
+      "subject": "english",
+      "topics": [
+        "Grammar: tenses, agreement, prepositions, modals, voice",
+        "Vocabulary: synonyms, antonyms, word formation, spelling",
+        "Reading comprehension",
+        "Sentence completion and rearrangement of jumbled sentences",
+        "Composition: paragraph unity and linkers"
+      ]
+    },
+    {
+      "section": "Part III (b): Logical Reasoning",
+      "subject": "reasoning",
+      "topics": [
+        "Verbal reasoning: analogy, classification, series completion",
+        "Logical deduction and chart logic",
+        "Non-verbal reasoning: pattern perception",
+        "Figure formation and analysis",
+        "Paper cutting and figure matrix",
+        "Rule detection"
+      ]
+    },
+    {
+      "section": "Part IV: Mathematics",
+      "subject": "mathematics",
+      "topics": [
+        "Sets, relations and functions",
+        "Complex numbers and quadratic equations",
+        "Sequences and series, binomial theorem",
+        "Permutations, combinations and probability",
+        "Matrices and determinants",
+        "Trigonometry and inverse trigonometric functions",
+        "Coordinate geometry: straight lines, circles and conics",
+        "Limits, continuity and differentiability",
+        "Applications of derivatives, integrals and differential equations",
+        "Vectors and three-dimensional geometry",
+        "Statistics",
+        "Linear programming and mathematical modelling"
+      ]
+    },
+    {
+      "section": "Part IV: Biology (B.Pharm candidates)",
+      "subject": "biology",
+      "topics": [
+        "Diversity of living organisms",
+        "Structural organisation in plants and animals",
+        "Cell structure, biomolecules and cell division",
+        "Plant physiology",
+        "Human physiology",
+        "Reproduction",
+        "Genetics and evolution",
+        "Biology in human welfare and biotechnology",
+        "Ecology and environment"
+      ]
+    }
+  ],
+  "subjects": [
+    "physics",
+    "chemistry",
+    "mathematics",
+    "english",
+    "reasoning",
+    "biology"
+  ],
+  "resources": [
+    {
+      "title": "BITS admissions website",
+      "url": "https://www.bitsadmission.com/",
+      "source": "BITS Pilani",
+      "type": "official",
+      "note": "Long-standing admissions site: BITSAT brochure, syllabus, application, slot booking and admission lists."
+    },
+    {
+      "title": "BITSAT page on the BITS Pilani admissions portal",
+      "url": "https://admissions.bits-pilani.ac.in/BITSAT_LP/index.html",
+      "source": "BITS Pilani",
+      "type": "official",
+      "note": "Current BITSAT landing page with dates and the application link. BITS states that its admissions portal is the only official source."
+    },
+    {
+      "title": "NCERT textbooks (Classes 11 and 12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs of the Physics, Chemistry, Mathematics and Biology textbooks that the syllabus is built on."
+    },
+    {
+      "title": "NPTEL",
+      "url": "https://nptel.ac.in/",
+      "source": "IITs and IISc",
+      "type": "course",
+      "note": "Free lecture courses for deeper coverage of physics, chemistry and mathematics topics."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "BITSAT is a speed test: 130 questions in 180 minutes is under 90 seconds a question. Practise full-length timed tests on a computer, not just chapter problems.",
+    "English Proficiency and Logical Reasoning are 30 questions worth 90 marks. Most JEE-focused candidates ignore them; a few weeks of practice here is the cheapest gain.",
+    "The syllabus follows NCERT Classes 11 and 12 closely and questions are more direct than JEE. Know NCERT Chemistry facts and standard formulae cold.",
+    "Attempt the 12 bonus questions only if your first 130 answers are settled, because you cannot go back after opting in.",
+    "With -1 for a wrong answer against +3 for a right one, guess only when you can rule out two options.",
+    "Check the board-marks condition (aggregate and per-subject minimum in PCM or PCB) early. A high BITSAT score does not help if the Class 12 requirement is missed."
+  ],
+  "lastVerified": "2026-12-16"
+}

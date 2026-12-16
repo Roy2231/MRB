@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
-  BookOpen, ChevronRight, FileText, Home, Info, LayoutGrid, Menu, Moon, PlayCircle, Search, Star, Sun, X,
+  BookOpen, ChevronRight, Download, FileText, Home, Info, LayoutGrid, Menu, Moon, PlayCircle, Search, Star, Sun, X,
 } from "lucide-react";
 import { CategoryIcon } from "./icons";
 import { site } from "@/lib/site";
@@ -32,6 +32,7 @@ const mainNav = [
   { href: "/subjects/", label: "Subjects & notes", icon: BookOpen },
   { href: "/videos/", label: "Video library", icon: PlayCircle },
   { href: "/sample-papers/", label: "Sample papers", icon: FileText },
+  { href: "/downloads/", label: "Downloads", icon: Download },
   { href: "/saved/", label: "Saved", icon: Star },
   { href: "/about/", label: "About & sources", icon: Info },
 ];

@@ -163,6 +163,13 @@
       "source": "NCERT",
       "type": "book",
       "note": "Select Class 11 or 12 and subject Mathematics. The NDA and technical-entry maths syllabus follows these books closely; solve the exercises and miscellaneous examples."
+    },
+    {
+      "title": "NCERT Exemplar Problems (chapter-wise PDFs)",
+      "url": "https://ncert.nic.in/exemplar-problems.php?ln=en",
+      "source": "NCERT",
+      "type": "pdf",
+      "note": "Pick the class and subject, then download each chapter. Good for harder practice than the textbook exercises."
     }
   ],
   "questions": [

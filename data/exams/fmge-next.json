@@ -1,0 +1,137 @@
+{
+  "slug": "fmge-next",
+  "number": 36,
+  "name": "FMGE / NExT",
+  "fullName": "Foreign Medical Graduate Examination (screening test) and the proposed National Exit Test",
+  "category": "medical",
+  "conductingBody": "National Board of Examinations in Medical Sciences (NBEMS) for FMGE; National Medical Commission (NMC) is the regulator and the authority for NExT",
+  "officialSite": "https://natboard.edu.in/",
+  "overview": "FMGE is the licensing screening test that Indian citizens and Overseas Citizens of India with a medical degree from a foreign college must pass to get registration with the NMC or a State Medical Council and practise in India. The National Exit Test (NExT) is planned under the NMC Act, 2019 as a common final-year MBBS exam, licensing exam and PG entrance that would replace both FMGE and NEET PG, but it has been deferred repeatedly and has no confirmed start date as of December 2026.",
+  "frequency": "FMGE is held twice a year, in the June and December sessions (the December session has sometimes been held in January). NExT has not been held; news reports in 2025 and 2026 say the NMC has deferred it for several years.",
+  "mode": "Computer-based test, English only, held in two parts on the same day.",
+  "eligibility": {
+    "education": "A primary medical qualification from a foreign institution that the Indian Embassy concerned confirms is recognised for enrolment as a medical practitioner in that country. The final result must be declared by the cut-off date in the bulletin. Candidates admitted abroad after the rules took effect also need to have qualified NEET UG (or hold an eligibility certificate) before joining the foreign college.",
+    "age": "No upper age limit and no limit on the number of attempts for FMGE.",
+    "other": "Only Indian citizens and Overseas Citizens of India can appear. Doctors with both undergraduate and postgraduate qualifications from Australia, Canada, New Zealand, the United Kingdom or the United States that are recognised for practice there are exempt. The NMC's Foreign Medical Graduate Licentiate Regulations, 2021 add conditions on course length, internship and time limits; read them with the bulletin."
+  },
+  "stages": [
+    "FMGE computer-based examination (Part A and Part B on the same day)",
+    "Result: pass or fail only, no rank; pass certificate issued by NBEMS after identity and document verification",
+    "Compulsory rotating medical internship in India as required by NMC rules",
+    "Provisional and then permanent registration with the NMC or a State Medical Council"
+  ],
+  "pattern": [
+    {
+      "name": "FMGE Part A",
+      "sections": "First half of the 300 single-best-answer questions, drawn from pre-clinical, para-clinical and clinical subjects as per the bulletin. Recent sessions have used time-bound sub-sections within each part; confirm in the bulletin.",
+      "questions": "150",
+      "marks": "150",
+      "duration": "2 hours 30 minutes",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "FMGE Part B",
+      "sections": "Second half of the paper, held after a break on the same day. To pass, a candidate needs at least 150 marks out of 300 across both parts combined.",
+      "questions": "150",
+      "marks": "150",
+      "duration": "2 hours 30 minutes",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "NExT (proposed, not yet held)",
+      "sections": "Under the NMC's NExT Regulations, 2023: Step 1 is a computer-based MCQ theory exam on the final MBBS subjects with applied basic sciences, taken at the end of final year; Step 2 is a practical/clinical exam after internship. The scheme is deferred and may change before it is implemented."
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Pre-clinical and para-clinical subjects (about 100 marks)",
+      "topics": [
+        "Anatomy",
+        "Physiology",
+        "Biochemistry",
+        "Pathology",
+        "Microbiology",
+        "Pharmacology",
+        "Forensic Medicine"
+      ]
+    },
+    {
+      "section": "Medicine and allied subjects",
+      "topics": [
+        "General Medicine",
+        "Psychiatry",
+        "Dermatology and STD",
+        "Radiotherapy"
+      ]
+    },
+    {
+      "section": "General Surgery and allied subjects",
+      "topics": [
+        "General Surgery",
+        "Anaesthesiology",
+        "Orthopaedics",
+        "Radiodiagnosis"
+      ]
+    },
+    {
+      "section": "Other clinical subjects",
+      "topics": [
+        "Paediatrics",
+        "Ophthalmology",
+        "Otorhinolaryngology (ENT)",
+        "Obstetrics and Gynaecology",
+        "Community Medicine"
+      ]
+    }
+  ],
+  "subjects": [],
+  "resources": [
+    {
+      "title": "NBEMS official website",
+      "url": "https://natboard.edu.in/",
+      "source": "NBEMS",
+      "type": "official",
+      "note": "FMGE information bulletin with the subject-wise distribution of questions, application, admit card and result for each session."
+    },
+    {
+      "title": "National Medical Commission",
+      "url": "https://www.nmc.org.in/",
+      "source": "NMC",
+      "type": "official",
+      "note": "Foreign Medical Graduate Licentiate Regulations, NExT regulations and public notices on registration and internship."
+    },
+    {
+      "title": "FMGE exam pattern summary",
+      "url": "https://www.shiksha.com/medicine-health-sciences/fmge-exam-pattern",
+      "source": "Shiksha",
+      "type": "website",
+      "note": "Free explainer of parts, marks and subjects; cross-check with the NBEMS bulletin."
+    },
+    {
+      "title": "NExT status and updates",
+      "url": "https://www.shiksha.com/medicine-health-sciences/next-exam",
+      "source": "Shiksha",
+      "type": "website",
+      "note": "Tracks NMC announcements on the deferral of NExT."
+    },
+    {
+      "title": "National Exit Test: background",
+      "url": "https://www.wikipedia.org/wiki/National_Exit_Test",
+      "source": "Wikipedia",
+      "type": "website",
+      "note": "History of the NExT proposal and its postponements. Use NMC notices for anything official."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "The target is 150 out of 300 with no negative marking, so attempt every question and never leave one blank.",
+    "Community Medicine, Obstetrics and Gynaecology, Medicine and Surgery carry the most marks. Secure these first, then the short subjects (Ophthalmology, ENT, Forensic Medicine, Dermatology, Psychiatry, Anaesthesia, Radiology), which give quick marks.",
+    "Learn Indian context that foreign curricula skip: national health programmes, the immunisation schedule, Indian medico-legal law and Indian drug names.",
+    "Pass rates are low, usually well under a third of candidates, so start revision during the clinical years abroad rather than after returning.",
+    "Practise clinical-scenario and image-based questions in timed 150-question blocks to build stamina for two sittings in one day.",
+    "Follow NMC notices on NExT, but prepare for FMGE as it stands. Until NExT is notified with a date, FMGE remains the licensing route."
+  ],
+  "lastVerified": "2026-12-16"
+}

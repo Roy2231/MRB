@@ -1,0 +1,254 @@
+{
+  "slug": "uppsc-pcs",
+  "number": 6,
+  "name": "UPPSC PCS",
+  "fullName": "Combined State / Upper Subordinate Services (PCS) Examination",
+  "category": "civil-services",
+  "conductingBody": "Uttar Pradesh Public Service Commission (UPPSC)",
+  "officialSite": "https://uppsc.up.nic.in/",
+  "overview": "The UPPSC PCS exam recruits Deputy Collectors, Deputy Superintendents of Police, Block Development Officers, Assistant Commissioners (State Tax) and other state service officers in Uttar Pradesh. It has an objective Prelims, an eight-paper descriptive Mains and an interview. Optional subjects were dropped from the Mains in 2023 and replaced by two papers on Uttar Pradesh.",
+  "frequency": "Once a year. Dates are given in UPPSC's annual exam calendar.",
+  "mode": "Offline: OMR-based Prelims, pen-and-paper descriptive Mains, in-person interview at Prayagraj.",
+  "eligibility": {
+    "education": "Bachelor's degree in any discipline. Some posts (for example Sub Registrar, Assistant Labour Commissioner, District Audit Officer) need specific degrees listed in the notification.",
+    "age": "21 to 40 years on 1 July of the notification year, with 5 years' relaxation for SC/ST/OBC candidates of Uttar Pradesh and 15 years for PwD candidates.",
+    "other": "No cap on the number of attempts within the age limit. Reservation benefits apply only to candidates domiciled in Uttar Pradesh. Posts such as DSP have physical standards."
+  },
+  "stages": [
+    "Preliminary Examination: two objective papers (Paper II qualifying)",
+    "Main Examination: eight descriptive papers, 1500 marks",
+    "Interview / Personality Test (100 marks)",
+    "Final merit out of 1600 marks"
+  ],
+  "pattern": [
+    {
+      "name": "Prelims Paper I: General Studies I",
+      "sections": "History, national movement, geography, polity, economy, environment, general science and current events, with questions on Uttar Pradesh. Decides the cut-off.",
+      "questions": "150",
+      "marks": "200",
+      "duration": "2 hours",
+      "negativeMarking": "One-third of the marks for the question deducted per wrong answer"
+    },
+    {
+      "name": "Prelims Paper II: General Studies II (CSAT, qualifying)",
+      "sections": "Comprehension, interpersonal skills, reasoning, decision making, general mental ability, elementary mathematics (Class 10), general English and general Hindi (Class 10). Minimum 33% needed.",
+      "questions": "100",
+      "marks": "200",
+      "duration": "2 hours",
+      "negativeMarking": "One-third of the marks for the question deducted per wrong answer"
+    },
+    {
+      "name": "Mains: General Hindi",
+      "sections": "Comprehension, precis, official letter writing, grammar and vocabulary.",
+      "questions": "Descriptive",
+      "marks": "150",
+      "duration": "3 hours",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Mains: Essay",
+      "sections": "Three essays in Hindi, English or Urdu, one from each of three sections.",
+      "questions": "Descriptive",
+      "marks": "150",
+      "duration": "3 hours",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Mains: General Studies I to IV",
+      "sections": "GS I: history, culture, geography, society. GS II: polity, governance, international relations. GS III: economy, science and technology, environment, security. GS IV: ethics, integrity and aptitude.",
+      "questions": "Descriptive",
+      "marks": "200 each (800)",
+      "duration": "3 hours each",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Mains: General Studies V and VI (Uttar Pradesh specific)",
+      "sections": "GS V: history, culture, art, architecture, polity, governance and security of UP. GS VI: economy, agriculture, industry, geography, environment, science and technology of UP.",
+      "questions": "Descriptive",
+      "marks": "200 each (400)",
+      "duration": "3 hours each",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Interview / Personality Test",
+      "sections": "Assessment of general awareness, intelligence, character and suitability.",
+      "marks": "100"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "History, Art and Culture (Prelims GS I / Mains GS I)",
+      "subject": "indian-history",
+      "topics": [
+        "Ancient India: Indus Valley, Vedic age, Mauryas, Guptas",
+        "Medieval India: Delhi Sultanate, Mughals, Bhakti and Sufi movements",
+        "Modern India: British expansion, economic impact, 1857 revolt",
+        "Freedom struggle: Congress phases, Gandhian movements, revolutionaries",
+        "Social and religious reform movements",
+        "Indian art, architecture, literature and culture",
+        "Post-independence consolidation and reorganisation of states"
+      ]
+    },
+    {
+      "section": "Geography and Society (Prelims GS I / Mains GS I)",
+      "subject": "geography",
+      "topics": [
+        "Physical geography: geomorphology, climatology, oceanography",
+        "Physiography, drainage and climate of India",
+        "Soils, natural vegetation and wildlife",
+        "Agriculture, irrigation and cropping patterns",
+        "Minerals, energy resources and industries",
+        "Population, urbanisation and migration",
+        "World geography: continents, resources and important locations"
+      ]
+    },
+    {
+      "section": "Polity, Governance and International Relations (Prelims GS I / Mains GS II)",
+      "subject": "indian-polity",
+      "topics": [
+        "Making of the Constitution, Preamble and salient features",
+        "Fundamental Rights, Directive Principles and Fundamental Duties",
+        "Union and state executive, Parliament and state legislatures",
+        "Judiciary, judicial review and important judgments",
+        "Centre-state relations, federalism and emergency provisions",
+        "Constitutional and statutory bodies",
+        "Panchayati Raj and urban local bodies (73rd and 74th Amendments)",
+        "Governance, public policy, RTI and citizen charters"
+      ]
+    },
+    {
+      "section": "Economy (Prelims GS I / Mains GS III)",
+      "subject": "indian-economy",
+      "topics": [
+        "National income, growth and development indicators",
+        "Planning, NITI Aayog and economic reforms since 1991",
+        "Public finance: budget, taxation, GST, fiscal policy",
+        "Money, banking, RBI and monetary policy, inflation",
+        "Agriculture, industry, services and infrastructure",
+        "Poverty, unemployment, inclusion and welfare schemes",
+        "External sector: trade, balance of payments, international institutions"
+      ]
+    },
+    {
+      "section": "Science, Technology, Environment and Security (Mains GS III)",
+      "subject": "general-science",
+      "topics": [
+        "Everyday physics, chemistry and biology (school level)",
+        "Human health, nutrition and diseases",
+        "Space, defence, nuclear and information technology",
+        "Biotechnology, nanotechnology and emerging technologies",
+        "Ecology, ecosystems and biodiversity",
+        "Climate change, pollution and environmental laws and conventions",
+        "Disaster management"
+      ]
+    },
+    {
+      "section": "Mains GS IV: Ethics, Integrity and Aptitude",
+      "topics": [
+        "Ethics and human interface: determinants and consequences of ethics",
+        "Attitude, aptitude and foundational values for civil service",
+        "Emotional intelligence",
+        "Contributions of moral thinkers and philosophers",
+        "Public service values, ethics in public administration",
+        "Probity in governance, transparency, codes of conduct",
+        "Case studies on the above"
+      ]
+    },
+    {
+      "section": "Mains GS V and VI: Uttar Pradesh",
+      "subject": "general-awareness",
+      "topics": [
+        "History, civilisation, culture and ancient cities of UP",
+        "Architecture, museums, archives, folk arts, fairs and festivals of UP",
+        "Contribution of UP to the freedom struggle",
+        "Political system, governance, local self-government and public service commission in UP",
+        "Law and order, civil defence and security challenges in UP",
+        "Economy of UP: state budget, agriculture, industry, infrastructure, ODOP",
+        "Geography of UP: physiography, rivers, climate, soils, forests, minerals",
+        "Demography, tribes, welfare schemes and human development in UP",
+        "Environment, wildlife sanctuaries and science and technology initiatives in UP"
+      ]
+    },
+    {
+      "section": "General Hindi and Prelims Paper II (CSAT)",
+      "subject": "hindi",
+      "topics": [
+        "Hindi comprehension (apathit gadyansh) and precis",
+        "Government and semi-government letters, office orders, notifications, circulars",
+        "Hindi grammar: prefixes, suffixes, antonyms, synonyms, one-word substitution, idioms and proverbs",
+        "Logical reasoning and analytical ability",
+        "Elementary mathematics up to Class 10: arithmetic, algebra, geometry, statistics",
+        "General English up to Class 10: comprehension, voice, parts of speech, vocabulary"
+      ]
+    }
+  ],
+  "subjects": [
+    "indian-polity",
+    "indian-history",
+    "geography",
+    "indian-economy",
+    "general-science",
+    "environment",
+    "general-awareness",
+    "reasoning",
+    "hindi",
+    "quantitative-aptitude",
+    "english"
+  ],
+  "resources": [
+    {
+      "title": "UPPSC official website",
+      "url": "https://uppsc.up.nic.in/",
+      "source": "UPPSC",
+      "type": "official",
+      "note": "Notifications, exam calendar, syllabus, answer keys and results."
+    },
+    {
+      "title": "NCERT textbooks (Classes 6-12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs of the history, geography, polity, economics and science textbooks that form the base for General Studies."
+    },
+    {
+      "title": "UPSC previous year question papers",
+      "url": "https://upsc.gov.in/examinations/previous-question-papers",
+      "source": "UPSC",
+      "type": "previous-papers",
+      "note": "UPSC Civil Services papers are good extra practice for the General Studies portions that overlap with state exams."
+    },
+    {
+      "title": "Press Information Bureau",
+      "url": "https://www.pib.gov.in/",
+      "source": "Government of India",
+      "type": "website",
+      "note": "Official press releases on schemes, policies and reports; a primary source for current affairs."
+    },
+    {
+      "title": "Union Budget and Economic Survey",
+      "url": "https://www.indiabudget.gov.in/",
+      "source": "Ministry of Finance",
+      "type": "pdf",
+      "note": "Budget documents and the Economic Survey for the economy portions."
+    },
+    {
+      "title": "IGNOU eGyanKosh",
+      "url": "https://egyankosh.ac.in/",
+      "source": "IGNOU",
+      "type": "notes",
+      "note": "Free IGNOU course material; useful for history, polity, public administration, economics and optional subjects."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "Prelims Paper I has 150 questions in 120 minutes and is fact-heavy. Revise static GK, UP facts and the last year's current affairs, and practise full papers against the clock.",
+    "GS V and GS VI carry 400 of 1500 Mains marks. Build notes on UP from the state budget, the UP government's official statistics and scheme pages, not only from guidebooks.",
+    "General Hindi (150 marks) is counted in merit here, unlike UPSC. Practise official letter formats and grammar regularly.",
+    "Mains answers have tight word limits (short answers of about 125 words and long ones of about 200). Practise writing to the limit.",
+    "Solve UPPSC's own previous Prelims papers; the commission repeats themes and sometimes questions.",
+    "Optional subjects are no longer part of the Mains, so ignore older strategy material built around them."
+  ],
+  "lastVerified": "2026-12-16"
+}

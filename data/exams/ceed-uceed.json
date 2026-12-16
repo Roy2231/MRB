@@ -1,0 +1,184 @@
+{
+  "slug": "ceed-uceed",
+  "number": 28,
+  "name": "CEED / UCEED",
+  "fullName": "Common Entrance Examination for Design (CEED) and Undergraduate Common Entrance Examination for Design (UCEED)",
+  "category": "engineering",
+  "conductingBody": "Indian Institute of Technology Bombay",
+  "officialSite": "https://www.uceed.iitb.ac.in/",
+  "overview": "UCEED is the entrance test for the four-year Bachelor of Design (B.Des) at IIT Bombay, IIT Delhi, IIT Guwahati, IIT Hyderabad, IIT Roorkee and IIITDM Jabalpur, and its score is shared by some other design schools. CEED is the postgraduate counterpart for M.Des and Ph.D. design programmes at IISc, the IITs and IIITDMs; its official site is ceed.iitb.ac.in. Both are held by IIT Bombay on the same day, usually in January.",
+  "frequency": "Once a year each, usually on a weekend in the second half of January. Registration opens around October.",
+  "mode": "Both exams have two parts on the same day: Part A is a computer-based test and Part B is a pen-and-paper drawing and design test, with the question shown on screen and answered in a supplied booklet. The papers are in English.",
+  "eligibility": {
+    "education": "UCEED: passed Class 12 or equivalent in the current or the previous year, or appearing in the current year, in any stream (some institutes need science subjects for B.Des admission). CEED: a degree, diploma or postgraduate degree programme of at least three years after 10+2, completed or in its final year, or a G.D. Art diploma (10+5).",
+    "age": "UCEED has an upper age limit set by date of birth each year (about 24 years, with a five-year relaxation for SC, ST and PwD candidates). CEED has no age limit.",
+    "other": "UCEED can be attempted at most twice, in consecutive years, and its score is valid for one year. CEED has no limit on attempts and its score is valid for one year from the result. Qualifying either exam does not guarantee admission; applications and, for CEED, further tests or interviews are run by the admitting institutes."
+  },
+  "stages": [
+    "Online registration on the UCEED or CEED site",
+    "Part A (computer-based) and Part B (drawing and design) on the same day",
+    "Draft answer key and challenge window for Part A",
+    "Result and score card. For UCEED, Part B is evaluated only for candidates shortlisted on Part A; for CEED, Part A is a screening test and the final score has been 25% Part A and 75% Part B",
+    "UCEED: joint B.Des seat allocation run by IIT Bombay. CEED: separate applications to each institute, followed by its own test or interview"
+  ],
+  "pattern": [
+    {
+      "name": "UCEED Part A (computer-based)",
+      "sections": "Three sections: numerical-answer questions (NAT), multiple-select questions (MSQ) and multiple-choice questions (MCQ). In recent papers: 14 NAT of 4 marks, 15 MSQ of 4 marks with partial marking, and 28 MCQ of 3 marks.",
+      "questions": "57 in recent years",
+      "marks": "200",
+      "duration": "2 hours",
+      "negativeMarking": "NAT: none. MSQ: -1 for a wrong answer in recent papers. MCQ: -0.71 in recent papers. Confirm in the current brochure."
+    },
+    {
+      "name": "UCEED Part B (pen and paper)",
+      "sections": "Two questions: one on sketching and one on design aptitude, 50 marks each. Evaluated only for candidates shortlisted from Part A.",
+      "questions": "2",
+      "marks": "100",
+      "duration": "1 hour",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "CEED Part A (computer-based)",
+      "sections": "NAT, MSQ and MCQ sections testing visualisation, observation, design sensitivity, environmental and social awareness, and analytical and language skills. Used to shortlist candidates for Part B evaluation.",
+      "questions": "About 40 to 45 in recent years",
+      "marks": "150",
+      "duration": "1 hour",
+      "negativeMarking": "No negative marking for NAT; small negative marks for wrong MSQ and MCQ answers. Values are given in the brochure."
+    },
+    {
+      "name": "CEED Part B (pen and paper)",
+      "sections": "Five questions of 20 marks each: sketching, creativity, form sensitivity, visual sensitivity and problem identification.",
+      "questions": "5",
+      "marks": "100",
+      "duration": "2 hours",
+      "negativeMarking": "None"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Visualisation and Spatial Reasoning",
+      "subject": "reasoning",
+      "topics": [
+        "Picturing and transforming 2D shapes and 3D objects",
+        "Spatial relationships between objects",
+        "Mental rotation, folding and unfolding",
+        "Views, sections and shadows",
+        "Counting surfaces, edges and hidden parts"
+      ]
+    },
+    {
+      "section": "Observation and Design Sensitivity",
+      "topics": [
+        "Noticing hidden properties in everyday objects, people and situations",
+        "Attention to detail and visual discrimination",
+        "Analysing, classifying and inferring from what is seen",
+        "Predicting how things work or change",
+        "Aesthetic judgement of form, colour and proportion"
+      ]
+    },
+    {
+      "section": "Environmental and Social Awareness",
+      "subject": "general-awareness",
+      "topics": [
+        "Climate, population, water, vegetation, pollution and natural resources",
+        "Implications of these factors for the design of products, images and infrastructure",
+        "Social and cultural connection with design",
+        "History of the designed artefact",
+        "Socially and environmentally sustainable design responses",
+        "History of art, sculpture and literature"
+      ]
+    },
+    {
+      "section": "Analytical and Logical Reasoning",
+      "subject": "reasoning",
+      "topics": [
+        "Looking at information logically and in a structured way",
+        "Weighing opinions, arguments and solutions against criteria",
+        "Detecting hidden bias and assumptions",
+        "Deduction from data, patterns and brief passages",
+        "Numerical reasoning and basic arithmetic"
+      ]
+    },
+    {
+      "section": "Language and Creativity",
+      "subject": "english",
+      "topics": [
+        "Reading comprehension in English",
+        "Sentence structure and usage: voice, tense, verb patterns, articles",
+        "Vocabulary",
+        "Verbal and non-verbal analogies and metaphors",
+        "Signs and symbols",
+        "Thinking out of the box"
+      ]
+    },
+    {
+      "section": "Design Thinking and Problem Solving",
+      "topics": [
+        "Understanding complexity and identifying the real problem",
+        "Using visual analogies, metaphors, signs and symbols",
+        "Generating alternatives and evaluating options",
+        "Selecting and explaining a solution"
+      ]
+    },
+    {
+      "section": "Part B: Drawing and Design Aptitude",
+      "topics": [
+        "Drawing products, people and scenes in proportion",
+        "Good line quality, composition, perspective and shading",
+        "Design aptitude: a practical and appropriate solution to a given problem (UCEED)",
+        "Creativity and form sensitivity exercises (CEED)",
+        "Visual sensitivity and problem identification (CEED)",
+        "Annotating ideas clearly in limited time"
+      ]
+    }
+  ],
+  "subjects": [
+    "reasoning",
+    "general-awareness",
+    "english",
+    "quantitative-aptitude"
+  ],
+  "resources": [
+    {
+      "title": "UCEED official website",
+      "url": "https://www.uceed.iitb.ac.in/",
+      "source": "IIT Bombay",
+      "type": "official",
+      "note": "UCEED information brochure, syllabus, registration, answer keys, results and B.Des seat allocation. Past question papers and keys are published on the site."
+    },
+    {
+      "title": "CEED official website",
+      "url": "https://www.ceed.iitb.ac.in/",
+      "source": "IIT Bombay",
+      "type": "official",
+      "note": "CEED information brochure, syllabus, registration, answer keys and score cards. Past question papers are published on the site."
+    },
+    {
+      "title": "NPTEL",
+      "url": "https://nptel.ac.in/",
+      "source": "IITs and IISc",
+      "type": "course",
+      "note": "Free courses from IIT design departments on design thinking, visual communication and product design."
+    },
+    {
+      "title": "SWAYAM",
+      "url": "https://swayam.gov.in/",
+      "source": "Ministry of Education",
+      "type": "course",
+      "note": "Free online courses on design, drawing and visual arts."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "Start with the official past papers on the UCEED and CEED sites. The question style is unusual, and nothing else shows it as well.",
+    "Sketch daily from observation: hands, people in action, products, street scenes. Aim for correct proportion and clean lines in limited time, not finished artwork.",
+    "Train observation deliberately. Look at how everyday objects are made, joined, folded and used; many Part A questions are built on such details.",
+    "In Part A, NAT questions have no negative marking, so always answer them. Be careful with MSQs, where wrong selections cost marks.",
+    "For CEED, Part B carries most of the final score, so do not spend all your time on aptitude questions. For UCEED, Part A decides whether Part B is even evaluated.",
+    "UCEED allows only two attempts in consecutive years. Plan when to take the first one."
+  ],
+  "lastVerified": "2026-12-16"
+}

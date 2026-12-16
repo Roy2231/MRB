@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight, FileText, Globe, GraduationCap, ListChecks, BookOpen, ScrollText, NotebookPen } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Download, FileText, Globe, GraduationCap, ListChecks, BookOpen, ScrollText, NotebookPen } from "lucide-react";
 import type { Resource, ResourceType } from "@/lib/types";
 import { CategoryIcon, SubjectIcon } from "./icons";
 
@@ -144,5 +144,28 @@ export function Breadcrumb({ items }: { items: { href?: string; label: string }[
         </span>
       ))}
     </nav>
+  );
+}
+
+/** Link that saves a PDF from /downloads to the user's device. */
+export function DownloadButton({
+  file,
+  label,
+  name,
+  className = "btn",
+}: {
+  file: { href: string; size: string } | null;
+  label: string;
+  /** File name the browser saves it as. */
+  name: string;
+  className?: string;
+}) {
+  if (!file) return null;
+  return (
+    <a href={file.href} download={name} className={`${className} no-print`}>
+      <Download className="size-4" aria-hidden />
+      {label}
+      <span className="num text-[11px] opacity-70">PDF · {file.size}</span>
+    </a>
   );
 }

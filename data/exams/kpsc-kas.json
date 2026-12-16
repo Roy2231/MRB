@@ -1,0 +1,245 @@
+{
+  "slug": "kpsc-kas",
+  "number": 13,
+  "name": "KPSC Gazetted Probationers (KAS)",
+  "fullName": "Karnataka Gazetted Probationers (Group A and Group B) Examination",
+  "category": "civil-services",
+  "conductingBody": "Karnataka Public Service Commission (KPSC)",
+  "officialSite": "https://kpsc.kar.nic.in/",
+  "overview": "The Gazetted Probationers exam, commonly called KAS, recruits Assistant Commissioners, Deputy Superintendents of Police, Commercial Tax Officers, Tahsildars and other Group A and Group B officers in Karnataka. It has a two-paper objective Prelims, a descriptive Mains and a personality test. Optional subjects were removed from the Mains some years ago.",
+  "frequency": "Held when the state government notifies vacancies; not strictly annual. Check the KPSC website for the current notification.",
+  "mode": "Offline: OMR-based Prelims, pen-and-paper descriptive Mains, in-person personality test at Bengaluru.",
+  "eligibility": {
+    "education": "Bachelor's degree from a recognised university.",
+    "age": "Minimum 21 years. Upper limit 35 for general merit, 38 for Categories 2A, 2B, 3A and 3B, and 40 for SC, ST and Category 1 under the rules; recent notifications granted extra relaxation, so confirm in the current one.",
+    "other": "Attempt limits apply by category under the rules (no cap for SC/ST/Category 1); confirm in the notification. Kannada language papers must be cleared."
+  },
+  "stages": [
+    "Preliminary Examination: two objective papers (screening)",
+    "Main Examination: two qualifying language papers plus five merit papers (1250 marks)",
+    "Personality Test",
+    "Final merit on Mains plus Personality Test marks"
+  ],
+  "pattern": [
+    {
+      "name": "Prelims Paper I",
+      "sections": "General Studies related to national and international importance (40 questions) and Humanities: history, geography, polity and economy with emphasis on Karnataka (60 questions).",
+      "questions": "100",
+      "marks": "200",
+      "duration": "2 hours",
+      "negativeMarking": "0.25 of the marks for the question deducted per wrong answer"
+    },
+    {
+      "name": "Prelims Paper II",
+      "sections": "General Studies related to state importance (40 questions), General Science and Technology, Environment and Ecology (30 questions), General Mental Ability (30 questions, SSLC level).",
+      "questions": "100",
+      "marks": "200",
+      "duration": "2 hours",
+      "negativeMarking": "0.25 of the marks for the question deducted per wrong answer"
+    },
+    {
+      "name": "Mains: Kannada and English (qualifying)",
+      "sections": "Comprehension, precis, usage, vocabulary, short essay and communication skills. 35% needed in each; marks not counted.",
+      "questions": "Descriptive",
+      "marks": "150 each",
+      "duration": "2 hours each",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Mains Paper I: Essay",
+      "sections": "Two essays: one on a topic of national or international importance and one on a topic of state or local importance.",
+      "questions": "Descriptive",
+      "marks": "250",
+      "duration": "3 hours",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Mains Papers II-V: General Studies I to IV",
+      "sections": "GS I: history and cultural heritage of India and Karnataka, social and political perspective, Indian economy, planning and rural development. GS II: physical features and natural resources, overview of the Indian Constitution, public administration and management, international relations. GS III: role and impact of science and technology, advancement in natural sciences and life sciences, agriculture, health and hygiene, environment and ecology. GS IV: ethics, integrity and aptitude.",
+      "questions": "Descriptive",
+      "marks": "250 each (1000)",
+      "duration": "3 hours each",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Personality Test",
+      "sections": "Interview by the commission. The marks were cut from 200 to 50 and later reported as 25; take the figure from the current notification.",
+      "marks": "25 as reported for recent notifications (confirm)"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "History and Cultural Heritage of India and Karnataka",
+      "subject": "indian-history",
+      "topics": [
+        "Ancient India: Indus Valley, Vedic age, Mauryas, Guptas",
+        "Medieval India: Delhi Sultanate, Mughals, Bhakti and Sufi movements",
+        "Modern India: British expansion, economic impact, 1857 revolt",
+        "Freedom struggle: Congress phases, Gandhian movements, revolutionaries",
+        "Social and religious reform movements",
+        "Indian art, architecture, literature and culture",
+        "Post-independence consolidation and reorganisation of states",
+        "Karnataka: Kadambas, Gangas, Chalukyas, Rashtrakutas, Hoysalas, Vijayanagara, Mysore under the Wodeyars, unification of Karnataka (Ekikarana)"
+      ]
+    },
+    {
+      "section": "Geography: Physical Features and Natural Resources",
+      "subject": "geography",
+      "topics": [
+        "Physical geography: geomorphology, climatology, oceanography",
+        "Physiography, drainage and climate of India",
+        "Soils, natural vegetation and wildlife",
+        "Agriculture, irrigation and cropping patterns",
+        "Minerals, energy resources and industries",
+        "Population, urbanisation and migration",
+        "World geography: continents, resources and important locations",
+        "Karnataka: Western Ghats, river systems and disputes, agro-climatic zones, minerals, urbanisation around Bengaluru"
+      ]
+    },
+    {
+      "section": "Indian Constitution, Public Administration and International Relations",
+      "subject": "indian-polity",
+      "topics": [
+        "Making of the Constitution, Preamble and salient features",
+        "Fundamental Rights, Directive Principles and Fundamental Duties",
+        "Union and state executive, Parliament and state legislatures",
+        "Judiciary, judicial review and important judgments",
+        "Centre-state relations, federalism and emergency provisions",
+        "Constitutional and statutory bodies",
+        "Panchayati Raj and urban local bodies (73rd and 74th Amendments)",
+        "Governance, public policy, RTI and citizen charters",
+        "Karnataka state administration, decentralisation and the Karnataka Panchayat Raj Act"
+      ]
+    },
+    {
+      "section": "Indian Economy, Planning and Rural Development",
+      "subject": "indian-economy",
+      "topics": [
+        "National income, growth and development indicators",
+        "Planning, NITI Aayog and economic reforms since 1991",
+        "Public finance: budget, taxation, GST, fiscal policy",
+        "Money, banking, RBI and monetary policy, inflation",
+        "Agriculture, industry, services and infrastructure",
+        "Poverty, unemployment, inclusion and welfare schemes",
+        "External sector: trade, balance of payments, international institutions",
+        "Karnataka economy: Economic Survey of Karnataka, regional imbalance, rural development and decentralised planning"
+      ]
+    },
+    {
+      "section": "Science and Technology, Natural and Life Sciences, Agriculture, Health and Environment",
+      "subject": "general-science",
+      "topics": [
+        "Everyday physics, chemistry and biology (school level)",
+        "Human health, nutrition and diseases",
+        "Space, defence, nuclear and information technology",
+        "Biotechnology, nanotechnology and emerging technologies",
+        "Ecology, ecosystems and biodiversity",
+        "Climate change, pollution and environmental laws and conventions",
+        "Disaster management",
+        "Agriculture science, horticulture, sericulture and animal husbandry in Karnataka"
+      ]
+    },
+    {
+      "section": "GS IV: Ethics, Integrity and Aptitude",
+      "topics": [
+        "Ethics and human interface: determinants and consequences of ethics",
+        "Attitude, aptitude and foundational values for civil service",
+        "Emotional intelligence",
+        "Contributions of moral thinkers and philosophers",
+        "Public service values, ethics in public administration",
+        "Probity in governance, transparency, codes of conduct",
+        "Case studies on the above"
+      ]
+    },
+    {
+      "section": "General Mental Ability (Prelims Paper II)",
+      "subject": "reasoning",
+      "topics": [
+        "Comprehension",
+        "Logical reasoning and analytical ability",
+        "Decision making and problem solving",
+        "Basic numeracy: numbers, order of magnitude (Class 10/SSLC level)",
+        "Data interpretation: charts, graphs, tables, data sufficiency"
+      ]
+    },
+    {
+      "section": "Current Affairs of National, International and State Importance",
+      "subject": "general-awareness",
+      "topics": [
+        "National and international current events",
+        "Government schemes, policies and reports",
+        "Awards, appointments, sports and important days",
+        "Science, environment and economy in the news",
+        "India's foreign relations, groupings and summits",
+        "Karnataka government schemes, budget and state-level events"
+      ]
+    }
+  ],
+  "subjects": [
+    "indian-polity",
+    "indian-history",
+    "geography",
+    "indian-economy",
+    "general-science",
+    "environment",
+    "general-awareness",
+    "reasoning",
+    "english"
+  ],
+  "resources": [
+    {
+      "title": "KPSC official website",
+      "url": "https://kpsc.kar.nic.in/",
+      "source": "KPSC",
+      "type": "official",
+      "note": "Notifications, syllabus for the Gazetted Probationers prelims and mains, key answers, results and question papers."
+    },
+    {
+      "title": "NCERT textbooks (Classes 6-12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs of the history, geography, polity, economics and science textbooks that form the base for General Studies."
+    },
+    {
+      "title": "UPSC previous year question papers",
+      "url": "https://upsc.gov.in/examinations/previous-question-papers",
+      "source": "UPSC",
+      "type": "previous-papers",
+      "note": "UPSC Civil Services papers are good extra practice for the General Studies portions that overlap with state exams."
+    },
+    {
+      "title": "Press Information Bureau",
+      "url": "https://www.pib.gov.in/",
+      "source": "Government of India",
+      "type": "website",
+      "note": "Official press releases on schemes, policies and reports; a primary source for current affairs."
+    },
+    {
+      "title": "Union Budget and Economic Survey",
+      "url": "https://www.indiabudget.gov.in/",
+      "source": "Ministry of Finance",
+      "type": "pdf",
+      "note": "Budget documents and the Economic Survey for the economy portions."
+    },
+    {
+      "title": "IGNOU eGyanKosh",
+      "url": "https://egyankosh.ac.in/",
+      "source": "IGNOU",
+      "type": "notes",
+      "note": "Free IGNOU course material; useful for history, polity, public administration, economics and optional subjects."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "Both Prelims papers count for the cut-off (there is no qualifying-only CSAT). Balance your time across national topics, Karnataka topics, science and mental ability.",
+    "About 40 questions in Paper II are on Karnataka alone. Use the Economic Survey of Karnataka, the state budget speech and Karnataka state board textbooks.",
+    "There is no optional in the Mains; the five merit papers are all general. Finish the syllabus section by section, since each GS paper is divided into fixed sections with set marks.",
+    "Kannada and English are qualifying at 35%. Candidates not fluent in written Kannada should start practising early, because failing it disqualifies the rest of the Mains.",
+    "The interview carries very few marks, so the Mains effectively decides the rank. Put the effort into answer-writing practice.",
+    "The schedule is irregular and has seen re-exams. Keep following the KPSC website and keep revising between stages."
+  ],
+  "lastVerified": "2026-12-16"
+}

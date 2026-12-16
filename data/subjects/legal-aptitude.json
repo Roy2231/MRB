@@ -1,0 +1,376 @@
+{
+  "slug": "legal-aptitude",
+  "name": "Legal Aptitude & Reasoning",
+  "description": "Basic legal knowledge and principle-based reasoning at the level of CLAT, AILET, MH CET Law and the preliminary stage of judicial service exams. It covers the Constitution, contract, tort, criminal law under the Bharatiya Nyaya Sanhita (with IPC equivalents), family law, maxims and landmark cases.",
+  "topics": [
+    {
+      "name": "Constitution of India: Basics",
+      "points": [
+        "Adopted on 26 November 1949 (Constitution Day); came into force on 26 January 1950. Originally 395 Articles, 22 Parts and 8 Schedules; there are now 12 Schedules.",
+        "Preamble: India is a Sovereign, Socialist, Secular, Democratic Republic. 'Socialist', 'Secular' and 'Integrity' were added by the 42nd Amendment, 1976, the only amendment to the Preamble.",
+        "Fundamental Rights are in Part III (Articles 12-35): equality (14-18), freedom (19-22), against exploitation (23-24), religion (25-28), cultural and educational rights (29-30), constitutional remedies (32).",
+        "Article 14: equality before law; Article 17: abolition of untouchability; Article 19(1): six freedoms, available to citizens only; Article 21: life and personal liberty, available to all persons; Article 21A: education for ages 6-14.",
+        "Directive Principles are in Part IV (Articles 36-51) and are not enforceable in court (Article 37). Fundamental Duties are in Article 51A: ten added by the 42nd Amendment, the eleventh by the 86th Amendment, 2002.",
+        "Right to property stopped being a fundamental right with the 44th Amendment, 1978; it is now a constitutional right under Article 300A.",
+        "Five writs: habeas corpus (produce the body), mandamus (we command), prohibition, certiorari (to be certified/quash), quo warranto (by what authority). Supreme Court issues them under Article 32, High Courts under Article 226 (wider: also 'for any other purpose').",
+        "Emergencies: national (Article 352), President's rule in a State (Article 356), financial (Article 360). Amendment procedure is in Article 368."
+      ]
+    },
+    {
+      "name": "Courts and the Legal System",
+      "points": [
+        "Hierarchy: Supreme Court, High Courts, then District and Sessions Courts and the subordinate civil and criminal courts. Law declared by the Supreme Court binds all courts in India (Article 141).",
+        "Supreme Court: Article 124; sanctioned strength is 34 judges including the Chief Justice of India; judges retire at 65. High Court judges retire at 62.",
+        "Key Supreme Court powers: original jurisdiction (Article 131), special leave to appeal (Article 136), advisory jurisdiction (Article 143), complete justice (Article 142), review of its own judgments (Article 137).",
+        "Civil cases are decided on a preponderance of probabilities; criminal cases need proof beyond reasonable doubt, and the burden is on the prosecution.",
+        "Ratio decidendi is the binding reason for a decision; obiter dicta are passing remarks that are only persuasive.",
+        "Public interest litigation relaxed the rule of locus standi; early cases include Hussainara Khatoon v. State of Bihar (1979) and S.P. Gupta v. Union of India (1981).",
+        "Free legal aid is a directive principle (Article 39A). Lok Adalats work under the Legal Services Authorities Act, 1987; their awards are final and treated as decrees of a civil court.",
+        "The Advocates Act, 1961 governs the legal profession; the Bar Council of India regulates legal education and professional conduct."
+      ]
+    },
+    {
+      "name": "Law of Contracts",
+      "points": [
+        "Indian Contract Act, 1872. Contract = agreement enforceable by law (section 2(h)); agreement = promise or set of promises forming consideration for each other (section 2(e)).",
+        "Essentials (section 10): free consent, parties competent to contract, lawful consideration, lawful object, and not expressly declared void.",
+        "Offer versus invitation to offer: display of goods, price lists, catalogues and auction notices are invitations to offer. A general offer can be accepted by performance (Carlill v. Carbolic Smoke Ball Co.); acceptance needs knowledge of the offer (Lalman Shukla v. Gauri Dutt).",
+        "A minor's agreement is void ab initio (Mohori Bibee v. Dharmodas Ghose, 1903). Persons of unsound mind and those disqualified by law are also incompetent (section 11).",
+        "Consent is not free if caused by coercion (s. 15), undue influence (s. 16), fraud (s. 17), misrepresentation (s. 18) or mistake. The first four make the contract voidable (ss. 19, 19A); a bilateral mistake of fact makes it void (s. 20).",
+        "Consideration (s. 2(d)) may move from the promisee or any other person and may be past, present or future; it need not be adequate. An agreement without consideration is void, subject to the exceptions in section 25.",
+        "Void agreements include those in restraint of marriage (s. 26), trade (s. 27) and legal proceedings (s. 28), uncertain agreements (s. 29) and wagers (s. 30). Domestic and social arrangements normally lack intention to create legal relations (Balfour v. Balfour).",
+        "Frustration: a contract becomes void when performance becomes impossible or unlawful (s. 56; Satyabrata Ghose v. Mugneeram Bangur). Damages for breach are under s. 73, following the remoteness rule in Hadley v. Baxendale."
+      ]
+    },
+    {
+      "name": "Law of Torts",
+      "points": [
+        "A tort is a civil wrong, other than a breach of contract or trust, remedied by an action for unliquidated damages. It is largely judge-made, uncodified law in India.",
+        "Injuria sine damno: violation of a legal right without actual loss is actionable (Ashby v. White; Bhim Singh v. State of J&K). Damnum sine injuria: loss without violation of a legal right is not actionable (Gloucester Grammar School case).",
+        "Negligence needs a duty of care, breach of that duty and resulting damage. Donoghue v. Stevenson (1932) laid down the neighbour principle.",
+        "Strict liability (Rylands v. Fletcher, 1868): a person who brings and keeps a dangerous thing on land is liable if it escapes, subject to exceptions such as act of God, act of a stranger, plaintiff's own fault, consent and statutory authority.",
+        "Absolute liability (M.C. Mehta v. Union of India, 1987, the Oleum gas leak case): an enterprise in a hazardous activity is liable without any of the Rylands exceptions.",
+        "Vicarious liability: a master is liable for the torts of a servant committed in the course of employment (respondeat superior; qui facit per alium facit per se).",
+        "General defences: volenti non fit injuria (consent), inevitable accident, act of God, private defence, necessity, statutory authority, and the plaintiff being the wrongdoer.",
+        "Defamation: libel is in permanent form, slander is spoken; truth and fair comment are defences. Remoteness of damage is tested by reasonable foresight (The Wagon Mound)."
+      ]
+    },
+    {
+      "name": "Criminal Law: Bharatiya Nyaya Sanhita and IPC Equivalents",
+      "points": [
+        "Three new codes came into force on 1 July 2024: the Bharatiya Nyaya Sanhita (BNS) replaced the Indian Penal Code, 1860; the Bharatiya Nagarik Suraksha Sanhita (BNSS) replaced the CrPC, 1973; the Bharatiya Sakshya Adhiniyam (BSA) replaced the Indian Evidence Act, 1872.",
+        "The BNS has 358 sections against 511 in the IPC. Offences committed before 1 July 2024 are still tried under the IPC.",
+        "A crime generally needs actus reus (guilty act) and mens rea (guilty mind). Stages: intention, preparation, attempt, commission; mere intention and (usually) preparation are not punishable.",
+        "Culpable homicide: BNS s. 100 (IPC s. 299). Murder: defined in BNS s. 101 (IPC s. 300), punished under BNS s. 103 (IPC s. 302). Death by negligence: BNS s. 106 (IPC s. 304A).",
+        "Property offences: theft BNS s. 303 (IPC s. 378), extortion s. 308 (IPC s. 383), robbery s. 309 (IPC s. 390), dacoity (five or more persons) s. 310 (IPC s. 391), cheating s. 318 (IPC ss. 415, 420), criminal breach of trust s. 316 (IPC s. 405).",
+        "General exceptions: BNS ss. 14-44 (IPC ss. 76-106). An act of a child under 7 is no offence (BNS s. 20; IPC s. 82); a child of 7 to 12 without sufficient maturity is protected (BNS s. 21; IPC s. 83); unsoundness of mind (BNS s. 22; IPC s. 84); private defence (BNS ss. 34-44).",
+        "Joint liability: common intention BNS s. 3(5) (IPC s. 34). Abetment: BNS s. 45 (IPC s. 107). Criminal conspiracy: BNS s. 61 (IPC s. 120A/120B). Defamation: BNS s. 356 (IPC s. 499).",
+        "New in the BNS: community service as a punishment, offences of organised crime, terrorist act, mob lynching and snatching; sedition (IPC s. 124A) is dropped and BNS s. 152 punishes acts endangering the sovereignty, unity and integrity of India."
+      ]
+    },
+    {
+      "name": "Criminal Procedure and Evidence Basics",
+      "points": [
+        "Cognizable offence: police may arrest without a warrant and investigate without a magistrate's order. Non-cognizable: they need the magistrate's order.",
+        "Bailable offence: bail is a right. Non-bailable: bail is at the court's discretion. Anticipatory bail: BNSS s. 482 (CrPC s. 438).",
+        "FIR for a cognizable offence: BNSS s. 173 (CrPC s. 154). A zero FIR can be lodged at any police station regardless of jurisdiction.",
+        "Article 20 protections: no ex post facto criminal law, no double jeopardy, no compelled self-incrimination. Article 22: an arrested person must be told the grounds, may consult a lawyer and must be produced before a magistrate within 24 hours.",
+        "A confession made to a police officer cannot be proved against the accused (BSA s. 23; Evidence Act s. 25).",
+        "A dying declaration is relevant even though the maker cannot be cross-examined (Evidence Act s. 32(1); BSA s. 26). Maxim: nemo moriturus praesumitur mentire (a dying person is not presumed to lie).",
+        "The accused is presumed innocent; the prosecution must prove guilt beyond reasonable doubt. He who asserts a fact must prove it.",
+        "Maintenance of wife, children and parents can be claimed under BNSS s. 144 (CrPC s. 125), whatever the religion of the parties."
+      ]
+    },
+    {
+      "name": "Legal Maxims",
+      "points": [
+        "Actus non facit reum nisi mens sit rea: an act does not make a person guilty unless the mind is also guilty.",
+        "Audi alteram partem: hear the other side. Nemo judex in causa sua: no one should be a judge in their own cause. These are the two rules of natural justice.",
+        "Ignorantia juris non excusat: ignorance of law is no excuse (ignorance of fact may be: ignorantia facti excusat).",
+        "Volenti non fit injuria: no injury is done to one who consents. Res ipsa loquitur: the thing speaks for itself.",
+        "Ubi jus ibi remedium: where there is a right there is a remedy. Damnum sine injuria: damage without legal injury. Injuria sine damno: legal injury without damage.",
+        "Ab initio: from the beginning. Ultra vires: beyond powers. Bona fide: in good faith. Mala fide: in bad faith. Prima facie: at first sight. Suo motu: on its own motion.",
+        "Caveat emptor: let the buyer beware. Consensus ad idem: meeting of minds. Quid pro quo: something for something. Pacta sunt servanda: agreements must be kept.",
+        "Res judicata: a matter already decided. Sub judice: under judicial consideration. Stare decisis: stand by decided cases. Amicus curiae: friend of the court. Nemo debet bis vexari: no one should be tried twice for the same cause."
+      ]
+    },
+    {
+      "name": "Principle-Fact Reasoning Method",
+      "points": [
+        "Read the principle first and treat it as the only law that exists, even if it differs from real law or seems unfair.",
+        "Break the principle into its elements (for example theft: dishonest intention + movable property + out of possession + without consent + moving). The answer usually turns on one missing element.",
+        "Match each element against the facts. Do not add facts that are not given and do not assume motives.",
+        "Watch the limiting words: 'only', 'unless', 'reasonable', 'in the course of employment', 'knowingly'. Exceptions in the principle are tested more often than the main rule.",
+        "Choose the option with the correct result and the correct reason. Options with the right outcome but a reason not found in the principle are traps.",
+        "With two principles, apply the general rule first and then check whether the exception or the second principle displaces it.",
+        "In passage-based CLAT questions, the passage supplies the rule; later questions often change one fact and ask whether the outcome changes.",
+        "Ignore sympathy for a party. The question asks what follows from the principle, not what is morally right."
+      ]
+    },
+    {
+      "name": "Family Law Basics",
+      "points": [
+        "Hindu Marriage Act, 1955 applies to Hindus, Buddhists, Jains and Sikhs. Conditions of a valid marriage are in s. 5: monogamy, sound mind, age 21 for the groom and 18 for the bride, and no prohibited or sapinda relationship unless custom permits.",
+        "Under the Act: restitution of conjugal rights s. 9, judicial separation s. 10, void marriages s. 11, voidable marriages s. 12, divorce s. 13, divorce by mutual consent s. 13B.",
+        "A Muslim marriage (nikah) is a civil contract needing offer, acceptance and witnesses; mehr (dower) is payable to the wife.",
+        "Instant triple talaq (talaq-e-biddat) was held invalid in Shayara Bano v. Union of India (2017) and made an offence by the Muslim Women (Protection of Rights on Marriage) Act, 2019.",
+        "The Special Marriage Act, 1954 provides a civil marriage for any two persons regardless of religion, after a 30-day notice to the Marriage Officer.",
+        "Hindu Succession Act, 1956: after the 2005 amendment a daughter is a coparcener by birth with the same rights as a son (affirmed in Vineeta Sharma v. Rakesh Sharma, 2020).",
+        "Adoption among Hindus is governed by the Hindu Adoptions and Maintenance Act, 1956. The Prohibition of Child Marriage Act, 2006 makes a child marriage voidable at the option of the party who was a child.",
+        "Article 44 directs the State to try to secure a uniform civil code for citizens."
+      ]
+    },
+    {
+      "name": "Important Constitutional Doctrines",
+      "points": [
+        "Basic structure: Parliament can amend any part of the Constitution under Article 368 but cannot destroy its basic structure (Kesavananda Bharati v. State of Kerala, 1973).",
+        "Judicial review: courts can strike down laws and executive acts that violate the Constitution; Article 13 makes laws inconsistent with fundamental rights void.",
+        "Severability: only the offending part of a law is struck down if it can be separated from the rest.",
+        "Eclipse: a pre-Constitution law inconsistent with a fundamental right is not dead but overshadowed, and revives if the inconsistency is removed (Bhikaji Narain Dhakras v. State of M.P.).",
+        "Pith and substance: the true nature of a law decides which legislative list it falls in; incidental encroachment on another list does not invalidate it.",
+        "Colourable legislation: what cannot be done directly cannot be done indirectly.",
+        "Reasonable classification under Article 14 needs an intelligible differentia and a rational nexus with the object of the law; class legislation is forbidden.",
+        "Fundamental rights cannot be waived (Basheshar Nath v. CIT). The procedure under Article 21 must be just, fair and reasonable (Maneka Gandhi v. Union of India, 1978)."
+      ]
+    },
+    {
+      "name": "Landmark Supreme Court Cases",
+      "points": [
+        "A.K. Gopalan v. State of Madras (1950): narrow reading of Article 21. Maneka Gandhi v. Union of India (1978): Articles 14, 19 and 21 are linked; procedure must be fair.",
+        "Golaknath v. State of Punjab (1967): Parliament cannot amend fundamental rights. Kesavananda Bharati (1973): overruled Golaknath, laid down basic structure. Minerva Mills (1980): limited amending power and judicial review are part of the basic structure.",
+        "Indra Sawhney v. Union of India (1992): upheld 27% OBC reservation, 50% ceiling as a general rule, creamy layer excluded.",
+        "S.R. Bommai v. Union of India (1994): President's rule under Article 356 is subject to judicial review; secularism is part of the basic structure.",
+        "Vishaka v. State of Rajasthan (1997): guidelines against sexual harassment at the workplace. D.K. Basu v. State of West Bengal (1997): guidelines on arrest and detention.",
+        "Justice K.S. Puttaswamy v. Union of India (2017): privacy is a fundamental right under Article 21. Shreya Singhal v. Union of India (2015): struck down section 66A of the IT Act.",
+        "NALSA v. Union of India (2014): recognised transgender persons as the third gender. Navtej Singh Johar v. Union of India (2018): decriminalised consensual same-sex relations between adults. Joseph Shine v. Union of India (2018): struck down the offence of adultery (IPC s. 497).",
+        "Common Cause v. Union of India (2018): right to die with dignity; passive euthanasia and living wills permitted with safeguards."
+      ]
+    },
+    {
+      "name": "Common Legal Terms",
+      "points": [
+        "Plaintiff sues and defendant defends in a civil suit; in a criminal case the State prosecutes the accused. An appellant files an appeal against the respondent.",
+        "Void: no legal effect from the start. Voidable: valid until set aside by the party entitled to avoid it. Illegal: forbidden by law.",
+        "Decree: formal expression of adjudication in a civil suit. Judgment: the statement of reasons. Order: a decision that is not a decree.",
+        "Affidavit: sworn written statement. Injunction: court order to do or not do something. Summons: order to appear. Warrant: written authority to arrest or search.",
+        "Bail: release of an accused on security. Parole: temporary release of a convict. Acquittal: finding of not guilty. Remand: sending the accused back to custody.",
+        "Indemnity: promise to make good a loss (Contract Act s. 124). Guarantee: promise to discharge a third person's liability on default (s. 126). Bailment: delivery of goods for a purpose (s. 148). Pledge: bailment as security (s. 172).",
+        "Tortfeasor: person who commits a tort. Damages: money compensation. Liquidated damages are fixed in advance by the contract; unliquidated damages are assessed by the court.",
+        "Ordinance: law made by the President (Article 123) or Governor (Article 213) when the legislature is not in session. Bill: draft of a proposed law. Act: a Bill passed and assented to."
+      ]
+    }
+  ],
+  "playlists": [],
+  "resources": [
+    {
+      "title": "India Code: Central and State Acts",
+      "url": "https://www.indiacode.nic.in/",
+      "source": "Legislative Department, Government of India",
+      "type": "official",
+      "note": "Official, updated text of bare acts including the Contract Act, Bharatiya Nyaya Sanhita, BNSS and Bharatiya Sakshya Adhiniyam."
+    },
+    {
+      "title": "Legislative Department: Constitution of India",
+      "url": "https://legislative.gov.in/",
+      "source": "Ministry of Law and Justice",
+      "type": "official",
+      "note": "Official text of the Constitution of India in English and Hindi, and recently passed Acts."
+    },
+    {
+      "title": "Supreme Court of India: judgments",
+      "url": "https://www.sci.gov.in/",
+      "source": "Supreme Court of India",
+      "type": "official",
+      "note": "Full text of Supreme Court judgments for reading landmark cases in the original."
+    },
+    {
+      "title": "NCERT textbooks (Political Science)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Class 11 'Indian Constitution at Work' is a good free starting point for the Constitution and the judiciary."
+    }
+  ],
+  "questions": [
+    {
+      "q": "The words 'Socialist' and 'Secular' were added to the Preamble of the Constitution of India by which amendment?",
+      "options": [
+        "44th Amendment, 1978",
+        "42nd Amendment, 1976",
+        "24th Amendment, 1971",
+        "86th Amendment, 2002"
+      ],
+      "answer": 1,
+      "explanation": "The 42nd Amendment, 1976 added 'Socialist', 'Secular' and 'Integrity'. It is the only amendment made to the Preamble.",
+      "topic": "Constitution of India: Basics"
+    },
+    {
+      "q": "A person is holding a public office without being legally qualified for it. Which writ is the appropriate remedy?",
+      "options": [
+        "Habeas corpus",
+        "Mandamus",
+        "Certiorari",
+        "Quo warranto"
+      ],
+      "answer": 3,
+      "explanation": "Quo warranto ('by what authority') asks a person to show the authority under which a public office is held.",
+      "topic": "Constitution of India: Basics"
+    },
+    {
+      "q": "Principle: An agreement with a minor is void from the beginning. Facts: R, aged 16, borrows Rs 50,000 from a moneylender and signs a promissory note. On R's failure to repay, the moneylender sues on the note. The suit will:",
+      "options": [
+        "Fail, because the agreement is void ab initio",
+        "Succeed, because R took the money voluntarily",
+        "Succeed only against R's parents",
+        "Fail only if R proves that fraud was played on him"
+      ],
+      "answer": 0,
+      "explanation": "Under the stated principle (Mohori Bibee v. Dharmodas Ghose) a minor's agreement is void ab initio and cannot be enforced against him.",
+      "topic": "Law of Contracts"
+    },
+    {
+      "q": "A shopkeeper displays a watch in the shop window with a price tag of Rs 2,000. In the law of contract this display is:",
+      "options": [
+        "An offer to sell",
+        "An acceptance",
+        "An invitation to offer",
+        "A binding contract"
+      ],
+      "answer": 2,
+      "explanation": "Display of goods with prices is only an invitation to offer; the customer makes the offer, which the shopkeeper may accept or refuse.",
+      "topic": "Law of Contracts"
+    },
+    {
+      "q": "The rule in Hadley v. Baxendale relates to:",
+      "options": [
+        "Capacity of a minor to contract",
+        "Remoteness of damages for breach of contract",
+        "Strict liability for dangerous things",
+        "Acceptance of a general offer"
+      ],
+      "answer": 1,
+      "explanation": "Hadley v. Baxendale lays down which losses are recoverable for breach: those arising naturally or within the contemplation of the parties. Section 73 of the Contract Act follows it.",
+      "topic": "Law of Contracts"
+    },
+    {
+      "q": "Principle: Violation of a legal right is actionable even if it causes no actual loss. Facts: A qualified voter is wrongly stopped from voting by the returning officer. The candidate he wanted to vote for wins anyway. The voter sues. He will:",
+      "options": [
+        "Lose, because he suffered no loss",
+        "Lose, because his candidate won",
+        "Win only if he proves malice",
+        "Win, because his legal right to vote was violated"
+      ],
+      "answer": 3,
+      "explanation": "This is injuria sine damno (Ashby v. White): infringement of a legal right is actionable without proof of damage.",
+      "topic": "Law of Torts"
+    },
+    {
+      "q": "The rule of absolute liability for enterprises engaged in hazardous activities was laid down in:",
+      "options": [
+        "Rylands v. Fletcher",
+        "Donoghue v. Stevenson",
+        "M.C. Mehta v. Union of India",
+        "Ashby v. White"
+      ],
+      "answer": 2,
+      "explanation": "In M.C. Mehta v. Union of India (1987, Oleum gas leak) the Supreme Court held such enterprises absolutely liable, without the exceptions available under Rylands v. Fletcher.",
+      "topic": "Law of Torts"
+    },
+    {
+      "q": "Under the Bharatiya Nyaya Sanhita, 2023, the punishment for murder is provided in:",
+      "options": [
+        "Section 103",
+        "Section 106",
+        "Section 303",
+        "Section 318"
+      ],
+      "answer": 0,
+      "explanation": "BNS section 103 punishes murder (IPC section 302). Section 106 is death by negligence, 303 is theft and 318 is cheating.",
+      "topic": "Criminal Law: Bharatiya Nyaya Sanhita and IPC Equivalents"
+    },
+    {
+      "q": "Principle: Theft is dishonestly taking movable property out of the possession of a person without that person's consent. Facts: A finds a gold ring lying on a public road, not in anyone's possession, and picks it up. A has:",
+      "options": [
+        "Committed theft",
+        "Committed robbery",
+        "Not committed theft, because the ring was not in anyone's possession",
+        "Committed extortion"
+      ],
+      "answer": 2,
+      "explanation": "An essential element of theft is taking the property out of someone's possession. That element is missing here, so on the principle given it is not theft.",
+      "topic": "Principle-Fact Reasoning Method"
+    },
+    {
+      "q": "Under the Bharatiya Nyaya Sanhita (as under the IPC), nothing is an offence if it is done by a child below the age of:",
+      "options": [
+        "5 years",
+        "7 years",
+        "12 years",
+        "14 years"
+      ],
+      "answer": 1,
+      "explanation": "BNS section 20 (IPC section 82) gives complete immunity to a child under seven. Between 7 and 12 the immunity depends on maturity of understanding.",
+      "topic": "Criminal Law: Bharatiya Nyaya Sanhita and IPC Equivalents"
+    },
+    {
+      "q": "The maxim 'audi alteram partem' means:",
+      "options": [
+        "Hear the other side",
+        "No one can be a judge in his own cause",
+        "Let the buyer beware",
+        "The thing speaks for itself"
+      ],
+      "answer": 0,
+      "explanation": "Audi alteram partem is the rule of natural justice that no one should be condemned unheard.",
+      "topic": "Legal Maxims"
+    },
+    {
+      "q": "Principle: A person who voluntarily accepts a known risk cannot claim damages for harm resulting from it. Facts: A spectator at a cricket match is hit by a ball struck for six during normal play and sues the organisers. The organisers are:",
+      "options": [
+        "Liable, because the injury happened on their premises",
+        "Liable, because cricket is a dangerous activity",
+        "Liable only if the batsman was a professional",
+        "Not liable, because the spectator accepted the ordinary risks of watching the game"
+      ],
+      "answer": 3,
+      "explanation": "This applies volenti non fit injuria: a spectator consents to the risks ordinarily incidental to the game.",
+      "topic": "Principle-Fact Reasoning Method"
+    },
+    {
+      "q": "Divorce by mutual consent under the Hindu Marriage Act, 1955 is provided in:",
+      "options": [
+        "Section 9",
+        "Section 11",
+        "Section 13B",
+        "Section 5"
+      ],
+      "answer": 2,
+      "explanation": "Section 13B provides divorce by mutual consent. Section 9 is restitution of conjugal rights, section 11 void marriages and section 5 conditions of marriage.",
+      "topic": "Family Law Basics"
+    },
+    {
+      "q": "In which case did the Supreme Court hold that the right to privacy is a fundamental right?",
+      "options": [
+        "Vishaka v. State of Rajasthan",
+        "Justice K.S. Puttaswamy v. Union of India",
+        "Indra Sawhney v. Union of India",
+        "S.R. Bommai v. Union of India"
+      ],
+      "answer": 1,
+      "explanation": "A nine-judge bench in Puttaswamy (2017) held privacy to be protected under Article 21 and Part III.",
+      "topic": "Landmark Supreme Court Cases"
+    },
+    {
+      "q": "A confession made by an accused to a police officer is:",
+      "options": [
+        "Conclusive proof of guilt",
+        "Admissible if it is in writing",
+        "Admissible if made in the presence of two witnesses",
+        "Not provable against the accused"
+      ],
+      "answer": 3,
+      "explanation": "Section 23 of the Bharatiya Sakshya Adhiniyam (section 25 of the Evidence Act) bars proof of a confession made to a police officer against the accused.",
+      "topic": "Criminal Procedure and Evidence Basics"
+    }
+  ]
+}

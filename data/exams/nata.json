@@ -1,0 +1,146 @@
+{
+  "slug": "nata",
+  "number": 27,
+  "name": "NATA",
+  "fullName": "National Aptitude Test in Architecture",
+  "category": "engineering",
+  "conductingBody": "Council of Architecture (CoA)",
+  "officialSite": "https://www.nata.in/",
+  "overview": "NATA is the Council of Architecture's aptitude test for admission to the five-year B.Arch degree. Most architecture colleges outside the IITs and NITs accept a valid NATA score, alongside or instead of JEE Main Paper 2A, and admission is then done by state authorities or the institutes themselves. It measures drawing, observation, sense of proportion, aesthetic sensitivity and reasoning, not school-subject knowledge alone.",
+  "frequency": "Held in several sessions each year (on weekends over some months in recent cycles). The number of attempts allowed in a year and how the best score is taken are set in each year's brochure.",
+  "mode": "Part A (drawing and composition) is done on paper at the test centre; Part B is a computer-based test, described as adaptive in recent brochures. The medium is English, with Hindi and some regional-language support in recent years.",
+  "eligibility": {
+    "education": "Passed or appearing in 10+2 with Physics and Mathematics as compulsory subjects along with one of the other subjects listed by the Council (such as Chemistry, Biology, Computer Science or Engineering Graphics), or a 10+3 diploma with Mathematics. Recent brochures have also let students appearing in Class 11 take the test. Minimum marks for B.Arch admission follow the current Council norms (45% in earlier rules); confirm in the brochure.",
+    "age": "No upper age limit.",
+    "other": "Qualifying NATA is not admission: candidates apply separately to state counselling or to institutes. The score has been valid for two academic years in recent cycles."
+  },
+  "stages": [
+    "Online registration with the Council of Architecture and choice of test session(s)",
+    "Part A: Drawing and Composition Test (paper-based)",
+    "Part B: computer-based test of MCQs and non-MCQ questions",
+    "Score card; qualifying needs minimum marks in each part and overall",
+    "Separate application to state or institute B.Arch admission"
+  ],
+  "pattern": [
+    {
+      "name": "Part A: Drawing and Composition Test",
+      "sections": "Three questions: A1 Composition and Colour (25 marks), A2 Sketching and Composition in black and white (25 marks), A3 3D Composition using a supplied kit (30 marks).",
+      "questions": "3",
+      "marks": "80",
+      "duration": "90 minutes",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Part B: Computer-based test",
+      "sections": "B1: 30 multiple-choice questions of 2 marks. B2: 15 no-choice questions (NCQ) of 4 marks. Sources differ on the exact split in some cycles, so confirm in the brochure.",
+      "questions": "45",
+      "marks": "120",
+      "duration": "90 minutes",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Qualifying marks",
+      "sections": "In the 2025 brochure as reported: at least 20 of 80 in Part A, at least 20 of 120 in Part B, and at least 60 of 200 overall.",
+      "marks": "200 in total"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Part A: Drawing and Composition",
+      "topics": [
+        "Composition and colour: arranging given shapes and applying colour schemes",
+        "Sketching from imagination and memory in pencil",
+        "Perspective drawing and human scale",
+        "Proportion, light, shade and shadow",
+        "Three-dimensional composition with given objects",
+        "Visual balance, rhythm, contrast and harmony"
+      ]
+    },
+    {
+      "section": "Visual Reasoning and Design Sensitivity",
+      "subject": "reasoning",
+      "topics": [
+        "Understanding and reconstructing 2D and 3D compositions",
+        "Mental rotation, mirror images and views of objects",
+        "Pattern completion and figure series",
+        "Design sensitivity: observation of form, colour and texture",
+        "Design thinking: problem solving in everyday situations"
+      ]
+    },
+    {
+      "section": "Logical Derivation and Numerical Ability",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Decoding situations, charts and statements",
+        "Sequences, sets and analogies",
+        "Basic arithmetic, ratio and percentage",
+        "Geometry, areas and volumes",
+        "Simple algebra and data interpretation"
+      ]
+    },
+    {
+      "section": "G.K., Architecture and Design",
+      "subject": "general-awareness",
+      "topics": [
+        "Famous buildings and architects in India and abroad",
+        "Historical monuments and architectural styles",
+        "Building materials and construction terms",
+        "Current developments in architecture, design and sustainability",
+        "Art, culture and general awareness"
+      ]
+    },
+    {
+      "section": "Language Interpretation",
+      "subject": "english",
+      "topics": [
+        "Meaning of words and sentences in English",
+        "Reading comprehension",
+        "Grammar and usage",
+        "Synonyms, antonyms and analogies",
+        "Interpreting written instructions"
+      ]
+    }
+  ],
+  "subjects": [
+    "reasoning",
+    "quantitative-aptitude",
+    "general-awareness",
+    "english",
+    "mathematics"
+  ],
+  "resources": [
+    {
+      "title": "NATA official website",
+      "url": "https://www.nata.in/",
+      "source": "Council of Architecture",
+      "type": "official",
+      "note": "Information brochure, syllabus, registration, test dates, appointment cards and score cards."
+    },
+    {
+      "title": "Council of Architecture",
+      "url": "https://www.coa.gov.in/",
+      "source": "Council of Architecture",
+      "type": "official",
+      "note": "The regulator's site: list of approved architecture institutions and the minimum standards and eligibility norms for B.Arch."
+    },
+    {
+      "title": "NCERT textbooks",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free Mathematics textbooks for the numerical questions, and fine arts and heritage craft texts for background reading."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "Draw every day. Sketch real things around you (furniture, streets, people at human scale) in pencil with a 20 to 30 minute limit per drawing, since Part A gives about half an hour per question.",
+    "Practise composition with coloured paper or basic shapes and learn a few dependable colour schemes: complementary, analogous and monochrome.",
+    "For the 3D composition, practise building stable, balanced arrangements from simple solids such as cubes, cylinders and cones, and view them from several angles.",
+    "Qualifying needs a minimum in both parts, so a strong drawing score cannot cover a neglected Part B. Do timed sets of visual reasoning and basic arithmetic.",
+    "Build architecture awareness slowly: note well-known buildings, their architects, materials and styles when you read or travel.",
+    "NATA and JEE Main Paper 2A overlap heavily. Preparing for both widens your college options at little extra cost."
+  ],
+  "lastVerified": "2026-12-16"
+}

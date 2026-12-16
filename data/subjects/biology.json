@@ -1,0 +1,376 @@
+{
+  "slug": "biology",
+  "name": "Biology",
+  "description": "Class 11-12 (NCERT) biology, covering botany and zoology, as tested in NEET UG and the AIIMS nursing and paramedical entrance tests. Most questions come straight from NCERT lines, diagrams and examples, so repeated reading of the textbook matters more than extra reference books.",
+  "topics": [
+    {
+      "name": "Diversity in the Living World",
+      "points": [
+        "Taxonomic hierarchy: Kingdom, Phylum (Division in plants), Class, Order, Family, Genus, Species. Binomial nomenclature was given by Linnaeus; the genus starts with a capital letter, the species with a small letter, both italicised.",
+        "Whittaker's five kingdoms (1969): Monera, Protista, Fungi, Plantae, Animalia. Criteria: cell structure, body organisation, mode of nutrition, reproduction and phylogenetic relationships.",
+        "Monera are prokaryotes. Archaebacteria live in extreme habitats (halophiles, thermoacidophiles, methanogens); Mycoplasma lack a cell wall and are the smallest living cells.",
+        "Fungi have chitin cell walls. Classes: Phycomycetes (Rhizopus, Mucor), Ascomycetes (yeast, Penicillium, Neurospora), Basidiomycetes (Agaricus, Puccinia, Ustilago), Deuteromycetes (imperfect fungi: Alternaria, Trichoderma).",
+        "Viruses are nucleoprotein particles with either DNA or RNA, never both. Viroids are free infectious RNA without a protein coat (T.O. Diener); prions are infectious proteins. Lichens are an alga-fungus association.",
+        "Plant kingdom: algae (Chlorophyceae, Phaeophyceae, Rhodophyceae), bryophytes (amphibians of the plant kingdom, gametophyte dominant), pteridophytes (first vascular plants, sporophyte dominant), gymnosperms (naked seeds), angiosperms (seeds in fruits, double fertilisation).",
+        "Animal classification basis: levels of organisation, symmetry, diploblastic or triploblastic, coelom (acoelomate, pseudocoelomate, coelomate), segmentation and notochord.",
+        "Key phylum features: Porifera (canal system, choanocytes), Cnidaria (cnidoblasts), Platyhelminthes (flame cells), Aschelminthes (pseudocoelom), Annelida (metameric segmentation), Arthropoda (largest phylum, jointed legs, chitinous exoskeleton), Mollusca (mantle, radula), Echinodermata (water vascular system), Chordata (notochord, dorsal hollow nerve cord, pharyngeal gill slits)."
+      ]
+    },
+    {
+      "name": "Structural Organisation in Plants and Animals",
+      "points": [
+        "Root modifications: storage (carrot, turnip, sweet potato), prop roots (banyan), stilt roots (maize, sugarcane), pneumatophores (Rhizophora). Stem modifications: tuber (potato), rhizome (ginger), tendrils (cucumber, grapevine), thorns (Citrus, Bougainvillea).",
+        "Inflorescence: racemose (main axis keeps growing, flowers in acropetal order) and cymose (main axis ends in a flower, basipetal order). Aestivation types: valvate, twisted, imbricate, vexillary (pea).",
+        "Placentation: marginal (pea), axile (china rose, tomato, lemon), parietal (mustard, Argemone), free central (Dianthus, Primula), basal (sunflower, marigold).",
+        "Meristems: apical, intercalary and lateral (vascular cambium, cork cambium). Simple permanent tissues: parenchyma, collenchyma, sclerenchyma. Complex tissues: xylem (tracheids, vessels, fibres, parenchyma) and phloem (sieve tubes, companion cells, fibres, parenchyma).",
+        "Dicot stem: vascular bundles in a ring, conjoint, open (with cambium). Monocot stem: scattered, conjoint, closed bundles with a bundle sheath. Roots have radial bundles: dicot root 2 to 4 xylem bundles, monocot root more than six (polyarch).",
+        "Animal tissues: epithelial, connective, muscular and neural. Compound epithelium protects; ciliated epithelium lines bronchioles and fallopian tubes. Tight, adhering and gap junctions join cells.",
+        "Connective tissue: loose (areolar, adipose), dense (tendons join muscle to bone, ligaments join bone to bone) and specialised (cartilage, bone, blood).",
+        "Frog (Rana tigrina): three-chambered heart, cutaneous and pulmonary respiration, ureotelic, 10 pairs of cranial nerves, external fertilisation, tadpole larva."
+      ]
+    },
+    {
+      "name": "Cell: Structure, Biomolecules and Division",
+      "points": [
+        "Cell theory: Schleiden and Schwann; Virchow added 'Omnis cellula e cellula'. Fluid mosaic model of the membrane: Singer and Nicolson (1972).",
+        "Ribosomes: 70S in prokaryotes, mitochondria and chloroplasts (50S + 30S); 80S in eukaryotic cytoplasm (60S + 40S). Ribosomes have no membrane.",
+        "Endomembrane system: endoplasmic reticulum, Golgi complex, lysosomes and vacuoles. Mitochondria, chloroplasts and peroxisomes are not part of it. Mitochondria and chloroplasts are double-membraned and semi-autonomous with circular DNA.",
+        "Chromosome types by centromere position: metacentric, sub-metacentric, acrocentric, telocentric. The nucleolus is the site of rRNA synthesis.",
+        "Biomolecules: proteins are amino acid polymers linked by peptide bonds; polysaccharides by glycosidic bonds; nucleotides by phosphodiester bonds. Cellulose is the most abundant organic compound; RuBisCO the most abundant protein in the biosphere; collagen the most abundant animal protein.",
+        "Enzymes lower activation energy. Competitive inhibitors resemble the substrate and raise Km without changing Vmax (malonate inhibits succinate dehydrogenase). Enzyme classes: oxidoreductases, transferases, hydrolases, lyases, isomerases, ligases.",
+        "Cell cycle: interphase (G1, S, G2) then M phase. DNA replicates in S phase: DNA content doubles (2C to 4C) but chromosome number stays the same.",
+        "Meiosis I prophase stages: leptotene, zygotene (synapsis), pachytene (crossing over, recombinase), diplotene (chiasmata visible), diakinesis. Homologous chromosomes separate in anaphase I, sister chromatids in anaphase II."
+      ]
+    },
+    {
+      "name": "Plant Physiology",
+      "points": [
+        "Light reaction occurs in the grana thylakoids and makes ATP, NADPH and O2 (oxygen comes from water). The Calvin cycle occurs in the stroma. PS II (P680) splits water; PS I (P700) reduces NADP+.",
+        "Calvin (C3) cycle: carboxylation, reduction, regeneration. CO2 acceptor is RuBP (5C); first stable product is 3-PGA (3C). Fixing one CO2 needs 3 ATP and 2 NADPH; one glucose needs 18 ATP and 12 NADPH.",
+        "C4 plants (maize, sugarcane, sorghum) have Kranz anatomy. Primary CO2 acceptor is PEP (3C) in mesophyll cells via PEP carboxylase; first product is oxaloacetic acid (4C). Photorespiration is negligible; cost is 30 ATP per glucose.",
+        "Photorespiration occurs in C3 plants when RuBisCO binds O2; it involves the chloroplast, peroxisome and mitochondrion and produces no ATP or sugar.",
+        "Respiration: glycolysis in the cytoplasm (net 2 ATP, 2 NADH per glucose); Krebs cycle in the mitochondrial matrix; electron transport chain on the inner mitochondrial membrane. Respiratory quotient: carbohydrates 1, fats about 0.7, proteins about 0.9.",
+        "Fermentation gives a net gain of only 2 ATP per glucose. Yeast produces ethanol and CO2; muscle cells and lactic acid bacteria produce lactic acid.",
+        "Plant hormones: auxin (apical dominance, rooting; 2,4-D is a weedicide), gibberellin (bolting, stem elongation, breaks dormancy), cytokinin (cell division, delays senescence), ethylene (gaseous, fruit ripening), abscisic acid (stress hormone, closes stomata, dormancy).",
+        "Growth is measured by increase in cell number, size, length or weight. Arithmetic growth is linear; geometric growth gives a sigmoid (S-shaped) curve."
+      ]
+    },
+    {
+      "name": "Human Physiology I: Breathing, Circulation and Excretion",
+      "points": [
+        "Lung volumes: tidal volume about 500 mL; inspiratory reserve 2500 to 3000 mL; expiratory reserve 1000 to 1100 mL; residual volume 1100 to 1200 mL. Vital capacity = TV + IRV + ERV.",
+        "About 97% of O2 is carried as oxyhaemoglobin. CO2 transport: about 70% as bicarbonate, 20 to 25% as carbaminohaemoglobin, 7% dissolved in plasma. The respiratory rhythm centre is in the medulla; the pneumotaxic centre is in the pons.",
+        "Blood groups: O is the universal donor, AB the universal recipient. Erythroblastosis foetalis can occur when an Rh-negative mother carries a second Rh-positive foetus.",
+        "Heart: the SA node is the pacemaker (70 to 75 beats per minute). Cardiac cycle 0.8 s; stroke volume about 70 mL; cardiac output about 5 L per minute. First sound 'lub' is closure of the AV valves; 'dub' is closure of the semilunar valves.",
+        "ECG: P wave is atrial depolarisation, QRS complex is ventricular depolarisation, T wave is ventricular repolarisation.",
+        "Each kidney has about one million nephrons. GFR is about 125 mL per minute (180 L per day), and about 99% of the filtrate is reabsorbed. The PCT reabsorbs most water and electrolytes; the descending limb of the loop of Henle is permeable to water, the ascending limb to salts.",
+        "ADH (vasopressin) increases water reabsorption in the DCT and collecting duct. The renin-angiotensin-aldosterone system raises blood pressure and GFR; atrial natriuretic factor opposes it.",
+        "Nitrogenous wastes: ammonotelic (bony fishes, aquatic amphibians), ureotelic (mammals, terrestrial amphibians, marine fishes), uricotelic (birds, reptiles, insects, land snails)."
+      ]
+    },
+    {
+      "name": "Human Physiology II: Movement, Neural and Chemical Coordination",
+      "points": [
+        "A sarcomere lies between two Z lines. In contraction the I band and H zone shorten while the A band stays the same length (sliding filament theory). Ca2+ binds troponin to expose the myosin-binding sites on actin.",
+        "The human skeleton has 206 bones: axial 80 (skull 22, hyoid 1, ear ossicles 6, vertebral column 26, ribs 24, sternum 1) and appendicular 126. Vertebral formula C7 T12 L5 S1(5 fused) Co1(4 fused).",
+        "Joints: ball and socket (shoulder, hip), hinge (knee, elbow), pivot (atlas and axis), gliding (carpals), saddle (carpal and metacarpal of the thumb). Gout is uric acid crystal deposition; myasthenia gravis is an autoimmune disorder of the neuromuscular junction.",
+        "Resting membrane potential is about -70 mV, maintained by the Na+/K+ pump (3 Na+ out, 2 K+ in). Depolarisation is due to Na+ influx; repolarisation to K+ efflux. Myelinated fibres show saltatory conduction.",
+        "Brain: forebrain (cerebrum, thalamus, hypothalamus), midbrain, hindbrain (pons, cerebellum, medulla). The cerebellum controls balance and posture; the hypothalamus controls temperature, hunger and thirst.",
+        "Pituitary: the anterior lobe secretes GH, PRL, TSH, ACTH, LH and FSH; the posterior lobe stores and releases oxytocin and vasopressin made in the hypothalamus.",
+        "Insulin (beta cells) lowers blood glucose; glucagon (alpha cells) raises it. Thyroxine needs iodine; parathyroid hormone raises blood Ca2+ and thyrocalcitonin lowers it. The adrenal medulla secretes adrenaline and noradrenaline (fight or flight).",
+        "Steroid and thyroid hormones act through intracellular receptors and gene expression; peptide hormones bind membrane receptors and use second messengers such as cAMP, IP3 and Ca2+."
+      ]
+    },
+    {
+      "name": "Reproduction in Plants and Humans",
+      "points": [
+        "Microsporogenesis: a microspore mother cell undergoes meiosis to give a tetrad of microspores. The mature pollen grain is two-celled (vegetative and generative) in over 60% of angiosperms. The tapetum nourishes developing pollen.",
+        "The typical embryo sac (Polygonum type) is monosporic, 7-celled and 8-nucleate: 3 antipodals, 2 synergids, 1 egg and 1 central cell with 2 polar nuclei.",
+        "Double fertilisation: one male gamete fuses with the egg (syngamy, 2n zygote) and the other with the two polar nuclei (triple fusion, 3n primary endosperm nucleus).",
+        "Autogamy is pollination within the same flower, geitonogamy between flowers of the same plant (genetically self-pollination), xenogamy between different plants. Apomixis forms seeds without fertilisation; parthenocarpy forms fruits without fertilisation (banana).",
+        "Spermatogenesis: spermatogonium (2n), primary spermatocyte (2n), secondary spermatocyte (n), spermatid (n), spermatozoa. Leydig cells secrete testosterone; Sertoli cells nourish sperm.",
+        "Menstrual cycle (about 28 days): menstrual phase, follicular phase, ovulation around day 14 triggered by the LH surge, luteal phase. The corpus luteum secretes progesterone.",
+        "Fertilisation occurs at the ampulla of the fallopian tube; implantation is at the blastocyst stage. The placenta secretes hCG, hPL, oestrogens and progestogens. Oxytocin drives parturition.",
+        "Contraception: IUDs such as Copper-T and LNG-20; oral pills contain progestogens or progestogen-oestrogen combinations; Saheli is a non-steroidal weekly pill. ART: IVF with ZIFT or IUT, GIFT, ICSI. MTP is considered relatively safe in the first trimester."
+      ]
+    },
+    {
+      "name": "Genetics: Principles of Inheritance",
+      "points": [
+        "Mendel studied seven contrasting traits in Pisum sativum. Monohybrid F2: phenotypic ratio 3:1, genotypic ratio 1:2:1. Dihybrid F2 phenotypic ratio 9:3:3:1. A test cross is a cross with the homozygous recessive parent.",
+        "Incomplete dominance (Mirabilis, Antirrhinum): F2 phenotypic and genotypic ratios are both 1:2:1. Codominance: AB blood group. ABO blood groups show multiple alleles (IA, IB, i).",
+        "Linkage and recombination were shown by Morgan in Drosophila. Tightly linked genes show low recombination. Sturtevant used recombination frequency to map genes; 1% recombination is 1 map unit (centimorgan).",
+        "Sex determination: XX-XY (humans, Drosophila), XX-XO (grasshopper), ZZ-ZW with female heterogamety (birds). In honey bees males are haploid (haplodiploidy).",
+        "Mendelian disorders: autosomal recessive (sickle-cell anaemia, phenylketonuria, thalassaemia, cystic fibrosis), autosomal dominant (myotonic dystrophy), X-linked recessive (haemophilia, colour blindness).",
+        "Sickle-cell anaemia: glutamic acid is replaced by valine at the sixth position of the beta-globin chain (GAG to GUG).",
+        "Chromosomal disorders: Down's syndrome (trisomy 21), Klinefelter's syndrome (47, XXY), Turner's syndrome (45, X0).",
+        "Polygenic inheritance: human skin colour and height. Pleiotropy: one gene with many phenotypic effects, as in phenylketonuria."
+      ]
+    },
+    {
+      "name": "Molecular Basis of Inheritance and Evolution",
+      "points": [
+        "DNA is a double helix (Watson and Crick, 1953) with antiparallel strands; A pairs with T by 2 hydrogen bonds and G with C by 3. Pitch is 3.4 nm with about 10 base pairs per turn. Chargaff's rule: A = T and G = C in double-stranded DNA.",
+        "Griffith showed transformation; Avery, MacLeod and McCarty showed DNA is the transforming principle; Hershey and Chase confirmed DNA as genetic material using 32P and 35S labelled bacteriophages.",
+        "Replication is semi-conservative (Meselson and Stahl, using 15N in E. coli). DNA polymerase adds nucleotides only in the 5' to 3' direction; the lagging strand is made as Okazaki fragments joined by DNA ligase.",
+        "Transcription: RNA polymerase makes RNA 5' to 3' on the 3' to 5' template strand. Eukaryotic hnRNA is processed by capping (5' methyl guanosine), tailing (poly-A at 3') and splicing (introns removed).",
+        "Genetic code: triplet, degenerate, nearly universal, non-overlapping and comma-less. 61 codons code for amino acids; UAA, UAG and UGA are stop codons; AUG codes for methionine and is the start codon.",
+        "Lac operon (Jacob and Monod): an inducible operon. The i gene makes the repressor; lactose (allolactose) is the inducer; structural genes z, y and a code for beta-galactosidase, permease and transacetylase.",
+        "The Human Genome Project (completed 2003) found about 3 billion base pairs and about 30,000 genes (the NCERT figure; later estimates are lower); less than 2% of the genome codes for proteins. DNA fingerprinting uses VNTRs (Alec Jeffreys).",
+        "Evolution: the Miller-Urey experiment supported chemical evolution. Homologous organs show divergent evolution; analogous organs show convergent evolution. Hardy-Weinberg: p² + 2pq + q² = 1; equilibrium is disturbed by gene flow, genetic drift, mutation, recombination and natural selection."
+      ]
+    },
+    {
+      "name": "Biology in Human Welfare",
+      "points": [
+        "Diseases and pathogens: typhoid (Salmonella typhi, Widal test), pneumonia (Streptococcus pneumoniae, Haemophilus influenzae), common cold (rhinoviruses), malaria (Plasmodium, female Anopheles vector), amoebiasis (Entamoeba histolytica), filariasis (Wuchereria), ringworm (Microsporum, Trichophyton, Epidermophyton).",
+        "Plasmodium: sporozoites enter with the mosquito bite, multiply in the liver and then in RBCs; haemozoin release causes chills and fever. Sexual stages (gametocytes) develop in RBCs and fertilisation occurs in the mosquito gut.",
+        "Immunity: innate (physical, physiological, cellular and cytokine barriers) and acquired. B lymphocytes give humoral (antibody-mediated) immunity; T lymphocytes give cell-mediated immunity, which causes graft rejection.",
+        "Antibody classes: IgA, IgM, IgE, IgG, IgD. IgA is in colostrum; IgE mediates allergy; IgG crosses the placenta. Each antibody has two light and two heavy chains (H2L2).",
+        "AIDS is caused by HIV, a retrovirus with an RNA genome and reverse transcriptase. It attacks helper T cells (CD4), and macrophages act as an HIV factory. ELISA is the screening test.",
+        "Cancer: loss of contact inhibition; malignant tumours metastasise. Opioids (morphine, heroin) come from Papaver somniferum, cannabinoids from Cannabis sativa, cocaine from Erythroxylum coca.",
+        "Microbes: Lactobacillus (curd), Saccharomyces cerevisiae (bread, ethanol), Penicillium notatum (penicillin, Alexander Fleming), Aspergillus niger (citric acid), Trichoderma polysporum (cyclosporin A), Monascus purpureus (statins), Streptococcus (streptokinase).",
+        "Sewage treatment: primary treatment is physical; secondary treatment is biological using aerobic flocs, which lowers BOD. Biogas (mainly methane) is produced by methanogens such as Methanobacterium. Biofertilisers include Rhizobium, Azotobacter, Azospirillum, mycorrhiza (Glomus) and cyanobacteria (Anabaena, Nostoc)."
+      ]
+    },
+    {
+      "name": "Biotechnology: Principles and Applications",
+      "points": [
+        "Restriction endonucleases cut DNA at specific palindromic sequences. EcoRI cuts between G and A of 5'-GAATTC-3' and leaves sticky ends. The first restriction endonuclease isolated was Hind II. DNA ligase joins fragments.",
+        "Cloning vector features: origin of replication (ori), selectable marker and cloning sites. pBR322 has ampicillin and tetracycline resistance genes. Insertional inactivation of lacZ gives blue-white screening: recombinants are white.",
+        "Gel electrophoresis separates DNA by size on agarose; DNA is negatively charged and moves to the anode, smaller fragments moving farther. Bands are seen with ethidium bromide under UV light.",
+        "PCR steps: denaturation, primer annealing and extension, using thermostable Taq polymerase from Thermus aquaticus. After n cycles one DNA molecule gives 2ⁿ copies.",
+        "Gene transfer methods: Agrobacterium tumefaciens Ti plasmid for plants, microinjection, biolistics (gene gun) and heat shock of competent cells with CaCl2.",
+        "Bt cotton carries cry genes from Bacillus thuringiensis: cryIAc and cryIIAb control cotton bollworms, cryIAb controls the corn borer. The inactive protoxin is activated by the alkaline pH of the insect gut.",
+        "RNA interference was used to protect tobacco from the nematode Meloidogyne incognita. Golden rice is enriched in beta-carotene (provitamin A).",
+        "Human insulin by rDNA technology (Eli Lilly, 1983): A and B chains made separately and joined by disulphide bonds. The first gene therapy (1990) was for ADA deficiency. Rosie was the first transgenic cow, producing milk with human alpha-lactalbumin."
+      ]
+    },
+    {
+      "name": "Ecology and Environment",
+      "points": [
+        "Population growth: exponential dN/dt = rN gives a J-shaped curve; logistic dN/dt = rN(K − N)/K gives a sigmoid curve, where K is the carrying capacity.",
+        "Population interactions: mutualism (+,+), competition (−,−), predation and parasitism (+,−), commensalism (+,0), amensalism (−,0). Gause's competitive exclusion principle: two species competing for the same limiting resource cannot coexist indefinitely.",
+        "GPP is the rate of production of organic matter by photosynthesis; NPP = GPP − respiration. Only about 10% of energy passes to the next trophic level (Lindeman's 10% law).",
+        "The pyramid of energy is always upright. The pyramid of biomass in the sea is inverted; the pyramid of numbers is inverted for a tree ecosystem.",
+        "Decomposition steps: fragmentation, leaching, catabolism, humification and mineralisation. It is faster in warm, moist conditions and for detritus rich in nitrogen and sugars; slower for detritus rich in lignin and chitin.",
+        "Biodiversity is highest in the tropics. Species-area relationship (Humboldt): log S = log C + Z log A; Z is 0.1 to 0.2 for small areas and 0.6 to 1.2 for whole continents.",
+        "Causes of biodiversity loss ('the evil quartet'): habitat loss and fragmentation, over-exploitation, alien species invasion (Nile perch, Parthenium, Lantana, water hyacinth) and co-extinction.",
+        "In situ conservation: national parks, wildlife sanctuaries, biosphere reserves, sacred groves and biodiversity hotspots (NCERT lists three covering India: Western Ghats-Sri Lanka, Indo-Burma and Himalaya). Ex situ: zoos, botanical gardens, seed banks and cryopreservation."
+      ]
+    }
+  ],
+  "playlists": [],
+  "resources": [
+    {
+      "title": "NCERT Biology textbooks (Classes 11 and 12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free chapter-wise PDFs of the Class 11 and 12 Biology textbooks, the primary source for NEET Biology. NCERT Exemplar problems are on the same site."
+    },
+    {
+      "title": "NEET (UG) official website",
+      "url": "https://neet.nta.nic.in/",
+      "source": "NTA",
+      "type": "official",
+      "note": "Information bulletin and syllabus notice; check which chapters are in the current syllabus."
+    },
+    {
+      "title": "National Medical Commission",
+      "url": "https://www.nmc.org.in/",
+      "source": "NMC",
+      "type": "syllabus",
+      "note": "NMC notifies the NEET UG syllabus for Physics, Chemistry and Biology."
+    },
+    {
+      "title": "NCERT Exemplar Problems (chapter-wise PDFs)",
+      "url": "https://ncert.nic.in/exemplar-problems.php?ln=en",
+      "source": "NCERT",
+      "type": "pdf",
+      "note": "Pick the class and subject, then download each chapter. Good for harder practice than the textbook exercises."
+    }
+  ],
+  "questions": [
+    {
+      "q": "Which of the following groups lacks a cell wall and includes the smallest known living cells?",
+      "options": [
+        "Cyanobacteria",
+        "Archaebacteria",
+        "Diatoms",
+        "Mycoplasma"
+      ],
+      "answer": 3,
+      "explanation": "Mycoplasma completely lack a cell wall, are the smallest living cells known and can survive without oxygen.",
+      "topic": "Diversity in the Living World"
+    },
+    {
+      "q": "A water vascular system is a characteristic feature of which phylum?",
+      "options": [
+        "Mollusca",
+        "Arthropoda",
+        "Echinodermata",
+        "Annelida"
+      ],
+      "answer": 2,
+      "explanation": "Echinoderms such as starfish have a water vascular system that helps in locomotion, food capture and respiration.",
+      "topic": "Diversity in the Living World"
+    },
+    {
+      "q": "Vascular bundles that are conjoint, closed and scattered in the ground tissue are found in the:",
+      "options": [
+        "Monocot stem",
+        "Dicot stem",
+        "Dicot root",
+        "Monocot root"
+      ],
+      "answer": 0,
+      "explanation": "Monocot stems have scattered, conjoint, closed bundles (no cambium). Dicot stem bundles form a ring and are open; roots have radial bundles.",
+      "topic": "Structural Organisation in Plants and Animals"
+    },
+    {
+      "q": "Which cell organelle is NOT a part of the endomembrane system?",
+      "options": [
+        "Golgi complex",
+        "Lysosome",
+        "Endoplasmic reticulum",
+        "Mitochondrion"
+      ],
+      "answer": 3,
+      "explanation": "The endomembrane system includes the ER, Golgi complex, lysosomes and vacuoles. Mitochondria, chloroplasts and peroxisomes work independently of it.",
+      "topic": "Cell: Structure, Biomolecules and Division"
+    },
+    {
+      "q": "Crossing over between non-sister chromatids of homologous chromosomes takes place during:",
+      "options": [
+        "Leptotene",
+        "Zygotene",
+        "Pachytene",
+        "Diakinesis"
+      ],
+      "answer": 2,
+      "explanation": "Synapsis occurs in zygotene, crossing over (with recombinase) in pachytene, and chiasmata become visible in diplotene.",
+      "topic": "Cell: Structure, Biomolecules and Division"
+    },
+    {
+      "q": "The primary CO2 acceptor in the mesophyll cells of a C4 plant is:",
+      "options": [
+        "Ribulose-1,5-bisphosphate",
+        "3-Phosphoglyceric acid",
+        "Oxaloacetic acid",
+        "Phosphoenolpyruvate"
+      ],
+      "answer": 3,
+      "explanation": "In C4 plants PEP (3C) accepts CO2 in mesophyll cells via PEP carboxylase, forming oxaloacetic acid (4C). RuBP is the acceptor in the Calvin cycle.",
+      "topic": "Plant Physiology"
+    },
+    {
+      "q": "How many ATP and NADPH molecules are needed to synthesise one molecule of glucose through the Calvin cycle?",
+      "options": [
+        "12 ATP and 18 NADPH",
+        "18 ATP and 12 NADPH",
+        "30 ATP and 12 NADPH",
+        "6 ATP and 6 NADPH"
+      ],
+      "answer": 1,
+      "explanation": "Each CO2 fixed needs 3 ATP and 2 NADPH; six turns for one glucose need 18 ATP and 12 NADPH. (30 ATP is the cost in C4 plants.)",
+      "topic": "Plant Physiology"
+    },
+    {
+      "q": "In a normal ECG, the QRS complex represents:",
+      "options": [
+        "Ventricular depolarisation",
+        "Atrial depolarisation",
+        "Ventricular repolarisation",
+        "Atrial repolarisation"
+      ],
+      "answer": 0,
+      "explanation": "The P wave is atrial depolarisation, the QRS complex is ventricular depolarisation (start of ventricular systole) and the T wave is ventricular repolarisation.",
+      "topic": "Human Physiology I: Breathing, Circulation and Excretion"
+    },
+    {
+      "q": "The largest share of carbon dioxide in human blood is transported as:",
+      "options": [
+        "Carbaminohaemoglobin",
+        "Dissolved gas in plasma",
+        "Bicarbonate ions",
+        "Carboxyhaemoglobin"
+      ],
+      "answer": 2,
+      "explanation": "About 70% of CO2 is carried as bicarbonate, 20 to 25% as carbaminohaemoglobin and about 7% dissolved in plasma.",
+      "topic": "Human Physiology I: Breathing, Circulation and Excretion"
+    },
+    {
+      "q": "During contraction of a skeletal muscle fibre, which of the following does NOT shorten?",
+      "options": [
+        "A band",
+        "I band",
+        "H zone",
+        "Sarcomere"
+      ],
+      "answer": 0,
+      "explanation": "In the sliding filament model the thin filaments slide over the thick ones: the I band, H zone and sarcomere shorten, but the A band (length of the myosin filament) is unchanged.",
+      "topic": "Human Physiology II: Movement, Neural and Chemical Coordination"
+    },
+    {
+      "q": "A typical angiosperm embryo sac at maturity is:",
+      "options": [
+        "8-celled and 7-nucleate",
+        "7-celled and 7-nucleate",
+        "7-celled and 8-nucleate",
+        "8-celled and 8-nucleate"
+      ],
+      "answer": 2,
+      "explanation": "The Polygonum-type embryo sac has 3 antipodals, 2 synergids, 1 egg and a central cell with 2 polar nuclei: 7 cells, 8 nuclei.",
+      "topic": "Reproduction in Plants and Humans"
+    },
+    {
+      "q": "A colour-blind man marries a woman with normal vision whose father was colour-blind. What is the probability that their son is colour-blind?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "100%"
+      ],
+      "answer": 2,
+      "explanation": "Colour blindness is X-linked recessive. The woman is a carrier (X^C X^c) because her father was colour-blind. A son gets his X from the mother, so the chance is 50%.",
+      "topic": "Genetics: Principles of Inheritance"
+    },
+    {
+      "q": "If a double-stranded DNA molecule has 20% adenine, the percentage of cytosine is:",
+      "options": [
+        "20%",
+        "40%",
+        "60%",
+        "30%"
+      ],
+      "answer": 3,
+      "explanation": "By Chargaff's rule A = T = 20%, so A + T = 40% and G + C = 60%; cytosine is 30%.",
+      "topic": "Molecular Basis of Inheritance and Evolution"
+    },
+    {
+      "q": "Which enzyme is used for the extension step in the polymerase chain reaction?",
+      "options": [
+        "Taq polymerase",
+        "DNA ligase",
+        "EcoRI",
+        "Reverse transcriptase"
+      ],
+      "answer": 0,
+      "explanation": "Taq polymerase from Thermus aquaticus is thermostable, so it survives the high-temperature denaturation step and extends the primers.",
+      "topic": "Biotechnology: Principles and Applications"
+    },
+    {
+      "q": "Which of the following ecological pyramids can never be inverted?",
+      "options": [
+        "Pyramid of numbers",
+        "Pyramid of biomass",
+        "Pyramid of energy",
+        "Both pyramid of numbers and pyramid of biomass"
+      ],
+      "answer": 2,
+      "explanation": "Energy is lost as heat at every trophic level, so the pyramid of energy is always upright. Numbers (tree ecosystem) and biomass (sea) can be inverted.",
+      "topic": "Ecology and Environment"
+    }
+  ]
+}

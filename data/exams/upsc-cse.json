@@ -1,0 +1,270 @@
+{
+  "slug": "upsc-cse",
+  "number": 1,
+  "name": "UPSC Civil Services (CSE)",
+  "fullName": "Civil Services Examination",
+  "category": "civil-services",
+  "conductingBody": "Union Public Service Commission (UPSC)",
+  "officialSite": "https://upsc.gov.in/",
+  "overview": "The Civil Services Examination is the common recruitment exam for the IAS, IPS, IFS and about twenty other Group A and Group B central services. It has three stages: an objective preliminary exam, a nine-paper written main exam and a personality test. Rank and service preference decide the service and cadre allotted.",
+  "frequency": "Once a year. The notification usually comes early in the year, the preliminary exam is held around late May or June and the main exam in the following months; exact dates are in UPSC's annual calendar.",
+  "mode": "Offline: Prelims on OMR sheets, Mains as pen-and-paper descriptive papers, followed by an in-person interview in New Delhi.",
+  "eligibility": {
+    "education": "Bachelor's degree in any discipline from a recognised university. Final-year students can sit the Prelims but must show proof of passing when applying for the Mains.",
+    "age": "21 to 32 years on 1 August of the exam year for general candidates, with relaxation of 3 years for OBC, 5 years for SC/ST and further relaxation for PwBD and ex-servicemen as per the notification.",
+    "other": "Attempts: 6 for General and EWS, 9 for OBC, no cap for SC/ST up to the age limit; PwBD candidates in the General, EWS and OBC categories get 9. Appearing in any one paper of the Prelims counts as an attempt. Nationality conditions differ for IAS/IPS/IFS and other services."
+  },
+  "stages": [
+    "Preliminary Examination: two objective papers (screening only, marks not counted in merit)",
+    "Main Examination: nine descriptive papers, of which seven count for merit (1750 marks)",
+    "Personality Test / Interview (275 marks)",
+    "Final merit out of 2025 marks, then service and cadre allocation, followed by medical examination"
+  ],
+  "pattern": [
+    {
+      "name": "Prelims Paper I: General Studies",
+      "sections": "Current events, history and national movement, geography, polity and governance, economic and social development, environment and ecology, general science. This paper alone decides the Prelims cut-off.",
+      "questions": "100",
+      "marks": "200",
+      "duration": "2 hours",
+      "negativeMarking": "One-third of the marks for the question (0.66) deducted per wrong answer"
+    },
+    {
+      "name": "Prelims Paper II: CSAT",
+      "sections": "Comprehension, logical reasoning, decision making, general mental ability, basic numeracy and data interpretation (Class 10 level). Qualifying: 33% required.",
+      "questions": "80",
+      "marks": "200",
+      "duration": "2 hours",
+      "negativeMarking": "One-third of the marks for the question (0.83) deducted per wrong answer"
+    },
+    {
+      "name": "Mains Paper A and Paper B: Language papers (qualifying)",
+      "sections": "Paper A: one Indian language from the Eighth Schedule list; Paper B: English. Both of matriculation standard, 25% needed in each, marks not counted. Paper A is not compulsory for candidates from certain north-eastern states and Sikkim, as listed in the notification.",
+      "questions": "Descriptive",
+      "marks": "300 each",
+      "duration": "3 hours each",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Mains Paper I: Essay",
+      "sections": "Essays on multiple topics, usually two essays from two sections.",
+      "questions": "Descriptive",
+      "marks": "250",
+      "duration": "3 hours",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Mains Papers II-V: General Studies I, II, III and IV",
+      "sections": "GS I: Indian heritage and culture, history, geography of the world and society. GS II: governance, constitution, polity, social justice, international relations. GS III: technology, economic development, biodiversity, environment, security, disaster management. GS IV: ethics, integrity and aptitude.",
+      "questions": "Descriptive (typically 20 questions in GS I-III)",
+      "marks": "250 each (1000)",
+      "duration": "3 hours each",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Mains Papers VI-VII: Optional Subject Papers 1 and 2",
+      "sections": "One optional subject chosen from the list in the notification (subjects such as History, Geography, Public Administration, Sociology, PSIR, Anthropology, sciences, engineering, medical science and literature of a language).",
+      "questions": "Descriptive",
+      "marks": "250 each (500)",
+      "duration": "3 hours each",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Personality Test",
+      "sections": "Interview by a UPSC board assessing mental alertness, judgment, balance, leadership and integrity. Can be taken in English or the Indian language chosen.",
+      "marks": "275"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "History of India and Indian National Movement / GS I: Indian Heritage and Culture, History",
+      "subject": "indian-history",
+      "topics": [
+        "Ancient India: Indus Valley, Vedic age, Mauryas, Guptas",
+        "Medieval India: Delhi Sultanate, Mughals, Bhakti and Sufi movements",
+        "Modern India: British expansion, economic impact, 1857 revolt",
+        "Freedom struggle: Congress phases, Gandhian movements, revolutionaries",
+        "Social and religious reform movements",
+        "Indian art, architecture, literature and culture",
+        "Post-independence consolidation and reorganisation of states",
+        "World history from the 18th century: industrial revolution, world wars, colonisation and decolonisation (Mains)"
+      ]
+    },
+    {
+      "section": "Indian and World Geography / GS I: Geography and Society",
+      "subject": "geography",
+      "topics": [
+        "Physical geography: geomorphology, climatology, oceanography",
+        "Physiography, drainage and climate of India",
+        "Soils, natural vegetation and wildlife",
+        "Agriculture, irrigation and cropping patterns",
+        "Minerals, energy resources and industries",
+        "Population, urbanisation and migration",
+        "World geography: continents, resources and important locations",
+        "Indian society: diversity, role of women, population issues, globalisation, communalism, regionalism, secularism (Mains)"
+      ]
+    },
+    {
+      "section": "Indian Polity and Governance / GS II",
+      "subject": "indian-polity",
+      "topics": [
+        "Making of the Constitution, Preamble and salient features",
+        "Fundamental Rights, Directive Principles and Fundamental Duties",
+        "Union and state executive, Parliament and state legislatures",
+        "Judiciary, judicial review and important judgments",
+        "Centre-state relations, federalism and emergency provisions",
+        "Constitutional and statutory bodies",
+        "Panchayati Raj and urban local bodies (73rd and 74th Amendments)",
+        "Governance, public policy, RTI and citizen charters",
+        "International relations: neighbourhood, bilateral and global groupings, Indian diaspora (Mains)"
+      ]
+    },
+    {
+      "section": "Economic and Social Development / GS III: Economy",
+      "subject": "indian-economy",
+      "topics": [
+        "National income, growth and development indicators",
+        "Planning, NITI Aayog and economic reforms since 1991",
+        "Public finance: budget, taxation, GST, fiscal policy",
+        "Money, banking, RBI and monetary policy, inflation",
+        "Agriculture, industry, services and infrastructure",
+        "Poverty, unemployment, inclusion and welfare schemes",
+        "External sector: trade, balance of payments, international institutions",
+        "Land reforms, food processing, PDS, subsidies and investment models (Mains)"
+      ]
+    },
+    {
+      "section": "Environment, Science and Technology, Security / GS III",
+      "subject": "environment",
+      "topics": [
+        "Ecology, biodiversity and conservation; protected areas",
+        "Climate change, environmental pollution and impact assessment",
+        "General science and developments in science and technology",
+        "Space, IT, computers, robotics, nanotechnology, biotechnology, IPR",
+        "Disaster and disaster management",
+        "Internal security: extremism, cyber security, money laundering",
+        "Border management, organised crime and terrorism linkages",
+        "Security forces and agencies and their mandate"
+      ]
+    },
+    {
+      "section": "GS IV: Ethics, Integrity and Aptitude",
+      "topics": [
+        "Ethics and human interface: determinants and consequences of ethics",
+        "Attitude, aptitude and foundational values for civil service",
+        "Emotional intelligence",
+        "Contributions of moral thinkers and philosophers",
+        "Public service values, ethics in public administration",
+        "Probity in governance, transparency, codes of conduct",
+        "Case studies on the above"
+      ]
+    },
+    {
+      "section": "Prelims Paper II: CSAT",
+      "subject": "reasoning",
+      "topics": [
+        "Comprehension and interpersonal/communication skills",
+        "Logical reasoning and analytical ability",
+        "Decision making and problem solving",
+        "General mental ability",
+        "Basic numeracy: numbers, percentages, ratio, averages (Class 10 level)",
+        "Data interpretation: charts, graphs, tables, data sufficiency"
+      ]
+    },
+    {
+      "section": "Current Events of National and International Importance",
+      "subject": "general-awareness",
+      "topics": [
+        "National and international current events",
+        "Government schemes, policies and reports",
+        "Awards, appointments, sports and important days",
+        "Science, environment and economy in the news",
+        "India's foreign relations, groupings and summits"
+      ]
+    }
+  ],
+  "subjects": [
+    "indian-polity",
+    "indian-history",
+    "geography",
+    "indian-economy",
+    "general-science",
+    "environment",
+    "general-awareness",
+    "reasoning",
+    "quantitative-aptitude",
+    "english"
+  ],
+  "resources": [
+    {
+      "title": "UPSC official website",
+      "url": "https://upsc.gov.in/",
+      "source": "UPSC",
+      "type": "official",
+      "note": "Notifications, annual exam calendar, results, cut-offs and marks. The syllabus is printed in full in each year's Civil Services notification."
+    },
+    {
+      "title": "UPSC previous year question papers",
+      "url": "https://upsc.gov.in/examinations/previous-question-papers",
+      "source": "UPSC",
+      "type": "previous-papers",
+      "note": "Official question papers of all UPSC examinations, filterable by year and exam."
+    },
+    {
+      "title": "UPSC previous papers archive",
+      "url": "https://upsc.gov.in/examinations/previous-question-papers/archives",
+      "source": "UPSC",
+      "type": "previous-papers",
+      "note": "Older years' papers."
+    },
+    {
+      "title": "NCERT textbooks (Classes 6-12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs of the history, geography, polity, economics and science textbooks that form the base for General Studies."
+    },
+    {
+      "title": "Press Information Bureau",
+      "url": "https://www.pib.gov.in/",
+      "source": "Government of India",
+      "type": "website",
+      "note": "Official press releases on schemes, policies and reports; a primary source for current affairs."
+    },
+    {
+      "title": "Union Budget and Economic Survey",
+      "url": "https://www.indiabudget.gov.in/",
+      "source": "Ministry of Finance",
+      "type": "pdf",
+      "note": "Budget documents and the Economic Survey for the economy portions."
+    },
+    {
+      "title": "IGNOU eGyanKosh",
+      "url": "https://egyankosh.ac.in/",
+      "source": "IGNOU",
+      "type": "notes",
+      "note": "Free IGNOU course material; useful for history, polity, public administration, economics and optional subjects."
+    }
+  ],
+  "samplePapers": [
+    {
+      "title": "UPSC previous year question papers",
+      "url": "https://upsc.gov.in/examinations/previous-question-papers",
+      "source": "UPSC",
+      "type": "previous-papers",
+      "note": "Official question papers of all UPSC examinations, filterable by year and exam."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "Read the syllabus in the notification line by line and keep it next to you; every Mains question maps to a phrase in it.",
+    "Start with NCERT textbooks for history, geography, polity, economics and science before moving to one standard reference per subject. Limit sources and revise them several times.",
+    "Solve the last 10 years of official Prelims papers and analyse the options, not just the answers. Take CSAT seriously if you are weak in maths or comprehension: it is qualifying but candidates do fail it.",
+    "Begin answer writing early. Practise finishing 20 questions in 3 hours within the word limits, since leaving questions unattempted costs more than imperfect answers.",
+    "Choose the optional on the basis of interest, overlap with GS and availability of material, then look at its past papers before committing. It is worth 500 of the 1750 merit marks.",
+    "Follow one newspaper and one monthly compilation for current affairs, and link news items to syllabus topics rather than memorising events."
+  ],
+  "lastVerified": "2026-12-16"
+}

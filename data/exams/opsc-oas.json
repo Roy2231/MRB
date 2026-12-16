@@ -1,0 +1,247 @@
+{
+  "slug": "opsc-oas",
+  "number": 5,
+  "name": "OPSC Odisha Civil Services (OAS)",
+  "fullName": "Odisha Civil Services Examination",
+  "category": "civil-services",
+  "conductingBody": "Odisha Public Service Commission (OPSC)",
+  "officialSite": "https://www.opsc.gov.in/",
+  "overview": "The Odisha Civil Services Examination recruits to the Odisha Administrative Service, Odisha Police Service, Odisha Finance Service and other Group A and Group B state services. It follows the UPSC model closely: two-paper objective Prelims, descriptive Mains and a personality test.",
+  "frequency": "Normally once a year, though notification and exam dates have been irregular. Check the OPSC website for the current cycle's schedule.",
+  "mode": "Offline: OMR-based Prelims, pen-and-paper descriptive Mains, in-person personality test at Cuttack.",
+  "eligibility": {
+    "education": "Bachelor's degree in any discipline from a recognised university.",
+    "age": "Minimum 21 years. The upper limit under the rules is 32, but recent notifications have applied a higher limit (38 was used in recent cycles); confirm in the current advertisement. Relaxation of 5 years for SC/ST/SEBC/women and more for PwD candidates.",
+    "other": "Must be able to read, write and speak Odia and have passed Odia at the level specified in the advertisement (for example as a language subject in the High School Certificate exam). Attempt limits apply by category; see the advertisement."
+  },
+  "stages": [
+    "Preliminary Examination: two objective papers (screening)",
+    "Main Examination: descriptive papers (1750 marks counted for merit under the revised scheme)",
+    "Personality Test (250 marks)",
+    "Final merit on Mains plus Personality Test marks"
+  ],
+  "pattern": [
+    {
+      "name": "Prelims Paper I: General Studies",
+      "sections": "Current events, history of India and the national movement, geography, polity and governance, economic and social development, environment, general science, with questions on Odisha.",
+      "questions": "100",
+      "marks": "200",
+      "duration": "2 hours",
+      "negativeMarking": "One-third of the marks for the question deducted per wrong answer"
+    },
+    {
+      "name": "Prelims Paper II: General Studies II (aptitude, qualifying)",
+      "sections": "Comprehension, logical reasoning, decision making, general mental ability, basic numeracy and data interpretation, English comprehension. Minimum 33% needed.",
+      "questions": "80",
+      "marks": "200",
+      "duration": "2 hours",
+      "negativeMarking": "One-third of the marks for the question deducted per wrong answer"
+    },
+    {
+      "name": "Mains: Odia Language and English (qualifying)",
+      "sections": "Two language papers of qualifying nature under the revised scheme; marks are not counted for ranking.",
+      "questions": "Descriptive",
+      "marks": "250 each",
+      "duration": "3 hours each",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Mains: Essay",
+      "sections": "Essay paper.",
+      "questions": "Descriptive",
+      "marks": "250",
+      "duration": "3 hours",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Mains: General Studies I to IV",
+      "sections": "GS I: history, culture, geography and society. GS II: polity, governance, social justice, international relations. GS III: economy, technology, environment, security, disaster management. GS IV: ethics, integrity and aptitude. Odisha-specific content is included across the papers.",
+      "questions": "Descriptive",
+      "marks": "250 each (1000)",
+      "duration": "3 hours each",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Mains: Optional Subject Papers 1 and 2",
+      "sections": "One optional subject from the list in the advertisement, two papers.",
+      "questions": "Descriptive",
+      "marks": "250 each (500)",
+      "duration": "3 hours each",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Personality Test",
+      "sections": "Interview by the commission's board.",
+      "marks": "250"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "History and Culture (Prelims GS I / Mains GS I)",
+      "subject": "indian-history",
+      "topics": [
+        "Ancient India: Indus Valley, Vedic age, Mauryas, Guptas",
+        "Medieval India: Delhi Sultanate, Mughals, Bhakti and Sufi movements",
+        "Modern India: British expansion, economic impact, 1857 revolt",
+        "Freedom struggle: Congress phases, Gandhian movements, revolutionaries",
+        "Social and religious reform movements",
+        "Indian art, architecture, literature and culture",
+        "Post-independence consolidation and reorganisation of states",
+        "History of Odisha: Kalinga, Kharavela, Ganga and Gajapati rulers, Paika rebellion, formation of the state in 1936, Odia art and temple architecture"
+      ]
+    },
+    {
+      "section": "Geography (Prelims GS I / Mains GS I)",
+      "subject": "geography",
+      "topics": [
+        "Physical geography: geomorphology, climatology, oceanography",
+        "Physiography, drainage and climate of India",
+        "Soils, natural vegetation and wildlife",
+        "Agriculture, irrigation and cropping patterns",
+        "Minerals, energy resources and industries",
+        "Population, urbanisation and migration",
+        "World geography: continents, resources and important locations",
+        "Geography of Odisha: Mahanadi and other rivers, coast and cyclones, minerals, forests and tribal regions"
+      ]
+    },
+    {
+      "section": "Polity and Governance (Prelims GS I / Mains GS II)",
+      "subject": "indian-polity",
+      "topics": [
+        "Making of the Constitution, Preamble and salient features",
+        "Fundamental Rights, Directive Principles and Fundamental Duties",
+        "Union and state executive, Parliament and state legislatures",
+        "Judiciary, judicial review and important judgments",
+        "Centre-state relations, federalism and emergency provisions",
+        "Constitutional and statutory bodies",
+        "Panchayati Raj and urban local bodies (73rd and 74th Amendments)",
+        "Governance, public policy, RTI and citizen charters",
+        "Odisha administration, panchayati raj in Odisha and state welfare schemes"
+      ]
+    },
+    {
+      "section": "Economy and Development (Prelims GS I / Mains GS III)",
+      "subject": "indian-economy",
+      "topics": [
+        "National income, growth and development indicators",
+        "Planning, NITI Aayog and economic reforms since 1991",
+        "Public finance: budget, taxation, GST, fiscal policy",
+        "Money, banking, RBI and monetary policy, inflation",
+        "Agriculture, industry, services and infrastructure",
+        "Poverty, unemployment, inclusion and welfare schemes",
+        "External sector: trade, balance of payments, international institutions",
+        "Odisha economy: mining, agriculture, industry, state budget and Odisha Economic Survey"
+      ]
+    },
+    {
+      "section": "Science, Technology, Environment and Disaster Management (Mains GS III)",
+      "subject": "general-science",
+      "topics": [
+        "Everyday physics, chemistry and biology (school level)",
+        "Human health, nutrition and diseases",
+        "Space, defence, nuclear and information technology",
+        "Biotechnology, nanotechnology and emerging technologies",
+        "Ecology, ecosystems and biodiversity",
+        "Climate change, pollution and environmental laws and conventions",
+        "Disaster management",
+        "Cyclone and flood management in Odisha"
+      ]
+    },
+    {
+      "section": "Mains GS IV: Ethics, Integrity and Aptitude",
+      "topics": [
+        "Ethics and human interface: determinants and consequences of ethics",
+        "Attitude, aptitude and foundational values for civil service",
+        "Emotional intelligence",
+        "Contributions of moral thinkers and philosophers",
+        "Public service values, ethics in public administration",
+        "Probity in governance, transparency, codes of conduct",
+        "Case studies on the above"
+      ]
+    },
+    {
+      "section": "Prelims Paper II: General Studies II",
+      "subject": "reasoning",
+      "topics": [
+        "Comprehension and interpersonal/communication skills",
+        "Logical reasoning and analytical ability",
+        "Decision making and problem solving",
+        "General mental ability",
+        "Basic numeracy: numbers, percentages, ratio, averages (Class 10 level)",
+        "Data interpretation: charts, graphs, tables, data sufficiency"
+      ]
+    },
+    {
+      "section": "Odia Language and English (qualifying)",
+      "subject": "english",
+      "topics": [
+        "Comprehension of given passages",
+        "Precis writing",
+        "Short essay",
+        "Translation between English and Odia",
+        "Grammar and usage in Odia",
+        "Grammar and usage in English"
+      ]
+    }
+  ],
+  "subjects": [
+    "indian-polity",
+    "indian-history",
+    "geography",
+    "indian-economy",
+    "general-science",
+    "environment",
+    "general-awareness",
+    "reasoning",
+    "english"
+  ],
+  "resources": [
+    {
+      "title": "OPSC official website",
+      "url": "https://www.opsc.gov.in/",
+      "source": "OPSC",
+      "type": "official",
+      "note": "Advertisements, the scheme and syllabus annexed to each advertisement, admit cards, results and question papers where published."
+    },
+    {
+      "title": "NCERT textbooks (Classes 6-12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs of the history, geography, polity, economics and science textbooks that form the base for General Studies."
+    },
+    {
+      "title": "UPSC previous year question papers",
+      "url": "https://upsc.gov.in/examinations/previous-question-papers",
+      "source": "UPSC",
+      "type": "previous-papers",
+      "note": "UPSC Civil Services papers are good extra practice for the General Studies portions that overlap with state exams."
+    },
+    {
+      "title": "Press Information Bureau",
+      "url": "https://www.pib.gov.in/",
+      "source": "Government of India",
+      "type": "website",
+      "note": "Official press releases on schemes, policies and reports; a primary source for current affairs."
+    },
+    {
+      "title": "IGNOU eGyanKosh",
+      "url": "https://egyankosh.ac.in/",
+      "source": "IGNOU",
+      "type": "notes",
+      "note": "Free IGNOU course material; useful for history, polity, public administration, economics and optional subjects."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "The syllabus is nearly the same as UPSC Civil Services, so standard UPSC sources work. Add a separate notebook for Odisha history, geography, economy and schemes.",
+    "Read the latest Odisha Economic Survey and state budget highlights; Odisha-specific questions appear in both Prelims and Mains.",
+    "Paper II of the Prelims is qualifying at 33%, but practise it with timed sets if you are out of touch with maths.",
+    "The Odia language paper is qualifying, but failing it means the other papers are not evaluated. Practise writing Odia essays and precis by hand.",
+    "The mains scheme was revised a few cycles ago (language papers made qualifying, an essay paper and four GS papers). Older guides describe the earlier scheme, so always work from the current advertisement.",
+    "Schedules shift often. Keep your optional and GS answer-writing practice going between stages rather than waiting for dates."
+  ],
+  "lastVerified": "2026-12-16"
+}

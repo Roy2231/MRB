@@ -1,0 +1,227 @@
+{
+  "slug": "tspsc-group-1-2",
+  "number": 15,
+  "name": "TGPSC (TSPSC) Group 1 / Group 2",
+  "fullName": "Telangana Public Service Commission Group-I Services and Group-II Services Examinations",
+  "category": "civil-services",
+  "conductingBody": "Telangana Public Service Commission (TGPSC, formerly TSPSC)",
+  "officialSite": "https://www.tgpsc.gov.in/",
+  "overview": "TGPSC Group 1 recruits Deputy Collectors, Deputy Superintendents of Police, Commercial Tax Officers, Municipal Commissioners and similar posts in Telangana. Group 2 fills posts such as Deputy Tahsildar, Assistant Commercial Tax Officer, Sub-Registrar Grade II and Assistant Section Officer. Group 1 has an objective Prelims and a six-paper descriptive Mains; Group 2 is a single-stage exam of four objective papers. Neither has an interview under the current scheme.",
+  "frequency": "Held when the government notifies vacancies; not annual. The commission was renamed from TSPSC to TGPSC in 2024, so older material uses the TSPSC name.",
+  "mode": "Offline: OMR-based objective papers for Group 1 Prelims and Group 2; pen-and-paper descriptive Group 1 Mains.",
+  "eligibility": {
+    "education": "Bachelor's degree from a recognised university. A few posts need specific degrees or physical standards.",
+    "age": "Generally 18 to 46 years under recent notifications (the state raised the upper limit from 44), with lower limits for uniformed posts and relaxation of 5 years for SC/ST/BC/EWS and 10 years for PwD candidates. Confirm post-wise limits in the notification.",
+    "other": "Local candidature rules under the Telangana Presidential Order, 2018 apply to zonal and multi-zonal posts."
+  },
+  "stages": [
+    "Group 1: Preliminary Test (objective, screening)",
+    "Group 1: Main Examination with a qualifying General English paper and six merit papers (900 marks); no interview",
+    "Group 2: written examination of four objective papers (600 marks); no interview",
+    "Certificate verification"
+  ],
+  "pattern": [
+    {
+      "name": "Group 1 Preliminary Test: General Studies and Mental Ability",
+      "sections": "Current affairs, international relations, general science, environment and disaster management, economic and social development, geography, history and culture of India and Telangana, Constitution and polity, governance, Telangana state policies, social exclusion and inclusive policies, logical reasoning and data interpretation.",
+      "questions": "150",
+      "marks": "150",
+      "duration": "2 hours 30 minutes",
+      "negativeMarking": "None in recent notifications; confirm in the current one"
+    },
+    {
+      "name": "Group 1 Mains: General English (qualifying)",
+      "sections": "Class 10 standard: spotting errors, fill in the blanks, rearranging sentences, comprehension, precis and expansion, vocabulary and grammar.",
+      "questions": "Descriptive",
+      "marks": "150",
+      "duration": "3 hours",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Group 1 Mains Papers I-VI",
+      "sections": "Paper I: General Essay. Paper II: History, Culture and Geography. Paper III: Indian Society, Constitution and Governance. Paper IV: Economy and Development. Paper V: Science and Technology and Data Interpretation. Paper VI: Telangana Movement and State Formation.",
+      "questions": "Descriptive",
+      "marks": "150 each (900)",
+      "duration": "3 hours each",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Group 2: Papers I-IV",
+      "sections": "Paper I: General Studies and General Abilities. Paper II: History, Polity and Society. Paper III: Economy and Development. Paper IV: Telangana Movement and State Formation.",
+      "questions": "150 each",
+      "marks": "150 each (600)",
+      "duration": "2 hours 30 minutes each",
+      "negativeMarking": "As per notification"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "History and Culture of India and Telangana",
+      "subject": "indian-history",
+      "topics": [
+        "Ancient India: Indus Valley, Vedic age, Mauryas, Guptas",
+        "Medieval India: Delhi Sultanate, Mughals, Bhakti and Sufi movements",
+        "Modern India: British expansion, economic impact, 1857 revolt",
+        "Freedom struggle: Congress phases, Gandhian movements, revolutionaries",
+        "Social and religious reform movements",
+        "Indian art, architecture, literature and culture",
+        "Post-independence consolidation and reorganisation of states",
+        "Telangana: Satavahanas, Kakatiyas, Qutb Shahis, Asaf Jahi (Nizam) rule, socio-cultural awakening, Telangana armed struggle, heritage, arts and literature"
+      ]
+    },
+    {
+      "section": "Geography of India and Telangana",
+      "subject": "geography",
+      "topics": [
+        "Physical geography: geomorphology, climatology, oceanography",
+        "Physiography, drainage and climate of India",
+        "Soils, natural vegetation and wildlife",
+        "Agriculture, irrigation and cropping patterns",
+        "Minerals, energy resources and industries",
+        "Population, urbanisation and migration",
+        "World geography: continents, resources and important locations",
+        "Telangana: physical setting, Godavari and Krishna basins, irrigation projects, minerals, urbanisation of Hyderabad"
+      ]
+    },
+    {
+      "section": "Indian Society, Constitution and Governance",
+      "subject": "indian-polity",
+      "topics": [
+        "Making of the Constitution, Preamble and salient features",
+        "Fundamental Rights, Directive Principles and Fundamental Duties",
+        "Union and state executive, Parliament and state legislatures",
+        "Judiciary, judicial review and important judgments",
+        "Centre-state relations, federalism and emergency provisions",
+        "Constitutional and statutory bodies",
+        "Panchayati Raj and urban local bodies (73rd and 74th Amendments)",
+        "Governance, public policy, RTI and citizen charters",
+        "Social structure and issues, social movements, welfare policies; Telangana-specific social issues and state policies"
+      ]
+    },
+    {
+      "section": "Economy and Development",
+      "subject": "indian-economy",
+      "topics": [
+        "National income, growth and development indicators",
+        "Planning, NITI Aayog and economic reforms since 1991",
+        "Public finance: budget, taxation, GST, fiscal policy",
+        "Money, banking, RBI and monetary policy, inflation",
+        "Agriculture, industry, services and infrastructure",
+        "Poverty, unemployment, inclusion and welfare schemes",
+        "External sector: trade, balance of payments, international institutions",
+        "Telangana economy: land reforms, agriculture and allied sectors, industry and services, Telangana Socio Economic Outlook; development and environmental problems"
+      ]
+    },
+    {
+      "section": "Science and Technology and Data Interpretation",
+      "subject": "general-science",
+      "topics": [
+        "Role and impact of science and technology; national policy",
+        "Space programme, IT, energy and defence technology",
+        "Modern trends in life sciences: biotechnology, health, crop science",
+        "Ecosystems, biodiversity, pollution, climate change",
+        "Disaster management",
+        "Data interpretation: tabulation and graphical representation",
+        "Basic statistics: averages, dispersion, coefficient of variation",
+        "Problem solving and logical reasoning from data"
+      ]
+    },
+    {
+      "section": "Telangana Movement and State Formation",
+      "subject": "indian-history",
+      "topics": [
+        "The idea of Telangana (1948-1970): Hyderabad state, police action, Mulki rules",
+        "Formation of Andhra Pradesh in 1956 and the Gentlemen's Agreement",
+        "1969 Jai Telangana agitation and its aftermath",
+        "Mobilisational phase (1971-1990): Six Point Formula, Presidential Order of 1975",
+        "Towards formation of the state (1991-2014): political parties, JAC, mass movements",
+        "Sri Krishna Committee and the AP Reorganisation Act, 2014"
+      ]
+    },
+    {
+      "section": "General Studies and General Abilities / Mental Ability",
+      "subject": "reasoning",
+      "topics": [
+        "Logical reasoning and analytical ability",
+        "Number and letter series, coding-decoding",
+        "Basic numeracy and data interpretation",
+        "Basic English (Class 10 standard)",
+        "Policies of Telangana state",
+        "Society, culture, heritage, arts and literature of Telangana"
+      ]
+    },
+    {
+      "section": "Current Affairs: Regional, National and International",
+      "subject": "general-awareness",
+      "topics": [
+        "National and international current events",
+        "Government schemes, policies and reports",
+        "Awards, appointments, sports and important days",
+        "Science, environment and economy in the news",
+        "India's foreign relations, groupings and summits",
+        "International relations and events; Telangana government schemes"
+      ]
+    }
+  ],
+  "subjects": [
+    "indian-polity",
+    "indian-history",
+    "geography",
+    "indian-economy",
+    "general-science",
+    "environment",
+    "general-awareness",
+    "reasoning",
+    "quantitative-aptitude",
+    "english"
+  ],
+  "resources": [
+    {
+      "title": "TGPSC official website",
+      "url": "https://www.tgpsc.gov.in/",
+      "source": "TGPSC",
+      "type": "official",
+      "note": "Notifications with the scheme and syllabus, web notes, keys, results and previous question papers."
+    },
+    {
+      "title": "NCERT textbooks (Classes 6-12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs of the history, geography, polity, economics and science textbooks that form the base for General Studies."
+    },
+    {
+      "title": "UPSC previous year question papers",
+      "url": "https://upsc.gov.in/examinations/previous-question-papers",
+      "source": "UPSC",
+      "type": "previous-papers",
+      "note": "UPSC Civil Services papers are good extra practice for the General Studies portions that overlap with state exams."
+    },
+    {
+      "title": "Press Information Bureau",
+      "url": "https://www.pib.gov.in/",
+      "source": "Government of India",
+      "type": "website",
+      "note": "Official press releases on schemes, policies and reports; a primary source for current affairs."
+    },
+    {
+      "title": "Union Budget and Economic Survey",
+      "url": "https://www.indiabudget.gov.in/",
+      "source": "Ministry of Finance",
+      "type": "pdf",
+      "note": "Budget documents and the Economic Survey for the economy portions."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "'Telangana Movement and State Formation' is a full paper in both Group 1 Mains and Group 2. Prepare it from the three phases set out in the syllabus and from Telugu Akademi material.",
+    "Group 2 is decided entirely by 600 objective marks with no interview. Accuracy across four 150-question papers matters more than depth in any one area.",
+    "Read the latest Telangana Socio Economic Outlook and state budget for the economy paper; state-specific figures are asked directly.",
+    "For Group 1 Mains, each paper has three sections with internal choice. Practise writing 1,000-word essays and structured 200-250 word answers by hand.",
+    "The data interpretation section in Group 1 Paper V is scoring. Practise calculation-based questions with full working.",
+    "Recruitment timelines in Telangana have seen cancellations and court cases. Keep preparing from the official syllabus and rely on the commission's web notes for dates."
+  ],
+  "lastVerified": "2026-12-16"
+}

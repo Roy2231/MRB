@@ -1,0 +1,127 @@
+{
+  "slug": "neet-mds",
+  "number": 33,
+  "name": "NEET MDS",
+  "fullName": "National Eligibility cum Entrance Test (Master of Dental Surgery)",
+  "category": "medical",
+  "conductingBody": "National Board of Examinations in Medical Sciences (NBEMS)",
+  "officialSite": "https://natboard.edu.in/",
+  "overview": "NEET MDS is the single entrance exam for Master of Dental Surgery (MDS) seats in government, private and deemed dental colleges in India, except the MDS seats filled through INI-CET. The rank is used for 50% All India Quota counselling by the Medical Counselling Committee and for state counselling.",
+  "frequency": "Once a year. NEET MDS 2026 was held on 2 May 2026 (as reported); the month has varied between January and May in recent years.",
+  "mode": "Computer-based test, English only.",
+  "eligibility": {
+    "education": "BDS degree from a dental college recognised by the Dental Council of India, with provisional or permanent registration with a State Dental Council. The 12-month compulsory rotating internship must be completed by the cut-off date in the bulletin.",
+    "age": "No upper age limit.",
+    "other": "The internship completion cut-off date is fixed each year and has been extended in some years; check the bulletin."
+  },
+  "stages": [
+    "Computer-based examination",
+    "Result with NEET MDS rank and category-wise qualifying percentile",
+    "All India Quota (50%), deemed and central university counselling by MCC",
+    "State quota counselling by state authorities",
+    "Reporting at the allotted college"
+  ],
+  "pattern": [
+    {
+      "name": "Part A",
+      "sections": "Basic and para-clinical subjects: General Anatomy, General Human Physiology and Biochemistry, Dental Anatomy, Embryology and Histology, General Pathology and Microbiology, General and Dental Pharmacology, General Medicine, General Surgery. Time-bound: you cannot move to Part B early or return to Part A.",
+      "questions": "100",
+      "marks": "400",
+      "duration": "75 minutes",
+      "negativeMarking": "+4 for a correct answer, -1 for a wrong answer"
+    },
+    {
+      "name": "Part B",
+      "sections": "Clinical dental subjects: Oral Pathology, Oral Medicine and Radiology, Pedodontics, Orthodontics, Periodontology, Prosthodontics, Conservative Dentistry and Endodontics, Oral and Maxillofacial Surgery, Public Health Dentistry, Dental Materials.",
+      "questions": "140",
+      "marks": "560",
+      "duration": "105 minutes",
+      "negativeMarking": "+4 for a correct answer, -1 for a wrong answer"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Part A: Basic sciences",
+      "topics": [
+        "General Anatomy including embryology and histology",
+        "General Human Physiology",
+        "Biochemistry",
+        "Dental Anatomy, Embryology and Oral Histology",
+        "General Pathology",
+        "Microbiology"
+      ]
+    },
+    {
+      "section": "Part A: Pharmacology, Medicine and Surgery",
+      "topics": [
+        "General and Dental Pharmacology and Therapeutics",
+        "General Medicine",
+        "General Surgery",
+        "Medical emergencies in dental practice",
+        "Local and general anaesthesia basics"
+      ]
+    },
+    {
+      "section": "Part B: Diagnostic and preventive subjects",
+      "topics": [
+        "Oral Pathology and Oral Microbiology",
+        "Oral Medicine and Radiology",
+        "Public Health Dentistry",
+        "Pedodontics and Preventive Dentistry",
+        "Dental Materials"
+      ]
+    },
+    {
+      "section": "Part B: Restorative and surgical subjects",
+      "topics": [
+        "Conservative Dentistry and Endodontics",
+        "Prosthodontics and Crown and Bridge",
+        "Periodontology",
+        "Orthodontics and Dentofacial Orthopaedics",
+        "Oral and Maxillofacial Surgery"
+      ]
+    }
+  ],
+  "subjects": [],
+  "resources": [
+    {
+      "title": "NBEMS official website",
+      "url": "https://natboard.edu.in/",
+      "source": "NBEMS",
+      "type": "official",
+      "note": "NEET MDS information bulletin, application, admit card and result. The bulletin lists the subject-wise question distribution."
+    },
+    {
+      "title": "Medical Counselling Committee (MCC)",
+      "url": "https://mcc.nic.in/",
+      "source": "MCC, DGHS",
+      "type": "official",
+      "note": "All India Quota MDS counselling schedule and allotments."
+    },
+    {
+      "title": "Dental Council of India",
+      "url": "https://dciindia.gov.in/",
+      "source": "DCI",
+      "type": "syllabus",
+      "note": "BDS course regulations, which define the syllabus tested in NEET MDS."
+    },
+    {
+      "title": "NEET MDS exam pattern summary",
+      "url": "https://medicine.careers360.com/articles/neet-mds-exam-pattern",
+      "source": "Careers360",
+      "type": "website",
+      "note": "Free explainer of Part A and Part B, timing and marking; cross-check with the bulletin."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "Plan time by part: Part A gives 45 seconds a question and Part B the same, with no carry-over. Practise mocks split into 75 and 105 minute blocks.",
+    "Part B carries 140 of the 240 questions, so clinical dental subjects deserve the larger share of revision time. Oral Pathology, Conservative Dentistry, Prosthodontics and Oral Surgery are consistently heavy.",
+    "Do not ignore Dental Materials and Dental Anatomy: they are short subjects with direct, repeatable questions.",
+    "Revise from standard BDS textbooks and your own short notes, and solve recall-based papers of the last five years subject-wise before taking full mocks.",
+    "Practise image-based questions (radiographs, histopathology slides, instruments and casts), which form a regular part of the paper."
+  ],
+  "lastVerified": "2026-12-16"
+}

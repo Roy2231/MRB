@@ -1,0 +1,196 @@
+{
+  "slug": "aiims-nursing",
+  "number": 37,
+  "name": "AIIMS Nursing / Paramedical Entrance",
+  "fullName": "AIIMS B.Sc. (Hons.) Nursing, B.Sc. Nursing (Post-Basic), B.Sc. Paramedical and M.Sc. Nursing Entrance Examinations",
+  "category": "medical",
+  "conductingBody": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+  "officialSite": "https://www.aiimsexams.ac.in/",
+  "overview": "AIIMS New Delhi holds separate entrance tests for B.Sc. (Hons.) Nursing, B.Sc. Nursing (Post-Basic), B.Sc. paramedical courses (such as medical technology in radiography, optometry, operation theatre technology and medical laboratory technology) and M.Sc. Nursing at AIIMS New Delhi and the other AIIMS. Admission is by rank in the test followed by online seat allocation.",
+  "frequency": "Once a year, usually in June, with registration opening in the first half of the year. The 2026 B.Sc. Nursing (Hons.) exam was reported for late June 2026.",
+  "mode": "Computer-based test. Sources differ on whether the paper is in English only or in English and Hindi; check the prospectus.",
+  "eligibility": {
+    "education": "B.Sc. (Hons.) Nursing: Class 12 with English, Physics, Chemistry and Biology, with at least 55% aggregate (50% for SC/ST); only female candidates have been eligible. B.Sc. Paramedical: Class 12 with English, Physics, Chemistry and either Biology or Mathematics (as required by the course) with at least 50% (45% for SC/ST). B.Sc. Nursing (Post-Basic): Class 12 plus a General Nursing and Midwifery diploma and registration as a nurse and midwife. M.Sc. Nursing: B.Sc. Nursing with registration.",
+    "age": "At least 17 years old on 31 December of the admission year for the B.Sc. courses. No upper age limit is usually prescribed; confirm in the prospectus.",
+    "other": "Percentages, the gender rule and course lists are from recent prospectuses and can change. Candidates appearing in the qualifying exam can apply provisionally."
+  },
+  "stages": [
+    "Online registration (basic registration, then final registration with the exam code)",
+    "Computer-based entrance test for the course applied for",
+    "Result and merit list with category-wise qualifying cut-off",
+    "Online seat allocation/counselling across AIIMS institutes (the Post-Basic course has also had a personal assessment stage)",
+    "Medical fitness check and admission"
+  ],
+  "pattern": [
+    {
+      "name": "B.Sc. (Hons.) Nursing",
+      "sections": "Physics (30), Chemistry (30), Biology (30), General Knowledge (10); Class 11-12 level.",
+      "questions": "100",
+      "marks": "100",
+      "duration": "2 hours",
+      "negativeMarking": "One-third of a mark deducted for each wrong answer"
+    },
+    {
+      "name": "B.Sc. Paramedical courses",
+      "sections": "Four parts of 30 questions each: Physics, Chemistry, Biology and Mathematics. Candidates attempt three parts: Physics, Chemistry and either Biology or Mathematics, depending on the course.",
+      "questions": "90",
+      "marks": "90",
+      "duration": "1 hour 30 minutes",
+      "negativeMarking": "One-third of a mark deducted for each wrong answer"
+    },
+    {
+      "name": "B.Sc. Nursing (Post-Basic)",
+      "sections": "Fundamentals of Nursing, Medical-Surgical Nursing, Obstetric Nursing and Midwifery, Paediatric Nursing, Psychiatric Nursing and Community Health Nursing, at GNM level.",
+      "questions": "70",
+      "marks": "70",
+      "duration": "1 hour 30 minutes",
+      "negativeMarking": "One-third of a mark deducted for each wrong answer"
+    },
+    {
+      "name": "M.Sc. Nursing",
+      "sections": "B.Sc. Nursing level questions across all nursing subjects.",
+      "questions": "90",
+      "marks": "90",
+      "duration": "1 hour 30 minutes",
+      "negativeMarking": "One-third of a mark deducted for each wrong answer"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Physics",
+      "subject": "physics",
+      "topics": [
+        "Units, measurement and kinematics",
+        "Laws of motion, work, energy and power",
+        "Gravitation and properties of matter",
+        "Thermodynamics and kinetic theory",
+        "Oscillations and waves",
+        "Electrostatics and current electricity",
+        "Magnetism and electromagnetic induction",
+        "Optics",
+        "Modern physics and semiconductors"
+      ]
+    },
+    {
+      "section": "Chemistry",
+      "subject": "chemistry",
+      "topics": [
+        "Basic concepts, atomic structure and periodicity",
+        "Chemical bonding",
+        "Thermodynamics and equilibrium",
+        "Solutions, electrochemistry and kinetics",
+        "p-, d- and f-block elements and coordination compounds",
+        "Basic organic chemistry and hydrocarbons",
+        "Haloalkanes, alcohols, aldehydes, ketones, acids and amines",
+        "Biomolecules"
+      ]
+    },
+    {
+      "section": "Biology",
+      "subject": "biology",
+      "topics": [
+        "Diversity of living organisms",
+        "Cell structure and function",
+        "Plant physiology",
+        "Human physiology",
+        "Reproduction",
+        "Genetics and evolution",
+        "Biology and human welfare",
+        "Biotechnology",
+        "Ecology and environment"
+      ]
+    },
+    {
+      "section": "General Knowledge",
+      "subject": "general-awareness",
+      "topics": [
+        "Current affairs: national and international",
+        "Indian history and geography basics",
+        "Indian polity and constitution basics",
+        "Everyday science and health awareness",
+        "Awards, sports, books and important days"
+      ]
+    },
+    {
+      "section": "Mathematics (paramedical courses that need it)",
+      "subject": "mathematics",
+      "topics": [
+        "Sets, relations and functions",
+        "Algebra: quadratic equations, sequences, matrices and determinants",
+        "Trigonometry",
+        "Coordinate geometry",
+        "Calculus: limits, differentiation and integration",
+        "Vectors and three-dimensional geometry",
+        "Probability and statistics"
+      ]
+    },
+    {
+      "section": "Nursing subjects (Post-Basic and M.Sc. papers)",
+      "topics": [
+        "Fundamentals of Nursing",
+        "Medical-Surgical Nursing",
+        "Obstetric Nursing and Midwifery",
+        "Paediatric Nursing",
+        "Psychiatric (Mental Health) Nursing",
+        "Community Health Nursing",
+        "Nursing education, administration and research (M.Sc.)"
+      ]
+    }
+  ],
+  "subjects": [
+    "biology",
+    "chemistry",
+    "physics",
+    "general-awareness",
+    "mathematics"
+  ],
+  "resources": [
+    {
+      "title": "AIIMS Examinations website",
+      "url": "https://www.aiimsexams.ac.in/",
+      "source": "AIIMS New Delhi",
+      "type": "official",
+      "note": "Prospectus, registration, admit card, result and seat allocation notices for the nursing and paramedical entrance tests."
+    },
+    {
+      "title": "NCERT textbooks (Classes 11 and 12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs of the Physics, Chemistry and Biology textbooks that the syllabus is built on."
+    },
+    {
+      "title": "Indian Nursing Council",
+      "url": "https://www.indiannursingcouncil.org/",
+      "source": "INC",
+      "type": "syllabus",
+      "note": "Syllabus and regulations for GNM, B.Sc. Nursing and Post-Basic courses, the base for the nursing-subject papers."
+    },
+    {
+      "title": "AIIMS B.Sc. Nursing exam pattern summary",
+      "url": "https://medicine.careers360.com/articles/aiims-bsc-nursing-exam-pattern",
+      "source": "Careers360",
+      "type": "website",
+      "note": "Free explainer of sections and marking for the Hons. and Post-Basic papers; cross-check with the prospectus."
+    },
+    {
+      "title": "AIIMS B.Sc. Nursing overview",
+      "url": "https://collegedunia.com/exams/aiims-bsc-nursing",
+      "source": "Collegedunia",
+      "type": "website",
+      "note": "Dates, seat matrix and cut-off summaries."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "For B.Sc. (Hons.) Nursing and the paramedical papers, NCERT Class 11 and 12 Physics, Chemistry and Biology are enough. The level is close to NEET but with far fewer questions, so every mark counts.",
+    "With 100 questions in 120 minutes, accuracy matters more than speed. The one-third penalty makes blind guessing a losing move.",
+    "Do not skip the 10 General Knowledge questions: read a monthly current affairs summary and revise basic static GK.",
+    "Complete both registration steps on time. AIIMS uses a two-stage registration and candidates who miss the final step cannot sit the exam.",
+    "Post-Basic and M.Sc. candidates should revise from their GNM or B.Sc. Nursing textbooks subject by subject and practise nursing MCQs with rationales.",
+    "Take full-length timed mocks on a computer, since the test is computer-based and many candidates have only practised on paper."
+  ],
+  "lastVerified": "2026-12-16"
+}

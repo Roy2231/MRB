@@ -1,0 +1,158 @@
+{
+  "slug": "kcet-comedk",
+  "number": 24,
+  "name": "KCET / COMEDK UGET",
+  "fullName": "Karnataka Common Entrance Test (KCET) and COMEDK Undergraduate Entrance Test (UGET)",
+  "category": "engineering",
+  "conductingBody": "Karnataka Examinations Authority (KEA) for KCET; Consortium of Medical, Engineering and Dental Colleges of Karnataka (COMEDK) for UGET",
+  "officialSite": "https://cetonline.karnataka.gov.in/kea/",
+  "overview": "These are the two routes into engineering colleges in Karnataka. KCET, run by the state's KEA, fills government-quota seats in government, aided and private colleges for engineering, pharmacy, agriculture and other courses, mainly for Karnataka candidates. COMEDK UGET is a separate all-India test for the COMEDK-quota seats in member private engineering colleges; its site is comedk.org.",
+  "frequency": "Each is held once a year. KCET is usually in April over two days; COMEDK UGET is usually in May.",
+  "mode": "KCET: offline, OMR-based, with papers in English and Kannada. COMEDK UGET: computer-based test in English at centres across India.",
+  "eligibility": {
+    "education": "Second PUC, Class 12 or equivalent with Physics and Mathematics as compulsory subjects along with Chemistry or another listed subject, and English as a language. A minimum of 45% in the relevant subjects (40% for reserved categories of Karnataka) has been required for engineering.",
+    "age": "No upper age limit for engineering.",
+    "other": "KCET government seats are for candidates who satisfy one of KEA's Karnataka eligibility clauses, such as seven years of study in the state. Horanadu and Gadinadu Kannadiga candidates take a separate Kannada language test. COMEDK UGET is open to candidates from all states."
+  },
+  "stages": [
+    "Online application to KEA (KCET) and/or COMEDK (UGET); the two are independent",
+    "KCET: four subject papers over two days. COMEDK: one computer-based paper",
+    "Answer keys, objections and results",
+    "KCET ranks are prepared by KEA; engineering ranks have traditionally combined CET marks and second PUC marks in Physics, Chemistry and Mathematics in equal weight. COMEDK rank is on the test score alone",
+    "Document verification and separate online counselling by KEA and by COMEDK"
+  ],
+  "pattern": [
+    {
+      "name": "KCET (KEA)",
+      "sections": "Four separate papers: Physics, Chemistry, Mathematics and Biology, 60 questions each. Engineering aspirants need Physics, Chemistry and Mathematics; Biology is for pharmacy, agriculture and allied courses.",
+      "questions": "60 per paper (180 for PCM)",
+      "marks": "60 per paper (180 for PCM)",
+      "duration": "80 minutes per paper",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "KCET Kannada Language Test",
+      "sections": "Only for Horanadu and Gadinadu Kannadiga candidates; a qualifying test of Kannada at about Class 4 level.",
+      "questions": "50",
+      "marks": "50",
+      "duration": "1 hour",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "COMEDK UGET",
+      "sections": "Physics, Chemistry and Mathematics, 60 multiple-choice questions each, in one sitting.",
+      "questions": "180",
+      "marks": "180",
+      "duration": "3 hours",
+      "negativeMarking": "None"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Physics",
+      "subject": "physics",
+      "topics": [
+        "Units, dimensions and measurement",
+        "Kinematics and laws of motion",
+        "Work, energy, power and rotational motion",
+        "Gravitation and properties of solids and fluids",
+        "Thermodynamics and kinetic theory of gases",
+        "Oscillations and waves",
+        "Electrostatics and current electricity",
+        "Magnetic effects of current, electromagnetic induction and alternating current",
+        "Ray and wave optics",
+        "Dual nature of matter, atoms and nuclei",
+        "Semiconductor electronics"
+      ]
+    },
+    {
+      "section": "Chemistry",
+      "subject": "chemistry",
+      "topics": [
+        "Mole concept, atomic structure and chemical bonding",
+        "Thermodynamics, chemical and ionic equilibrium",
+        "Solutions, electrochemistry and chemical kinetics",
+        "Periodic table, p-block, d- and f-block elements",
+        "Coordination compounds",
+        "General organic chemistry and hydrocarbons",
+        "Haloalkanes, alcohols, phenols and ethers",
+        "Aldehydes, ketones, carboxylic acids and amines",
+        "Biomolecules"
+      ]
+    },
+    {
+      "section": "Mathematics",
+      "subject": "mathematics",
+      "topics": [
+        "Sets, relations and functions",
+        "Complex numbers and quadratic equations",
+        "Sequences and series, binomial theorem",
+        "Permutations, combinations and probability",
+        "Matrices and determinants",
+        "Trigonometry and inverse trigonometric functions",
+        "Coordinate geometry: straight lines, circles and conics",
+        "Limits, continuity and differentiability",
+        "Applications of derivatives, integrals and differential equations",
+        "Vectors and three-dimensional geometry",
+        "Statistics",
+        "Linear programming"
+      ]
+    },
+    {
+      "section": "Biology (KCET only)",
+      "subject": "biology",
+      "topics": [
+        "Diversity of living organisms",
+        "Structural organisation in plants and animals",
+        "Cell structure, biomolecules and cell division",
+        "Plant physiology",
+        "Human physiology",
+        "Reproduction",
+        "Genetics and evolution",
+        "Biology in human welfare and biotechnology",
+        "Ecology and environment"
+      ]
+    }
+  ],
+  "subjects": [
+    "physics",
+    "chemistry",
+    "mathematics",
+    "biology"
+  ],
+  "resources": [
+    {
+      "title": "Karnataka Examinations Authority (KEA)",
+      "url": "https://cetonline.karnataka.gov.in/kea/",
+      "source": "KEA",
+      "type": "official",
+      "note": "KCET information bulletin, syllabus, application, admission tickets, answer keys, results and seat allotment."
+    },
+    {
+      "title": "COMEDK",
+      "url": "https://www.comedk.org/",
+      "source": "COMEDK",
+      "type": "official",
+      "note": "COMEDK UGET brochure, syllabus, application, mock test, results and counselling."
+    },
+    {
+      "title": "NCERT textbooks (Classes 11 and 12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs of the Physics, Chemistry, Mathematics and Biology textbooks that the syllabus is built on."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "KCET follows the Karnataka first and second PUC syllabus, which is NCERT-based. Read the textbooks closely; most questions are direct and formula-level.",
+    "KEA publishes the list of chapters for the year, and it has excluded deleted PUC portions in the past. Check that list before planning.",
+    "If board marks count towards your KCET engineering rank in your year, your second PUC score in Physics, Chemistry and Mathematics matters as much as the CET. Do not sacrifice board preparation.",
+    "Neither exam has negative marking. Answer every question and leave time at the end to fill any blanks.",
+    "KCET gives about 70 minutes of answering time for 60 questions per paper; COMEDK gives one minute per question for 180 questions. Practise with those limits.",
+    "Apply to both if you are open to private colleges: the same college often has seats under both KCET and COMEDK quotas at different fees and cut-offs."
+  ],
+  "lastVerified": "2026-12-16"
+}

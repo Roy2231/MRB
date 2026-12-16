@@ -1,0 +1,139 @@
+{
+  "slug": "neet-pg",
+  "number": 32,
+  "name": "NEET PG",
+  "fullName": "National Eligibility cum Entrance Test (Postgraduate)",
+  "category": "medical",
+  "conductingBody": "National Board of Examinations in Medical Sciences (NBEMS)",
+  "officialSite": "https://natboard.edu.in/",
+  "overview": "NEET PG is the single entrance and ranking exam for MD, MS, PG Diploma, post-MBBS DNB and NBEMS diploma seats across India, other than the seats filled through INI-CET. The rank is used for 50% All India Quota counselling by the Medical Counselling Committee and for state quota, deemed university and private college counselling.",
+  "frequency": "Once a year. NEET PG 2026 was scheduled for 30 August 2026 in a single shift (as reported from the NBEMS bulletin); the month has varied from year to year.",
+  "mode": "Computer-based test at centres across India, English only.",
+  "eligibility": {
+    "education": "MBBS degree or provisional MBBS pass certificate recognised under the NMC Act, with permanent or provisional registration with the NMC or a State Medical Council. The one-year compulsory rotating internship must be completed by the cut-off date given in the bulletin.",
+    "age": "No upper age limit and no limit on attempts.",
+    "other": "Foreign medical graduates must have cleared FMGE and hold registration. The internship cut-off date changes each year; check the bulletin."
+  },
+  "stages": [
+    "Computer-based examination",
+    "Result with NEET PG rank; minimum qualifying percentile by category (50th for General/EWS, 40th for SC/ST/OBC, 45th for General-PwBD, sometimes lowered later by the Ministry)",
+    "All India Quota (50%), deemed and central university counselling by MCC",
+    "State quota counselling by state authorities",
+    "Reporting and document verification at the allotted college"
+  ],
+  "pattern": [
+    {
+      "name": "NEET PG (single paper, time-bound sections)",
+      "sections": "Multiple choice questions with four options covering all 19 MBBS subjects, largely clinical-scenario based. The paper is split into five time-bound sections (A to E); you cannot return to a section once its time ends. Until 2025 the paper had 200 questions for 800 marks; for 2026 NBEMS reduced it to 180 questions (as reported from the bulletin).",
+      "questions": "180 in 2026 (200 in earlier years)",
+      "marks": "720 in 2026 (800 in earlier years)",
+      "duration": "3 hours 30 minutes, with equal time for each of the five sections (42 minutes each)",
+      "negativeMarking": "+4 for a correct answer, -1 for a wrong answer, 0 for unattempted"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Pre-clinical subjects",
+      "topics": [
+        "Anatomy",
+        "Physiology",
+        "Biochemistry",
+        "Applied anatomy, embryology, histology and neuroanatomy",
+        "Systemic physiology and applied biochemistry (metabolism, genetics, nutrition)"
+      ]
+    },
+    {
+      "section": "Para-clinical subjects",
+      "topics": [
+        "Pathology",
+        "Pharmacology",
+        "Microbiology",
+        "Forensic Medicine and Toxicology",
+        "Community Medicine (Preventive and Social Medicine)",
+        "Biostatistics, epidemiology and national health programmes"
+      ]
+    },
+    {
+      "section": "Medicine and allied subjects",
+      "topics": [
+        "General Medicine",
+        "Paediatrics",
+        "Dermatology, Venereology and Leprosy",
+        "Psychiatry",
+        "Cardiology, neurology, nephrology, endocrinology, haematology and infectious diseases",
+        "Emergency medicine and critical care"
+      ]
+    },
+    {
+      "section": "Surgery and allied subjects",
+      "topics": [
+        "General Surgery",
+        "Orthopaedics",
+        "Anaesthesiology",
+        "Radiodiagnosis and Radiotherapy",
+        "Ophthalmology",
+        "Otorhinolaryngology (ENT)",
+        "Trauma, urology, gastrointestinal and oncological surgery"
+      ]
+    },
+    {
+      "section": "Obstetrics and Gynaecology",
+      "topics": [
+        "Obstetrics: antenatal care, labour, complications of pregnancy",
+        "Gynaecology: menstrual disorders, infertility, oncology",
+        "Contraception and family welfare",
+        "Neonatal resuscitation and perinatal care overlap with Paediatrics"
+      ]
+    }
+  ],
+  "subjects": [],
+  "resources": [
+    {
+      "title": "NBEMS official website",
+      "url": "https://natboard.edu.in/",
+      "source": "NBEMS",
+      "type": "official",
+      "note": "NEET PG information bulletin, application, admit card, result and notices. The bulletin gives the pattern, eligibility and internship cut-off date."
+    },
+    {
+      "title": "Medical Counselling Committee (MCC)",
+      "url": "https://mcc.nic.in/",
+      "source": "MCC, DGHS",
+      "type": "official",
+      "note": "All India Quota PG counselling schedule, seat matrix and allotment lists."
+    },
+    {
+      "title": "National Medical Commission",
+      "url": "https://www.nmc.org.in/",
+      "source": "NMC",
+      "type": "syllabus",
+      "note": "Graduate Medical Education Regulations and the competency-based MBBS curriculum, which define the NEET PG syllabus."
+    },
+    {
+      "title": "NEET PG overview and updates",
+      "url": "https://medicine.careers360.com/exams/neet-pg",
+      "source": "Careers360",
+      "type": "website",
+      "note": "Free summary of dates, pattern and cut-offs; cross-check with the NBEMS bulletin."
+    },
+    {
+      "title": "NEET PG 2026 pattern change report",
+      "url": "https://medicaldialogues.in/amp/news/education/medical-admissions/neet-pg-2026-exam-pattern-changed-number-of-questions-reduced-from-200-to-180-174130",
+      "source": "Medical Dialogues",
+      "type": "website",
+      "note": "News report on the reduction from 200 to 180 questions in 2026."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "Build the base from standard MBBS textbooks and your own notes for all 19 subjects, then revise from one consolidated source. Aim for at least three full revisions before the exam.",
+    "Because the paper has time-bound sections, practise mocks in the same sectional format. You cannot carry spare time from one section to the next or go back.",
+    "Give extra weight to high-yield subjects: Medicine, Surgery, Obstetrics and Gynaecology, Community Medicine, Pathology and Pharmacology together account for a large share of questions.",
+    "Most questions are clinical vignettes, often with images (X-rays, ECGs, histology slides, instruments). Practise image-based questions regularly.",
+    "NBEMS does not release official question papers, so use recall-based papers of the last five years only as a guide to topics and style.",
+    "Keep an error log from mocks and re-read it weekly; repeated mistakes in the same topic are the cheapest marks to recover."
+  ],
+  "lastVerified": "2026-12-16"
+}

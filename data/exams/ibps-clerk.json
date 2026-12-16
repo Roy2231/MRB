@@ -177,6 +177,13 @@
       "source": "Government of India",
       "type": "website",
       "note": "Official press releases on government schemes, appointments and economy news for current affairs."
+    },
+    {
+      "title": "SATHEE: free courses, mock tests and practice",
+      "url": "https://sathee.iitk.ac.in/",
+      "source": "IIT Kanpur and Ministry of Education",
+      "type": "course",
+      "note": "Free government-backed preparation portal with sections for JEE, NEET, SSC, IBPS, RRB, CLAT and CUET."
     }
   ],
   "channels": [

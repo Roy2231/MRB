@@ -1,0 +1,131 @@
+{
+  "slug": "neet-ss",
+  "number": 34,
+  "name": "NEET SS",
+  "fullName": "National Eligibility cum Entrance Test (Super Specialty)",
+  "category": "medical",
+  "conductingBody": "National Board of Examinations in Medical Sciences (NBEMS)",
+  "officialSite": "https://natboard.edu.in/",
+  "overview": "NEET SS is the single entrance exam for DM, MCh and DrNB super specialty courses in India, such as cardiology, neurology, gastroenterology, urology and neurosurgery. Seats at the Institutes of National Importance (AIIMS, PGIMER, JIPMER, NIMHANS, SCTIMST) are filled through the separate INI-SS exam. Counselling for all NEET SS seats is held centrally by the Medical Counselling Committee.",
+  "frequency": "Once a year. NEET SS 2026 was scheduled for 11 and 12 December 2026, with the bulletin released in late October 2026 (as reported). Dates have shifted a lot between years.",
+  "mode": "Computer-based test, English only. Different groups are held in different shifts.",
+  "eligibility": {
+    "education": "A recognised postgraduate degree (MD, MS or DNB) in a feeder specialty for the super specialty course you want, or completion of it by the cut-off date in the bulletin. The bulletin lists which broad specialty qualifications are eligible for each DM, MCh and DrNB course.",
+    "age": "No upper age limit.",
+    "other": "Registration with the NMC or a State Medical Council is required. A candidate may appear in up to two question paper groups if the PG qualification is a feeder for both; confirm in the current bulletin."
+  },
+  "stages": [
+    "Computer-based examination in the question paper group for your feeder specialty",
+    "Result with group-wise merit and qualifying percentile (50th percentile in the group)",
+    "Centralised counselling by MCC for all DM, MCh and DrNB seats (no state quota)",
+    "Reporting at the allotted institute"
+  ],
+  "pattern": [
+    {
+      "name": "NEET SS (one paper per group)",
+      "sections": "Questions are from the postgraduate exit-level syllabus of the broad specialty group (for example Medical group, Surgical group, Paediatric group, Obstetrics and Gynaecology group, Anaesthesiology group, Radiodiagnosis group and others listed in the bulletin). The paper has three time-bound sections of 50 questions each; you cannot move on until the section time ends.",
+      "questions": "150",
+      "marks": "600",
+      "duration": "2 hours 30 minutes (three sections of 50 minutes)",
+      "negativeMarking": "+4 for a correct answer, -1 for a wrong answer, 0 for unattempted"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Medical group (feeder: MD/DNB General Medicine and allied)",
+      "topics": [
+        "Cardiology",
+        "Neurology",
+        "Gastroenterology and hepatology",
+        "Nephrology",
+        "Endocrinology",
+        "Pulmonary and critical care medicine",
+        "Haematology and medical oncology",
+        "Rheumatology and clinical immunology",
+        "Infectious diseases",
+        "General medicine principles and emergencies"
+      ]
+    },
+    {
+      "section": "Surgical group (feeder: MS/DNB General Surgery and allied)",
+      "topics": [
+        "General surgical principles, trauma and critical care",
+        "Gastrointestinal and hepatobiliary surgery",
+        "Urology",
+        "Neurosurgery basics",
+        "Cardiothoracic and vascular surgery",
+        "Plastic and reconstructive surgery",
+        "Paediatric surgery",
+        "Surgical oncology",
+        "Endocrine and breast surgery"
+      ]
+    },
+    {
+      "section": "Paediatric group",
+      "topics": [
+        "Neonatology",
+        "Growth, development and nutrition",
+        "Paediatric cardiology",
+        "Paediatric neurology",
+        "Paediatric nephrology and gastroenterology",
+        "Paediatric haematology and oncology",
+        "Infectious diseases and immunisation",
+        "Paediatric intensive care"
+      ]
+    },
+    {
+      "section": "Other groups (as listed in the bulletin)",
+      "topics": [
+        "Obstetrics and Gynaecology group",
+        "Anaesthesiology group",
+        "Radiodiagnosis group",
+        "Orthopaedics group",
+        "ENT group",
+        "Psychiatry, Respiratory Medicine, Pathology, Microbiology and Pharmacology groups",
+        "Group list and feeder mapping change between years; confirm in the bulletin"
+      ]
+    }
+  ],
+  "subjects": [],
+  "resources": [
+    {
+      "title": "NBEMS official website",
+      "url": "https://natboard.edu.in/",
+      "source": "NBEMS",
+      "type": "official",
+      "note": "NEET SS information bulletin with the list of groups, eligible feeder qualifications, exam schedule and result."
+    },
+    {
+      "title": "Medical Counselling Committee (MCC)",
+      "url": "https://mcc.nic.in/",
+      "source": "MCC, DGHS",
+      "type": "official",
+      "note": "Super specialty counselling schedule, seat matrix and allotment results."
+    },
+    {
+      "title": "National Medical Commission",
+      "url": "https://www.nmc.org.in/",
+      "source": "NMC",
+      "type": "syllabus",
+      "note": "Postgraduate Medical Education Regulations and PG curricula, which define the exit-level syllabus tested."
+    },
+    {
+      "title": "NEET SS exam pattern summary",
+      "url": "https://www.shiksha.com/medicine-health-sciences/neet-ss-exam-pattern",
+      "source": "Shiksha",
+      "type": "website",
+      "note": "Free explainer of sections, timing and marking; cross-check with the bulletin."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "Start by reading the bulletin's feeder-qualification table to see which group paper you must write and which courses it opens. This mapping has changed between years.",
+    "The paper tests the whole broad specialty at PG exit level, not just the super specialty you want. A cardiology aspirant still needs nephrology, endocrinology and the rest of general medicine.",
+    "Revise from the standard PG textbook of your specialty and recent guideline updates. Questions lean on current management guidelines and recent trials more than NEET PG does.",
+    "Practise in 50-question, 50-minute blocks, since each section is locked and time cannot be carried forward.",
+    "Use your thesis and residency case experience for clinical-scenario questions, and solve recall-based papers of earlier years for your group."
+  ],
+  "lastVerified": "2026-12-16"
+}
