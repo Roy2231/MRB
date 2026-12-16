@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useState, useSyncExternalStore } from "react";
 import { Star } from "lucide-react";
 import { ExamCard } from "./ui";
+import { T } from "./Lang";
 
 // Saved exams are kept in this browser only (localStorage); there are no accounts.
 const KEY = "saved-exams";
@@ -49,7 +50,7 @@ export function SaveButton({ slug, name }: { slug: string; name: string }) {
   return (
     <button onClick={() => toggle(slug)} aria-pressed={on} className="btn" aria-label={`${on ? "Remove" : "Save"} ${name}`}>
       <Star className={`size-4 ${on ? "fill-[var(--lemon)]" : ""}`} aria-hidden />
-      {on ? "Saved" : "Save exam"}
+      <T>{on ? "Saved" : "Save exam"}</T>
     </button>
   );
 }

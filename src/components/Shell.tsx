@@ -8,6 +8,7 @@ import {
 } from "lucide-react";
 import { CategoryIcon } from "./icons";
 import { site } from "@/lib/site";
+import { LangProvider, LanguageToggle, T } from "./Lang";
 
 export interface NavCategory {
   slug: string;
@@ -177,7 +178,7 @@ function Sidebar({
           className="mb-3 flex h-10 w-full items-center gap-2.5 rounded-lg border border-edge bg-surface px-3 text-sm font-semibold text-ink-2 shadow-[var(--sh-sm)] hover:bg-surface-2"
         >
           <Search className="size-4" aria-hidden />
-          <span className="flex-1 text-left">Search</span>
+          <span className="flex-1 text-left"><T>Search</T></span>
           <span className="kbd max-md:hidden">Ctrl K</span>
         </button>
         <nav aria-label="Main">
@@ -195,14 +196,14 @@ function Sidebar({
                     }`}
                   >
                     <n.icon className="size-[17px]" aria-hidden strokeWidth={2.2} />
-                    {n.label}
+                    <T>{n.label}</T>
                   </Link>
                 </li>
               );
             })}
           </ul>
         </nav>
-        <p className="label mt-6 mb-2 px-3">Exams</p>
+        <p className="label mt-6 mb-2 px-3"><T>Exams</T></p>
         <nav aria-label="Exam categories">
           <ul className="space-y-0.5">
             {nav.map((c) => {
@@ -223,7 +224,7 @@ function Sidebar({
                       <span className="tile size-[22px] rounded-md">
                         <CategoryIcon name={c.icon} className="size-3.5" />
                       </span>
-                      <span className="truncate">{c.short}</span>
+                      <span className="truncate"><T>{c.short}</T></span>
                     </Link>
                     <span className="num text-[11px] text-ink-3">{c.exams.length}</span>
                     <button
@@ -293,14 +294,14 @@ function SidebarFooter({ onNavigate }: { onNavigate?: () => void }) {
       <p className="flex flex-wrap gap-x-4 gap-y-1 text-[12.5px] font-semibold text-ink-3">
         {site.email && (
           <a href={gmail} target="_blank" rel="noopener noreferrer" className="hover:text-ink">
-            Contact
+            <T>Contact</T>
           </a>
         )}
         <Link href="/contribute/" onClick={onNavigate} className="hover:text-ink">
-          Share a resource
+          <T>Share a resource</T>
         </Link>
         <Link href="/about/" onClick={onNavigate} className="hover:text-ink">
-          About
+          <T>About</T>
         </Link>
       </p>
     </div>
@@ -345,7 +346,7 @@ export default function Shell({
   }
 
   return (
-    <>
+    <LangProvider>
       <a
         href="#main"
         className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:rounded-md focus:bg-ink focus:px-3 focus:py-2 focus:text-paper"
@@ -392,12 +393,13 @@ export default function Shell({
           <div className="lg:hidden">
             <Logo />
           </div>
-          <p className="label max-lg:hidden">{site.tagline}</p>
+          <p className="label max-lg:hidden"><T>{site.tagline}</T></p>
           <div className="ms-auto flex items-center gap-2">
             <span className="chip max-sm:hidden">
               <span className="size-2 rounded-full bg-[var(--mint)] ring-1 ring-black/20" />
-              Free, no sign-up
+              <T>Free, no sign-up</T>
             </span>
+            <LanguageToggle />
             <button
               onClick={() => setSearching(true)}
               className="grid size-10 place-items-center rounded-lg border border-edge bg-surface hover:bg-surface-2 lg:hidden"
@@ -437,6 +439,6 @@ export default function Shell({
       </div>
 
       {searching && <SearchDialog items={search} onClose={() => setSearching(false)} />}
-    </>
+    </LangProvider>
   );
 }

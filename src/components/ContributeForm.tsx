@@ -1,6 +1,7 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { useVideoLanguage } from "./Lang";
 import { Check, Copy, Send } from "lucide-react";
 import { site } from "@/lib/site";
 
@@ -14,7 +15,7 @@ const types = [
   "Website or app",
   "Something else",
 ];
-const languages = ["English", "Hindi", "Hinglish", "Bilingual", "Other"];
+const languages = ["English", "Hindi", "Hinglish", "Bilingual", "Odia", "Telugu", "Tamil", "Malayalam", "Marathi", "Other"];
 
 type Status = "idle" | "sending" | "sent" | "error";
 
@@ -22,6 +23,14 @@ export default function ContributeForm({ targets }: { targets: string[] }) {
   const [status, setStatus] = useState<Status>("idle");
   const [summary, setSummary] = useState("");
   const [copied, setCopied] = useState(false);
+  // Preselect the language from a "?lang=Telugu" link, or else the student's site language.
+  const siteLanguage = useVideoLanguage();
+  const [language, setLanguage] = useState("English");
+  useEffect(() => {
+    const asked = new URLSearchParams(window.location.search).get("lang");
+    const pick = asked && languages.includes(asked) ? asked : siteLanguage;
+    if (languages.includes(pick)) setLanguage(pick);
+  }, [siteLanguage]);
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -153,7 +162,7 @@ export default function ContributeForm({ targets }: { targets: string[] }) {
           <label htmlFor="c-lang" className={label}>
             Language
           </label>
-          <select id="c-lang" name="language" className="field" defaultValue="English">
+          <select id="c-lang" name="language" className="field" value={language} onChange={(e) => setLanguage(e.target.value)}>
             {languages.map((l) => (
               <option key={l}>{l}</option>
             ))}

@@ -213,7 +213,34 @@
     }
   ],
   "channels": [],
-  "playlists": [],
+  "playlists": [
+    {
+      "title": "APPSC Group 2 live coaching classes",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLS-o3NfZboBUCNyxErOFjSv43fRr2ez_t",
+      "playlistId": "PLS-o3NfZboBUCNyxErOFjSv43fRr2ez_t",
+      "language": "Telugu",
+      "note": "English and Telugu medium. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "APPSC Group 2: Science and Technology in Telugu",
+      "channel": "Adda247 Telugu",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLNOSFzLA9zopZ3kbQehy96K7dqlAgMOCZ",
+      "playlistId": "PLNOSFzLA9zopZ3kbQehy96K7dqlAgMOCZ",
+      "language": "Telugu",
+      "subject": "general-science",
+      "note": "Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Science and technology in Telugu",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLNUjAm0L815fCznQaBwKkCN4XOuenlAX6",
+      "playlistId": "PLNUjAm0L815fCznQaBwKkCN4XOuenlAX6",
+      "language": "Telugu",
+      "subject": "general-science",
+      "note": "Found by search; open it to check it suits the current syllabus."
+    }
+  ],
   "communities": [],
   "tips": [
     "'Telangana Movement and State Formation' is a full paper in both Group 1 Mains and Group 2. Prepare it from the three phases set out in the syllabus and from Telugu Akademi material.",

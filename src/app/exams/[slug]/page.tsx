@@ -9,6 +9,7 @@ import { SaveButton } from "@/components/Saved";
 import { Breadcrumb, DownloadButton, ResourceList, SectionHeading } from "@/components/ui";
 import { downloadFor, getCategory, getExam, getExams, getSubject, officialPapersFor, samplePaperFor, subjectColor } from "@/lib/data";
 import type { Playlist } from "@/lib/types";
+import { ContentLanguageNote, T, VideoLanguageNote } from "@/components/Lang";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -56,6 +57,10 @@ export default async function ExamPage({ params }: Props) {
   }
   const videoGroups = [...groups.values()];
   const videoCount = videoGroups.reduce((n, g) => n + g.items.length, 0);
+  // Every language this exam has videos in, counting its subjects' full playlists in the video library.
+  const videoLanguages = [
+    ...new Set([...exam.playlists, ...exam.channels, ...subjects.flatMap((s) => s.playlists)].map((p) => p.language)),
+  ];
 
   const questions: QuizQuestion[] = [];
   const maxPer = Math.max(...subjects.map((s) => s.questions.length), 0);
@@ -109,12 +114,13 @@ export default async function ExamPage({ params }: Props) {
             <SaveButton slug={exam.slug} name={exam.name} />
             <DownloadButton file={downloadFor("guides", exam.slug)} label="Exam guide" name={`${exam.slug}-exam-guide.pdf`} />
             <a href={exam.officialSite} target="_blank" rel="noopener noreferrer" className="btn btn-dark">
-              Official site <ExternalLink className="size-4" aria-hidden />
+              <T>Official site</T> <ExternalLink className="size-4" aria-hidden />
             </a>
           </div>
         </div>
         <h1 className="mt-5 text-4xl font-extrabold md:text-6xl">{exam.name}</h1>
         <p className="mt-2 text-lg font-semibold text-ink-2">{exam.fullName}</p>
+        <ContentLanguageNote />
       </header>
 
       <nav
@@ -123,7 +129,7 @@ export default async function ExamPage({ params }: Props) {
       >
         {sections.map((s) => (
           <a key={s.id} href={`#${s.id}`} className="chip">
-            {s.label}
+            <T>{s.label}</T>
             {"n" in s && s.n ? <span className="num text-ink-3">{s.n}</span> : null}
           </a>
         ))}
@@ -225,6 +231,7 @@ export default async function ExamPage({ params }: Props) {
 
         <section aria-labelledby="videos">
           <SectionHeading id="videos" title="Video playlists by subject" count={videoCount} />
+          <VideoLanguageNote available={videoLanguages} libraryLink />
           {exam.channels.length > 0 && (
             <div className="mb-8">
               <h3 className="mb-3 text-lg font-bold">Best channels for {exam.name}</h3>
@@ -314,7 +321,7 @@ export default async function ExamPage({ params }: Props) {
                     name={`${exam.slug}-sample-paper.pdf`}
                   />
                   <Link href={`/exams/${exam.slug}/sample-paper/`} className="btn btn-dark">
-                    Take the paper <ArrowRight className="size-4" aria-hidden />
+                    <T>Take the paper</T> <ArrowRight className="size-4" aria-hidden />
                   </Link>
                 </div>
               </div>

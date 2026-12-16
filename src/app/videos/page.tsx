@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import VideoBrowser, { type LibraryPlaylist } from "@/components/VideoBrowser";
 import { getCategory, getExams, getSubject, getSubjects, subjectColor } from "@/lib/data";
+import { T } from "@/components/Lang";
 
 export const metadata: Metadata = {
   title: "Video library",
@@ -30,7 +31,7 @@ export default function VideosPage() {
     }
   return (
     <div>
-      <h1 className="text-4xl font-extrabold md:text-5xl">Video library</h1>
+      <h1 className="text-4xl font-extrabold md:text-5xl"><T>Video library</T></h1>
       <p className="mt-3 mb-8 max-w-2xl text-ink-2">
         Hand-picked YouTube playlists from the channels students recommend most. Play them here or open them on
         YouTube.

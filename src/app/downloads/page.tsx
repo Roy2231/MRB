@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Download } from "lucide-react";
 import { CategoryIcon, SubjectIcon } from "@/components/icons";
 import { downloadFor, examsIn, getCategories, getSubjects, subjectColor } from "@/lib/data";
+import { T } from "@/components/Lang";
 
 export const metadata: Metadata = {
   title: "Free downloads: notes, sample papers and exam guides",
@@ -36,7 +37,7 @@ export default function DownloadsPage() {
 
   return (
     <div>
-      <h1 className="text-4xl font-extrabold md:text-5xl">Downloads</h1>
+      <h1 className="text-4xl font-extrabold md:text-5xl"><T>Downloads</T></h1>
       <p className="mt-3 max-w-2xl text-ink-2">
         <span className="num font-bold text-ink">{count}</span> free PDFs to keep on your phone or print: revision
         notes for every subject, a sample paper with answers and explanations for each exam, and an exam guide with

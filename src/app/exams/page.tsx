@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import ExamBrowser from "@/components/ExamBrowser";
 import { getCategories, getExams } from "@/lib/data";
+import { T } from "@/components/Lang";
 
 export const metadata: Metadata = {
   title: "All exams",
@@ -22,7 +23,7 @@ export default function ExamsPage() {
   }));
   return (
     <div>
-      <h1 className="text-4xl font-extrabold md:text-5xl">All exams</h1>
+      <h1 className="text-4xl font-extrabold md:text-5xl"><T>All exams</T></h1>
       <p className="mt-3 mb-8 max-w-2xl text-ink-2">
         Open an exam for its pattern, syllabus, subject-wise playlists, notes, official papers and practice questions.
       </p>

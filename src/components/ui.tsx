@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight, ArrowUpRight, Download, FileText, Globe, GraduationCap, ListChecks, BookOpen, ScrollText, NotebookPen } from "lucide-react";
 import type { Resource, ResourceType } from "@/lib/types";
 import { CategoryIcon, SubjectIcon } from "./icons";
+import { T } from "./Lang";
 
 export function SectionHeading({
   id,
@@ -19,7 +20,7 @@ export function SectionHeading({
   return (
     <div className="mb-4 flex items-center gap-4">
       <h2 id={id} className="text-[22px] font-extrabold md:text-2xl">
-        {title}
+        <T>{title}</T>
         {count !== undefined && <span className="num ms-2 text-base font-normal text-ink-3">{count}</span>}
       </h2>
       <span className="rule max-sm:hidden" />
@@ -164,7 +165,7 @@ export function DownloadButton({
   return (
     <a href={file.href} download={name} className={`${className} no-print`}>
       <Download className="size-4" aria-hidden />
-      {label}
+      <T>{label}</T>
       <span className="num text-[11px] opacity-70">PDF · {file.size}</span>
     </a>
   );

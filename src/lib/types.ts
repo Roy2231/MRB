@@ -1,7 +1,16 @@
 // Data model for the site. Content lives as JSON in /data and is loaded at build time.
 // One file per exam (data/exams/<slug>.json) and one per shared subject (data/subjects/<slug>.json).
 
-export type Language = "Hindi" | "English" | "Hinglish" | "Bilingual";
+export type Language =
+  | "Hindi"
+  | "English"
+  | "Hinglish"
+  | "Bilingual"
+  | "Odia"
+  | "Telugu"
+  | "Tamil"
+  | "Malayalam"
+  | "Marathi";
 
 /** A YouTube playlist. `playlistId` is the value of the `list=` URL parameter (starts with "PL"). */
 export interface Playlist {

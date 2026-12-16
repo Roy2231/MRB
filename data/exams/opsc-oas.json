@@ -232,8 +232,24 @@
       "note": "Free IGNOU course material; useful for history, polity, public administration, economics and optional subjects."
     }
   ],
-  "channels": [],
-  "playlists": [],
+  "channels": [
+    {
+      "name": "Odia Education Tutorial",
+      "url": "https://www.youtube.com/channel/UCk9PjAaqwcg1GuFJeNitGNA/playlists",
+      "language": "Odia",
+      "why": "Odia-medium maths lessons at school level; useful for basics."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "GK topic-wise for OSSC, OSSSC and OPSC",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLb4-9lkFJS1GEddqUSzerVgjJTOGjrx2W",
+      "playlistId": "PLb4-9lkFJS1GEddqUSzerVgjJTOGjrx2W",
+      "language": "Odia",
+      "note": "For Odisha state exams; the language was not confirmed, so check it. Found by search; open it to check it suits the current syllabus."
+    }
+  ],
   "communities": [],
   "tips": [
     "The syllabus is nearly the same as UPSC Civil Services, so standard UPSC sources work. Add a separate notebook for Odisha history, geography, economy and schemes.",

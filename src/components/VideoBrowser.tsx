@@ -1,6 +1,7 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { T, useVideoLanguage, VideoLanguageNote } from "./Lang";
 import type { Playlist } from "@/lib/types";
 import PlaylistCard from "./PlaylistCard";
 
@@ -22,14 +23,23 @@ export default function VideoBrowser({
   const [lang, setLang] = useState("");
   const [limit, setLimit] = useState(PAGE);
   const langs = Array.from(new Set(playlists.map((p) => p.language))).sort();
+  // Start on the student's own language when the library has videos in it.
+  const mine = useVideoLanguage();
+  useEffect(() => {
+    if (mine !== "English" && playlists.some((p) => p.language === mine)) {
+      setLang(mine);
+      setLimit(PAGE);
+    }
+  }, [mine, playlists]);
   const shown = playlists.filter(
     (p) => (!subject || p.subject === subject) && (!lang || p.language === lang),
   );
   return (
     <div>
+      <VideoLanguageNote available={langs} />
       <div className="mb-5 grid gap-3 sm:flex sm:flex-wrap sm:items-end">
         <label className="grid gap-1">
-          <span className="label">Subject</span>
+          <span className="label"><T>Subject</T></span>
           <select
             value={subject}
             onChange={(e) => {
@@ -47,10 +57,10 @@ export default function VideoBrowser({
           </select>
         </label>
         <div className="grid gap-1">
-          <span className="label">Language</span>
+          <span className="label"><T>Language</T></span>
           <div className="flex flex-wrap gap-2">
             <button className="chip" aria-pressed={lang === ""} onClick={() => setLang("")}>
-              Any
+              <T>Any</T>
             </button>
             {langs.map((l) => (
               <button key={l} className="chip" aria-pressed={lang === l} onClick={() => setLang(l)}>
@@ -60,7 +70,7 @@ export default function VideoBrowser({
           </div>
         </div>
         <p className="label sm:ms-auto" aria-live="polite">
-          {shown.length} playlists
+          {shown.length} <T>playlists</T>
         </p>
       </div>
       {shown.length === 0 ? (
@@ -81,7 +91,7 @@ export default function VideoBrowser({
       {shown.length > limit && (
         <div className="mt-6 text-center">
           <button className="btn" onClick={() => setLimit(limit + PAGE)}>
-            Show more playlists
+            <T>Show more playlists</T>
           </button>
         </div>
       )}

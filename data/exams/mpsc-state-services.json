@@ -240,8 +240,41 @@
       "note": "Free IGNOU course material; useful for history, polity, public administration, economics and optional subjects."
     }
   ],
-  "channels": [],
-  "playlists": [],
+  "channels": [
+    {
+      "name": "MPSC Wallah",
+      "url": "https://www.youtube.com/channel/UC1Fc-8RLxmoi6Tw9cbNoxxQ",
+      "language": "Marathi",
+      "why": "MPSC preparation classes in Marathi."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "MPSC Rajyaseva 2024: Geography in Marathi",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLvdjBYMxLTyhs3FCr6rltjXTGyTDagQ8o",
+      "playlistId": "PLvdjBYMxLTyhs3FCr6rltjXTGyTDagQ8o",
+      "language": "Marathi",
+      "subject": "geography",
+      "note": "Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "MPSC Rajyaseva Prelims 2024",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLvdjBYMxLTyjqYMq_QFDopg9dTyg3nYND",
+      "playlistId": "PLvdjBYMxLTyjqYMq_QFDopg9dTyg3nYND",
+      "language": "Marathi",
+      "note": "Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "MPSC Rajyaseva 2023: General Studies",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLvdjBYMxLTyiHewOMhOK5aYqKqDijkjy6",
+      "playlistId": "PLvdjBYMxLTyiHewOMhOK5aYqKqDijkjy6",
+      "language": "Marathi",
+      "note": "Found by search; open it to check it suits the current syllabus."
+    }
+  ],
   "communities": [],
   "tips": [
     "The Mains is now descriptive and mirrors UPSC. Older MPSC material built for objective Mains papers is of limited use; practise written answers and use UPSC Mains papers for practice.",

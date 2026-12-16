@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ArrowRight, ArrowUpRight, Download } from "lucide-react";
 import { CategoryIcon } from "@/components/icons";
 import { downloadFor, examsIn, getCategories, officialPapersFor, samplePaperFor } from "@/lib/data";
+import { T } from "@/components/Lang";
 
 export const metadata: Metadata = {
   title: "Sample papers",
@@ -12,7 +13,7 @@ export const metadata: Metadata = {
 export default function SamplePapersPage() {
   return (
     <div>
-      <h1 className="text-4xl font-extrabold md:text-5xl">Sample papers</h1>
+      <h1 className="text-4xl font-extrabold md:text-5xl"><T>Sample papers</T></h1>
       <p className="mt-3 mb-10 max-w-2xl text-ink-2">
         Take a timed sample paper on this site and see every answer explained, download it as a PDF to print, or open the official sample and
         previous-year papers from the conducting body.

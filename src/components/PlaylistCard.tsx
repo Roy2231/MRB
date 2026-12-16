@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { ArrowUpRight, Play, X } from "lucide-react";
 import type { Playlist } from "@/lib/types";
+import { T } from "./Lang";
 
 // The YouTube player loads only after a click, so pages stay fast and nothing is
 // requested from YouTube until the student chooses to watch.
@@ -46,7 +47,7 @@ export default function PlaylistCard({ playlist, color }: { playlist: Playlist; 
             rel="noopener noreferrer"
             className="mt-auto flex items-center gap-1 pt-3 text-[13px] font-bold hover:underline"
           >
-            Open on YouTube <ArrowUpRight className="size-3.5" aria-hidden />
+            <T>Open on YouTube</T> <ArrowUpRight className="size-3.5" aria-hidden />
           </a>
         </div>
       </div>

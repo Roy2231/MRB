@@ -8,7 +8,7 @@ const warn = [];
 const err = (file, msg) => errors.push(`${file}: ${msg}`);
 const isStr = (v) => typeof v === "string" && v.trim().length > 0;
 const isUrl = (v) => isStr(v) && /^https:\/\/[^\s]+$/.test(v);
-const LANGS = ["Hindi", "English", "Hinglish", "Bilingual"];
+const LANGS = ["Hindi", "English", "Hinglish", "Bilingual", "Odia", "Telugu", "Tamil", "Malayalam", "Marathi"];
 const RTYPES = ["official", "syllabus", "previous-papers", "book", "pdf", "notes", "course", "mock-test", "website"];
 const PLATFORMS = ["Reddit", "Telegram", "Quora", "Forum", "Discord"];
 

@@ -222,8 +222,54 @@
       "note": "Free PDFs of the history, geography, polity, economics and science textbooks that form the base for General Studies."
     }
   ],
-  "channels": [],
-  "playlists": [],
+  "channels": [
+    {
+      "name": "TNPSC Exam Academy Tamil",
+      "url": "https://www.youtube.com/@TNPSCExamAcademyTamil",
+      "language": "Tamil",
+      "why": "Group 1, 2, 2A and 4 preparation in Tamil, including General Tamil and grammar."
+    },
+    {
+      "name": "Neo TNPSC",
+      "url": "https://www.youtube.com/@NeoRotex/streams",
+      "language": "Tamil",
+      "why": "Live Group 4 and Group 2 classes, Tamil grammar and test discussions."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "TNPSC பொதுத் தமிழ் (General Tamil)",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLDxJoN2ITLpGYWWh2YahEc4q1vC56E9PP",
+      "playlistId": "PLDxJoN2ITLpGYWWh2YahEc4q1vC56E9PP",
+      "language": "Tamil",
+      "note": "General Tamil for Group 4 and Group 2/2A. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Tamil classes for TNPSC, school book wise",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLdKp4Fj-CcfopGpf_Oa838HwahB3Bj4ev",
+      "playlistId": "PLdKp4Fj-CcfopGpf_Oa838HwahB3Bj4ev",
+      "language": "Tamil",
+      "note": "For Group 1, 2, 4 and VAO; titled for 2024. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "TNPSC Group 4 new syllabus",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLzHc_3gXk2rdxL4ScGVpiI4zHhiauzWJI",
+      "playlistId": "PLzHc_3gXk2rdxL4ScGVpiI4zHhiauzWJI",
+      "language": "Tamil",
+      "note": "Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "6th Tamil school book: TNPSC marked notes",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLZEFxeYsnuzCtwXYDVxYnXcdfOYfZKqu3",
+      "playlistId": "PLZEFxeYsnuzCtwXYDVxYnXcdfOYfZKqu3",
+      "language": "Tamil",
+      "note": "Foundation from the school book for Group 4 and Group 2. Found by search; open it to check it suits the current syllabus."
+    }
+  ],
   "communities": [],
   "tips": [
     "Tamil Nadu State Board (Samacheer Kalvi) textbooks for Classes 6-12 are the base for both exams; a large share of Prelims questions can be traced to them.",

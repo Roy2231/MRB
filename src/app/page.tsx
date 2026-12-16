@@ -5,6 +5,7 @@ import { SubjectIcon } from "@/components/icons";
 import { SavedExams } from "@/components/Saved";
 import { ExamCard, SectionHeading, SubjectCard } from "@/components/ui";
 import { examsIn, getCategories, getExams, getSubjects, subjectColor, totals } from "@/lib/data";
+import { T } from "@/components/Lang";
 
 export default function Home() {
   const categories = getCategories();
@@ -40,12 +41,15 @@ export default function Home() {
         <div>
           <p className="chip">
             <span className="size-2 rounded-full bg-[var(--mint)] ring-1 ring-black/20" />
-            Free for every student
+            <T>Free for every student</T>
           </p>
           <h1 className="mt-4 text-[40px] font-extrabold md:text-[58px]">
-            One exam.
+            <T>One exam.</T>
             <br />
-            Everything to <span className="rounded-lg bg-highlight px-2 whitespace-nowrap text-[#1d1a15]">study it.</span>
+            <T>Everything to</T>{" "}
+            <span className="rounded-lg bg-highlight px-2 whitespace-nowrap text-[#1d1a15]">
+              <T>study it.</T>
+            </span>
           </h1>
           <p className="mt-5 max-w-xl text-[17px] text-ink-2">
             Pick your exam and get its syllabus, pattern, the best YouTube playlists by subject, revision notes,
@@ -54,23 +58,23 @@ export default function Home() {
           <p className="mt-2 max-w-xl text-ink-3">No sign-up, no fees. Every link goes to the original free source.</p>
           <div className="mt-6 flex flex-wrap gap-2.5">
             <Link href="/exams/" className="btn btn-dark">
-              <LayoutGrid className="size-4" aria-hidden /> Find your exam
+              <LayoutGrid className="size-4" aria-hidden /> <T>Find your exam</T>
             </Link>
             <Link href="/sample-papers/" className="btn">
-              <FileText className="size-4" aria-hidden /> Sample papers
+              <FileText className="size-4" aria-hidden /> <T>Sample papers</T>
             </Link>
             <Link href="/videos/" className="btn">
-              <PlayCircle className="size-4" aria-hidden /> Video library
+              <PlayCircle className="size-4" aria-hidden /> <T>Video library</T>
             </Link>
           </div>
         </div>
         <div className="card overflow-hidden">
-          <p className="label border-b border-edge px-5 py-3">What’s inside</p>
+          <p className="label border-b border-edge px-5 py-3"><T>What’s inside</T></p>
           <ul className="divide-y divide-edge">
             {stats.map((s) => (
               <li key={s.label} className="flex items-center gap-4 px-5 py-3.5">
                 <s.icon className="size-[18px] text-ink-3" aria-hidden />
-                <span className="flex-1 font-semibold">{s.label}</span>
+                <span className="flex-1 font-semibold"><T>{s.label}</T></span>
                 <span className="num text-2xl font-medium">{s.n}</span>
               </li>
             ))}
@@ -99,7 +103,7 @@ export default function Home() {
         <section aria-labelledby="popular" className="grid gap-6 lg:grid-cols-[0.42fr_1fr]">
           <div>
             <p className="label">Top {popular.length}</p>
-            <h2 id="popular" className="mt-1 text-4xl font-extrabold md:text-5xl">Most popular</h2>
+            <h2 id="popular" className="mt-1 text-4xl font-extrabold md:text-5xl"><T>Most popular</T></h2>
             <p className="mt-3 max-w-xs text-ink-2">The exams most students prepare for. Open one to start.</p>
           </div>
           <ol className="card grid gap-x-8 p-2 sm:grid-cols-2">
