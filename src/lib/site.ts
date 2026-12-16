@@ -10,6 +10,6 @@ export const site = {
    * Set `contactEmail` to open the student's email app with the details filled in,
    * or set `formEndpoint` to a form service URL (Formspree, Web3Forms, Google Apps Script) to send without email.
    */
-  contactEmail: "",
+  contactEmail: "princemrb89@gmail.com",
   formEndpoint: "",
 };
