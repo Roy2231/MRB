@@ -80,7 +80,7 @@ type Site = { host: string; name: string; links: number };
 
 function SiteRows({ sites }: { sites: Site[] }) {
   return (
-    <ul className="grid gap-x-6 text-[14px] sm:grid-cols-2">
+    <ul className="grid grid-cols-1 gap-x-6 text-[14px] sm:grid-cols-2">
       {sites.map((s) => (
         <li key={s.host} className="flex items-baseline justify-between gap-3 border-b border-edge py-2">
           <span className="min-w-0">

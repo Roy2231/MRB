@@ -395,9 +395,12 @@ export default function Shell({
           </div>
           <p className="label max-lg:hidden"><T>{site.tagline}</T></p>
           <div className="ms-auto flex items-center gap-2">
-            <span className="chip max-sm:hidden">
-              <span className="size-2 rounded-full bg-[var(--mint)] ring-1 ring-black/20" />
-              <T>Free, no sign-up</T>
+            {/* The wrapper does the hiding: .chip sets its own display. */}
+            <span className="max-sm:hidden">
+              <span className="chip">
+                <span className="size-2 rounded-full bg-[var(--mint)] ring-1 ring-black/20" />
+                <T>Free, no sign-up</T>
+              </span>
             </span>
             <LanguageToggle />
             <button

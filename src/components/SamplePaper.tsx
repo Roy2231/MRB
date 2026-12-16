@@ -68,7 +68,7 @@ export default function SamplePaper({
 
   if (phase === "intro") {
     return (
-      <div className="grid gap-6 lg:grid-cols-[1.3fr_1fr]">
+      <div className="grid grid-cols-1 gap-6 lg:grid-cols-[1.3fr_1fr]">
         <div className="card p-6 md:p-8">
           <h2 className="text-2xl font-extrabold">Before you start</h2>
           <ul className="mt-4 space-y-3 text-ink-2">
@@ -189,7 +189,7 @@ export default function SamplePaper({
                     </span>
                   </p>
                   <p className="mt-2 font-bold">{q.q}</p>
-                  <ul className="mt-3 grid gap-1.5 text-sm sm:grid-cols-2">
+                  <ul className="mt-3 grid grid-cols-1 gap-1.5 text-sm sm:grid-cols-2">
                     {q.options.map((o, oi) => (
                       <li
                         key={oi}
@@ -222,7 +222,7 @@ export default function SamplePaper({
   const answered = answers.filter((a) => a !== null).length;
   const low = left <= 60;
   return (
-    <div className="grid gap-6 lg:grid-cols-[1fr_300px]">
+    <div className="grid grid-cols-1 gap-6 lg:grid-cols-[1fr_300px]">
       <div>
         <div className="card sticky top-[calc(var(--header)+12px)] z-10 mb-4 flex items-center justify-between gap-3 px-5 py-3">
           <p className="text-sm font-semibold text-ink-2">

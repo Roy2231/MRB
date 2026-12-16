@@ -88,7 +88,7 @@ export function SavedExams({ exams, compact }: { exams: ExamSummary[]; compact?:
     );
   }
   return (
-    <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+    <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
       {mine.map((e) => (
         <ExamCard key={e.slug} exam={e} color={e.color} icon={e.icon} />
       ))}

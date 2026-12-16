@@ -18,7 +18,7 @@ export default function SubjectsPage() {
         question bank.
       </p>
       {subjects.length === 0 && <p className="card p-8 text-center text-ink-2">Subjects are being added.</p>}
-      <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
+      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-3">
         {subjects.map((s) => (
           <SubjectCard
             key={s.slug}

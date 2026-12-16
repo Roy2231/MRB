@@ -215,7 +215,43 @@
     }
   ],
   "channels": [],
-  "playlists": [],
+  "playlists": [
+    {
+      "title": "GPSC exam preparation in Gujarati",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLqd_zd5XhQbxkFZPaS8FSbF4VOiFmWF37",
+      "playlistId": "PLqd_zd5XhQbxkFZPaS8FSbF4VOiFmWF37",
+      "language": "Gujarati",
+      "note": "GPSC lectures in Gujarati, aimed at the Police Inspector exam. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "General knowledge in Gujarati for GPSC and Talati",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLqd_zd5XhQbyTz7bp4uufkvNUcTd-J1qP",
+      "playlistId": "PLqd_zd5XhQbyTz7bp4uufkvNUcTd-J1qP",
+      "language": "Gujarati",
+      "subject": "general-awareness",
+      "note": "Gujarat and general GK in Gujarati. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "સંપૂર્ણ ગણિત (complete maths)",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLxu3PvgoZz4EDM_EVAewf-SHkzZamwHhp",
+      "playlistId": "PLxu3PvgoZz4EDM_EVAewf-SHkzZamwHhp",
+      "language": "Gujarati",
+      "subject": "quantitative-aptitude",
+      "note": "Maths for Gujarat government exams in Gujarati. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Complete computer course in Gujarati",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLxu3PvgoZz4FEF5eAYmGe810uoHLw5SWr",
+      "playlistId": "PLxu3PvgoZz4FEF5eAYmGe810uoHLw5SWr",
+      "language": "Gujarati",
+      "subject": "computer-awareness",
+      "note": "Computer subject for GPSC-level and Gujarat police exams. Found by search; open it to check it suits the current syllabus."
+    }
+  ],
   "communities": [],
   "tips": [
     "Start by downloading the latest advertisement and syllabus from the commission's own site. All four states have changed their Mains schemes in recent years, and third-party summaries often show the old one.",

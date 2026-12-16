@@ -235,7 +235,35 @@
     }
   ],
   "channels": [],
-  "playlists": [],
+  "playlists": [
+    {
+      "title": "Complete Indian History in Bengali",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLr_Gef_7IMufJsIMAnOxpje-xGEgeKHqU",
+      "playlistId": "PLr_Gef_7IMufJsIMAnOxpje-xGEgeKHqU",
+      "language": "Bengali",
+      "subject": "indian-history",
+      "note": "Indian history taught in Bengali for WBCS aspirants. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "WBCS Prelims: History in Bengali",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLr_Gef_7IMufseN08lsI7FxBtx8eniAH6",
+      "playlistId": "PLr_Gef_7IMufseN08lsI7FxBtx8eniAH6",
+      "language": "Bengali",
+      "subject": "indian-history",
+      "note": "History classes from a 2022 WBCS prelims series, so some of it may be dated. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "WBCS Prelims: Polity in Bengali",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLr_Gef_7IMudE7PA5TbDABzfPX-4ohDNB",
+      "playlistId": "PLr_Gef_7IMudE7PA5TbDABzfPX-4ohDNB",
+      "language": "Bengali",
+      "subject": "indian-polity",
+      "note": "Polity classes from a 2022 WBCS prelims series, so some of it may be dated. Found by search; open it to check it suits the current syllabus."
+    }
+  ],
   "communities": [],
   "tips": [
     "The Prelims gives equal weight (25 questions) to eight sections. English, history, the national movement and general mental ability are the most predictable; secure these first.",

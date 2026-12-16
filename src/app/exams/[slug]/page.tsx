@@ -9,7 +9,7 @@ import { SaveButton } from "@/components/Saved";
 import { Breadcrumb, DownloadButton, ResourceList, SectionHeading } from "@/components/ui";
 import { downloadFor, getCategory, getExam, getExams, getSubject, officialPapersFor, samplePaperFor, subjectColor } from "@/lib/data";
 import type { Playlist } from "@/lib/types";
-import { ContentLanguageNote, T, VideoLanguageNote } from "@/components/Lang";
+import { ContentLanguageNote, LangGroup, LangOnly, T, VideoLanguageNote } from "@/components/Lang";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -57,10 +57,8 @@ export default async function ExamPage({ params }: Props) {
   }
   const videoGroups = [...groups.values()];
   const videoCount = videoGroups.reduce((n, g) => n + g.items.length, 0);
-  // Every language this exam has videos in, counting its subjects' full playlists in the video library.
-  const videoLanguages = [
-    ...new Set([...exam.playlists, ...exam.channels, ...subjects.flatMap((s) => s.playlists)].map((p) => p.language)),
-  ];
+  // Every language this page shows videos or channels in.
+  const videoLanguages = [...new Set([...exam.channels, ...videoGroups.flatMap((g) => g.items)].map((p) => p.language))];
 
   const questions: QuizQuestion[] = [];
   const maxPer = Math.max(...subjects.map((s) => s.questions.length), 0);
@@ -138,7 +136,7 @@ export default async function ExamPage({ params }: Props) {
       <div className="mt-10 space-y-14">
         <section aria-labelledby="overview">
           <SectionHeading id="overview" title="Overview" />
-          <div className="grid gap-4 lg:grid-cols-[1.2fr_1fr]">
+          <div className="grid grid-cols-1 gap-4 lg:grid-cols-[1.2fr_1fr]">
             <div>
               <p className="max-w-[65ch] text-[17px] text-ink-2">{exam.overview}</p>
               <h3 className="mt-7 mb-3 text-lg font-bold">Selection stages</h3>
@@ -210,7 +208,7 @@ export default async function ExamPage({ params }: Props) {
                   <span className="num text-xs text-ink-3">{b.topics.length} topics</span>
                 </summary>
                 <div className="border-t border-edge px-4 py-4">
-                  <ul className="grid gap-x-6 gap-y-1.5 sm:grid-cols-2">
+                  <ul className="grid grid-cols-1 gap-x-6 gap-y-1.5 sm:grid-cols-2">
                     {b.topics.map((t) => (
                       <li key={t} className="flex items-start gap-2 text-sm text-ink-2">
                         <Check className="mt-0.5 size-3.5 shrink-0 text-ink-4" aria-hidden />
@@ -231,13 +229,15 @@ export default async function ExamPage({ params }: Props) {
 
         <section aria-labelledby="videos">
           <SectionHeading id="videos" title="Video playlists by subject" count={videoCount} />
-          <VideoLanguageNote available={videoLanguages} libraryLink />
+          <VideoLanguageNote available={videoLanguages} />
           {exam.channels.length > 0 && (
+            <LangGroup languages={exam.channels.map((c) => c.language)}>
             <div className="mb-8">
               <h3 className="mb-3 text-lg font-bold">Best channels for {exam.name}</h3>
-              <ul className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
+              <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-3">
                 {exam.channels.map((c) => (
-                  <li key={c.url}>
+                  <LangOnly key={c.url} language={c.language}>
+                  <li>
                     <a href={c.url} target="_blank" rel="noopener noreferrer" className="card press flex h-full items-start gap-3 p-4">
                       <span className="tile size-9 text-sm font-bold">{c.name[0]}</span>
                       <span className="min-w-0 flex-1">
@@ -250,13 +250,16 @@ export default async function ExamPage({ params }: Props) {
                       </span>
                     </a>
                   </li>
+                  </LangOnly>
                 ))}
               </ul>
             </div>
+            </LangGroup>
           )}
           <div className="space-y-8">
             {videoGroups.map((g) => (
-              <div key={g.name}>
+              <LangGroup key={g.name} languages={g.items.map((p) => p.language)}>
+              <div>
                 <div className="mb-3 flex items-center gap-3">
                   <h3 className="text-lg font-bold">{g.name}</h3>
                   <span className="rule" />
@@ -266,12 +269,15 @@ export default async function ExamPage({ params }: Props) {
                     </Link>
                   )}
                 </div>
-                <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+                <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3">
                   {g.items.map((p) => (
-                    <PlaylistCard key={p.playlistId} playlist={p} color={g.slug ? subjectColor(g.slug) : color} />
+                    <LangOnly key={p.playlistId} language={p.language}>
+                      <PlaylistCard playlist={p} color={g.slug ? subjectColor(g.slug) : color} />
+                    </LangOnly>
                   ))}
                 </div>
               </div>
+              </LangGroup>
             ))}
           </div>
         </section>
@@ -281,7 +287,7 @@ export default async function ExamPage({ params }: Props) {
           {subjects.length === 0 ? (
             <p className="card p-6 text-ink-2">Subject notes for this exam are being added.</p>
           ) : (
-            <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
+            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-3">
               {subjects.map((s) => (
                 <Link key={s.slug} href={`/subjects/${s.slug}/`} className={`c-${subjectColor(s.slug)} card press flex items-start gap-3 p-4`}>
                   <span className="tile size-9">
@@ -354,7 +360,7 @@ export default async function ExamPage({ params }: Props) {
 
         <section aria-labelledby="community">
           <SectionHeading id="community" title="Community and tips" />
-          <div className="grid gap-4 lg:grid-cols-2">
+          <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
             <div className="card p-5">
               <h3 className="text-lg font-bold">What toppers and students advise</h3>
               <ul className="mt-3 space-y-2.5">
@@ -395,14 +401,14 @@ export default async function ExamPage({ params }: Props) {
                 {exam.studentPicks.groups.map((g) => (
                   <div key={g.subject} className="flex flex-wrap items-baseline gap-2">
                     <dt className="label w-full text-ink-2 sm:w-40">{g.subject}</dt>
-                    <dd className="flex flex-1 flex-wrap gap-2">
+                    <dd className="flex min-w-0 flex-1 flex-wrap gap-2">
                       {g.names.map((n) => (
                         <a
                           key={n}
                           href={`https://www.youtube.com/results?search_query=${encodeURIComponent(n.split(",")[0])}`}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="chip"
+                          className="chip h-auto max-w-full py-1 whitespace-normal"
                         >
                           {n}
                         </a>

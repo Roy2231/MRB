@@ -37,7 +37,7 @@ export default function Home() {
 
   return (
     <div className="space-y-16">
-      <section className="grid items-start gap-8 lg:grid-cols-[1.1fr_0.9fr]">
+      <section className="grid grid-cols-1 items-start gap-8 lg:grid-cols-[1.1fr_0.9fr]">
         <div>
           <p className="chip">
             <span className="size-2 rounded-full bg-[var(--mint)] ring-1 ring-black/20" />
@@ -84,7 +84,7 @@ export default function Home() {
 
       <section aria-labelledby="cats">
         <SectionHeading id="cats" title="Browse by category" href="/exams/" hrefLabel={`All ${t.exams} exams`} />
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
           {categories.map((c) => (
             <Link key={c.slug} href={`/category/${c.slug}/`} className={`c-${c.color} card press p-4`}>
               <div className="flex items-start justify-between">
@@ -100,13 +100,13 @@ export default function Home() {
       </section>
 
       {popular.length > 0 && (
-        <section aria-labelledby="popular" className="grid gap-6 lg:grid-cols-[0.42fr_1fr]">
+        <section aria-labelledby="popular" className="grid grid-cols-1 gap-6 lg:grid-cols-[0.42fr_1fr]">
           <div>
             <p className="label">Top {popular.length}</p>
             <h2 id="popular" className="mt-1 text-4xl font-extrabold md:text-5xl"><T>Most popular</T></h2>
             <p className="mt-3 max-w-xs text-ink-2">The exams most students prepare for. Open one to start.</p>
           </div>
-          <ol className="card grid gap-x-8 p-2 sm:grid-cols-2">
+          <ol className="card grid grid-cols-1 gap-x-8 p-2 sm:grid-cols-2">
             {popular.map((e, i) => (
               <li key={e.slug} className={`c-${e.color} border-b border-edge last:border-0 sm:[&:nth-last-child(2):nth-child(odd)]:border-0`}>
                 <Link href={`/exams/${e.slug}/`} className="flex items-center gap-3 rounded-lg px-3 py-2.5 hover:bg-hover">
@@ -168,7 +168,7 @@ export default function Home() {
                 All {list.length} <ArrowRight className="size-4" aria-hidden />
               </Link>
             </div>
-            <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
               {list.slice(0, 8).map((e) => (
                 <ExamCard key={e.slug} exam={e} color={c.color} icon={c.icon} />
               ))}
@@ -179,7 +179,7 @@ export default function Home() {
 
       <section aria-labelledby="subj">
         <SectionHeading id="subj" title="Study by subject" count={subjects.length} href="/subjects/" hrefLabel="All subjects" />
-        <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-3">
           {subjects.map((s) => (
             <SubjectCard
               key={s.slug}

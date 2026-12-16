@@ -60,7 +60,7 @@ export default function DownloadsPage() {
         <h2 id="notes" className="mb-4 scroll-mt-24 text-2xl font-extrabold">
           Subject notes
         </h2>
-        <ul className="grid gap-3 lg:grid-cols-2">
+        <ul className="grid grid-cols-1 gap-3 lg:grid-cols-2">
           {notes.map(({ s, file }) => (
             <li key={s.slug} className={`card c-${subjectColor(s.slug)} flex flex-wrap items-center gap-3 p-4`}>
               <span className="tile size-10 shrink-0">

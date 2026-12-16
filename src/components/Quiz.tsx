@@ -77,7 +77,7 @@ export default function Quiz({ questions, length = 10 }: { questions: QuizQuesti
       </div>
       <div className="p-4 md:p-6">
         <p className="text-[17px] leading-snug font-bold md:text-lg">{q.q}</p>
-        <ul className="mt-4 grid gap-2 md:grid-cols-2">
+        <ul className="mt-4 grid grid-cols-1 gap-2 md:grid-cols-2">
           {q.options.map((opt, i) => {
             const answered = picked !== null;
             const correct = i === q.answer;

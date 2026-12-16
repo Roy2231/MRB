@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { ArrowRight } from "lucide-react";
 import { SubjectIcon } from "@/components/icons";
 import PlaylistCard from "@/components/PlaylistCard";
+import { LangOnly, VideoLanguageNote } from "@/components/Lang";
 import Quiz from "@/components/Quiz";
 import { Breadcrumb, DownloadButton, ResourceList, SectionHeading } from "@/components/ui";
 import { downloadFor, examsUsing, getSubject, getSubjects, subjectColor } from "@/lib/data";
@@ -121,9 +122,12 @@ export default async function SubjectPage({ params }: Props) {
               title="Video playlists"
               count={s.playlists.length}
             />
-            <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+            <VideoLanguageNote available={[...new Set(s.playlists.map((p) => p.language))]} />
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3">
               {s.playlists.map((p) => (
-                <PlaylistCard key={p.playlistId} playlist={p} />
+                <LangOnly key={p.playlistId} language={p.language}>
+                  <PlaylistCard playlist={p} />
+                </LangOnly>
               ))}
             </div>
           </section>

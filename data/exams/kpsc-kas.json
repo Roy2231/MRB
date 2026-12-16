@@ -231,7 +231,33 @@
     }
   ],
   "channels": [],
-  "playlists": [],
+  "playlists": [
+    {
+      "title": "KAS preparation in Kannada",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLKcU8f3ABAIp-sZ3RSzglxe9IvF3saJf7",
+      "playlistId": "PLKcU8f3ABAIp-sZ3RSzglxe9IvF3saJf7",
+      "language": "Kannada",
+      "note": "General KAS preparation videos in Kannada. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Compulsory Kannada for KPSC",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PL1IuUBb_e5KEvxp1dBRrvO_acmNCUHgJ-",
+      "playlistId": "PL1IuUBb_e5KEvxp1dBRrvO_acmNCUHgJ-",
+      "language": "Kannada",
+      "note": "The compulsory Kannada paper for KPSC exams. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Kannada GK and current affairs",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PL9iNwAxmKtdrpnVPLaLg0-LE2sHqPzNFl",
+      "playlistId": "PL9iNwAxmKtdrpnVPLaLg0-LE2sHqPzNFl",
+      "language": "Kannada",
+      "subject": "general-awareness",
+      "note": "General knowledge and current affairs in Kannada and English for KAS and similar exams. Found by search; open it to check it suits the current syllabus."
+    }
+  ],
   "communities": [],
   "tips": [
     "Both Prelims papers count for the cut-off (there is no qualifying-only CSAT). Balance your time across national topics, Karnataka topics, science and mental ability.",

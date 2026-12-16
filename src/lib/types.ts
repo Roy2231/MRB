@@ -10,7 +10,23 @@ export type Language =
   | "Telugu"
   | "Tamil"
   | "Malayalam"
-  | "Marathi";
+  | "Marathi"
+  | "Assamese"
+  | "Bengali"
+  | "Bodo"
+  | "Dogri"
+  | "Gujarati"
+  | "Kannada"
+  | "Kashmiri"
+  | "Konkani"
+  | "Maithili"
+  | "Manipuri"
+  | "Nepali"
+  | "Punjabi"
+  | "Sanskrit"
+  | "Santali"
+  | "Sindhi"
+  | "Urdu";
 
 /** A YouTube playlist. `playlistId` is the value of the `list=` URL parameter (starts with "PL"). */
 export interface Playlist {

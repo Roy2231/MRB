@@ -15,7 +15,7 @@ const types = [
   "Website or app",
   "Something else",
 ];
-const languages = ["English", "Hindi", "Hinglish", "Bilingual", "Odia", "Telugu", "Tamil", "Malayalam", "Marathi", "Other"];
+const languages = ["English", "Hindi", "Hinglish", "Bilingual", "Odia", "Telugu", "Tamil", "Malayalam", "Marathi", "Assamese", "Bengali", "Bodo", "Dogri", "Gujarati", "Kannada", "Kashmiri", "Konkani", "Maithili", "Manipuri", "Nepali", "Punjabi", "Sanskrit", "Santali", "Sindhi", "Urdu", "Other"];
 
 type Status = "idle" | "sending" | "sent" | "error";
 
@@ -144,7 +144,7 @@ export default function ContributeForm({ targets }: { targets: string[] }) {
         </label>
         <input id="c-url" name="url" type="url" required maxLength={500} className="field" placeholder="https://" inputMode="url" />
       </div>
-      <div className="grid gap-5 sm:grid-cols-2">
+      <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
         <div>
           <label htmlFor="c-type" className={label}>
             What is it?
@@ -186,7 +186,7 @@ export default function ContributeForm({ targets }: { targets: string[] }) {
         </label>
         <textarea id="c-why" name="why" maxLength={800} className="field" placeholder="What it covers and who it suits" />
       </div>
-      <div className="grid gap-5 sm:grid-cols-2">
+      <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
         <div>
           <label htmlFor="c-name" className={label}>
             Your name <span className="font-normal text-ink-3">(optional)</span>
