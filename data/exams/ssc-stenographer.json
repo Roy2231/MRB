@@ -1,0 +1,185 @@
+{
+  "slug": "ssc-stenographer",
+  "number": 71,
+  "name": "SSC Stenographer (Grade C & D)",
+  "fullName": "Staff Selection Commission Stenographer Grade 'C' and 'D' Examination",
+  "category": "ssc-central",
+  "conductingBody": "Staff Selection Commission (SSC)",
+  "officialSite": "https://ssc.gov.in/",
+  "overview": "This exam recruits Stenographer Grade C (Group B, non-gazetted) and Grade D (Group C) for central government ministries, departments and attached offices. Candidates take a computer-based exam and then a shorthand skill test in English or Hindi.",
+  "frequency": "Once a year, as per the SSC calendar.",
+  "mode": "Computer-based test (objective multiple choice), followed by a shorthand dictation and computer transcription skill test.",
+  "eligibility": {
+    "education": "Passed 12th standard (10+2) or equivalent from a recognised board.",
+    "age": "Grade C: 18-30 years. Grade D: 18-27 years. Cut-off date as per the notice (1 August of the exam year in recent cycles). Relaxation: OBC 3 years, SC/ST 5 years, PwBD 10 years.",
+    "other": "Working knowledge of shorthand in English or Hindi is needed to clear the skill test."
+  },
+  "stages": [
+    "Computer-based examination",
+    "Skill test in stenography (qualifying)",
+    "Document verification by the user department"
+  ],
+  "pattern": [
+    {
+      "name": "Computer-based examination",
+      "sections": "General Intelligence and Reasoning (50), General Awareness (50), English Language and Comprehension (100)",
+      "questions": "200",
+      "marks": "200",
+      "duration": "2 hours",
+      "negativeMarking": "0.25 mark for each wrong answer in recent notices; confirm in the current notice"
+    },
+    {
+      "name": "Skill test in stenography",
+      "sections": "10-minute dictation in English or Hindi at 100 wpm for Grade C and 80 wpm for Grade D, then transcription on a computer",
+      "duration": "Transcription time: Grade D 50 minutes (English) or 65 minutes (Hindi); Grade C 40 minutes (English) or 55 minutes (Hindi)",
+      "negativeMarking": "Qualifying; the permitted percentage of mistakes is fixed by the Commission"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "General Intelligence and Reasoning",
+      "subject": "reasoning",
+      "topics": [
+        "Analogies and classification (semantic, symbolic, figural)",
+        "Number, letter and figure series",
+        "Coding-decoding",
+        "Blood relations, direction sense, ranking",
+        "Syllogism and Venn diagrams",
+        "Statement-conclusion, critical thinking",
+        "Paper folding, cutting, mirror and embedded figures",
+        "Matrix, dice, counting figures"
+      ]
+    },
+    {
+      "section": "General Awareness",
+      "subject": "general-awareness",
+      "topics": [
+        "History, culture and freedom movement",
+        "Indian and world geography",
+        "Indian polity and Constitution",
+        "Economy and government schemes",
+        "General science (physics, chemistry, biology)",
+        "Static GK: books, awards, sports, important days",
+        "Current affairs of the last 6-12 months"
+      ]
+    },
+    {
+      "section": "English Language and Comprehension",
+      "subject": "english",
+      "topics": [
+        "Spotting errors and sentence improvement",
+        "Fill in the blanks, cloze test",
+        "Synonyms, antonyms, spellings",
+        "Idioms and phrases, one-word substitution",
+        "Active and passive voice, direct and indirect speech",
+        "Para jumbles",
+        "Reading comprehension",
+        "Vocabulary and correct usage",
+        "Writing ability: sentence structure"
+      ]
+    },
+    {
+      "section": "Skill test",
+      "topics": [
+        "Shorthand dictation at 80 wpm (Grade D) or 100 wpm (Grade C)",
+        "Accurate transcription on a computer in English or Hindi",
+        "Spelling, punctuation and paragraphing in the transcript"
+      ]
+    }
+  ],
+  "subjects": [
+    "english",
+    "reasoning",
+    "general-awareness",
+    "indian-history",
+    "geography",
+    "indian-polity",
+    "general-science"
+  ],
+  "resources": [
+    {
+      "title": "Staff Selection Commission website",
+      "url": "https://ssc.gov.in/",
+      "source": "SSC",
+      "type": "official",
+      "note": "Notices, application portal, admit cards, answer keys and results. Always check the notice board for the current cycle."
+    },
+    {
+      "title": "Notice: Stenographer Grade 'C' & 'D' Examination, 2026",
+      "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_steno_2026.pdf",
+      "source": "SSC",
+      "type": "official",
+      "note": "Full official notice with age limits, scheme of examination, skill test rules and syllabus."
+    },
+    {
+      "title": "SSC syllabus page",
+      "url": "https://ssc.gov.in/for-candidates/syllabus",
+      "source": "SSC",
+      "type": "syllabus",
+      "note": "Official exam-wise syllabus listing on the SSC site."
+    },
+    {
+      "title": "SSC tentative vacancy page",
+      "url": "https://ssc.gov.in/for-candidates/tentative-vacancy",
+      "source": "SSC",
+      "type": "official",
+      "note": "Post-wise and category-wise vacancy lists published after each notice."
+    },
+    {
+      "title": "SSC tentative calendar of examinations 2026-27",
+      "url": "https://ssc.gov.in/api/attachment/uploads/masterData/ExamCalendar/Tentative_Calendar2026_27_08012026.pdf",
+      "source": "SSC",
+      "type": "pdf",
+      "note": "Planned notice and exam months for every SSC exam. Dates are tentative and are often revised."
+    }
+  ],
+  "channels": [
+    {
+      "name": "SSC Stenographer Zone (StenoWorld.Com)",
+      "url": "https://www.youtube.com/channel/UC4ILXGEAuMXdFwuXfI_A97g",
+      "language": "Bilingual",
+      "why": "Shorthand dictation passages at 80 and 100 wpm in Hindi and English for the skill test."
+    },
+    {
+      "name": "English by Neetu Mam",
+      "url": "https://www.youtube.com/@EnglishNeetuSingh",
+      "language": "Hinglish",
+      "why": "English grammar rules and SSC previous-year question practice by Neetu Singh."
+    },
+    {
+      "name": "Gopal Verma English",
+      "url": "https://www.youtube.com/c/ENGLISHWITHGOPALVERMA/playlists",
+      "language": "Hinglish",
+      "why": "English from basics to vocabulary, comprehension and PYQ practice for SSC exams."
+    },
+    {
+      "name": "Reasoning By Piyush Varshney",
+      "url": "https://www.youtube.com/@reasoningbypiyushvarshney",
+      "language": "Hindi",
+      "why": "Topic-wise reasoning classes covering the question types asked in SSC exams."
+    }
+  ],
+  "playlists": [],
+  "communities": [
+    {
+      "name": "r/ssc",
+      "url": "https://www.reddit.com/r/ssc/",
+      "platform": "Reddit",
+      "note": "General SSC subreddit: strategy threads, teacher and channel recommendations, exam-day reviews."
+    },
+    {
+      "name": "r/SSCCGL",
+      "url": "https://www.reddit.com/r/SSCCGL/",
+      "platform": "Reddit",
+      "note": "CGL-focused discussion; many threads also apply to CHSL and other SSC exams."
+    }
+  ],
+  "tips": [
+    "English is 100 of 200 marks. Grammar rules, vocabulary and comprehension practice give the largest return in the written exam.",
+    "The skill test is where most candidates are eliminated. Practise dictation daily at and slightly above your target speed (80 or 100 wpm) and always transcribe on a computer, not on paper.",
+    "Count your mistakes after every transcription and keep a list of outlines and words you repeatedly get wrong.",
+    "There is no maths section, so candidates weak in quantitative aptitude can compete here; use the time saved on General Awareness.",
+    "Decide your skill test language (English or Hindi) early and do not change it; the choice in the form is final."
+  ],
+  "lastVerified": "2026-12-16"
+}

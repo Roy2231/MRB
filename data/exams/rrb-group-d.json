@@ -1,0 +1,182 @@
+{
+  "slug": "rrb-group-d",
+  "number": 84,
+  "name": "RRB Group D",
+  "fullName": "Railway Recruitment Board Level 1 (Group D) Examination",
+  "category": "railways-psu-research",
+  "conductingBody": "Railway Recruitment Boards (RRBs), Ministry of Railways",
+  "officialSite": "https://www.rrbcdg.gov.in/",
+  "overview": "RRB Group D fills Level 1 posts of the 7th CPC pay matrix in Indian Railways, such as Track Maintainer Grade IV, Pointsman and Assistant in the mechanical, electrical, engineering and S&T departments. The latest notice, CEN 09/2025 (issued January 2026), advertised about 22,000 vacancies. Selection is by a single CBT followed by a physical efficiency test.",
+  "frequency": "Not fixed; large notices came in 2019, 2025 (CEN 08/2024) and 2026 (CEN 09/2025).",
+  "mode": "Online computer-based test (CBT), objective type, in English, Hindi and regional languages",
+  "eligibility": {
+    "education": "Class 10 pass, or ITI, or National Apprenticeship Certificate (NAC) granted by NCVT. Post-wise qualifications are listed in Annexure A of the CEN.",
+    "age": "18-33 years as on 1 January 2026 for CEN 09/2025 (the previous cycle, CEN 08/2024, allowed up to 36 with a one-time relaxation). Relaxation: OBC-NCL 3 years, SC/ST 5 years, others as per the notice.",
+    "other": "Candidates must meet the medical standard of the post and pass the Physical Efficiency Test; PwBD candidates are exempt from PET."
+  },
+  "stages": [
+    "Computer Based Test (CBT)",
+    "Physical Efficiency Test (PET), qualifying",
+    "Document verification",
+    "Medical examination"
+  ],
+  "pattern": [
+    {
+      "name": "CBT",
+      "sections": "General Science 25, Mathematics 25, General Intelligence and Reasoning 30, General Awareness and Current Affairs 20",
+      "questions": "100",
+      "marks": "100",
+      "duration": "90 minutes (120 minutes for eligible PwBD candidates with scribe)",
+      "negativeMarking": "1/3 mark deducted for each wrong answer"
+    },
+    {
+      "name": "Physical Efficiency Test",
+      "sections": "Qualifying. Men: carry 35 kg for 100 m in 2 minutes and run 1000 m in 4 min 15 s. Women: carry 20 kg for 100 m in 2 minutes and run 1000 m in 5 min 40 s. One chance each."
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "General Science",
+      "subject": "general-science",
+      "topics": [
+        "Physics, chemistry and life sciences of Class 10 level (CBSE)"
+      ]
+    },
+    {
+      "section": "Mathematics",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Number system, BODMAS, decimals, fractions",
+        "LCM and HCF",
+        "Ratio and proportion, percentages",
+        "Mensuration",
+        "Time and work, time and distance",
+        "Simple and compound interest, profit and loss",
+        "Algebra, geometry and trigonometry",
+        "Elementary statistics, square root, age calculations, calendar and clock, pipes and cisterns"
+      ]
+    },
+    {
+      "section": "General Intelligence and Reasoning",
+      "subject": "reasoning",
+      "topics": [
+        "Analogies, alphabetical and number series",
+        "Coding and decoding, mathematical operations",
+        "Relationships, syllogism, jumbling",
+        "Venn diagrams, data interpretation and sufficiency",
+        "Conclusions and decision making",
+        "Similarities and differences, analytical reasoning, classification, directions",
+        "Statement-arguments and assumptions"
+      ]
+    },
+    {
+      "section": "General Awareness and Current Affairs",
+      "subject": "general-awareness",
+      "topics": [
+        "Current affairs in science and technology",
+        "Sports, culture, personalities",
+        "Economics, politics and other subjects of importance"
+      ]
+    }
+  ],
+  "subjects": [
+    "general-science",
+    "quantitative-aptitude",
+    "reasoning",
+    "general-awareness",
+    "physics",
+    "chemistry"
+  ],
+  "resources": [
+    {
+      "title": "RRB Chandigarh official website (CENs, notices, results)",
+      "url": "https://www.rrbcdg.gov.in/",
+      "source": "Railway Recruitment Board",
+      "type": "official"
+    },
+    {
+      "title": "CEN 09/2025 Level 1 detailed notification",
+      "url": "https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf",
+      "source": "Railway Recruitment Board",
+      "type": "official",
+      "note": "Posts, eligibility, CBT pattern, syllabus and PET standards."
+    },
+    {
+      "title": "SATHEE Railway: Group D recorded General Science course",
+      "url": "https://www.rrb.iitk.ac.in/sathee-railway-exams/rrb-exams/rrb-group-d/study-materials/our-courses/recorded-courses/general-science",
+      "source": "SATHEE (IIT Kanpur / Ministry of Education)",
+      "type": "course",
+      "note": "Free recorded lectures on the government-backed SATHEE platform."
+    },
+    {
+      "title": "SATHEE Railway: Science quick revision",
+      "url": "https://www.rrb.iitk.ac.in/sathee-railway-exams/student-corner/quick-revision/science",
+      "source": "SATHEE (IIT Kanpur / Ministry of Education)",
+      "type": "notes",
+      "note": "Free revision notes for Class 10 level physics, chemistry and life science."
+    },
+    {
+      "title": "SATHEE Railway: Science topic-wise practice",
+      "url": "https://www.rrb.iitk.ac.in/sathee-railway-exams/student-corner/topic-wise-practice/science",
+      "source": "SATHEE (IIT Kanpur / Ministry of Education)",
+      "type": "mock-test",
+      "note": "Free topic-wise questions for general science."
+    },
+    {
+      "title": "SATHEE Railway: Mathematics quick revision",
+      "url": "https://rrb.iitk.ac.in/sathee-railway-exams/student-corner/quick-revision/mathematics",
+      "source": "SATHEE (IIT Kanpur / Ministry of Education)",
+      "type": "notes",
+      "note": "Free topic-wise revision notes for RRB maths."
+    },
+    {
+      "title": "Physics Wallah: free railway exam video lectures",
+      "url": "https://www.pw.live/railway/youtube",
+      "source": "Physics Wallah",
+      "type": "website",
+      "note": "Index page of PW's free YouTube lectures for RRB exams (maths, reasoning, general awareness, general science)."
+    }
+  ],
+  "channels": [
+    {
+      "name": "Railway Adda247",
+      "url": "https://www.youtube.com/channel/UCnejwhgQB5D_H7envJJgbXQ",
+      "language": "Hinglish",
+      "why": "Free live classes, practice sessions and exam analysis for RRB NTPC, Group D, ALP, Technician and RPF exams."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "RRB NTPC 2024 Maths Classes by Abhinandan Sir",
+      "channel": "Railway Adda247",
+      "channelUrl": "https://www.youtube.com/channel/UCnejwhgQB5D_H7envJJgbXQ",
+      "playlistId": "PLYNn1rvJfK5Oh1VUAaA64ulM_SSn83xQ5",
+      "language": "Hinglish",
+      "subject": "quantitative-aptitude",
+      "note": "Topic-wise arithmetic and advanced maths classes at railway exam level; the same syllabus applies to Group D, ALP and JE CBT 1."
+    }
+  ],
+  "communities": [
+    {
+      "name": "r/RailwayExams",
+      "url": "https://www.reddit.com/r/RailwayExams/",
+      "platform": "Reddit",
+      "note": "Subreddit for RRB NTPC, Group D, ALP and JE aspirants: strategy threads, exam analysis and doubts."
+    },
+    {
+      "name": "r/ssc",
+      "url": "https://www.reddit.com/r/ssc/",
+      "platform": "Reddit",
+      "note": "Large SSC community where railway exam questions are also discussed; the maths, reasoning and GK advice carries over."
+    }
+  ],
+  "tips": [
+    "General Science and Mathematics are 25 marks each; both are set at Class 10 level, so NCERT Class 9 and 10 science is the base text most toppers recommend.",
+    "There is only one CBT and it decides the merit, so cut-offs are tight. Practise full 100-question papers in 90 minutes and keep wrong attempts low because of the 1/3 penalty.",
+    "Work through previous Group D shifts topic by topic; question styles in science and reasoning repeat from cycle to cycle.",
+    "Start PET practice (1000 m run and the weight carry) alongside written preparation. It is qualifying, but there is only one attempt and candidates do fail it.",
+    "Current affairs carry about 20 marks with static GK; a monthly compilation plus revision of the last 6-8 months is usually enough.",
+    "Use the free SATHEE Railway portal for recorded lectures and topic-wise practice before paying for a test series."
+  ],
+  "lastVerified": "2026-12-16"
+}

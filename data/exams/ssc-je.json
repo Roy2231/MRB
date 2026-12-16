@@ -1,0 +1,212 @@
+{
+  "slug": "ssc-je",
+  "number": 70,
+  "name": "SSC JE",
+  "fullName": "Staff Selection Commission Junior Engineer Examination",
+  "category": "ssc-central",
+  "conductingBody": "Staff Selection Commission (SSC)",
+  "officialSite": "https://ssc.gov.in/",
+  "overview": "SSC JE recruits Junior Engineers (Group B, non-gazetted, Pay Level 6) for central government organisations such as CPWD, MES, BRO, CWC and others. The traditional branches are Civil, Mechanical and Electrical; the 2026 notice also covers Junior Engineer (Telecom) and Scientific Assistant in the India Meteorological Department.",
+  "frequency": "Once a year, as per the SSC calendar.",
+  "mode": "Computer-based test (objective multiple choice) for both Paper I and Paper II.",
+  "eligibility": {
+    "education": "Diploma or degree in the relevant branch of engineering (civil, mechanical, electrical and so on) from a recognised institution. The exact qualification, and whether work experience is needed, depends on the post and department; see the post-wise table in the notice.",
+    "age": "Up to 30 years for most posts and up to 32 years for some (for example CPWD), on the cut-off date in the notice. Relaxation: OBC 3 years, SC/ST 5 years, PwBD 10 years.",
+    "other": "Only male candidates are eligible for Junior Engineer posts in BRO, which also has physical and medical standards."
+  },
+  "stages": [
+    "Paper I: computer-based test",
+    "Paper II: computer-based test in the chosen engineering branch",
+    "Document verification and post allocation by merit and preference"
+  ],
+  "pattern": [
+    {
+      "name": "Paper I",
+      "sections": "General Intelligence and Reasoning (50), General Awareness (50), General Engineering in the chosen branch (100)",
+      "questions": "200",
+      "marks": "200",
+      "duration": "2 hours",
+      "negativeMarking": "0.25 mark for each wrong answer"
+    },
+    {
+      "name": "Paper II",
+      "sections": "General Engineering: Civil and Structural, or Electrical, or Mechanical (or the other branches in the notice)",
+      "questions": "100",
+      "marks": "300",
+      "duration": "2 hours",
+      "negativeMarking": "1 mark for each wrong answer"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "General Intelligence and Reasoning",
+      "subject": "reasoning",
+      "topics": [
+        "Analogies, similarities and differences",
+        "Space visualisation, problem solving, analysis and judgement",
+        "Visual memory, discrimination, observation",
+        "Arithmetical reasoning, verbal and figure classification",
+        "Number series, coding-decoding"
+      ]
+    },
+    {
+      "section": "General Awareness",
+      "subject": "general-awareness",
+      "topics": [
+        "Current events",
+        "India and neighbouring countries",
+        "History, culture, geography",
+        "Economic scene, general polity",
+        "Scientific research"
+      ]
+    },
+    {
+      "section": "General Engineering (Civil and Structural)",
+      "subject": "civil-engineering",
+      "topics": [
+        "Building materials",
+        "Estimating, costing and valuation",
+        "Surveying",
+        "Soil mechanics",
+        "Hydraulics and irrigation engineering",
+        "Transportation engineering",
+        "Environmental engineering",
+        "Theory of structures",
+        "Concrete technology and RCC design",
+        "Steel design"
+      ]
+    },
+    {
+      "section": "General Engineering (Electrical)",
+      "subject": "electrical-engineering",
+      "topics": [
+        "Basic concepts and circuit laws",
+        "Magnetic circuits",
+        "AC fundamentals",
+        "Measurement and measuring instruments",
+        "Electrical machines",
+        "Fractional kilowatt motors and single-phase induction motors",
+        "Synchronous machines",
+        "Generation, transmission and distribution",
+        "Estimation and costing",
+        "Utilisation of electrical energy",
+        "Basic electronics"
+      ]
+    },
+    {
+      "section": "General Engineering (Mechanical)",
+      "subject": "mechanical-engineering",
+      "topics": [
+        "Theory of machines and machine design",
+        "Engineering mechanics and strength of materials",
+        "Properties of pure substances and laws of thermodynamics",
+        "Air standard cycles for IC engines, IC engine performance, combustion, cooling and lubrication",
+        "Rankine cycle, boilers, nozzles and steam turbines",
+        "Fluid mechanics: properties, statics, kinematics, dynamics, flow measurement",
+        "Hydraulic turbines and centrifugal pumps",
+        "Production engineering: classification of steels, welding, casting, machining"
+      ]
+    }
+  ],
+  "subjects": [
+    "civil-engineering",
+    "electrical-engineering",
+    "mechanical-engineering",
+    "reasoning",
+    "general-awareness",
+    "general-science"
+  ],
+  "resources": [
+    {
+      "title": "Staff Selection Commission website",
+      "url": "https://ssc.gov.in/",
+      "source": "SSC",
+      "type": "official",
+      "note": "Notices, application portal, admit cards, answer keys and results. Always check the notice board for the current cycle."
+    },
+    {
+      "title": "Notice: Junior Engineer Examination, 2026",
+      "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_je_2026.pdf",
+      "source": "SSC",
+      "type": "official",
+      "note": "Full official notice (97 pages): post-wise qualifications and age limits, scheme of examination and branch-wise syllabus."
+    },
+    {
+      "title": "SSC syllabus page",
+      "url": "https://ssc.gov.in/for-candidates/syllabus",
+      "source": "SSC",
+      "type": "syllabus",
+      "note": "Official exam-wise syllabus listing on the SSC site."
+    },
+    {
+      "title": "SSC tentative vacancy page",
+      "url": "https://ssc.gov.in/for-candidates/tentative-vacancy",
+      "source": "SSC",
+      "type": "official",
+      "note": "Post-wise and category-wise vacancy lists published after each notice."
+    },
+    {
+      "title": "SSC tentative calendar of examinations 2026-27",
+      "url": "https://ssc.gov.in/api/attachment/uploads/masterData/ExamCalendar/Tentative_Calendar2026_27_08012026.pdf",
+      "source": "SSC",
+      "type": "pdf",
+      "note": "Planned notice and exam months for every SSC exam. Dates are tentative and are often revised."
+    }
+  ],
+  "channels": [
+    {
+      "name": "NPTEL (nptelhrd)",
+      "url": "https://www.youtube.com/user/nptelhrd/playlists",
+      "language": "English",
+      "why": "Full semester lecture series from IIT and IISc faculty; best for building concepts in core engineering subjects."
+    },
+    {
+      "name": "GATE Wallah - ME, CE, XE, CH, PI & ES",
+      "url": "https://www.youtube.com/channel/UCGrrw9x3_B_fItUIBMvqAUw/playlists",
+      "language": "Hinglish",
+      "why": "Physics Wallah's channel for mechanical and civil engineering subjects aimed at GATE, ESE and PSU exams."
+    },
+    {
+      "name": "Reasoning By Piyush Varshney",
+      "url": "https://www.youtube.com/@reasoningbypiyushvarshney",
+      "language": "Hindi",
+      "why": "Topic-wise reasoning classes covering the question types asked in SSC exams."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "Civil - Strength of Materials (Prof. S.K. Bhattacharyya, IIT Kharagpur)",
+      "channel": "NPTEL (nptelhrd)",
+      "channelUrl": "https://www.youtube.com/user/nptelhrd/playlists",
+      "playlistId": "PL27C4A6AEA552F9E6",
+      "language": "English",
+      "subject": "civil-engineering",
+      "note": "Degree-level course; use selectively for strength of materials and theory of structures basics."
+    },
+    {
+      "title": "Electronics - Basic Electrical Circuits (Dr. Nagendra Krishnapura, IIT Madras)",
+      "channel": "NPTEL (nptelhrd)",
+      "channelUrl": "https://www.youtube.com/user/nptelhrd/playlists",
+      "playlistId": "PLbMVogVj5nJRaU59wJO58RA6UOrJTYG5q",
+      "language": "English",
+      "subject": "electrical-engineering",
+      "note": "Degree-level course; useful for circuit laws and AC fundamentals in the electrical paper."
+    }
+  ],
+  "communities": [
+    {
+      "name": "r/ssc",
+      "url": "https://www.reddit.com/r/ssc/",
+      "platform": "Reddit",
+      "note": "General SSC subreddit: strategy threads, teacher and channel recommendations, exam-day reviews."
+    }
+  ],
+  "tips": [
+    "The technical section is 100 of 200 marks in Paper I and all of Paper II, so it decides selection. Finish the branch syllabus first and revise it several times.",
+    "Questions are largely theory and diploma-level. Short notes and previous-year SSC JE papers are more useful than long numerical problem sets meant for GATE.",
+    "Do not ignore reasoning and General Awareness: together they are half of Paper I and are needed to reach Paper II.",
+    "Paper II has 1 mark negative on 3-mark questions. Attempt carefully and mark only what you can justify.",
+    "Read the post-wise table in the notice before applying: qualification, experience and age limits differ by department."
+  ],
+  "lastVerified": "2026-12-16"
+}

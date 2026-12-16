@@ -1,0 +1,269 @@
+{
+  "slug": "physics",
+  "name": "Physics",
+  "description": "Class 11-12 (NCERT) physics as tested in NDA (General Ability Test), AFCAT EKT, Agniveer technical papers and the technical entry schemes. Most questions are conceptual or single-formula numericals, so clear concepts and a formula sheet go a long way.",
+  "topics": [
+    {
+      "name": "Units, Dimensions and Errors",
+      "points": [
+        "Seven SI base quantities: length (m), mass (kg), time (s), current (A), temperature (K), amount of substance (mol), luminous intensity (cd).",
+        "Dimensions: force [MLT⁻²]; work/energy/torque [ML²T⁻²]; power [ML²T⁻³]; pressure/stress/modulus of elasticity [ML⁻¹T⁻²]; momentum/impulse [MLT⁻¹]; Planck's constant/angular momentum [ML²T⁻¹]; G [M⁻¹L³T⁻²].",
+        "Dimensionless quantities: strain, angle, refractive index, relative density, Poisson's ratio.",
+        "Principle of homogeneity: every term in a correct physical equation has the same dimensions. Dimensional analysis cannot find dimensionless constants.",
+        "Errors: for sums and differences absolute errors add; for products and quotients relative errors add; for xⁿ the relative error is n times that of x.",
+        "Significant figures: leading zeros never count; trailing zeros count only after a decimal point (0.00450 has three).",
+        "1 light year ≈ 9.46 × 10¹⁵ m; 1 parsec ≈ 3.26 light years; 1 ångström = 10⁻¹⁰ m; 1 fermi = 10⁻¹⁵ m."
+      ]
+    },
+    {
+      "name": "Kinematics",
+      "points": [
+        "Constant acceleration: v = u + at; s = ut + ½at²; v² = u² + 2as; distance in the nth second = u + a(2n − 1)/2.",
+        "Slope of a displacement-time graph = velocity; slope of a velocity-time graph = acceleration; area under a velocity-time graph = displacement.",
+        "Free fall from rest: v = gt, h = ½gt². Time of ascent = time of descent when air resistance is ignored.",
+        "Projectile: time of flight T = 2u sin θ/g; maximum height H = u² sin²θ/2g; range R = u² sin 2θ/g.",
+        "Range is maximum at 45°; angles θ and (90° − θ) give the same range. At the highest point the velocity is u cos θ (not zero) and the acceleration is still g.",
+        "Uniform circular motion: speed constant, velocity changes; centripetal acceleration = v²/r = ω²r, directed towards the centre; v = ωr.",
+        "Relative velocity of A with respect to B: v_AB = v_A − v_B."
+      ]
+    },
+    {
+      "name": "Laws of Motion and Friction",
+      "points": [
+        "Newton's second law: F = dp/dt = ma (constant mass). Impulse = F × t = change in momentum.",
+        "Conservation of linear momentum holds when net external force is zero: recoil of a gun, rocket propulsion, explosions.",
+        "Apparent weight in a lift: m(g + a) accelerating up, m(g − a) accelerating down, zero in free fall.",
+        "Friction: static friction is self-adjusting up to μₛN; kinetic friction = μₖN; μₖ < μₛ. Friction does not depend on the area of contact.",
+        "Angle of repose θ: tan θ = μₛ. Acceleration down a smooth incline = g sin θ; on a rough incline = g(sin θ − μₖ cos θ).",
+        "Safe speed on a level curve: v = √(μrg); on a smooth banked road: v = √(rg tan θ).",
+        "Centripetal force mv²/r is not a new force: it is supplied by tension, friction, gravity or the normal reaction.",
+        "Action and reaction act on different bodies, so they never cancel each other."
+      ]
+    },
+    {
+      "name": "Work, Energy, Power and Rotational Motion",
+      "points": [
+        "W = F·s = Fs cos θ. Work-energy theorem: net work done = change in kinetic energy.",
+        "KE = ½mv² = p²/2m; gravitational PE = mgh; spring PE = ½kx². Power P = W/t = F·v.",
+        "Elastic collision conserves both momentum and kinetic energy; inelastic collision conserves only momentum. Coefficient of restitution e = 1 (perfectly elastic), 0 (perfectly inelastic).",
+        "Torque τ = r × F = Iα; angular momentum L = Iω = r × p; if net torque is zero, L is conserved (a spinning skater pulling arms in speeds up).",
+        "Moments of inertia: ring about its axis MR²; disc ½MR²; solid sphere ⅖MR²; hollow sphere ⅔MR²; thin rod about its centre ML²/12, about one end ML²/3.",
+        "Parallel axis theorem: I = I_cm + Md². Perpendicular axis theorem (laminar bodies): I_z = I_x + I_y.",
+        "Rolling without slipping: total KE = ½mv² + ½Iω²; on an incline a solid sphere reaches the bottom before a disc, which beats a ring.",
+        "Trap: if momentum doubles, kinetic energy becomes four times."
+      ]
+    },
+    {
+      "name": "Gravitation",
+      "points": [
+        "F = Gm₁m₂/r²; G = 6.67 × 10⁻¹¹ N m² kg⁻². g = GM/R² ≈ 9.8 m/s².",
+        "Variation of g: at height h, g′ = g/(1 + h/R)² (≈ g(1 − 2h/R) for small h); at depth d, g′ = g(1 − d/R); g is zero at the Earth's centre and greatest at the poles.",
+        "Gravitational potential energy U = −GMm/r; it is zero at infinity.",
+        "Orbital speed v₀ = √(GM/r); near the surface ≈ 7.9 km/s. Escape speed vₑ = √(2GM/R) = √(2gR) ≈ 11.2 km/s = √2 × orbital speed; it does not depend on the mass of the projectile.",
+        "Kepler's laws: elliptical orbits with the Sun at a focus; equal areas in equal times (conservation of angular momentum); T² ∝ a³.",
+        "Geostationary satellite: period 24 h, height about 35,800 km above the equator, moves west to east. Polar satellites orbit at about 500-800 km.",
+        "A satellite and everything in it are in free fall, so astronauts feel weightless; total energy of a satellite in orbit = −GMm/2r."
+      ]
+    },
+    {
+      "name": "Properties of Matter and Fluids",
+      "points": [
+        "Stress = force/area; strain = change in dimension/original dimension. Hooke's law: stress ∝ strain within the elastic limit.",
+        "Young's modulus Y = (F/A)/(ΔL/L); bulk modulus B = −P/(ΔV/V); shear modulus G. Steel is more elastic than rubber (larger Y).",
+        "Pressure in a fluid at depth h: P = P₀ + ρgh. Pascal's law: pressure applied to an enclosed fluid is transmitted equally (hydraulic lift and brakes).",
+        "Archimedes' principle: buoyant force = weight of fluid displaced. A floating body displaces its own weight of fluid.",
+        "Equation of continuity: A₁v₁ = A₂v₂. Bernoulli's theorem: P + ½ρv² + ρgh = constant (lift on an aircraft wing, venturimeter, atomiser).",
+        "Surface tension T = force/length; excess pressure in a liquid drop = 2T/r, in a soap bubble = 4T/r; capillary rise h = 2T cos θ/(ρgr).",
+        "Viscosity: Stokes' law F = 6πηrv; terminal velocity ∝ r². Viscosity of liquids falls with temperature; that of gases rises.",
+        "Flow is generally streamline for Reynolds number below about 1000-2000 and turbulent above about 2000-3000."
+      ]
+    },
+    {
+      "name": "Heat and Thermodynamics",
+      "points": [
+        "Linear, areal and volume expansion coefficients are in the ratio α : β : γ = 1 : 2 : 3. Water contracts from 0 °C to 4 °C (anomalous expansion).",
+        "Heat Q = mcΔT; latent heat Q = mL. Water: specific heat 4186 J/kg K, latent heat of fusion ≈ 80 cal/g, of vaporisation ≈ 540 cal/g.",
+        "Conduction: rate of heat flow = kA(T₁ − T₂)/d. Stefan's law: E = σT⁴. Wien's law: λ_max T = constant. Newton's law of cooling: rate ∝ temperature difference.",
+        "Ideal gas: PV = nRT. Average translational KE per molecule = (3/2)kT. v_rms = √(3RT/M).",
+        "First law: ΔQ = ΔU + ΔW. Isothermal: ΔU = 0 (PV = constant); adiabatic: ΔQ = 0 (PV^γ = constant); isochoric: ΔW = 0; isobaric: W = PΔV.",
+        "Cp − Cv = R; γ = Cp/Cv = 5/3 for monatomic, 7/5 for diatomic gases.",
+        "Second law: heat cannot flow by itself from cold to hot; no engine is 100% efficient. Carnot efficiency η = 1 − T₂/T₁ with temperatures in kelvin.",
+        "Zeroth law defines temperature (thermal equilibrium). Absolute zero = −273.15 °C."
+      ]
+    },
+    {
+      "name": "Oscillations and Waves",
+      "points": [
+        "SHM: a = −ω²x; x = A sin(ωt + φ); v = ω√(A² − x²), maximum at the mean position; acceleration is maximum at the extremes.",
+        "Time period: spring-mass T = 2π√(m/k); simple pendulum T = 2π√(l/g) (independent of mass and of small amplitude). A seconds pendulum has T = 2 s.",
+        "Total energy of SHM = ½kA², constant; KE and PE interchange and are equal at x = A/√2.",
+        "Wave speed v = fλ. Transverse waves need a medium with rigidity (or are electromagnetic); sound in air is longitudinal.",
+        "Speed of sound in a gas v = √(γP/ρ) = √(γRT/M): it is independent of pressure at constant temperature and rises about 0.6 m/s per °C in air.",
+        "Stretched string: v = √(T/μ); fundamental frequency f = (1/2L)√(T/μ). Open pipe: all harmonics, f₁ = v/2L; closed pipe: only odd harmonics, f₁ = v/4L.",
+        "Beats: beat frequency = |f₁ − f₂|. Doppler effect: apparent frequency rises when source and observer approach each other.",
+        "Resonance occurs when the driving frequency equals the natural frequency; amplitude becomes maximum."
+      ]
+    },
+    {
+      "name": "Electrostatics and Current Electricity",
+      "points": [
+        "Coulomb's law: F = kq₁q₂/r², k = 1/4πε₀ = 9 × 10⁹ N m²/C². Charge is quantised (q = ne, e = 1.6 × 10⁻¹⁹ C) and conserved.",
+        "Field of a point charge E = kq/r²; potential V = kq/r; E = −dV/dr. Gauss's law: total flux = q_enclosed/ε₀. The field inside a conductor is zero.",
+        "Capacitance C = Q/V; parallel plate C = ε₀A/d (× K with a dielectric). Energy = ½CV². Capacitors add directly in parallel and reciprocally in series (opposite to resistors).",
+        "Ohm's law V = IR; R = ρl/A. Resistance of metals rises with temperature; that of semiconductors falls. Drift velocity v_d = I/(neA).",
+        "Series: R = R₁ + R₂; parallel: 1/R = 1/R₁ + 1/R₂. Power P = VI = I²R = V²/R.",
+        "Kirchhoff's laws: junction rule (conservation of charge) and loop rule (conservation of energy). Balanced Wheatstone bridge: P/Q = R/S.",
+        "Cell: terminal voltage V = E − Ir while discharging; maximum power is delivered when external resistance equals internal resistance.",
+        "Trap: stretching a wire to n times its length (volume constant) makes its resistance n² times."
+      ]
+    },
+    {
+      "name": "Magnetism, Electromagnetic Induction and AC",
+      "points": [
+        "Force on a moving charge: F = qvB sin θ (zero when moving parallel to the field); it does no work, so speed does not change. Radius of circular path r = mv/qB.",
+        "Force on a current-carrying wire F = BIl sin θ. Parallel currents attract, antiparallel currents repel.",
+        "Field at the centre of a circular coil B = μ₀NI/2r; inside a long solenoid B = μ₀nI; around a long straight wire B = μ₀I/2πr.",
+        "A galvanometer becomes an ammeter with a low resistance (shunt) in parallel and a voltmeter with a high resistance in series.",
+        "Diamagnetic (bismuth, copper, water) are weakly repelled; paramagnetic (aluminium, oxygen) weakly attracted; ferromagnetic (iron, cobalt, nickel) strongly attracted and lose ferromagnetism above the Curie temperature.",
+        "Faraday's law: induced emf = −dΦ/dt. Lenz's law gives the direction and follows from conservation of energy. Motional emf = Blv.",
+        "AC: V_rms = V₀/√2. Inductive reactance X_L = ωL, capacitive reactance X_C = 1/ωC; resonance in an LCR circuit at ω = 1/√(LC); power factor cos φ = R/Z.",
+        "Transformer (AC only): V_s/V_p = N_s/N_p = I_p/I_s for an ideal transformer. Step-up raises voltage and lowers current."
+      ]
+    },
+    {
+      "name": "Optics",
+      "points": [
+        "Mirror formula 1/v + 1/u = 1/f, f = R/2, magnification m = −v/u. Lens formula 1/v − 1/u = 1/f, m = v/u. Use the Cartesian sign convention.",
+        "Snell's law: n₁ sin i = n₂ sin r; n = c/v. Light bends towards the normal on entering a denser medium; frequency does not change, wavelength and speed do.",
+        "Total internal reflection needs light travelling from denser to rarer medium with i > critical angle; sin C = 1/n. Uses: optical fibre, mirage, sparkle of diamond.",
+        "Lens maker's formula: 1/f = (n − 1)(1/R₁ − 1/R₂). Power P = 1/f (m) in dioptres; powers of thin lenses in contact add.",
+        "Prism: δ = (n − 1)A for a thin prism; violet deviates most, red least. Rayleigh scattering ∝ 1/λ⁴ explains the blue sky and red sunset.",
+        "Young's double slit: fringe width β = λD/d. Constructive interference at path difference nλ; destructive at (n + ½)λ.",
+        "Diffraction and interference show the wave nature of light; polarisation shows that light waves are transverse. Brewster's law: tan i_p = n.",
+        "Eye defects: myopia - concave lens; hypermetropia - convex lens. Astronomical telescope magnification in normal adjustment = f_o/f_e."
+      ]
+    },
+    {
+      "name": "Modern Physics and Semiconductors",
+      "points": [
+        "Photon energy E = hf = hc/λ (≈ 1240/λ(nm) eV). Photoelectric equation: K_max = hf − φ = eV₀. Emission needs f above the threshold frequency; intensity changes only the number of electrons.",
+        "de Broglie wavelength λ = h/p = h/mv.",
+        "Bohr model of hydrogen: Eₙ = −13.6/n² eV; rₙ ∝ n²; angular momentum = nh/2π. Lyman series is ultraviolet, Balmer visible, Paschen infrared.",
+        "Nucleus: radius R = R₀A^(1/3); mass defect Δm gives binding energy Δm c². Iron-56 region has the highest binding energy per nucleon.",
+        "Radioactivity: N = N₀e^(−λt); half-life T½ = 0.693/λ; after n half-lives the fraction left is (½)ⁿ. Alpha = helium nucleus, beta = electron/positron, gamma = photon.",
+        "Fission (uranium-235, nuclear reactors and atom bombs) splits heavy nuclei; fusion (Sun, hydrogen bomb) joins light nuclei.",
+        "Semiconductors: n-type doped with pentavalent atoms (P, As), p-type with trivalent atoms (B, Al). A p-n junction conducts in forward bias and acts as a rectifier; a Zener diode is a voltage regulator; an LED emits light in forward bias.",
+        "Logic gates: NAND and NOR are universal gates. AND gives 1 only if all inputs are 1; OR gives 0 only if all inputs are 0."
+      ]
+    }
+  ],
+  "playlists": [],
+  "resources": [],
+  "questions": [
+    {
+      "q": "The dimensional formula of Planck's constant is the same as that of:",
+      "options": ["Energy", "Linear momentum", "Angular momentum", "Power"],
+      "answer": 2,
+      "explanation": "h = E/f has dimensions [ML²T⁻²]/[T⁻¹] = [ML²T⁻¹], the same as angular momentum (mvr).",
+      "topic": "Units, Dimensions and Errors"
+    },
+    {
+      "q": "A ball is projected at 30° to the horizontal with a speed of 20 m/s. Taking g = 10 m/s², the maximum height reached is:",
+      "options": ["5 m", "10 m", "15 m", "20 m"],
+      "answer": 0,
+      "explanation": "H = u² sin²θ/2g = 400 × (1/2)²/20 = 400 × 0.25/20 = 5 m.",
+      "topic": "Kinematics"
+    },
+    {
+      "q": "Blocks of mass 2 kg and 3 kg are in contact on a smooth horizontal surface. A horizontal force of 10 N pushes the 2 kg block towards the 3 kg block. The contact force between the blocks is:",
+      "options": ["4 N", "5 N", "6 N", "10 N"],
+      "answer": 2,
+      "explanation": "Common acceleration = 10/(2 + 3) = 2 m/s². The contact force is the only horizontal force on the 3 kg block: 3 × 2 = 6 N.",
+      "topic": "Laws of Motion and Friction"
+    },
+    {
+      "q": "If the linear momentum of a body is doubled, its kinetic energy becomes:",
+      "options": ["Half", "Double", "Four times", "Unchanged"],
+      "answer": 2,
+      "explanation": "KE = p²/2m, so for a fixed mass KE ∝ p². Doubling p makes KE four times.",
+      "topic": "Work, Energy, Power and Rotational Motion"
+    },
+    {
+      "q": "The moment of inertia of a solid sphere of mass M and radius R about its diameter is:",
+      "options": ["(2/3)MR²", "(2/5)MR²", "(1/2)MR²", "MR²"],
+      "answer": 1,
+      "explanation": "Solid sphere: (2/5)MR². (2/3)MR² is for a hollow sphere, (1/2)MR² for a disc and MR² for a ring about its axis.",
+      "topic": "Work, Energy, Power and Rotational Motion"
+    },
+    {
+      "q": "At a height equal to the radius of the Earth above its surface, the acceleration due to gravity is (g = value at the surface):",
+      "options": ["g/2", "g/4", "g/8", "Zero"],
+      "answer": 1,
+      "explanation": "g′ = g/(1 + h/R)² = g/(1 + 1)² = g/4.",
+      "topic": "Gravitation"
+    },
+    {
+      "q": "A small steel ball falls through a viscous liquid with terminal velocity v. A steel ball of twice the radius will have terminal velocity:",
+      "options": ["v/2", "2v", "4v", "8v"],
+      "answer": 2,
+      "explanation": "Terminal velocity v = 2r²(ρ − σ)g/9η ∝ r². Doubling the radius gives 4v.",
+      "topic": "Properties of Matter and Fluids"
+    },
+    {
+      "q": "A Carnot engine works between a source at 500 K and a sink at 300 K. Its efficiency is:",
+      "options": ["20%", "40%", "60%", "67%"],
+      "answer": 1,
+      "explanation": "η = 1 − T₂/T₁ = 1 − 300/500 = 0.4 = 40%.",
+      "topic": "Heat and Thermodynamics"
+    },
+    {
+      "q": "If the length of a simple pendulum is made four times, its time period becomes:",
+      "options": ["Half", "Unchanged", "Double", "Four times"],
+      "answer": 2,
+      "explanation": "T = 2π√(l/g) ∝ √l. √4 = 2, so the period doubles.",
+      "topic": "Oscillations and Waves"
+    },
+    {
+      "q": "Capacitors of 3 μF and 6 μF are connected in series. The equivalent capacitance is:",
+      "options": ["2 μF", "4.5 μF", "9 μF", "18 μF"],
+      "answer": 0,
+      "explanation": "Series: C = C₁C₂/(C₁ + C₂) = 18/9 = 2 μF. (9 μF would be the parallel value.)",
+      "topic": "Electrostatics and Current Electricity"
+    },
+    {
+      "q": "A wire of resistance R is stretched uniformly to double its length. Its new resistance is:",
+      "options": ["R/2", "R", "2R", "4R"],
+      "answer": 3,
+      "explanation": "Volume stays constant, so doubling the length halves the area. R = ρl/A becomes ρ(2l)/(A/2) = 4R.",
+      "topic": "Electrostatics and Current Electricity"
+    },
+    {
+      "q": "A charged particle enters a uniform magnetic field with its velocity parallel to the field. The magnetic force on it is:",
+      "options": ["Maximum", "Zero", "Equal to qvB", "Directed along the field"],
+      "answer": 1,
+      "explanation": "F = qvB sin θ. For θ = 0°, sin θ = 0, so no force acts and the particle moves in a straight line.",
+      "topic": "Magnetism, Electromagnetic Induction and AC"
+    },
+    {
+      "q": "The critical angle for light going from a medium of refractive index 2 into air is:",
+      "options": ["30°", "45°", "60°", "90°"],
+      "answer": 0,
+      "explanation": "sin C = 1/n = 1/2, so C = 30°.",
+      "topic": "Optics"
+    },
+    {
+      "q": "Light of photon energy 5 eV falls on a metal of work function 2 eV. The stopping potential is:",
+      "options": ["2 V", "2.5 V", "3 V", "7 V"],
+      "answer": 2,
+      "explanation": "K_max = hf − φ = 5 − 2 = 3 eV, so eV₀ = 3 eV and V₀ = 3 V.",
+      "topic": "Modern Physics and Semiconductors"
+    },
+    {
+      "q": "What fraction of a radioactive sample remains undecayed after three half-lives?",
+      "options": ["1/3", "1/6", "1/8", "1/9"],
+      "answer": 2,
+      "explanation": "Fraction remaining = (1/2)ⁿ = (1/2)³ = 1/8.",
+      "topic": "Modern Physics and Semiconductors"
+    }
+  ]
+}

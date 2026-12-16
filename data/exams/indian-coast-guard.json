@@ -1,0 +1,215 @@
+{
+  "slug": "indian-coast-guard",
+  "number": 61,
+  "name": "Indian Coast Guard (Navik / GD / Yantrik)",
+  "fullName": "Coast Guard Enrolled Personnel Test (CGEPT) for Navik (General Duty), Navik (Domestic Branch) and Yantrik",
+  "category": "defence",
+  "conductingBody": "Indian Coast Guard",
+  "officialSite": "https://joinindiancoastguard.cdac.in/",
+  "overview": "CGEPT is the recruitment test for enrolled personnel of the Indian Coast Guard: Navik (General Duty), Navik (Domestic Branch) and Yantrik (technical). Selected candidates train at INS Chilka and serve on Coast Guard ships and stations.",
+  "frequency": "Normally two batches a year (01 and 02). One advertisement in October 2026 covered both the 01/2027 and 02/2027 batches (365 posts).",
+  "mode": "Online, computer-based test at Stage I, followed by tests at recruitment centres",
+  "eligibility": {
+    "education": "Navik (GD): Class 12 with Mathematics and Physics from a board recognised by COBSE. Navik (DB): Class 10. Yantrik: Class 10 plus a diploma in electrical, mechanical or electronics/telecommunication engineering approved by AICTE.",
+    "age": "18-22 years, with exact date-of-birth windows for each post and batch in the advertisement. Relaxation of 5 years for SC/ST and 3 years for OBC (non-creamy layer) against reserved posts.",
+    "other": "Enrolled-personnel entries have been open to male Indian citizens; check the current advertisement. Medical standards include minimum height, chest expansion and eyesight requirements."
+  },
+  "stages": [
+    "Stage I: computer-based online examination",
+    "Stage II: assessment/adaptability test, physical fitness test, document verification and initial medical examination at recruitment centres",
+    "Stage III: final medical examination and document verification at INS Chilka",
+    "Stage IV: submission and verification of original documents; training begins"
+  ],
+  "pattern": [
+    {
+      "name": "Section I (all posts)",
+      "sections": "Mathematics, Science, English, Reasoning and General Knowledge at Class 10 level",
+      "questions": "60",
+      "marks": "60",
+      "duration": "45 minutes",
+      "negativeMarking": "No negative marking"
+    },
+    {
+      "name": "Section II (Navik GD)",
+      "sections": "Mathematics and Physics at Class 12 (CBSE) level",
+      "questions": "50",
+      "marks": "50",
+      "duration": "30 minutes",
+      "negativeMarking": "No negative marking"
+    },
+    {
+      "name": "Section III / IV / V (Yantrik, by diploma branch)",
+      "sections": "Electrical, Electronics or Mechanical engineering at diploma level",
+      "questions": "50",
+      "marks": "50",
+      "duration": "30 minutes",
+      "negativeMarking": "No negative marking"
+    },
+    {
+      "name": "Physical Fitness Test (qualifying)",
+      "sections": "1.6 km run in 7 minutes, 20 squat-ups and 10 push-ups"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Section I: Mathematics",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Number system, simplification, HCF and LCM",
+        "Ratio, percentage, profit and loss, interest",
+        "Time, work and distance",
+        "Basic algebra, geometry, mensuration and trigonometry"
+      ]
+    },
+    {
+      "section": "Section I: Science",
+      "subject": "general-science",
+      "topics": [
+        "Nature of matter, force and gravitation",
+        "Work, energy and power; heat, sound and electricity",
+        "Metals and non-metals, carbon and its compounds",
+        "Life processes, measurements and units"
+      ]
+    },
+    {
+      "section": "Section I: English",
+      "subject": "english",
+      "topics": [
+        "Passage comprehension",
+        "Prepositions, tenses, voice and narration",
+        "Sentence correction",
+        "Synonyms and antonyms"
+      ]
+    },
+    {
+      "section": "Section I: Reasoning",
+      "subject": "reasoning",
+      "topics": [
+        "Spatial, numerical and associative reasoning",
+        "Sequences and spellings",
+        "Coding and decoding",
+        "Relationships and analogies"
+      ]
+    },
+    {
+      "section": "Section I: General Knowledge",
+      "subject": "general-awareness",
+      "topics": [
+        "Geography, history and culture of India",
+        "Indian Constitution and freedom movement",
+        "Defence, sports, awards, books and authors",
+        "Current affairs"
+      ]
+    },
+    {
+      "section": "Section II: Mathematics (Class 11-12)",
+      "subject": "mathematics",
+      "topics": [
+        "Sets, relations and functions",
+        "Trigonometry, complex numbers, sequences and series",
+        "Coordinate geometry, vectors and three-dimensional geometry",
+        "Calculus, statistics and probability"
+      ]
+    },
+    {
+      "section": "Section II: Physics (Class 11-12)",
+      "subject": "physics",
+      "topics": [
+        "Units, kinematics, laws of motion, work and energy",
+        "Gravitation, properties of matter, thermodynamics, oscillations and waves",
+        "Electrostatics, current electricity, magnetism and electromagnetic induction",
+        "Optics, modern physics and electronic devices"
+      ]
+    },
+    {
+      "section": "Sections III-V: Diploma engineering (Yantrik)",
+      "topics": [
+        "Electrical: circuit laws, machines, power systems, measurements",
+        "Electronics: analogue and digital electronics, communication engineering, networks",
+        "Mechanical: engineering mechanics, strength of materials, thermodynamics, fluid mechanics, manufacturing"
+      ]
+    }
+  ],
+  "subjects": [
+    "quantitative-aptitude",
+    "general-science",
+    "english",
+    "reasoning",
+    "general-awareness",
+    "mathematics",
+    "physics",
+    "electrical-engineering",
+    "electronics-engineering",
+    "mechanical-engineering"
+  ],
+  "resources": [
+    {
+      "title": "Navik (General Duty): official career and syllabus page",
+      "url": "https://joinindiancoastguard.cdac.in/cgept/careerOpportunity/navik/gd",
+      "source": "Indian Coast Guard",
+      "type": "syllabus",
+      "note": "Eligibility, written-test sections and syllabus for Navik (GD)."
+    },
+    {
+      "title": "Navik (Domestic Branch): official career and syllabus page",
+      "url": "https://joinindiancoastguard.cdac.in/cgept/careerOpportunity/navik/db",
+      "source": "Indian Coast Guard",
+      "type": "syllabus",
+      "note": "Eligibility and Class 10 level syllabus for Navik (DB)."
+    },
+    {
+      "title": "Yantrik: official career and syllabus page",
+      "url": "https://joinindiancoastguard.cdac.in/cgept/careerOpportunity/yantrik",
+      "source": "Indian Coast Guard",
+      "type": "syllabus",
+      "note": "Eligibility and topic lists for the diploma-level technical sections."
+    },
+    {
+      "title": "CGEPT frequently asked questions",
+      "url": "https://joinindiancoastguard.cdac.in/cgept/faqs",
+      "source": "Indian Coast Guard",
+      "type": "official",
+      "note": "Official answers on negative marking, merit lists and the stages of selection."
+    },
+    {
+      "title": "Indian Coast Guard: enrolled personnel entries",
+      "url": "https://indiancoastguard.gov.in/enrolled-personnel",
+      "source": "Indian Coast Guard",
+      "type": "official",
+      "note": "Summary of age and qualification for each enrolled entry."
+    },
+    {
+      "title": "NCERT textbooks (PDF), Classes I-XII",
+      "url": "https://ncert.nic.in/textbook.php?keph1=0-7",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free chapter-wise PDFs of every NCERT textbook; choose class and subject from the drop-downs."
+    },
+    {
+      "title": "NIOS Senior Secondary syllabus and sample question papers",
+      "url": "https://www.nios.ac.in/student-information-section/syllabus-sample-question-paper(sr-secondary).aspx",
+      "source": "NIOS",
+      "type": "pdf",
+      "note": "Free subject-wise syllabus and sample papers with marking schemes (Mathematics 311, Physics 312 and others)."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [
+    {
+      "name": "r/NDATards",
+      "url": "https://www.reddit.com/r/NDATards/",
+      "platform": "Reddit",
+      "note": "Active subreddit of NDA, CDS and AFCAT aspirants; frequent threads on free YouTube channels, books and SSB."
+    }
+  ],
+  "tips": [
+    "Each section has its own pass mark and you must pass every section you take, so do not ignore a weak area such as English or GK in Section I.",
+    "There is no negative marking, so attempt every question and keep an eye on the separate, short time limit for each section.",
+    "For Navik (GD), Section II is straight Class 11-12 physics and mathematics; NCERT textbooks and their exercises are the right base.",
+    "Yantrik candidates should revise core diploma subjects from their own polytechnic notes and practise objective questions branch-wise.",
+    "Train for the fitness test alongside study: the 1.6 km run, squat-ups and push-ups are qualifying and are held soon after the written stage.",
+    "Fill in the application carefully and keep documents exactly as asked; many candidates are rejected at document verification rather than in the exam."
+  ],
+  "lastVerified": "2026-12-16"
+}

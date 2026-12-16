@@ -1,0 +1,270 @@
+{
+  "slug": "banking-awareness",
+  "name": "Banking & Financial Awareness",
+  "description": "Static banking and financial knowledge for bank and insurance exams (IBPS, SBI, RBI, NABARD, LIC and others): the RBI and monetary policy, types of banks, accounts and instruments, payment systems, NPAs, financial markets and government schemes. Policy rates, limits and scheme figures change, so always confirm current numbers on the RBI or scheme website before the exam.",
+  "topics": [
+    {
+      "name": "Reserve Bank of India: History and Functions",
+      "points": [
+        "The RBI was set up on 1 April 1935 under the RBI Act, 1934, on the recommendation of the Hilton Young Commission; it was nationalised on 1 January 1949.",
+        "Headquarters: Mumbai (originally Kolkata, moved in 1937). First Governor: Sir Osborne Smith; first Indian Governor: C.D. Deshmukh.",
+        "The Central Board of Directors has a Governor and up to four Deputy Governors, appointed by the central government.",
+        "Functions: issuing currency, banker to the government, bankers' bank and lender of last resort, regulator and supervisor of banks and NBFCs, manager of foreign exchange (FEMA, 1999), and controller of credit.",
+        "Currency: the RBI issues notes under the minimum reserve system (since 1956-57). One-rupee notes and all coins are issued by the Government of India; the one-rupee note is signed by the Finance Secretary, other notes by the RBI Governor.",
+        "Banks are regulated under the Banking Regulation Act, 1949; payment systems under the Payment and Settlement Systems Act, 2007.",
+        "RBI subsidiaries include DICGC, BRBNMPL (note printing) and the Reserve Bank Information Technology Pvt Ltd (ReBIT).",
+        "The RBI's accounting year is now April-March (changed from July-June starting 2020-21)."
+      ]
+    },
+    {
+      "name": "Monetary Policy and Its Tools",
+      "points": [
+        "The Monetary Policy Committee (MPC) has six members: three from the RBI (the Governor is chairperson with a casting vote) and three appointed by the central government. It must meet at least four times a year.",
+        "Inflation target: 4% CPI inflation with a tolerance band of ±2% (i.e. 2% to 6%), set by the government in consultation with the RBI.",
+        "Repo rate: rate at which the RBI lends short-term funds to banks against government securities. Reverse repo: rate at which the RBI borrows from banks.",
+        "Liquidity Adjustment Facility corridor: Standing Deposit Facility (SDF, introduced April 2022, no collateral) is the floor; Marginal Standing Facility (MSF) is the ceiling; the repo rate is in the middle.",
+        "CRR: share of a bank's net demand and time liabilities (NDTL) kept as cash with the RBI; it earns no interest. SLR: share of NDTL kept by the bank itself in cash, gold or approved securities.",
+        "Bank rate: rate for long-term lending by the RBI without collateral; it is now aligned with the MSF rate and used mainly as a penal rate.",
+        "Open market operations (OMO): buying government securities injects liquidity; selling absorbs it.",
+        "To control inflation the RBI raises rates (tight or 'hawkish' policy); to boost growth it cuts rates ('dovish'). Current rates change with each policy: check the RBI website."
+      ]
+    },
+    {
+      "name": "Structure and Types of Banks in India",
+      "points": [
+        "Scheduled banks are listed in the Second Schedule of the RBI Act, 1934, and can borrow from the RBI at the bank rate.",
+        "Nationalisation: 14 banks on 19 July 1969 and 6 more on 15 April 1980. The State Bank of India was formed on 1 July 1955 from the Imperial Bank of India.",
+        "After the mergers that took effect on 1 April 2020 there are 12 public sector banks.",
+        "Regional Rural Banks (from 2 October 1975; RRB Act, 1976): ownership is Centre 50%, sponsor bank 35%, state government 15%.",
+        "Small Finance Banks can accept deposits and lend, mainly to small borrowers. Payments banks accept deposits only up to ₹2 lakh per customer and cannot lend or issue credit cards.",
+        "Co-operative banks are regulated by the RBI and also by the Registrar of Co-operative Societies; NBFCs cannot accept demand deposits and are not part of the payment and settlement system.",
+        "Apex institutions: NABARD (12 July 1982, agriculture and rural development), SIDBI (2 April 1990, MSMEs), EXIM Bank (1982, foreign trade), NHB (1988, housing finance).",
+        "Domestic Systemically Important Banks (D-SIBs), often called 'too big to fail': SBI, HDFC Bank and ICICI Bank."
+      ]
+    },
+    {
+      "name": "Deposits, Accounts and KYC",
+      "points": [
+        "Demand deposits: savings and current accounts (CASA). Time deposits: fixed deposits and recurring deposits. Current accounts normally earn no interest.",
+        "A high CASA ratio means cheaper funds for a bank.",
+        "Basic Savings Bank Deposit Account (BSBDA): no minimum balance requirement, with basic free services.",
+        "Deposit insurance: DICGC (a wholly owned RBI subsidiary) insures up to ₹5 lakh per depositor per bank, covering principal and interest (limit raised from ₹1 lakh in February 2020).",
+        "KYC (Know Your Customer) requires proof of identity and address; it is governed by RBI directions under the Prevention of Money Laundering Act, 2002.",
+        "NRI accounts: NRE (rupee account, freely repatriable, interest tax-free in India), NRO (rupee account for Indian income, taxable), FCNR(B) (term deposit held in foreign currency).",
+        "A nomination can be made in favour of only one individual for a deposit account under the long-standing rules; recent amendments to banking law allow up to four nominees, so check the current position.",
+        "Unclaimed deposits (inoperative for 10 years) are transferred to the RBI's Depositor Education and Awareness (DEA) Fund."
+      ]
+    },
+    {
+      "name": "Negotiable Instruments and Cheques",
+      "points": [
+        "The Negotiable Instruments Act, 1881 covers promissory notes, bills of exchange and cheques.",
+        "A cheque is a bill of exchange drawn on a specified banker and payable on demand. Parties: drawer (account holder), drawee (the bank) and payee.",
+        "A cheque is valid for three months from its date. A stale cheque is past that period; a post-dated cheque bears a future date; an ante-dated cheque bears a past date.",
+        "Crossing (two parallel lines) means the cheque cannot be paid in cash over the counter; it must be credited to a bank account. 'Account payee' crossing restricts it to the named payee's account.",
+        "Dishonour of a cheque for insufficient funds is an offence under Section 138 of the NI Act (imprisonment up to two years, or a fine up to twice the cheque amount, or both).",
+        "A demand draft is issued by a bank, is prepaid and cannot be dishonoured for lack of funds.",
+        "MICR code has 9 digits (city, bank, branch); IFSC has 11 alphanumeric characters (first four = bank, fifth = 0, last six = branch).",
+        "Cheque Truncation System (CTS) clears cheques using electronic images instead of physical movement."
+      ]
+    },
+    {
+      "name": "Payment Systems and Digital Banking",
+      "points": [
+        "NEFT: operated by the RBI, settled in half-hourly batches, no minimum amount, available 24x7 since December 2019.",
+        "RTGS: operated by the RBI, real-time gross settlement, minimum ₹2 lakh with no upper limit, available 24x7 since December 2020.",
+        "IMPS: operated by NPCI, instant 24x7 transfers, with a per-transaction limit of ₹5 lakh.",
+        "UPI: launched by NPCI in 2016; works through a Virtual Payment Address (VPA). BHIM is NPCI's UPI app.",
+        "NPCI (set up in 2008 by the RBI and the Indian Banks' Association) also runs RuPay, NACH, AePS, FASTag (NETC), Bharat BillPay and *99# (USSD banking).",
+        "Card and identification codes: CVV (3 digits), PIN (4 digits), SWIFT code (8 or 11 characters, international transfers), MMID (7 digits, IMPS).",
+        "The e-rupee (e₹) is the RBI's central bank digital currency; pilots began in late 2022.",
+        "ATM types: white label (owned by non-bank companies), brown label (hardware outsourced, bank's brand), and others named by ownership."
+      ]
+    },
+    {
+      "name": "NPAs, Basel Norms and Recovery",
+      "points": [
+        "A loan becomes a non-performing asset (NPA) when interest or principal is overdue for more than 90 days. For crop loans the test is two crop seasons (short-duration crops) or one season (long-duration crops).",
+        "Special Mention Accounts: SMA-0 (overdue 1-30 days), SMA-1 (31-60 days), SMA-2 (61-90 days).",
+        "NPA classes: substandard (NPA for up to 12 months), doubtful (substandard for more than 12 months), loss assets.",
+        "Gross NPA = total NPAs; Net NPA = gross NPA minus provisions. Provision Coverage Ratio = provisions / gross NPAs.",
+        "Recovery routes: SARFAESI Act, 2002 (secured creditors can take possession without court intervention), Debts Recovery Tribunals, Lok Adalats, and the Insolvency and Bankruptcy Code, 2016 (NCLT).",
+        "Basel norms are issued by the Basel Committee on Banking Supervision (BCBS) at the Bank for International Settlements, Basel, Switzerland. Basel III has three pillars: minimum capital, supervisory review and market discipline.",
+        "Capital adequacy (CRAR): Basel III minimum is 8%; the RBI requires 9%, plus a 2.5% capital conservation buffer (11.5% in total).",
+        "Prompt Corrective Action (PCA) is the RBI's framework for weak banks, triggered by capital, asset quality and leverage thresholds."
+      ]
+    },
+    {
+      "name": "Financial Markets and Their Regulators",
+      "points": [
+        "The money market deals in funds of up to one year; the capital market deals in long-term funds (shares, debentures, bonds).",
+        "Money market instruments: call money (overnight), notice money (2-14 days), Treasury bills (91, 182 and 364 days, issued at a discount), commercial paper (7 days to 1 year, issued by companies), certificates of deposit (issued by banks, 7 days to 1 year).",
+        "Primary market: new issues (IPO, FPO). Secondary market: trading of existing securities on stock exchanges (BSE - Sensex, 30 stocks; NSE - Nifty, 50 stocks).",
+        "Regulators: RBI (banks, NBFCs, money and forex markets), SEBI (securities market; set up 1988, statutory since 1992; HQ Mumbai), IRDAI (insurance; HQ Hyderabad), PFRDA (pensions; HQ New Delhi).",
+        "Government securities (G-Secs) are long-term borrowings of the government and are called gilt-edged securities; Treasury bills are issued only by the central government.",
+        "A bull market is rising; a bear market is falling. Blue-chip shares belong to large, financially sound companies.",
+        "A depository holds securities in electronic (demat) form: NSDL and CDSL.",
+        "Mutual funds pool investors' money and are regulated by SEBI; NAV (net asset value) is the per-unit value."
+      ]
+    },
+    {
+      "name": "Financial Inclusion and Government Schemes",
+      "points": [
+        "Pradhan Mantri Jan Dhan Yojana (launched 28 August 2014): zero-balance basic account, RuPay debit card with accident insurance cover, and an overdraft facility of up to ₹10,000.",
+        "PM Jeevan Jyoti Bima Yojana (PMJJBY): life cover of ₹2 lakh for ages 18-50, renewable yearly.",
+        "PM Suraksha Bima Yojana (PMSBY): accident cover of ₹2 lakh (₹1 lakh for partial disability) for ages 18-70.",
+        "Atal Pension Yojana (APY): for ages 18-40, guaranteed pension of ₹1,000 to ₹5,000 a month from age 60; administered by PFRDA.",
+        "PM MUDRA Yojana (2015): collateral-free loans for micro enterprises under Shishu (up to ₹50,000), Kishore (up to ₹5 lakh) and Tarun (up to ₹10 lakh); a higher Tarun Plus limit of ₹20 lakh was announced in 2024.",
+        "Stand-Up India: loans from ₹10 lakh to ₹1 crore for SC/ST and women entrepreneurs for greenfield enterprises.",
+        "Kisan Credit Card (1998) gives farmers short-term credit; Business Correspondents (bank mitras) take banking services to villages.",
+        "Scheme premiums and limits are revised from time to time: confirm current figures on the official scheme pages."
+      ]
+    },
+    {
+      "name": "Priority Sector Lending and Rural Credit",
+      "points": [
+        "Priority sector target: 40% of Adjusted Net Bank Credit (ANBC) for domestic commercial banks and foreign banks with 20 or more branches; 75% for Regional Rural Banks and Small Finance Banks.",
+        "Sub-targets for commercial banks: agriculture 18% of ANBC, micro enterprises 7.5%, weaker sections 12% (some sub-targets have been phased in or revised; check the latest RBI master directions).",
+        "Priority sector categories: agriculture, MSMEs, export credit, education, housing, social infrastructure, renewable energy and others.",
+        "Banks that fall short deposit the shortfall in the Rural Infrastructure Development Fund (RIDF) with NABARD and similar funds. Priority Sector Lending Certificates (PSLCs) can be traded to meet targets.",
+        "Lead Bank Scheme (1969): one bank coordinates banking development in each district. Service Area Approach followed in 1989.",
+        "The self-help group (SHG)-bank linkage programme was started by NABARD in 1992.",
+        "MSME classification (by investment in plant and machinery and by turnover) was revised in 2020 and again from 1 April 2025; learn the current limits from the Ministry of MSME."
+      ]
+    },
+    {
+      "name": "Insurance Basics",
+      "points": [
+        "Insurance is regulated by IRDAI, set up under the IRDA Act, 1999, with headquarters in Hyderabad.",
+        "Life Insurance Corporation of India (LIC) was formed on 1 September 1956; general insurance was nationalised in 1972 (GIC and its four subsidiaries began in 1973).",
+        "Key principles: utmost good faith (uberrima fides), insurable interest, indemnity (not applicable to life insurance), subrogation, contribution and proximate cause.",
+        "Premium is the price of cover; sum assured is the guaranteed amount; the insurer is the company and the insured is the policyholder.",
+        "Reinsurance is insurance bought by insurers; GIC Re is India's national reinsurer. Bancassurance is the sale of insurance through banks.",
+        "Term insurance is pure life cover with no maturity benefit; an endowment plan pays on death or maturity; a ULIP combines insurance with market-linked investment.",
+        "The FDI limit in insurance has been raised in steps (26% → 49% → 74%, with 100% announced in the Union Budget 2025): check the current notified limit."
+      ]
+    },
+    {
+      "name": "Common Banking Terms and Abbreviations",
+      "points": [
+        "Lending benchmarks over time: BPLR → Base Rate (2010) → MCLR (2016) → External Benchmark Lending Rate (2019, linked for example to the repo rate).",
+        "Inflation: a general rise in prices; deflation is a general fall; stagflation is high inflation with stagnant growth. India's headline inflation is measured by the CPI (Combined).",
+        "Collateral is security pledged for a loan. Mortgage relates to immovable property, pledge to movable goods in the lender's possession, hypothecation to movable goods that stay with the borrower, lien to the right to retain goods or securities.",
+        "Teaser loans charge low rates at first and higher rates later. A moratorium is a period during which repayment is not required.",
+        "Abbreviations: CASA, NDTL, ANBC, CRAR, NPA, KYC, AML (Anti-Money Laundering), IFSC (Indian Financial System Code), MICR, NEFT, RTGS, IMPS, UPI, NACH (National Automated Clearing House), CBS (Core Banking Solution), ALM (Asset Liability Management).",
+        "Bank assets are the loans and investments it makes; its liabilities are deposits and borrowings.",
+        "The RBI Integrated Ombudsman Scheme, 2021 follows 'One Nation, One Ombudsman' and covers banks, NBFCs and payment system participants.",
+        "Fiscal policy (taxation and spending) is made by the government; monetary policy by the RBI."
+      ]
+    }
+  ],
+  "playlists": [],
+  "resources": [],
+  "questions": [
+    {
+      "q": "The Reserve Bank of India was established in which year?",
+      "options": ["1934", "1935", "1947", "1949"],
+      "answer": 1,
+      "explanation": "The RBI began operations on 1 April 1935 under the RBI Act, 1934. It was nationalised in 1949.",
+      "topic": "Reserve Bank of India: History and Functions"
+    },
+    {
+      "q": "The rate at which the RBI lends short-term funds to commercial banks against government securities is called the:",
+      "options": ["Reverse repo rate", "Bank rate", "Repo rate", "Base rate"],
+      "answer": 2,
+      "explanation": "Repo (repurchase) rate is the RBI's policy lending rate against government securities. Under reverse repo the RBI borrows from banks.",
+      "topic": "Monetary Policy and Its Tools"
+    },
+    {
+      "q": "Cash Reserve Ratio (CRR) is the portion of a bank's deposits that must be kept:",
+      "options": ["With the bank itself in gold", "With the RBI in cash", "In government securities", "With NABARD"],
+      "answer": 1,
+      "explanation": "CRR is held as cash balances with the RBI and earns no interest. SLR is held by the bank itself in cash, gold or approved securities.",
+      "topic": "Monetary Policy and Its Tools"
+    },
+    {
+      "q": "How many members does the Monetary Policy Committee (MPC) have?",
+      "options": ["4", "5", "6", "8"],
+      "answer": 2,
+      "explanation": "The MPC has six members: three from the RBI, including the Governor as chairperson, and three nominated by the central government.",
+      "topic": "Monetary Policy and Its Tools"
+    },
+    {
+      "q": "Which of the following can a payments bank NOT do?",
+      "options": ["Accept savings deposits", "Issue debit cards", "Give loans", "Offer remittance services"],
+      "answer": 2,
+      "explanation": "Payments banks can accept limited deposits and offer payments and remittance services, but they cannot lend or issue credit cards.",
+      "topic": "Structure and Types of Banks in India"
+    },
+    {
+      "q": "NABARD is primarily concerned with:",
+      "options": ["Housing finance", "Export credit", "Agriculture and rural development", "Small industries"],
+      "answer": 2,
+      "explanation": "The National Bank for Agriculture and Rural Development (1982) is the apex institution for agricultural and rural credit. NHB handles housing, EXIM Bank exports and SIDBI small industries.",
+      "topic": "Structure and Types of Banks in India"
+    },
+    {
+      "q": "The maximum deposit insurance cover provided by DICGC per depositor per bank is:",
+      "options": ["₹1 lakh", "₹2 lakh", "₹5 lakh", "₹10 lakh"],
+      "answer": 2,
+      "explanation": "The cover was raised from ₹1 lakh to ₹5 lakh with effect from 4 February 2020 and includes principal and interest.",
+      "topic": "Deposits, Accounts and KYC"
+    },
+    {
+      "q": "A cheque remains valid for how long from the date written on it?",
+      "options": ["1 month", "3 months", "6 months", "1 year"],
+      "answer": 1,
+      "explanation": "Since 1 April 2012 cheques, drafts and pay orders are valid for three months. After that the cheque is 'stale'.",
+      "topic": "Negotiable Instruments and Cheques"
+    },
+    {
+      "q": "What is the effect of crossing a cheque?",
+      "options": ["It can be encashed at any bank counter", "It can only be credited to a bank account, not paid in cash over the counter", "It becomes invalid", "It can be paid only after six months"],
+      "answer": 1,
+      "explanation": "Two parallel lines across a cheque direct the bank to pay only through a bank account, which makes it safer than an open cheque.",
+      "topic": "Negotiable Instruments and Cheques"
+    },
+    {
+      "q": "The minimum amount that can be transferred through RTGS is:",
+      "options": ["No minimum", "₹50,000", "₹1 lakh", "₹2 lakh"],
+      "answer": 3,
+      "explanation": "RTGS is meant for large-value transfers: the minimum is ₹2 lakh with no upper limit. NEFT has no minimum.",
+      "topic": "Payment Systems and Digital Banking"
+    },
+    {
+      "q": "Unified Payments Interface (UPI) was developed by:",
+      "options": ["Reserve Bank of India", "State Bank of India", "National Payments Corporation of India", "SEBI"],
+      "answer": 2,
+      "explanation": "NPCI launched UPI in 2016. NPCI also operates IMPS, RuPay, NACH and AePS.",
+      "topic": "Payment Systems and Digital Banking"
+    },
+    {
+      "q": "A loan account is classified as a non-performing asset when interest or principal remains overdue for more than:",
+      "options": ["30 days", "60 days", "90 days", "180 days"],
+      "answer": 2,
+      "explanation": "The 90-day overdue norm applies to most loans. Accounts overdue for up to 90 days are tracked as Special Mention Accounts.",
+      "topic": "NPAs, Basel Norms and Recovery"
+    },
+    {
+      "q": "Which of the following is NOT a money market instrument?",
+      "options": ["Treasury bill", "Commercial paper", "Certificate of deposit", "Equity share"],
+      "answer": 3,
+      "explanation": "Equity shares are capital market instruments. Money market instruments have maturities of up to one year.",
+      "topic": "Financial Markets and Their Regulators"
+    },
+    {
+      "q": "Under the Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY), the life insurance cover is:",
+      "options": ["₹1 lakh", "₹2 lakh", "₹5 lakh", "₹10 lakh"],
+      "answer": 1,
+      "explanation": "PMJJBY gives a renewable one-year life cover of ₹2 lakh to account holders aged 18-50. PMSBY gives ₹2 lakh accident cover.",
+      "topic": "Financial Inclusion and Government Schemes"
+    },
+    {
+      "q": "The headquarters of the Insurance Regulatory and Development Authority of India (IRDAI) is in:",
+      "options": ["Mumbai", "New Delhi", "Hyderabad", "Chennai"],
+      "answer": 2,
+      "explanation": "IRDAI is based in Hyderabad. SEBI and the RBI are headquartered in Mumbai.",
+      "topic": "Insurance Basics"
+    }
+  ]
+}

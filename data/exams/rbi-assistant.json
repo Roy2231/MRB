@@ -1,0 +1,302 @@
+{
+  "slug": "rbi-assistant",
+  "number": 80,
+  "name": "RBI Assistant",
+  "fullName": "Reserve Bank of India Recruitment for the Post of Assistant",
+  "category": "banking-insurance",
+  "conductingBody": "Reserve Bank of India (through the Reserve Bank of India Services Board; online exam run with IBPS)",
+  "officialSite": "https://www.rbi.org.in/",
+  "overview": "RBI Assistant is the clerical-cadre recruitment of the Reserve Bank of India for its regional offices. Candidates apply to one recruiting office and are selected through prelims, mains and a language proficiency test in that office's local language. There is no interview.",
+  "frequency": "Not held every year; RBI announces it when vacancies arise (recent notifications came in 2019, 2022, 2023 and a 2026 cycle is under way). Check the RBI website for the current status.",
+  "mode": "Online (computer-based) objective tests, followed by a language proficiency test.",
+  "eligibility": {
+    "education": "Bachelor's degree in any discipline with at least 50% marks in aggregate (pass class for SC/ST/PwBD candidates) and knowledge of word processing on a PC. As per recent notifications; confirm in the current one.",
+    "age": "20 to 28 years on the cut-off date in the notification, with relaxation for SC/ST, OBC, PwBD and ex-servicemen as per rules.",
+    "other": "Candidates apply to one recruiting office and must be proficient in the language of the state(s) under that office (reading, writing, speaking and understanding)."
+  },
+  "stages": [
+    "Preliminary Examination (qualifying)",
+    "Main Examination (decides merit)",
+    "Language Proficiency Test in the official/local language of the recruiting office (qualifying)",
+    "Document verification and medical examination"
+  ],
+  "pattern": [
+    {
+      "name": "Preliminary Examination",
+      "sections": "English Language (30 questions, 30 marks), Numerical Ability (35, 35), Reasoning Ability (35, 35); 20 minutes per section.",
+      "questions": "100",
+      "marks": "100",
+      "duration": "1 hour",
+      "negativeMarking": "1/4 mark deducted for each wrong answer"
+    },
+    {
+      "name": "Main Examination",
+      "sections": "Reasoning (40 questions, 40 marks, 30 minutes); English Language (40, 40, 30 minutes); Numerical Ability (40, 40, 30 minutes); General Awareness (40, 40, 25 minutes); Computer Knowledge (40, 40, 20 minutes). As per recent notifications; confirm in the current one.",
+      "questions": "200",
+      "marks": "200",
+      "duration": "2 hours 15 minutes",
+      "negativeMarking": "1/4 mark deducted for each wrong answer"
+    },
+    {
+      "name": "Language Proficiency Test (LPT)",
+      "sections": "Test in the official or local language of the state concerned for candidates provisionally shortlisted from mains. Candidates not proficient in the language are disqualified."
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Reasoning Ability",
+      "subject": "reasoning",
+      "topics": [
+        "Puzzles: floor, box, day/month/year, category based",
+        "Seating arrangement: linear, circular, square, uncertain number",
+        "Syllogism",
+        "Inequality (direct and coded)",
+        "Coding-decoding",
+        "Blood relations",
+        "Direction and distance",
+        "Order and ranking",
+        "Alphanumeric and symbol series",
+        "Input-output (mains)",
+        "Data sufficiency",
+        "Logical reasoning: statement and assumption, inference, course of action, cause and effect (mains)"
+      ]
+    },
+    {
+      "section": "Numerical Ability",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Simplification and approximation",
+        "Number series (missing and wrong term)",
+        "Quadratic equations and quantity comparison",
+        "Percentage, ratio and proportion, average",
+        "Profit and loss, simple and compound interest",
+        "Time and work, pipes and cisterns",
+        "Time, speed and distance, boats and streams",
+        "Mixture and alligation, ages, partnership",
+        "Mensuration, permutation, combination and probability",
+        "Data interpretation: table, bar, line, pie, caselet"
+      ]
+    },
+    {
+      "section": "English Language",
+      "subject": "english",
+      "topics": [
+        "Reading comprehension",
+        "Cloze test",
+        "Error detection and sentence improvement",
+        "Para jumbles and sentence rearrangement",
+        "Fill in the blanks (single and double)",
+        "Word swap, word usage and phrase replacement",
+        "Vocabulary: synonyms, antonyms, idioms and phrases",
+        "Sentence connectors and starters (mains)"
+      ]
+    },
+    {
+      "section": "General Awareness (Mains)",
+      "subject": "general-awareness",
+      "topics": [
+        "Current affairs of the last six months: national, international, appointments, awards, sports",
+        "Banking and financial awareness: RBI functions, monetary policy, types of banks and accounts, NPAs, Basel norms",
+        "Financial inclusion and government schemes",
+        "Union Budget and Economic Survey",
+        "RBI circulars and banking news",
+        "Static GK: headquarters, important days, national parks, currencies and capitals",
+        "RBI: history, structure, functions, committees and recent policy decisions"
+      ]
+    },
+    {
+      "section": "Computer Knowledge (Mains)",
+      "subject": "computer-awareness",
+      "topics": [
+        "Computer fundamentals: generations, hardware and software",
+        "Operating systems and MS Office",
+        "Networking, internet and email",
+        "Database basics",
+        "Number system and logic gates",
+        "Computer security: viruses, malware and cyber safety",
+        "Abbreviations and keyboard shortcuts"
+      ]
+    }
+  ],
+  "subjects": [
+    "quantitative-aptitude",
+    "reasoning",
+    "english",
+    "general-awareness",
+    "banking-awareness",
+    "computer-awareness"
+  ],
+  "resources": [
+    {
+      "title": "Reserve Bank of India website",
+      "url": "https://www.rbi.org.in/",
+      "source": "RBI",
+      "type": "official",
+      "note": "The recruitment advertisement is published by RBI (see the Opportunities@RBI section); the same site carries the press releases, circulars and reports needed for general awareness."
+    },
+    {
+      "title": "IBPS website (online registration and call letters for RBI exams)",
+      "url": "https://www.ibps.in/",
+      "source": "IBPS",
+      "type": "official",
+      "note": "RBI's online exams are administered with IBPS; application and call-letter links appear under ongoing recruitments."
+    },
+    {
+      "title": "Union Budget and Economic Survey",
+      "url": "https://www.indiabudget.gov.in/",
+      "source": "Ministry of Finance",
+      "type": "pdf",
+      "note": "Budget speech, Budget at a Glance and Economic Survey; questions on these appear in mains general awareness."
+    },
+    {
+      "title": "Press Information Bureau",
+      "url": "https://www.pib.gov.in/",
+      "source": "Government of India",
+      "type": "website",
+      "note": "Official press releases on government schemes, appointments and economy news for current affairs."
+    },
+    {
+      "title": "RBI Assistant exam overview (free page)",
+      "url": "https://www.winnersinstitute.in/rbi-assistant-coaching-indore",
+      "source": "Winners Institute",
+      "type": "website",
+      "note": "Third-party summary of eligibility, pattern and syllabus; verify against the RBI advertisement."
+    }
+  ],
+  "channels": [
+    {
+      "name": "Career Definer (Kaushik Mohanty)",
+      "url": "https://www.youtube.com/@CareerDefiner",
+      "language": "Hinglish",
+      "why": "Quant from basics to mains level; the arithmetic playlist is the one Reddit aspirants recommend most often."
+    },
+    {
+      "name": "Adda247 Reasoning (Saurav Singh)",
+      "url": "https://www.youtube.com/@Adda247Reasoning",
+      "language": "Hinglish",
+      "why": "Concept-first reasoning classes ('Zero to Hero' and 'Back to Basics') suited to beginners."
+    },
+    {
+      "name": "Nimisha Bansal",
+      "url": "https://www.youtube.com/@NIMISHABANSAL",
+      "language": "Hinglish",
+      "why": "English for bank exams: grammar rules, reading comprehension, error detection and vocabulary."
+    },
+    {
+      "name": "Banking Chronicle (Ankush Lamba)",
+      "url": "https://www.youtube.com/@BANKINGCHRONICLE20",
+      "language": "Hinglish",
+      "why": "Reasoning, especially puzzles and seating arrangement practice at prelims and mains level."
+    },
+    {
+      "name": "Adda247 Bank Exams",
+      "url": "https://www.youtube.com/channel/UC1L2JoMpcY6MRLhFd3gg5Xg",
+      "language": "Hinglish",
+      "why": "Daily live classes in all four sections, exam analyses and computer awareness series."
+    },
+    {
+      "name": "Studyniti - Study with Smriti",
+      "url": "https://www.youtube.com/channel/UCx2bCaJoAeRb43M24DYvGfg",
+      "language": "Hinglish",
+      "why": "Banking and financial awareness and current affairs by Kapil Kathpal and Smriti Sethi."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "Complete Arithmetic Playlist",
+      "channel": "Career Definer (Kaushik Mohanty)",
+      "channelUrl": "https://www.youtube.com/@CareerDefiner",
+      "playlistId": "PLAr0hfIonl-E4U1e8cDXOk_WyjoYoeslr",
+      "language": "Hinglish",
+      "subject": "quantitative-aptitude",
+      "note": "Chapter-wise arithmetic from the foundation up; a good first playlist for quant."
+    },
+    {
+      "title": "Complete Quant For Bank Exams",
+      "channel": "Career Definer (Kaushik Mohanty)",
+      "channelUrl": "https://www.youtube.com/@CareerDefiner",
+      "playlistId": "PLAr0hfIonl-GxRd26o0YHhOb6czgvNN9M",
+      "language": "Hinglish",
+      "subject": "quantitative-aptitude",
+      "note": "Basic-to-advanced quant for all major bank exams, including DI and number series."
+    },
+    {
+      "title": "Mains Level Quant for SBI PO, IBPS PO, SBI Clerk, RBI Exams 2025-26",
+      "channel": "Guidely - Bank & Insurance",
+      "channelUrl": "https://www.youtube.com/c/guidelybankinsurance",
+      "playlistId": "PLEUMmAu7SqS84mYsGkkrYADLFd_5g0tlz",
+      "language": "Bilingual",
+      "subject": "quantitative-aptitude",
+      "note": "Mains-level data interpretation and arithmetic; use after finishing the basics."
+    },
+    {
+      "title": "Back to Basics (Reasoning)",
+      "channel": "Adda247 Bank Exams",
+      "channelUrl": "https://www.youtube.com/channel/UC1L2JoMpcY6MRLhFd3gg5Xg",
+      "playlistId": "PL4t_secZTPn4zWkKd3SFMB3BmwDkdxlU3",
+      "language": "Hinglish",
+      "subject": "reasoning",
+      "note": "Saurav Singh's beginner series: syllogism, inequality, coding and puzzles from first principles."
+    },
+    {
+      "title": "Reasoning",
+      "channel": "Adda247 Bank Exams",
+      "channelUrl": "https://www.youtube.com/channel/UC1L2JoMpcY6MRLhFd3gg5Xg",
+      "playlistId": "PL4t_secZTPn59VVBODG4IuLzLZ21IRwCZ",
+      "language": "Hinglish",
+      "subject": "reasoning",
+      "note": "Adda247's running reasoning playlist for bank exams; pick topics you are weak in."
+    },
+    {
+      "title": "Perfection Batch by Nimisha Ma'am",
+      "channel": "Nimisha Bansal",
+      "channelUrl": "https://www.youtube.com/@NIMISHABANSAL",
+      "playlistId": "PLQnVQWG46dr0nMn4z_VV5arO6Acvb4O5M",
+      "language": "Hinglish",
+      "subject": "english",
+      "note": "English concept and practice classes for bank exams."
+    },
+    {
+      "title": "Computer Awareness for RBI Assistant",
+      "channel": "Adda247 Bank Exams",
+      "channelUrl": "https://www.youtube.com/channel/UC1L2JoMpcY6MRLhFd3gg5Xg",
+      "playlistId": "PL4t_secZTPn4Cilr4UejtZFOlK0oinASg",
+      "language": "Hinglish",
+      "subject": "computer-awareness",
+      "note": "Computer knowledge classes for the RBI Assistant mains section."
+    },
+    {
+      "title": "Banking Awareness lectures by Kapil Kathpal",
+      "channel": "Studyniti - Study with Smriti",
+      "channelUrl": "https://www.youtube.com/channel/UCx2bCaJoAeRb43M24DYvGfg",
+      "playlistId": "PLmz9BtTzmQg3D6S8J7GRGlKLAr19spo-J",
+      "language": "Hinglish",
+      "subject": "banking-awareness",
+      "videoCount": 14,
+      "note": "Static banking awareness: RBI, monetary policy, types of accounts and banking terms."
+    }
+  ],
+  "communities": [
+    {
+      "name": "r/bankingexam",
+      "url": "https://www.reddit.com/r/bankingexam/",
+      "platform": "Reddit",
+      "note": "The main subreddit for SBI, IBPS, RRB, RBI and insurance exam aspirants: strategy threads, teacher recommendations and interview experiences."
+    },
+    {
+      "name": "r/beginnertobankerbatch",
+      "url": "https://www.reddit.com/r/beginnertobankerbatch/",
+      "platform": "Reddit",
+      "note": "Smaller subreddit where beginners ask how to start clerk and PO preparation."
+    }
+  ],
+  "tips": [
+    "The syllabus is the same as SBI and IBPS clerk exams, so follow the standard advice from r/bankingexam: one teacher per subject (Kaushik Mohanty for quant, Saurav Singh or Ankush Lamba for reasoning, Nimisha Bansal for English) and regular mocks.",
+    "Vacancies are few and prelims cut-offs are among the highest of any clerk-level exam. Accuracy matters; avoid guesswork because of the 1/4 negative marking.",
+    "Mains has five equal sections of 40 marks each. General awareness and computer knowledge together make up 80 marks and take the least time, so prepare them thoroughly.",
+    "Read RBI's own press releases and know its structure, functions, deputy governors and recent monetary policy decisions; RBI-related questions are a regular feature of the awareness section.",
+    "Apply to an office whose local language you studied or speak well, since the language proficiency test is compulsory before appointment.",
+    "Keep preparing between cycles using IBPS and SBI clerk mocks; aspirants who clear RBI Assistant usually have appeared in several bank exams first."
+  ],
+  "lastVerified": "2026-12-16"
+}

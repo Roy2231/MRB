@@ -1,0 +1,217 @@
+{
+  "slug": "rrb-alp",
+  "number": 85,
+  "name": "RRB ALP",
+  "fullName": "Railway Recruitment Board Assistant Loco Pilot Examination",
+  "category": "railways-psu-research",
+  "conductingBody": "Railway Recruitment Boards (RRBs), Ministry of Railways",
+  "officialSite": "https://www.rrbcdg.gov.in/",
+  "overview": "RRB ALP recruits Assistant Loco Pilots (Level 2) who assist in running trains and later progress to Loco Pilot. The latest notice is CEN 01/2025. Selection has two CBTs and a Computer Based Aptitude Test; CBT 1 is only for screening and the final panel uses CBT 2 Part A and CBAT marks.",
+  "frequency": "Not fixed; notices were issued in 2018, 2024 (CEN 01/2024) and 2025 (CEN 01/2025).",
+  "mode": "Online computer-based tests, objective type, in English, Hindi and regional languages",
+  "eligibility": {
+    "education": "Matriculation plus ITI (NCVT/SCVT) in a specified trade such as Fitter, Electrician, Electronics Mechanic, Diesel Mechanic or Turner; or Matriculation plus Course Completed Act Apprenticeship in those trades; or a three-year diploma (or degree) in Mechanical, Electrical, Electronics or Automobile Engineering.",
+    "age": "18-30 years as on 1 July 2025 in CEN 01/2025 (CEN 01/2024 had allowed up to 33 with a one-time relaxation). Relaxation: OBC-NCL 3 years, SC/ST 5 years.",
+    "other": "Medical standard A-1 with strict vision requirements (distant vision 6/6, 6/6 without glasses; colour vision normal). Check this before applying."
+  },
+  "stages": [
+    "CBT 1 (screening)",
+    "CBT 2 (Part A for merit, Part B qualifying)",
+    "Computer Based Aptitude Test (CBAT)",
+    "Document verification",
+    "Medical examination (A-1)"
+  ],
+  "pattern": [
+    {
+      "name": "CBT 1",
+      "sections": "Mathematics, Mental Ability, General Science, General Awareness",
+      "questions": "75",
+      "marks": "75",
+      "duration": "60 minutes",
+      "negativeMarking": "1/3 mark deducted for each wrong answer. Qualifying only; marks are not counted in the final panel."
+    },
+    {
+      "name": "CBT 2 Part A",
+      "sections": "Mathematics, General Intelligence and Reasoning, Basic Science and Engineering",
+      "questions": "100",
+      "marks": "100",
+      "duration": "90 minutes",
+      "negativeMarking": "1/3 mark deducted for each wrong answer"
+    },
+    {
+      "name": "CBT 2 Part B",
+      "sections": "Relevant trade (as per ITI/apprenticeship trade or diploma discipline); qualifying with a minimum of 35%",
+      "questions": "75",
+      "marks": "75",
+      "duration": "60 minutes",
+      "negativeMarking": "1/3 mark deducted for each wrong answer"
+    },
+    {
+      "name": "CBAT",
+      "sections": "Test batteries for aptitude; a minimum T-score of 42 in each battery is needed. Final merit: 70% weight to CBT 2 Part A and 30% to CBAT.",
+      "negativeMarking": "No negative marking"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Mathematics",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Number system, BODMAS, decimals, fractions",
+        "LCM and HCF, ratio and proportion, percentages",
+        "Mensuration, time and work, time and distance",
+        "Simple and compound interest, profit and loss",
+        "Algebra, geometry, trigonometry, elementary statistics",
+        "Square root, age calculations, calendar and clock, pipes and cisterns"
+      ]
+    },
+    {
+      "section": "Mental Ability / General Intelligence and Reasoning",
+      "subject": "reasoning",
+      "topics": [
+        "Analogies, alphabetical and number series",
+        "Coding and decoding, mathematical operations",
+        "Relationships, syllogism, jumbling, Venn diagrams",
+        "Data interpretation and sufficiency, conclusions and decision making",
+        "Similarities and differences, analytical reasoning, classification, directions",
+        "Statement-arguments and assumptions"
+      ]
+    },
+    {
+      "section": "General Science",
+      "subject": "general-science",
+      "topics": [
+        "Physics, chemistry and life sciences of Class 10 level"
+      ]
+    },
+    {
+      "section": "General Awareness",
+      "subject": "general-awareness",
+      "topics": [
+        "Current affairs, science and technology, sports, culture, personalities, economics, politics"
+      ]
+    },
+    {
+      "section": "Basic Science and Engineering (CBT 2 Part A)",
+      "subject": "physics",
+      "topics": [
+        "Engineering drawing: projections, views, drawing instruments, lines, geometric figures, symbolic representation",
+        "Units and measurements",
+        "Mass, weight and density",
+        "Work, power and energy",
+        "Speed and velocity",
+        "Heat and temperature",
+        "Basic electricity",
+        "Levers and simple machines",
+        "Occupational safety and health, environment education, IT literacy"
+      ]
+    },
+    {
+      "section": "Relevant Trade (CBT 2 Part B)",
+      "topics": [
+        "Trade syllabus prescribed by the Directorate General of Training (DGT) for the candidate's ITI trade",
+        "Diploma/degree holders take the trade mapped to their engineering discipline (mechanical, electrical, electronics or automobile)"
+      ]
+    }
+  ],
+  "subjects": [
+    "quantitative-aptitude",
+    "reasoning",
+    "general-science",
+    "physics",
+    "general-awareness",
+    "mechanical-engineering",
+    "electrical-engineering",
+    "electronics-engineering"
+  ],
+  "resources": [
+    {
+      "title": "RRB Chandigarh: CEN 01/2025 ALP page (notices, schedule, results)",
+      "url": "https://www.rrbcdg.gov.in/2025-01-alp.php",
+      "source": "Railway Recruitment Board",
+      "type": "official"
+    },
+    {
+      "title": "CEN 01/2025 ALP detailed notification (English)",
+      "url": "https://rrbbhopal.gov.in/Final_CEN_01-2025_ALP_English.pdf",
+      "source": "Railway Recruitment Board, Bhopal",
+      "type": "official",
+      "note": "Eligibility, trades accepted, stage-wise pattern and syllabus."
+    },
+    {
+      "title": "SATHEE Railway: RRB ALP exam pattern",
+      "url": "https://rrb.iitk.ac.in/sathee-railway-exams/rrb-exams/rrb-alp/rrb-details/exam-pattern",
+      "source": "SATHEE (IIT Kanpur / Ministry of Education)",
+      "type": "syllabus"
+    },
+    {
+      "title": "SATHEE Railway: RRB ALP eligibility criteria",
+      "url": "https://sathee.iitk.ac.in/sathee-railway-exams/rrb-exams/rrb-alp/rrb-details/eligibility-criteria",
+      "source": "SATHEE (IIT Kanpur / Ministry of Education)",
+      "type": "website"
+    },
+    {
+      "title": "SATHEE Railway: Mathematics quick revision",
+      "url": "https://rrb.iitk.ac.in/sathee-railway-exams/student-corner/quick-revision/mathematics",
+      "source": "SATHEE (IIT Kanpur / Ministry of Education)",
+      "type": "notes",
+      "note": "Free topic-wise revision notes for RRB maths."
+    },
+    {
+      "title": "SATHEE Railway: Science quick revision",
+      "url": "https://www.rrb.iitk.ac.in/sathee-railway-exams/student-corner/quick-revision/science",
+      "source": "SATHEE (IIT Kanpur / Ministry of Education)",
+      "type": "notes",
+      "note": "Free revision notes for Class 10 level physics, chemistry and life science."
+    },
+    {
+      "title": "Physics Wallah: free railway exam video lectures",
+      "url": "https://www.pw.live/railway/youtube",
+      "source": "Physics Wallah",
+      "type": "website",
+      "note": "Index page of PW's free YouTube lectures for RRB exams (maths, reasoning, general awareness, general science)."
+    }
+  ],
+  "channels": [
+    {
+      "name": "Railway Adda247",
+      "url": "https://www.youtube.com/channel/UCnejwhgQB5D_H7envJJgbXQ",
+      "language": "Hinglish",
+      "why": "Free live classes, practice sessions and exam analysis for RRB NTPC, Group D, ALP, Technician and RPF exams."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "RRB NTPC 2024 Maths Classes by Abhinandan Sir",
+      "channel": "Railway Adda247",
+      "channelUrl": "https://www.youtube.com/channel/UCnejwhgQB5D_H7envJJgbXQ",
+      "playlistId": "PLYNn1rvJfK5Oh1VUAaA64ulM_SSn83xQ5",
+      "language": "Hinglish",
+      "subject": "quantitative-aptitude",
+      "note": "Topic-wise arithmetic and advanced maths classes at railway exam level; the same syllabus applies to Group D, ALP and JE CBT 1."
+    }
+  ],
+  "communities": [
+    {
+      "name": "r/RailwayExams",
+      "url": "https://www.reddit.com/r/RailwayExams/",
+      "platform": "Reddit",
+      "note": "Subreddit for RRB NTPC, Group D, ALP and JE aspirants: strategy threads, exam analysis and doubts."
+    },
+    {
+      "name": "r/ssc",
+      "url": "https://www.reddit.com/r/ssc/",
+      "platform": "Reddit",
+      "note": "Large SSC community where railway exam questions are also discussed; the maths, reasoning and GK advice carries over."
+    }
+  ],
+  "tips": [
+    "CBT 1 marks are not carried forward, so clear it comfortably and then put most of your effort into CBT 2 Part A and CBAT, which make up the final merit (70:30).",
+    "Basic Science and Engineering is the largest block of Part A. Engineering drawing, units, simple machines and basic electricity are scoring if you have revised ITI or Class 10 physics.",
+    "Part B (trade) is only qualifying at 35%. Revise your ITI trade theory from the DGT syllabus but do not over-invest in it.",
+    "CBAT has no negative marking but you must reach a T-score of 42 in every battery. Practise the memory, perceptual-speed and following-directions tests on a computer well before the exam.",
+    "Check the A-1 medical and vision standard before you start; selected candidates are regularly lost at the medical stage.",
+    "Solve previous ALP shifts under time pressure; 75 questions in 60 minutes in CBT 1 leaves under a minute per question."
+  ],
+  "lastVerified": "2026-12-16"
+}

@@ -1,0 +1,188 @@
+{
+  "slug": "isro-scientist",
+  "number": 87,
+  "name": "ISRO Scientist/Engineer",
+  "fullName": "ISRO Centralised Recruitment Board (ICRB) Scientist/Engineer 'SC' Recruitment",
+  "category": "railways-psu-research",
+  "conductingBody": "ISRO Centralised Recruitment Board (ICRB), Indian Space Research Organisation",
+  "officialSite": "https://www.isro.gov.in/",
+  "overview": "ICRB recruits Scientist/Engineer 'SC' (Level 10) for ISRO centres. Electronics, Mechanical and Computer Science posts are filled through ISRO's own written test and interview (latest advertisement ISRO:ICRB:03(EMC):2026, August 2026), while some other disciplines have recently been filled through GATE scores under a separate advertisement.",
+  "frequency": "Roughly once a year, but irregular; depends on vacancies.",
+  "mode": "Written test (computer-based in the 2026 cycle; OMR-based in earlier cycles) followed by interview",
+  "eligibility": {
+    "education": "B.E./B.Tech. or equivalent in the relevant discipline with at least 65% aggregate or CGPA 6.84 on a 10-point scale, as stated in recent ICRB advertisements.",
+    "age": "Upper limit of 28 years on the closing date in recent advertisements, with relaxations for reserved categories, serving government employees, ex-servicemen and PwBD as per rules. Verify in the current advertisement.",
+    "other": "Final-year students have been allowed in some cycles subject to completing the degree by a stated date. The GATE-based advertisement needs a valid GATE score instead of a written test."
+  },
+  "stages": [
+    "Screening of applications",
+    "Written test (Part A technical, Part B aptitude)",
+    "Interview",
+    "Document verification and medical"
+  ],
+  "pattern": [
+    {
+      "name": "Written test Part A",
+      "sections": "Discipline-specific technical questions (Electronics, Mechanical or Computer Science)",
+      "questions": "80",
+      "marks": "80",
+      "duration": "90 minutes",
+      "negativeMarking": "1/3 mark for each wrong answer"
+    },
+    {
+      "name": "Written test Part B",
+      "sections": "Aptitude and ability: numerical, logical, diagrammatic, abstract and deductive reasoning",
+      "questions": "15",
+      "marks": "20",
+      "duration": "30 minutes",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Interview",
+      "sections": "Technical knowledge of the discipline, specialisation and general awareness. Recent sources describe final merit as 50% written test and 50% interview; older cycles used interview marks alone. Confirm in the advertisement."
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Electronics (Part A)",
+      "subject": "electronics-engineering",
+      "topics": [
+        "Networks, signals and systems",
+        "Electronic devices, analog and digital circuits",
+        "Control systems",
+        "Communications",
+        "Electromagnetics, microwaves and antennas",
+        "Microprocessors and computer organisation",
+        "Engineering mathematics"
+      ]
+    },
+    {
+      "section": "Mechanical (Part A)",
+      "subject": "mechanical-engineering",
+      "topics": [
+        "Engineering mechanics and strength of materials",
+        "Theory of machines, vibrations and machine design",
+        "Fluid mechanics and heat transfer",
+        "Thermodynamics and applications",
+        "Manufacturing and industrial engineering",
+        "Engineering mathematics"
+      ]
+    },
+    {
+      "section": "Computer Science (Part A)",
+      "subject": "computer-science",
+      "topics": [
+        "Digital logic, computer organisation and architecture",
+        "Programming, data structures and algorithms",
+        "Theory of computation and compiler design",
+        "Operating systems and databases",
+        "Computer networks",
+        "Software engineering",
+        "Discrete and engineering mathematics"
+      ]
+    },
+    {
+      "section": "Aptitude (Part B)",
+      "subject": "reasoning",
+      "topics": [
+        "Numerical reasoning",
+        "Logical and deductive reasoning",
+        "Diagrammatic and abstract reasoning"
+      ]
+    }
+  ],
+  "subjects": [
+    "electronics-engineering",
+    "mechanical-engineering",
+    "computer-science",
+    "mathematics",
+    "reasoning",
+    "electrical-engineering",
+    "civil-engineering"
+  ],
+  "resources": [
+    {
+      "title": "ICRB: Recruitment of Scientist/Engineer 'SC' (current notice page)",
+      "url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
+      "source": "ISRO",
+      "type": "official",
+      "note": "Advertisement, CBT date, answer keys and results for the current cycle."
+    },
+    {
+      "title": "Advertisement ISRO:ICRB:03(EMC):2026 (bilingual PDF)",
+      "url": "https://www.isro.gov.in/media_isro/pdf/recruitmentNotice/2026/August/Bilingual_Advertisement_27082026.pdf",
+      "source": "ISRO",
+      "type": "official",
+      "note": "Eligibility, vacancies and selection process."
+    },
+    {
+      "title": "FAQs for the 2026 Scientist/Engineer 'SC' recruitment",
+      "url": "https://www.isro.gov.in/media_isro/pdf/recruitmentNotice/2026/August/FAQs_2026__27082026.pdf",
+      "source": "ISRO",
+      "type": "official"
+    },
+    {
+      "title": "ICRB: Electronics, Mechanical and Computer Science recruitment page with previous question papers and answer keys",
+      "url": "https://www.isro.gov.in/ICRB_Recruitment9.html",
+      "source": "ISRO",
+      "type": "previous-papers",
+      "note": "Official past papers and final keys for EMC disciplines."
+    },
+    {
+      "title": "ICRB: Civil, Electrical, Refrigeration & Air-conditioning and Architecture recruitment page",
+      "url": "https://www.isro.gov.in/ICRB_Recruitment10.html",
+      "source": "ISRO",
+      "type": "previous-papers"
+    },
+    {
+      "title": "2025 Computer Science question paper (official PDF)",
+      "url": "https://www.isro.gov.in/media_isro/pdf/recruitmentNotice/2026/August/COMPUTER_SCIENCE_2025_27082026.pdf",
+      "source": "ISRO",
+      "type": "previous-papers"
+    },
+    {
+      "title": "2025 Electronics question paper (official PDF)",
+      "url": "https://www.isro.gov.in/media_isro/pdf/recruitmentNotice/2026/August/ELECTRONICS_2025_27082026.pdf",
+      "source": "ISRO",
+      "type": "previous-papers"
+    },
+    {
+      "title": "GATE 2027 official downloads: past GATE papers with keys",
+      "url": "https://gate2027.iitm.ac.in/download",
+      "source": "IIT Madras (GATE 2027)",
+      "type": "previous-papers",
+      "note": "The ISRO technical syllabus overlaps heavily with GATE, so GATE papers are useful practice."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [
+    {
+      "name": "r/GATEtard",
+      "url": "https://www.reddit.com/r/GATEtard/",
+      "platform": "Reddit",
+      "note": "Main GATE subreddit; also hosts threads and AMAs on PSU, ISRO, DRDO and BARC recruitment."
+    },
+    {
+      "name": "Quora: Where can I get resources to study for the ISRO ICRB (scientist post) exam?",
+      "url": "https://www.quora.com/Where-can-I-get-resources-or-materials-to-study-for-the-ISRO-ICRB-scientist-post-exam",
+      "platform": "Quora",
+      "note": "Answers from past candidates on materials and approach."
+    },
+    {
+      "name": "Quora: How do I prepare for ISRO interview?",
+      "url": "https://www.quora.com/How-do-I-prepare-for-ISRO-interview",
+      "platform": "Quora",
+      "note": "First-hand interview experiences; mostly a few years old, so check current rules."
+    }
+  ],
+  "tips": [
+    "Start with ISRO's own previous papers, which are free on the ICRB pages. Past candidates repeatedly say question styles, and sometimes questions, recur.",
+    "The technical syllabus is close to GATE but the paper is more direct and formula-based, with no long numericals; speed and breadth across all core subjects matter more than depth in one.",
+    "A calculator has not been allowed in past written tests, so practise approximating and eliminating options by hand.",
+    "Part B needs a separate qualifying score in the current pattern (about 50% for unreserved candidates), so do not ignore the reasoning section even though it is small.",
+    "For the interview, be thorough with your undergraduate core subjects, your final-year project and one or two favourite subjects; panels usually ask you to choose areas and then probe fundamentals on the board.",
+    "If you have a strong GATE score in a discipline not covered by the written test, watch for the separate GATE-based ICRB advertisement."
+  ],
+  "lastVerified": "2026-12-16"
+}

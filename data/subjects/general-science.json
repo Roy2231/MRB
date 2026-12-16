@@ -1,0 +1,269 @@
+{
+  "slug": "general-science",
+  "name": "General Science",
+  "description": "Physics, chemistry and biology at class 6-10 (NCERT) level, as asked in SSC, railway (RRB NTPC, Group D, ALP) and similar exams. Questions are mostly factual or one-step numericals, so NCERT reading plus regular revision is enough.",
+  "topics": [
+    {
+      "name": "Motion, Force and Laws of Motion",
+      "points": [
+        "Speed = distance / time (scalar); velocity = displacement / time (vector). SI unit of both: m/s. 1 km/h = 5/18 m/s.",
+        "Equations of uniformly accelerated motion: v = u + at; s = ut + ½at²; v² = u² + 2as.",
+        "Newton's first law = law of inertia; second law: F = ma (force = rate of change of momentum); third law: action and reaction are equal, opposite and act on different bodies.",
+        "Momentum p = mv (unit kg m/s). Total momentum of an isolated system is conserved: recoil of a gun, rocket propulsion.",
+        "SI unit of force is the newton (N); 1 N = 1 kg m/s². CGS unit is the dyne; 1 N = 10⁵ dyne.",
+        "Friction opposes relative motion; rolling friction < sliding friction < static (limiting) friction.",
+        "Trap: distance can never be less than the magnitude of displacement; average speed and average velocity are equal only for straight-line motion in one direction."
+      ]
+    },
+    {
+      "name": "Work, Energy, Power and Gravitation",
+      "points": [
+        "Work = force × displacement × cos θ; unit joule (J). No work is done if displacement is zero or perpendicular to force (e.g. a porter standing with a load).",
+        "Kinetic energy = ½mv²; potential energy = mgh. Energy is conserved: it only changes form.",
+        "Power = work / time; unit watt (W). 1 horsepower ≈ 746 W. Commercial unit of energy: 1 kWh = 3.6 × 10⁶ J (it is energy, not power).",
+        "Universal law of gravitation: F = Gm₁m₂/r²; G = 6.67 × 10⁻¹¹ N m²/kg².",
+        "g ≈ 9.8 m/s² on Earth; it is greatest at the poles, least at the equator, and decreases with height and depth. On the Moon g is about one-sixth of Earth's.",
+        "Mass is constant everywhere; weight = mg changes with g. Mass is measured in kg, weight in newtons.",
+        "Pressure = force / area (unit pascal). Archimedes' principle: upthrust = weight of fluid displaced. An object floats if its density is less than that of the liquid.",
+        "Escape velocity from Earth ≈ 11.2 km/s; a geostationary satellite orbits at about 36,000 km with a period of 24 hours."
+      ]
+    },
+    {
+      "name": "Heat, Sound and Light",
+      "points": [
+        "Temperature scales: C/5 = (F − 32)/9; K = °C + 273. −40° is the same on Celsius and Fahrenheit.",
+        "Heat transfer: conduction (solids), convection (liquids and gases), radiation (needs no medium). Water has maximum density at 4 °C.",
+        "Sound is a longitudinal mechanical wave and cannot travel in vacuum. Speed: solids > liquids > gases; about 340 m/s in air at room temperature.",
+        "Human hearing range: 20 Hz to 20,000 Hz. Below 20 Hz = infrasonic, above 20 kHz = ultrasonic (used in SONAR and sonography). An echo needs a reflector at least about 17 m away.",
+        "Laws of reflection: angle of incidence = angle of reflection. Concave mirror: shaving mirror, dentist's mirror, headlights. Convex mirror: rear-view mirror (wider field, erect diminished image).",
+        "Mirror formula 1/f = 1/v + 1/u; lens formula 1/f = 1/v − 1/u; power of lens P = 1/f (in metres), unit dioptre. Convex lens has positive power, concave negative.",
+        "Myopia (short sight) is corrected by a concave lens; hypermetropia (long sight) by a convex lens; presbyopia by bifocals; astigmatism by a cylindrical lens.",
+        "Dispersion gives VIBGYOR (red deviates least, violet most). Scattering makes the sky blue and the sunset red; total internal reflection explains mirages, optical fibres and the sparkle of diamond."
+      ]
+    },
+    {
+      "name": "Electricity and Magnetism",
+      "points": [
+        "Ohm's law: V = IR. Units: current ampere, potential difference volt, resistance ohm, charge coulomb.",
+        "Resistance R = ρl/A: it rises with length and falls with thickness. Series: R = R₁ + R₂ + ...; parallel: 1/R = 1/R₁ + 1/R₂ + ...",
+        "Electrical power P = VI = I²R = V²/R. Energy = P × t. 1 unit of electricity = 1 kWh.",
+        "Household circuits are wired in parallel. A fuse (low melting point alloy) is connected in series with the live wire. In India the mains supply is 220 V, 50 Hz AC.",
+        "Ammeter is connected in series (low resistance); voltmeter in parallel (high resistance).",
+        "A current-carrying conductor produces a magnetic field (Oersted). Direction: right-hand thumb rule. Force on a conductor: Fleming's left-hand rule (motor); induced current: Fleming's right-hand rule (generator).",
+        "An electric motor converts electrical energy into mechanical energy; a generator (dynamo) does the reverse; a transformer works only on AC.",
+        "Good conductors: silver (best), copper, aluminium. Heating elements use nichrome; bulb filaments use tungsten."
+      ]
+    },
+    {
+      "name": "Matter, Atoms and the Periodic Table",
+      "points": [
+        "Physical change: no new substance (melting, dissolving). Chemical change: new substance forms (rusting, burning, curdling of milk).",
+        "Sublimation: solid changes directly to gas (camphor, naphthalene, dry ice, ammonium chloride, iodine).",
+        "Atom: protons (+) and neutrons in the nucleus, electrons (−) outside. Atomic number = number of protons; mass number = protons + neutrons.",
+        "Discoveries: electron by J.J. Thomson, proton by Goldstein/Rutherford, neutron by Chadwick, nucleus by Rutherford (gold foil experiment).",
+        "Isotopes: same atomic number, different mass number (protium, deuterium, tritium). Isobars: same mass number, different atomic number.",
+        "Maximum electrons in a shell = 2n² (K 2, L 8, M 18, N 32). Valency is decided by outermost-shell electrons.",
+        "Modern periodic table (Moseley's law: properties are a periodic function of atomic number) has 18 groups and 7 periods. Mendeleev arranged elements by atomic mass.",
+        "Across a period atomic size decreases and non-metallic character increases; down a group atomic size and metallic character increase."
+      ]
+    },
+    {
+      "name": "Acids, Bases, Salts and Chemical Reactions",
+      "points": [
+        "Acids turn blue litmus red and give H⁺ ions; bases turn red litmus blue and give OH⁻ ions. Acid + base → salt + water (neutralisation).",
+        "pH scale runs from 0 to 14: below 7 acidic, 7 neutral, above 7 basic. Human blood ≈ 7.4, gastric juice ≈ 1-2, pure water 7; rain with pH below 5.6 is acid rain.",
+        "Natural acids: vinegar - acetic acid; lemon/orange - citric acid; tamarind/grapes - tartaric acid; curd - lactic acid; ant sting - formic (methanoic) acid; tomato/spinach - oxalic acid.",
+        "Common compounds: baking soda NaHCO₃; washing soda Na₂CO₃·10H₂O; bleaching powder CaOCl₂; plaster of Paris CaSO₄·½H₂O; gypsum CaSO₄·2H₂O; caustic soda NaOH; quicklime CaO; slaked lime Ca(OH)₂.",
+        "Types of reaction: combination, decomposition, displacement, double displacement, redox. Oxidation = gain of oxygen/loss of electrons; reduction is the reverse.",
+        "Rusting of iron needs both air (oxygen) and moisture; rust is hydrated iron(III) oxide. Galvanisation = coating iron with zinc.",
+        "Rancidity is oxidation of fats and oils; chips packets are flushed with nitrogen to prevent it.",
+        "Metal + dilute acid → salt + hydrogen gas (burns with a pop sound). Metal carbonate + acid → salt + water + carbon dioxide."
+      ]
+    },
+    {
+      "name": "Metals, Non-metals and Carbon Compounds",
+      "points": [
+        "Metals are generally lustrous, malleable, ductile and good conductors. Exceptions: mercury is a liquid metal; sodium and potassium are soft and stored in kerosene; graphite (a non-metal) conducts electricity; bromine is a liquid non-metal.",
+        "Reactivity series (decreasing): K, Na, Ca, Mg, Al, Zn, Fe, Pb, H, Cu, Hg, Ag, Au. A more reactive metal displaces a less reactive one from its salt solution.",
+        "Ores: bauxite - aluminium; haematite and magnetite - iron; galena - lead; cinnabar - mercury; malachite/chalcopyrite - copper; zinc blende and calamine - zinc.",
+        "Alloys: brass = copper + zinc; bronze = copper + tin; solder = lead + tin; stainless steel = iron + chromium + nickel (+ carbon); an amalgam contains mercury.",
+        "Carbon is tetravalent and shows catenation. Allotropes: diamond (hardest natural substance, non-conductor), graphite (soft, conductor), fullerene (C₆₀).",
+        "Hydrocarbons: alkanes CₙH₂ₙ₊₂ (saturated), alkenes CₙH₂ₙ, alkynes CₙH₂ₙ₋₂. Methane (CH₄) is the main component of natural gas, CNG and biogas; LPG is mainly butane and propane.",
+        "Ethanol C₂H₅OH is the alcohol in drinks; ethanoic (acetic) acid CH₃COOH as a 5-8% solution is vinegar.",
+        "Soaps are sodium or potassium salts of long-chain fatty acids and form scum in hard water; detergents work in hard water too."
+      ]
+    },
+    {
+      "name": "Cell, Tissues and Classification of Living Things",
+      "points": [
+        "Cell discovered by Robert Hooke (1665); cell theory by Schleiden and Schwann; nucleus by Robert Brown.",
+        "Prokaryotic cells (bacteria, blue-green algae) have no membrane-bound nucleus; eukaryotic cells do.",
+        "Organelles: mitochondria - powerhouse (ATP); ribosomes - protein synthesis; lysosomes - suicide bags; Golgi apparatus - packaging; chloroplast - photosynthesis; nucleus - control centre.",
+        "Plant cells have a cellulose cell wall, plastids and a large central vacuole; animal cells have centrioles and no cell wall.",
+        "Plant tissues: meristematic (dividing) and permanent; xylem carries water and minerals upward, phloem carries food.",
+        "Animal tissues: epithelial, connective (blood, bone, cartilage, ligament joins bone to bone, tendon joins muscle to bone), muscular and nervous.",
+        "Five-kingdom classification (Whittaker): Monera, Protista, Fungi, Plantae, Animalia. Binomial nomenclature was given by Carolus Linnaeus.",
+        "Viruses are on the borderline of living and non-living: they reproduce only inside a host cell."
+      ]
+    },
+    {
+      "name": "Human Body Systems",
+      "points": [
+        "Digestion: starch digestion begins in the mouth (salivary amylase); protein digestion begins in the stomach (pepsin, HCl); most digestion and absorption occur in the small intestine. The liver is the largest gland and secretes bile (stored in the gall bladder).",
+        "Heart has four chambers. Arteries carry blood away from the heart (pulmonary artery carries deoxygenated blood); veins carry blood to the heart. Normal blood pressure is about 120/80 mm Hg.",
+        "Blood: RBCs carry oxygen (haemoglobin, contains iron); WBCs fight infection; platelets help clotting. Blood group O is the universal donor, AB the universal recipient.",
+        "Respiration: gas exchange in the alveoli of the lungs. Aerobic respiration yields far more energy (ATP) than anaerobic respiration.",
+        "Excretion: the nephron is the functional unit of the kidney; the main nitrogenous waste in humans is urea.",
+        "Nervous system: neuron is the unit; cerebrum - thinking and memory; cerebellum - balance and posture; medulla - involuntary actions such as heartbeat and breathing.",
+        "Endocrine glands: pituitary - master gland; thyroid - thyroxine (needs iodine); pancreas - insulin (deficiency causes diabetes); adrenal - adrenaline.",
+        "An adult human has 206 bones (a newborn has about 300); the longest bone is the femur, the smallest is the stapes in the ear; humans have 23 pairs of chromosomes."
+      ]
+    },
+    {
+      "name": "Nutrition, Diseases and Health",
+      "points": [
+        "Vitamin deficiencies: A - night blindness; B1 - beriberi; B3 - pellagra; B12 - pernicious anaemia; C - scurvy; D - rickets (children), osteomalacia (adults); K - poor blood clotting.",
+        "Fat-soluble vitamins: A, D, E, K. Water-soluble: B complex and C.",
+        "Mineral deficiencies: iron - anaemia; iodine - goitre; calcium - weak bones and teeth. Protein deficiency: kwashiorkor; protein-energy deficiency: marasmus.",
+        "Bacterial diseases: tuberculosis, cholera, typhoid, tetanus, diphtheria, leprosy, plague.",
+        "Viral diseases: common cold, influenza, polio, measles, mumps, rabies, dengue, chickenpox, hepatitis, AIDS, COVID-19.",
+        "Protozoan diseases: malaria (Plasmodium, spread by female Anopheles mosquito), amoebic dysentery, kala-azar, sleeping sickness. Fungal: ringworm, athlete's foot.",
+        "Dengue and chikungunya are spread by the Aedes mosquito. Antibiotics act on bacteria, not on viruses. The first vaccine (smallpox) was developed by Edward Jenner; penicillin was discovered by Alexander Fleming.",
+        "Photosynthesis: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ in the presence of sunlight and chlorophyll; the oxygen released comes from water."
+      ]
+    },
+    {
+      "name": "Reproduction, Heredity and Evolution",
+      "points": [
+        "Asexual reproduction: binary fission (Amoeba), budding (Hydra, yeast), fragmentation (Spirogyra), spore formation (Rhizopus), vegetative propagation (potato tuber, Bryophyllum leaf).",
+        "In flowering plants the stamen is the male part (anther produces pollen) and the pistil/carpel is the female part (stigma, style, ovary).",
+        "Gregor Mendel, the father of genetics, worked on the garden pea (Pisum sativum). Monohybrid F₂ phenotypic ratio 3:1; dihybrid ratio 9:3:3:1.",
+        "DNA is the genetic material; its double-helix model was proposed by Watson and Crick. A gene is a segment of DNA.",
+        "Sex determination in humans: females are XX, males are XY; the sperm (father) decides the sex of the child.",
+        "Charles Darwin proposed natural selection (book: On the Origin of Species, 1859).",
+        "Homologous organs have the same structure but different functions (forelimbs of human, bat, whale); analogous organs have the same function but different structure (wings of bird and insect)."
+      ]
+    },
+    {
+      "name": "Units, Instruments and Everyday Science",
+      "points": [
+        "Seven SI base units: metre, kilogram, second, ampere, kelvin, mole, candela.",
+        "Derived units: force - newton; energy/work - joule; power - watt; pressure - pascal; frequency - hertz; charge - coulomb; resistance - ohm; power of lens - dioptre.",
+        "Light year and parsec are units of distance, not time. 1 nautical mile = 1.852 km. Sound level is measured in decibels.",
+        "Instruments: barometer - atmospheric pressure; hygrometer - humidity; anemometer - wind speed; seismograph - earthquakes; lactometer - purity of milk; ammeter - current; odometer - distance travelled by a vehicle.",
+        "More instruments: sphygmomanometer - blood pressure; stethoscope - heart and lung sounds; periscope - viewing over obstacles (used in submarines); altimeter - altitude; hydrometer - relative density of liquids.",
+        "A pressure cooker raises the boiling point of water by raising pressure; at high altitude water boils below 100 °C.",
+        "Clinical thermometers traditionally read 35-42 °C; normal human body temperature is 37 °C (98.6 °F)."
+      ]
+    }
+  ],
+  "playlists": [],
+  "resources": [],
+  "questions": [
+    {
+      "q": "A car starts from rest and accelerates uniformly to 20 m/s in 5 s. How far does it travel in this time?",
+      "options": ["25 m", "50 m", "100 m", "40 m"],
+      "answer": 1,
+      "explanation": "a = (20 − 0)/5 = 4 m/s². s = ut + ½at² = 0 + ½ × 4 × 25 = 50 m.",
+      "topic": "Motion, Force and Laws of Motion"
+    },
+    {
+      "q": "Which of the following is the SI unit of pressure?",
+      "options": ["Newton", "Joule", "Pascal", "Watt"],
+      "answer": 2,
+      "explanation": "Pressure = force/area; 1 pascal = 1 N/m². Newton is force, joule is energy, watt is power.",
+      "topic": "Units, Instruments and Everyday Science"
+    },
+    {
+      "q": "How much work is done in lifting a 10 kg mass vertically through 2 m? (Take g = 10 m/s²)",
+      "options": ["20 J", "100 J", "200 J", "2000 J"],
+      "answer": 2,
+      "explanation": "Work = mgh = 10 × 10 × 2 = 200 J.",
+      "topic": "Work, Energy, Power and Gravitation"
+    },
+    {
+      "q": "A 100 W bulb is used for 10 hours. How many units of electrical energy does it consume?",
+      "options": ["0.1 unit", "1 unit", "10 units", "1000 units"],
+      "answer": 1,
+      "explanation": "Energy = 100 W × 10 h = 1000 Wh = 1 kWh = 1 unit.",
+      "topic": "Electricity and Magnetism"
+    },
+    {
+      "q": "Three resistors of 6 Ω each are connected in parallel. Their equivalent resistance is:",
+      "options": ["18 Ω", "6 Ω", "3 Ω", "2 Ω"],
+      "answer": 3,
+      "explanation": "1/R = 1/6 + 1/6 + 1/6 = 3/6, so R = 2 Ω. In parallel the equivalent is always less than the smallest resistor.",
+      "topic": "Electricity and Magnetism"
+    },
+    {
+      "q": "In which of the following does sound travel fastest?",
+      "options": ["Air", "Water", "Steel", "Vacuum"],
+      "answer": 2,
+      "explanation": "Sound travels fastest in solids, then liquids, then gases. It cannot travel in vacuum at all.",
+      "topic": "Heat, Sound and Light"
+    },
+    {
+      "q": "A convex lens has a focal length of 50 cm. Its power is:",
+      "options": ["+2 D", "−2 D", "+0.5 D", "+5 D"],
+      "answer": 0,
+      "explanation": "P = 1/f (in metres) = 1/0.5 = +2 dioptre. A convex lens has positive power.",
+      "topic": "Heat, Sound and Light"
+    },
+    {
+      "q": "The chemical formula of baking soda is:",
+      "options": ["Na₂CO₃", "NaHCO₃", "NaOH", "CaOCl₂"],
+      "answer": 1,
+      "explanation": "Baking soda is sodium hydrogen carbonate, NaHCO₃. Na₂CO₃ is soda ash/washing soda, NaOH is caustic soda and CaOCl₂ is bleaching powder.",
+      "topic": "Acids, Bases, Salts and Chemical Reactions"
+    },
+    {
+      "q": "Which gas is released when zinc reacts with dilute hydrochloric acid?",
+      "options": ["Oxygen", "Chlorine", "Carbon dioxide", "Hydrogen"],
+      "answer": 3,
+      "explanation": "Zn + 2HCl → ZnCl₂ + H₂. Metals above hydrogen in the reactivity series displace hydrogen from dilute acids.",
+      "topic": "Acids, Bases, Salts and Chemical Reactions"
+    },
+    {
+      "q": "An atom has atomic number 17 and mass number 35. The number of neutrons in its nucleus is:",
+      "options": ["17", "18", "35", "52"],
+      "answer": 1,
+      "explanation": "Neutrons = mass number − atomic number = 35 − 17 = 18 (this is chlorine-35).",
+      "topic": "Matter, Atoms and the Periodic Table"
+    },
+    {
+      "q": "Brass is an alloy of:",
+      "options": ["Copper and tin", "Copper and zinc", "Lead and tin", "Iron and nickel"],
+      "answer": 1,
+      "explanation": "Brass = copper + zinc. Copper + tin is bronze; lead + tin is solder.",
+      "topic": "Metals, Non-metals and Carbon Compounds"
+    },
+    {
+      "q": "Which cell organelle is known as the 'powerhouse of the cell'?",
+      "options": ["Ribosome", "Lysosome", "Mitochondrion", "Golgi apparatus"],
+      "answer": 2,
+      "explanation": "Mitochondria release energy as ATP during cellular respiration.",
+      "topic": "Cell, Tissues and Classification of Living Things"
+    },
+    {
+      "q": "The functional unit of the human kidney is the:",
+      "options": ["Neuron", "Nephron", "Alveolus", "Villus"],
+      "answer": 1,
+      "explanation": "Each kidney has about a million nephrons that filter blood and form urine. The neuron is the unit of the nervous system, alveoli are in the lungs and villi in the small intestine.",
+      "topic": "Human Body Systems"
+    },
+    {
+      "q": "Scurvy is caused by the deficiency of which vitamin?",
+      "options": ["Vitamin A", "Vitamin B1", "Vitamin D", "Vitamin C"],
+      "answer": 3,
+      "explanation": "Vitamin C (ascorbic acid) deficiency causes scurvy (bleeding gums). Vitamin A - night blindness, B1 - beriberi, D - rickets.",
+      "topic": "Nutrition, Diseases and Health"
+    },
+    {
+      "q": "Malaria is caused by:",
+      "options": ["A virus spread by the Aedes mosquito", "A bacterium spread by houseflies", "A protozoan spread by the female Anopheles mosquito", "A fungus spread through contaminated water"],
+      "answer": 2,
+      "explanation": "Malaria is caused by the protozoan Plasmodium and transmitted by the female Anopheles mosquito. Aedes spreads dengue and chikungunya.",
+      "topic": "Nutrition, Diseases and Health"
+    }
+  ]
+}

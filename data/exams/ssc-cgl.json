@@ -1,0 +1,249 @@
+{
+  "slug": "ssc-cgl",
+  "number": 66,
+  "name": "SSC CGL",
+  "fullName": "Staff Selection Commission Combined Graduate Level Examination",
+  "category": "ssc-central",
+  "conductingBody": "Staff Selection Commission (SSC)",
+  "officialSite": "https://ssc.gov.in/",
+  "overview": "SSC CGL is the main graduate-level recruitment exam for Group B and Group C posts in central government ministries and departments. Posts include Assistant Section Officer, Income Tax Inspector, Central Excise and Preventive Officer inspectors, Sub-Inspector in CBI, Auditor, Accountant, Tax Assistant and Junior Statistical Officer.",
+  "frequency": "Once a year. The 2026 notice was issued in May 2026; dates follow the SSC calendar and are often revised.",
+  "mode": "Computer-based test (objective multiple choice) in both tiers, in English and Hindi.",
+  "eligibility": {
+    "education": "Bachelor's degree in any discipline from a recognised university. Junior Statistical Officer and Statistical Investigator posts need specified maths or statistics study at 12th or degree level; check the notice for the exact wording.",
+    "age": "Depends on the post: 18-27, 20-30, 18-30 or 18-32 years, counted as on 1 August of the exam year (01-08-2026 for CGL 2026). Relaxation: OBC 3 years, SC/ST 5 years, PwBD 10 years, plus other categories listed in the notice.",
+    "other": "Indian citizenship (or the other categories listed in the notice). Some posts have physical or medical standards, for example inspector and sub-inspector posts."
+  },
+  "stages": [
+    "Tier I: computer-based test, qualifying in nature",
+    "Tier II: computer-based test; merit is based on Tier II marks",
+    "Document verification and post allocation by merit and preference"
+  ],
+  "pattern": [
+    {
+      "name": "Tier I",
+      "sections": "General Intelligence and Reasoning (25), General Awareness (25), Quantitative Aptitude (25), English Comprehension (25)",
+      "questions": "100",
+      "marks": "200",
+      "duration": "60 minutes",
+      "negativeMarking": "0.50 mark for each wrong answer"
+    },
+    {
+      "name": "Tier II Paper I (all posts)",
+      "sections": "Section I: Mathematical Abilities (30) and Reasoning and General Intelligence (30). Section II: English Language and Comprehension (45) and General Awareness (25). Section III: Computer Knowledge (20, qualifying) and Data Entry Speed Test (qualifying)",
+      "questions": "150 plus typing test",
+      "marks": "390 scored (Sections I and II, 3 marks per question); Computer Knowledge carries 60 marks but is qualifying",
+      "duration": "1 hour each for Sections I and II, 15 minutes for Computer Knowledge, 15 minutes for the Data Entry Speed Test",
+      "negativeMarking": "1 mark for each wrong answer in Sections I, II and the Computer Knowledge module"
+    },
+    {
+      "name": "Tier II Paper II (Junior Statistical Officer and Statistical Investigator only)",
+      "sections": "Statistics",
+      "questions": "100",
+      "marks": "200",
+      "duration": "2 hours",
+      "negativeMarking": "0.50 mark for each wrong answer"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "General Intelligence and Reasoning",
+      "subject": "reasoning",
+      "topics": [
+        "Analogies and classification (semantic, symbolic, figural)",
+        "Number, letter and figure series",
+        "Coding-decoding",
+        "Blood relations, direction sense, ranking",
+        "Syllogism and Venn diagrams",
+        "Statement-conclusion, critical thinking",
+        "Paper folding, cutting, mirror and embedded figures",
+        "Matrix, dice, counting figures"
+      ]
+    },
+    {
+      "section": "Quantitative Aptitude / Mathematical Abilities",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Number system, LCM and HCF, simplification",
+        "Percentage, ratio and proportion, averages",
+        "Profit, loss and discount; simple and compound interest",
+        "Time and work, time and distance, mixture and alligation",
+        "Algebra and linear equations",
+        "Geometry: triangles, circles, quadrilaterals",
+        "Mensuration (2D and 3D)",
+        "Trigonometry, heights and distances",
+        "Data interpretation: tables, bar charts, pie charts, histograms"
+      ]
+    },
+    {
+      "section": "English Comprehension",
+      "subject": "english",
+      "topics": [
+        "Spotting errors and sentence improvement",
+        "Fill in the blanks, cloze test",
+        "Synonyms, antonyms, spellings",
+        "Idioms and phrases, one-word substitution",
+        "Active and passive voice, direct and indirect speech",
+        "Para jumbles",
+        "Reading comprehension"
+      ]
+    },
+    {
+      "section": "General Awareness",
+      "subject": "general-awareness",
+      "topics": [
+        "History, culture and freedom movement",
+        "Indian and world geography",
+        "Indian polity and Constitution",
+        "Economy and government schemes",
+        "General science (physics, chemistry, biology)",
+        "Static GK: books, awards, sports, important days",
+        "Current affairs of the last 6-12 months"
+      ]
+    },
+    {
+      "section": "Computer Knowledge (Tier II)",
+      "subject": "computer-awareness",
+      "topics": [
+        "Computer basics: CPU, memory, input/output devices",
+        "Windows and MS Office (Word, Excel, PowerPoint)",
+        "Internet, e-mail and web browsers",
+        "Networking basics and cyber security",
+        "Keyboard shortcuts"
+      ]
+    },
+    {
+      "section": "Statistics (Tier II Paper II)",
+      "subject": "statistics-actuarial",
+      "topics": [
+        "Collection and presentation of data",
+        "Measures of central tendency and dispersion",
+        "Moments, skewness and kurtosis",
+        "Correlation and regression",
+        "Probability theory and distributions",
+        "Sampling theory and statistical inference",
+        "Analysis of variance, time series, index numbers"
+      ]
+    }
+  ],
+  "subjects": [
+    "quantitative-aptitude",
+    "reasoning",
+    "english",
+    "general-awareness",
+    "computer-awareness",
+    "indian-history",
+    "geography",
+    "indian-polity",
+    "indian-economy",
+    "general-science",
+    "statistics-actuarial"
+  ],
+  "resources": [
+    {
+      "title": "Staff Selection Commission website",
+      "url": "https://ssc.gov.in/",
+      "source": "SSC",
+      "type": "official",
+      "note": "Notices, application portal, admit cards, answer keys and results. Always check the notice board for the current cycle."
+    },
+    {
+      "title": "Notice: Combined Graduate Level Examination, 2026",
+      "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf",
+      "source": "SSC",
+      "type": "official",
+      "note": "Full official notice: posts, age limits, scheme of examination and detailed syllabus."
+    },
+    {
+      "title": "SSC syllabus page",
+      "url": "https://ssc.gov.in/for-candidates/syllabus",
+      "source": "SSC",
+      "type": "syllabus",
+      "note": "Official exam-wise syllabus listing on the SSC site."
+    },
+    {
+      "title": "SSC tentative vacancy page",
+      "url": "https://ssc.gov.in/for-candidates/tentative-vacancy",
+      "source": "SSC",
+      "type": "official",
+      "note": "Post-wise and category-wise vacancy lists published after each notice."
+    },
+    {
+      "title": "SSC tentative calendar of examinations 2026-27",
+      "url": "https://ssc.gov.in/api/attachment/uploads/masterData/ExamCalendar/Tentative_Calendar2026_27_08012026.pdf",
+      "source": "SSC",
+      "type": "pdf",
+      "note": "Planned notice and exam months for every SSC exam. Dates are tentative and are often revised."
+    },
+    {
+      "title": "SSC CGL overview page",
+      "url": "https://www.careerpower.in/ssc-cgl.html",
+      "source": "Career Power (Adda247)",
+      "type": "website",
+      "note": "Free summary of dates, vacancies and cut-offs for the current cycle. Cross-check with the official notice."
+    },
+    {
+      "title": "SSC CGL exam page",
+      "url": "https://testbook.com/ssc-cgl-exam",
+      "source": "Testbook",
+      "type": "website",
+      "note": "Free overview page with eligibility and selection process; the mock tests on the site are mostly paid."
+    }
+  ],
+  "channels": [
+    {
+      "name": "Maths Concept King Gagan Pratap",
+      "url": "https://www.youtube.com/channel/UCdrz9JHtp22L9fu44rm1mFw",
+      "language": "Hinglish",
+      "why": "Arithmetic and advanced maths for SSC exams, with chapter-wise classes and previous-year question sessions."
+    },
+    {
+      "name": "Reasoning By Piyush Varshney",
+      "url": "https://www.youtube.com/@reasoningbypiyushvarshney",
+      "language": "Hindi",
+      "why": "Topic-wise reasoning classes covering the question types asked in SSC exams."
+    },
+    {
+      "name": "English by Neetu Mam",
+      "url": "https://www.youtube.com/@EnglishNeetuSingh",
+      "language": "Hinglish",
+      "why": "English grammar rules and SSC previous-year question practice by Neetu Singh."
+    },
+    {
+      "name": "Gopal Verma English",
+      "url": "https://www.youtube.com/c/ENGLISHWITHGOPALVERMA/playlists",
+      "language": "Hinglish",
+      "why": "English from basics to vocabulary, comprehension and PYQ practice for SSC exams."
+    }
+  ],
+  "playlists": [],
+  "communities": [
+    {
+      "name": "r/ssc",
+      "url": "https://www.reddit.com/r/ssc/",
+      "platform": "Reddit",
+      "note": "General SSC subreddit: strategy threads, teacher and channel recommendations, exam-day reviews."
+    },
+    {
+      "name": "r/SSCCGL",
+      "url": "https://www.reddit.com/r/SSCCGL/",
+      "platform": "Reddit",
+      "note": "CGL-focused discussion; many threads also apply to CHSL and other SSC exams."
+    },
+    {
+      "name": "r/SSC_CGL_Beginners",
+      "url": "https://www.reddit.com/r/SSC_CGL_Beginners/",
+      "platform": "Reddit",
+      "note": "Smaller subreddit for people starting SSC preparation."
+    }
+  ],
+  "tips": [
+    "Pick one teacher or channel per subject and stay with it. Threads on r/SSCCGL warn against losing time by switching between teachers.",
+    "Tier I only qualifies you; rank comes from Tier II. Prepare maths and English to Tier II depth from the start instead of treating the tiers separately.",
+    "Solve previous-year papers shift by shift once the basics are done. SSC repeats question types, especially in maths, reasoning and English vocabulary.",
+    "Tier II carries 1 mark negative on a 3-mark question, so accuracy matters more than attempts. Review every mock for wrong answers before taking the next one.",
+    "Do not leave the Computer Knowledge module and typing for the end. They are qualifying, and failing either removes you from the merit list.",
+    "For General Awareness, revise static GK and science repeatedly from one source and add the last 6-12 months of current affairs close to the exam."
+  ],
+  "lastVerified": "2026-12-16"
+}

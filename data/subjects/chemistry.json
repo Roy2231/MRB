@@ -1,0 +1,272 @@
+{
+  "slug": "chemistry",
+  "name": "Chemistry",
+  "description": "Class 11-12 (NCERT) chemistry as tested in the NDA General Ability Test and similar defence and technical papers: physical, inorganic and organic basics plus everyday applied chemistry. Questions are mostly direct, so NCERT facts and simple mole-concept numericals carry most of the marks.",
+  "topics": [
+    {
+      "name": "Atomic Structure",
+      "points": [
+        "Atomic number Z = protons; mass number A = protons + neutrons. Isotopes: same Z; isobars: same A; isotones: same number of neutrons.",
+        "Bohr model: energy of the nth orbit of hydrogen = −13.6/n² eV; angular momentum is quantised as nh/2π.",
+        "Quantum numbers: n (shell, size and energy), l (subshell, 0 to n − 1: s, p, d, f), mₗ (orientation, −l to +l), mₛ (spin, ±½).",
+        "Capacity: a shell holds 2n² electrons; a subshell holds 2(2l + 1): s 2, p 6, d 10, f 14. Each orbital holds 2 electrons.",
+        "Filling rules: Aufbau (increasing n + l), Pauli exclusion (no two electrons with all four quantum numbers the same), Hund's rule (maximum unpaired electrons in degenerate orbitals).",
+        "Exceptions: Cr is [Ar] 3d⁵ 4s¹ and Cu is [Ar] 3d¹⁰ 4s¹ because half-filled and fully filled subshells are extra stable.",
+        "de Broglie: λ = h/mv. Heisenberg: Δx·Δp ≥ h/4π.",
+        "Number of radial nodes = n − l − 1; angular nodes = l; total nodes = n − 1."
+      ]
+    },
+    {
+      "name": "Periodic Classification and Periodicity",
+      "points": [
+        "Modern periodic law (Moseley): properties are periodic functions of atomic number. The long form has 18 groups and 7 periods; blocks s, p, d, f.",
+        "Atomic radius decreases across a period (rising nuclear charge) and increases down a group.",
+        "Ionisation enthalpy generally increases across a period and decreases down a group. Exceptions: Be > B and N > O (stable filled 2s and half-filled 2p).",
+        "Electron gain enthalpy is most negative for chlorine, not fluorine (small size of F causes electron repulsion).",
+        "Electronegativity is highest for fluorine (4.0 on the Pauling scale); caesium is among the least electronegative.",
+        "Metallic character and basic nature of oxides decrease across a period and increase down a group. Al₂O₃ and ZnO are amphoteric.",
+        "A cation is smaller than its parent atom and an anion is larger. For isoelectronic species, size decreases as nuclear charge increases (N³⁻ > O²⁻ > F⁻ > Na⁺ > Mg²⁺).",
+        "Diagonal relationship: Li-Mg, Be-Al, B-Si."
+      ]
+    },
+    {
+      "name": "Chemical Bonding and Molecular Structure",
+      "points": [
+        "Ionic bond: transfer of electrons (NaCl); covalent bond: sharing; coordinate bond: both shared electrons come from one atom (NH₄⁺).",
+        "VSEPR shapes: BeCl₂ linear (180°); BF₃ trigonal planar (120°); CH₄ tetrahedral (109.5°); NH₃ trigonal pyramidal (107°); H₂O bent (104.5°); PCl₅ trigonal bipyramidal; SF₆ octahedral.",
+        "Hybridisation: sp (linear), sp² (trigonal planar), sp³ (tetrahedral), sp³d (trigonal bipyramidal), sp³d² (octahedral). Count sigma bonds + lone pairs on the central atom.",
+        "Repulsion order: lone pair-lone pair > lone pair-bond pair > bond pair-bond pair.",
+        "A single bond is 1σ; a double bond is 1σ + 1π; a triple bond is 1σ + 2π. Sigma bonds are stronger than pi bonds.",
+        "Dipole moment: CO₂, BF₃ and CCl₄ are non-polar because bond dipoles cancel; H₂O and NH₃ are polar.",
+        "Hydrogen bonding (with F, O, N) explains the high boiling point of water and why ice is less dense than water.",
+        "Molecular orbital theory: bond order = ½(bonding − antibonding electrons). O₂ has bond order 2 and is paramagnetic; N₂ has bond order 3."
+      ]
+    },
+    {
+      "name": "Mole Concept and Stoichiometry",
+      "points": [
+        "1 mole = 6.022 × 10²³ particles (Avogadro number). Moles = mass/molar mass.",
+        "Molar volume of an ideal gas = 22.4 L at STP defined as 0 °C and 1 atm (22.7 L at 0 °C and 1 bar).",
+        "Molarity M = moles of solute per litre of solution (changes with temperature); molality m = moles of solute per kg of solvent (does not).",
+        "Dilution: M₁V₁ = M₂V₂.",
+        "Empirical formula = simplest whole-number ratio; molecular formula = n × empirical formula, where n = molar mass/empirical formula mass.",
+        "Limiting reagent: the reactant that is used up first; it fixes the amount of product.",
+        "Laws: conservation of mass (Lavoisier), definite proportions (Proust), multiple proportions (Dalton), Gay-Lussac's law of gaseous volumes, Avogadro's law.",
+        "Equivalent mass = molar mass/n-factor (basicity of an acid, acidity of a base, or electrons transferred)."
+      ]
+    },
+    {
+      "name": "States of Matter and Solutions",
+      "points": [
+        "Gas laws: Boyle PV = constant (fixed T); Charles V ∝ T (fixed P); Gay-Lussac P ∝ T; Avogadro V ∝ n. Combined: PV = nRT, R = 8.314 J K⁻¹ mol⁻¹ = 0.0821 L atm K⁻¹ mol⁻¹.",
+        "Dalton's law: total pressure = sum of partial pressures. Graham's law: rate of diffusion ∝ 1/√M.",
+        "Real gases behave most ideally at high temperature and low pressure. van der Waals equation: (P + an²/V²)(V − nb) = nRT.",
+        "Henry's law: solubility of a gas in a liquid is proportional to its partial pressure (soft drinks, the bends in divers). Raoult's law: partial vapour pressure = mole fraction × vapour pressure of the pure component.",
+        "Colligative properties depend only on the number of solute particles: relative lowering of vapour pressure, elevation of boiling point (ΔT_b = K_b m), depression of freezing point (ΔT_f = K_f m), osmotic pressure (π = CRT).",
+        "van't Hoff factor i corrects for dissociation or association: i ≈ 2 for NaCl, ≈ 3 for CaCl₂, 1 for glucose.",
+        "Solids: crystalline solids have sharp melting points and long-range order; amorphous solids (glass, rubber) do not. Atoms per unit cell: simple cubic 1, bcc 2, fcc 4.",
+        "Colloids show the Tyndall effect and Brownian movement; milk is an emulsion, fog is an aerosol of liquid in gas, smoke is solid in gas."
+      ]
+    },
+    {
+      "name": "Thermodynamics and Chemical Equilibrium",
+      "points": [
+        "First law: ΔU = q + w (work done on the system positive). Enthalpy change ΔH = ΔU + Δn_g RT.",
+        "Exothermic: ΔH negative (combustion, neutralisation); endothermic: ΔH positive. Hess's law: ΔH is independent of the path.",
+        "Gibbs energy ΔG = ΔH − TΔS. Spontaneous if ΔG < 0; at equilibrium ΔG = 0; ΔG° = −RT ln K.",
+        "Entropy measures disorder: gas > liquid > solid; the entropy of the universe increases in a spontaneous process.",
+        "For aA + bB ⇌ cC + dD: K_c = [C]^c[D]^d/[A]^a[B]^b; K_p = K_c(RT)^Δn. Pure solids and liquids are left out of the expression.",
+        "Le Chatelier's principle: raising pressure favours the side with fewer gas moles; raising temperature favours the endothermic direction; a catalyst does not shift equilibrium, it only speeds its attainment.",
+        "Only temperature changes the value of the equilibrium constant.",
+        "Haber process: N₂ + 3H₂ ⇌ 2NH₃ (exothermic) uses high pressure, moderate temperature (~700 K) and an iron catalyst."
+      ]
+    },
+    {
+      "name": "Acids, Bases, Redox and Electrochemistry",
+      "points": [
+        "Arrhenius: acids give H⁺, bases give OH⁻. Brønsted-Lowry: acid = proton donor, base = proton acceptor. Lewis: acid = electron-pair acceptor (BF₃, AlCl₃).",
+        "pH = −log[H⁺]; pH + pOH = 14 at 25 °C; K_w = 10⁻¹⁴. A buffer resists change in pH (CH₃COOH + CH₃COONa; blood is buffered by H₂CO₃/HCO₃⁻).",
+        "Salts of a strong acid and weak base are acidic (NH₄Cl); of a weak acid and strong base are basic (CH₃COONa, Na₂CO₃); of a strong acid and strong base are neutral (NaCl).",
+        "Oxidation = loss of electrons = increase in oxidation number; reduction is the reverse. The oxidising agent is itself reduced.",
+        "Oxidation number rules: free element 0; O usually −2 (−1 in peroxides, +2 in OF₂); H usually +1 (−1 in metal hydrides); F always −1.",
+        "Galvanic cell: oxidation at the anode (negative), reduction at the cathode (positive); E°cell = E°cathode − E°anode. In an electrolytic cell the anode is positive, but oxidation still occurs there.",
+        "Faraday's laws: mass deposited ∝ charge passed; 1 faraday = 96,500 C deposits one equivalent. Nernst equation: E = E° − (0.059/n) log Q at 25 °C.",
+        "Corrosion of iron is electrochemical; it is prevented by galvanising (zinc), painting, alloying or sacrificial protection."
+      ]
+    },
+    {
+      "name": "Chemical Kinetics and Surface Chemistry",
+      "points": [
+        "Rate = k[A]^x[B]^y; order = x + y, found by experiment only. Molecularity is the number of molecules in an elementary step and is always a whole number.",
+        "Units of k: zero order mol L⁻¹ s⁻¹; first order s⁻¹; second order L mol⁻¹ s⁻¹.",
+        "First order: k = (2.303/t) log([A]₀/[A]); half-life t½ = 0.693/k, independent of initial concentration. All radioactive decay is first order.",
+        "Zero order: t½ = [A]₀/2k, proportional to initial concentration.",
+        "Arrhenius equation: k = A e^(−Ea/RT). Rate roughly doubles for every 10 °C rise for many reactions.",
+        "A catalyst lowers the activation energy and provides an alternative path; it does not change ΔH or the equilibrium constant.",
+        "Adsorption is a surface phenomenon (physisorption is weak and reversible; chemisorption is strong and specific); absorption happens in the bulk.",
+        "Industrial catalysts: iron in the Haber process, V₂O₅ in the contact process (H₂SO₄), platinum/rhodium in the Ostwald process (HNO₃), nickel in hydrogenation of oils."
+      ]
+    },
+    {
+      "name": "Inorganic Chemistry: Elements, Compounds and Metallurgy",
+      "points": [
+        "Alkali metals (group 1) are soft, highly reactive, stored in kerosene, and give characteristic flame colours: Li crimson red, Na golden yellow, K lilac/violet.",
+        "Important compounds: washing soda Na₂CO₃·10H₂O; baking soda NaHCO₃; caustic soda NaOH; quicklime CaO; slaked lime Ca(OH)₂; limestone/marble CaCO₃; plaster of Paris CaSO₄·½H₂O; gypsum CaSO₄·2H₂O; bleaching powder CaOCl₂.",
+        "Allotropes: carbon (diamond sp³, graphite sp², fullerenes); phosphorus (white is stored under water, red, black); sulphur (rhombic, monoclinic); oxygen (O₂, O₃).",
+        "Halogens: fluorine is the strongest oxidising agent; acid strength HF < HCl < HBr < HI. Noble gases: helium for balloons and diving mixtures, argon in bulbs, neon in signs, radon is radioactive.",
+        "Transition (d-block) elements show variable oxidation states, coloured ions, catalytic activity and form complexes. Lanthanoid contraction makes Zr and Hf nearly the same size.",
+        "Ores: bauxite (Al), haematite and magnetite (Fe), copper pyrites (Cu), zinc blende and calamine (Zn), galena (Pb), cinnabar (Hg), cassiterite (Sn).",
+        "Metallurgy steps: concentration (froth flotation for sulphide ores), calcination (carbonates, absence of air) or roasting (sulphides, excess air), reduction, refining. Iron is extracted in a blast furnace; aluminium by electrolysis (Hall-Héroult).",
+        "Alloys: brass Cu + Zn; bronze Cu + Sn; German silver Cu + Zn + Ni (no silver); stainless steel Fe + Cr + Ni; solder Pb + Sn."
+      ]
+    },
+    {
+      "name": "Organic Chemistry: Basics and Hydrocarbons",
+      "points": [
+        "Carbon is tetravalent and shows catenation. Homologous series members differ by a CH₂ unit (14 u).",
+        "IUPAC name = prefix (substituents) + word root (chain length) + suffix (functional group). Number the chain to give the principal functional group the lowest locant.",
+        "General formulae: alkanes CₙH₂ₙ₊₂ (sp³); alkenes CₙH₂ₙ (sp², one double bond); alkynes CₙH₂ₙ₋₂ (sp, one triple bond).",
+        "Isomerism: structural (chain, position, functional group, metamerism) and stereoisomerism (geometrical cis-trans, optical). Butane C₄H₁₀ has 2 chain isomers, pentane C₅H₁₂ has 3.",
+        "Alkanes undergo substitution (free-radical halogenation); alkenes and alkynes undergo addition. Markovnikov's rule: H adds to the carbon that already has more hydrogens; the peroxide effect (HBr only) reverses this.",
+        "Tests for unsaturation: decolourises bromine water and cold dilute alkaline KMnO₄ (Baeyer's reagent).",
+        "Benzene C₆H₆ is aromatic (Hückel rule: 4n + 2 π electrons) and prefers electrophilic substitution (nitration, halogenation, Friedel-Crafts).",
+        "Inductive effect acts through sigma bonds; resonance (mesomeric) effect through pi bonds. Carbocation stability: tertiary > secondary > primary."
+      ]
+    },
+    {
+      "name": "Functional Groups, Biomolecules and Polymers",
+      "points": [
+        "Functional groups: alcohol −OH; aldehyde −CHO; ketone >C=O; carboxylic acid −COOH; ester −COOR; ether R−O−R; amine −NH₂.",
+        "Methanol is poisonous (causes blindness); ethanol is made by fermentation of sugars. Lucas test distinguishes primary, secondary and tertiary alcohols.",
+        "Aldehydes reduce Tollens' reagent (silver mirror) and Fehling's solution; ketones do not. Formalin is a 40% solution of formaldehyde.",
+        "Esterification: acid + alcohol → ester + water (conc. H₂SO₄). Saponification: fat/oil + NaOH → soap + glycerol.",
+        "Carbohydrates: glucose and fructose are monosaccharides; sucrose (glucose + fructose), lactose (glucose + galactose) and maltose (2 glucose) are disaccharides; starch, cellulose and glycogen are polysaccharides. Sucrose is a non-reducing sugar.",
+        "Proteins are polymers of α-amino acids joined by peptide bonds; enzymes are mostly proteins. DNA bases: A, T, G, C; RNA has uracil instead of thymine.",
+        "Polymers: polythene (ethene), PVC (vinyl chloride), Teflon (tetrafluoroethene), nylon-6,6 (hexamethylenediamine + adipic acid), Bakelite (phenol + formaldehyde), natural rubber (isoprene). Vulcanisation uses sulphur.",
+        "Addition polymers form without loss of small molecules; condensation polymers (nylon, polyester, Bakelite) lose molecules such as water."
+      ]
+    },
+    {
+      "name": "Chemistry in Everyday Life",
+      "points": [
+        "Glass is a supercooled liquid made mainly from silica (SiO₂), sodium carbonate and limestone. Portland cement contains calcium silicates and aluminates; gypsum is added to slow down setting.",
+        "Fertilisers: urea (46% N, the highest among common solid nitrogenous fertilisers), ammonium sulphate, superphosphate of lime, potash (KCl).",
+        "Soaps are sodium/potassium salts of fatty acids and do not work in hard water; synthetic detergents do. Temporary hardness is due to bicarbonates of Ca and Mg, permanent hardness to their chlorides and sulphates.",
+        "Fuels: LPG is mainly butane and propane; CNG and natural gas are mainly methane; water gas is CO + H₂; producer gas is CO + N₂. Calorific value of hydrogen is the highest.",
+        "Medicines: analgesics relieve pain (aspirin, paracetamol); antipyretics reduce fever; antibiotics act on bacteria (penicillin); antiseptics are applied to living tissue (Dettol), disinfectants to non-living surfaces; antacids neutralise stomach acid.",
+        "Food chemicals: sodium benzoate is a preservative; saccharin and aspartame are artificial sweeteners; BHA and BHT are antioxidants.",
+        "Gunpowder is a mixture of potassium nitrate, sulphur and charcoal. Dry ice is solid CO₂. Laughing gas is N₂O; tear gas commonly refers to chloroacetophenone or CS.",
+        "Heavy water is D₂O (moderator in nuclear reactors); hard water is not the same thing."
+      ]
+    }
+  ],
+  "playlists": [],
+  "resources": [],
+  "questions": [
+    {
+      "q": "The maximum number of electrons that can be accommodated in the shell with n = 3 is:",
+      "options": ["8", "9", "18", "32"],
+      "answer": 2,
+      "explanation": "Maximum electrons in a shell = 2n² = 2 × 9 = 18 (3s 2 + 3p 6 + 3d 10).",
+      "topic": "Atomic Structure"
+    },
+    {
+      "q": "An orbital with n = 3 and l = 2 is designated as:",
+      "options": ["3s", "3p", "3d", "3f"],
+      "answer": 2,
+      "explanation": "l = 0, 1, 2, 3 correspond to s, p, d, f. For n = 3, l can be at most 2, so 3f does not exist.",
+      "topic": "Atomic Structure"
+    },
+    {
+      "q": "Which element has the most negative electron gain enthalpy?",
+      "options": ["Fluorine", "Chlorine", "Oxygen", "Nitrogen"],
+      "answer": 1,
+      "explanation": "Chlorine. Fluorine is the most electronegative, but its very small size causes electron-electron repulsion, so it releases less energy than chlorine on gaining an electron.",
+      "topic": "Periodic Classification and Periodicity"
+    },
+    {
+      "q": "The shape of the ammonia (NH₃) molecule is:",
+      "options": ["Trigonal planar", "Tetrahedral", "Trigonal pyramidal", "Bent"],
+      "answer": 2,
+      "explanation": "Nitrogen is sp³ hybridised with three bond pairs and one lone pair, giving a trigonal pyramidal shape with a bond angle of about 107°.",
+      "topic": "Chemical Bonding and Molecular Structure"
+    },
+    {
+      "q": "How many moles are present in 22 g of carbon dioxide? (C = 12, O = 16)",
+      "options": ["0.25", "0.5", "1", "2"],
+      "answer": 1,
+      "explanation": "Molar mass of CO₂ = 12 + 32 = 44 g/mol. Moles = 22/44 = 0.5.",
+      "topic": "Mole Concept and Stoichiometry"
+    },
+    {
+      "q": "What mass of NaOH is needed to prepare 500 mL of a 0.1 M solution? (Na = 23, O = 16, H = 1)",
+      "options": ["1 g", "2 g", "4 g", "20 g"],
+      "answer": 1,
+      "explanation": "Moles = 0.1 × 0.5 = 0.05 mol. Mass = 0.05 × 40 = 2 g.",
+      "topic": "Mole Concept and Stoichiometry"
+    },
+    {
+      "q": "Which of the following is NOT a colligative property?",
+      "options": ["Osmotic pressure", "Elevation of boiling point", "Depression of freezing point", "Surface tension"],
+      "answer": 3,
+      "explanation": "Colligative properties depend only on the number of solute particles. Surface tension depends on the nature of the liquid.",
+      "topic": "States of Matter and Solutions"
+    },
+    {
+      "q": "For the exothermic reaction N₂(g) + 3H₂(g) ⇌ 2NH₃(g), an increase in pressure will:",
+      "options": ["Shift the equilibrium towards the reactants", "Shift the equilibrium towards ammonia", "Have no effect on the equilibrium", "Change the value of the equilibrium constant"],
+      "answer": 1,
+      "explanation": "There are 4 moles of gas on the left and 2 on the right. By Le Chatelier's principle higher pressure favours the side with fewer gas moles (ammonia). The equilibrium constant changes only with temperature.",
+      "topic": "Thermodynamics and Chemical Equilibrium"
+    },
+    {
+      "q": "The pH of a 0.001 M HCl solution is:",
+      "options": ["1", "2", "3", "11"],
+      "answer": 2,
+      "explanation": "HCl is a strong acid, so [H⁺] = 10⁻³ M and pH = −log(10⁻³) = 3.",
+      "topic": "Acids, Bases, Redox and Electrochemistry"
+    },
+    {
+      "q": "The oxidation number of manganese in KMnO₄ is:",
+      "options": ["+2", "+4", "+6", "+7"],
+      "answer": 3,
+      "explanation": "(+1) + x + 4(−2) = 0, so x = +7.",
+      "topic": "Acids, Bases, Redox and Electrochemistry"
+    },
+    {
+      "q": "A first-order reaction has a rate constant of 0.0693 min⁻¹. Its half-life is:",
+      "options": ["1 min", "6.93 min", "10 min", "100 min"],
+      "answer": 2,
+      "explanation": "t½ = 0.693/k = 0.693/0.0693 = 10 min.",
+      "topic": "Chemical Kinetics and Surface Chemistry"
+    },
+    {
+      "q": "Bauxite is an ore of:",
+      "options": ["Iron", "Aluminium", "Copper", "Zinc"],
+      "answer": 1,
+      "explanation": "Bauxite (Al₂O₃·xH₂O) is the chief ore of aluminium, which is extracted by electrolysis of alumina.",
+      "topic": "Inorganic Chemistry: Elements, Compounds and Metallurgy"
+    },
+    {
+      "q": "The general formula of alkynes (with one triple bond) is:",
+      "options": ["CₙH₂ₙ₊₂", "CₙH₂ₙ", "CₙH₂ₙ₋₂", "CₙHₙ"],
+      "answer": 2,
+      "explanation": "Alkynes: CₙH₂ₙ₋₂, e.g. ethyne C₂H₂ and propyne C₃H₄.",
+      "topic": "Organic Chemistry: Basics and Hydrocarbons"
+    },
+    {
+      "q": "The IUPAC name of CH₃−CH(CH₃)−CH₂−OH is:",
+      "options": ["Butan-1-ol", "Butan-2-ol", "2-Methylpropan-1-ol", "2-Methylpropan-2-ol"],
+      "answer": 2,
+      "explanation": "The longest chain containing the −OH carbon has three carbons (propan-1-ol), with a methyl group on carbon 2: 2-methylpropan-1-ol (isobutyl alcohol).",
+      "topic": "Organic Chemistry: Basics and Hydrocarbons"
+    },
+    {
+      "q": "Which polymer is obtained from the monomer tetrafluoroethene?",
+      "options": ["PVC", "Teflon", "Nylon-6,6", "Bakelite"],
+      "answer": 1,
+      "explanation": "Teflon is polytetrafluoroethene (PTFE). PVC comes from vinyl chloride, nylon-6,6 from hexamethylenediamine and adipic acid, Bakelite from phenol and formaldehyde.",
+      "topic": "Functional Groups, Biomolecules and Polymers"
+    }
+  ]
+}

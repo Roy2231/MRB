@@ -1,0 +1,322 @@
+{
+  "slug": "lic-aao-ado",
+  "number": 81,
+  "name": "LIC AAO / ADO",
+  "fullName": "Life Insurance Corporation of India: Assistant Administrative Officer (AAO) and Apprentice Development Officer (ADO) Recruitment",
+  "category": "banking-insurance",
+  "conductingBody": "Life Insurance Corporation of India (LIC)",
+  "officialSite": "https://licindia.in/",
+  "overview": "LIC recruits Assistant Administrative Officers (Generalist and specialist streams) as Class I officers for office administration, and Apprentice Development Officers as field sales supervisors who recruit and manage insurance agents. Both are selected through an online prelims, an online mains and an interview, followed by a medical examination.",
+  "frequency": "Irregular. LIC notifies AAO and ADO recruitment separately when vacancies arise, not every year. Sources seen in 2026 disagree on when the next AAO notification is due, so watch the careers section of the LIC website.",
+  "mode": "Online (computer-based) for prelims and mains; interview in person.",
+  "eligibility": {
+    "education": "AAO (Generalist) and ADO: bachelor's degree in any discipline from a recognised university. AAO specialist streams (such as Chartered Accountant, Actuarial, Legal, IT and Rajbhasha, when notified) need the relevant professional qualification.",
+    "age": "21 to 30 years on the cut-off date in the notification for both posts, with relaxation for SC/ST, OBC, PwBD and other categories. LIC employees and agents get additional relaxation in the ADO recruitment. Confirm in the current notification.",
+    "other": "ADO vacancies are notified zone-wise and division-wise, with separate categories for open-market candidates, LIC agents and LIC employees. ADO is a marketing job with targets; read the job description before applying."
+  },
+  "stages": [
+    "Online Preliminary Examination (qualifying)",
+    "Online Main Examination (objective; AAO also has a qualifying descriptive English paper)",
+    "Interview",
+    "Pre-recruitment medical examination"
+  ],
+  "pattern": [
+    {
+      "name": "AAO Preliminary Examination",
+      "sections": "Reasoning Ability (35 questions, 35 marks), Quantitative Aptitude (35, 35), English Language (30, 30, qualifying only and not counted for ranking); 20 minutes per section.",
+      "questions": "100",
+      "marks": "70 counted for ranking",
+      "duration": "1 hour",
+      "negativeMarking": "None in recent AAO notifications, as reported; confirm in the current notification"
+    },
+    {
+      "name": "AAO Main Examination (Generalist)",
+      "sections": "Objective: Reasoning Ability (30 questions, 90 marks), General Knowledge and Current Affairs (30, 60), Data Analysis and Interpretation (30, 90), Insurance and Financial Market Awareness (30, 60). Descriptive: English letter and essay (2 questions, 25 marks, 30 minutes, qualifying). As per recent notifications.",
+      "questions": "120 objective + 2 descriptive",
+      "marks": "300 (descriptive 25, qualifying)",
+      "duration": "2 hours + 30 minutes",
+      "negativeMarking": "None in recent AAO notifications, as reported"
+    },
+    {
+      "name": "ADO Preliminary Examination",
+      "sections": "Reasoning Ability (35 questions, 35 marks), Numerical Ability (35, 35), English Language (30, 30, qualifying only); 20 minutes per section. As per the last ADO notification.",
+      "questions": "100",
+      "marks": "70 counted for ranking",
+      "duration": "1 hour",
+      "negativeMarking": "Check the notification"
+    },
+    {
+      "name": "ADO Main Examination (open market)",
+      "sections": "Reasoning Ability and Numerical Ability (50 questions, 50 marks); General Knowledge, Current Affairs and English Language with emphasis on grammar and vocabulary (50, 50); Insurance and Financial Marketing Awareness with emphasis on life insurance and the financial sector (50, 50). As per the last ADO notification.",
+      "questions": "150",
+      "marks": "150",
+      "duration": "2 hours",
+      "negativeMarking": "Check the notification"
+    },
+    {
+      "name": "Interview",
+      "sections": "Final merit is based on mains and interview marks; prelims and qualifying papers are not counted."
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Reasoning Ability",
+      "subject": "reasoning",
+      "topics": [
+        "Puzzles: floor, box, day/month/year, category based",
+        "Seating arrangement: linear, circular, square, uncertain number",
+        "Syllogism",
+        "Inequality (direct and coded)",
+        "Coding-decoding",
+        "Blood relations",
+        "Direction and distance",
+        "Order and ranking",
+        "Alphanumeric and symbol series",
+        "Input-output (mains)",
+        "Data sufficiency",
+        "Logical reasoning: statement and assumption, inference, course of action, cause and effect (mains)"
+      ]
+    },
+    {
+      "section": "Quantitative Aptitude / Numerical Ability / Data Analysis and Interpretation",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Simplification and approximation",
+        "Number series (missing and wrong term)",
+        "Quadratic equations and quantity comparison",
+        "Percentage, ratio and proportion, average",
+        "Profit and loss, simple and compound interest",
+        "Time and work, pipes and cisterns",
+        "Time, speed and distance, boats and streams",
+        "Mixture and alligation, ages, partnership",
+        "Mensuration, permutation, combination and probability",
+        "Data interpretation: table, bar, line, pie, caselet"
+      ]
+    },
+    {
+      "section": "English Language (qualifying) and Descriptive English",
+      "subject": "english",
+      "topics": [
+        "Reading comprehension",
+        "Cloze test",
+        "Error detection and sentence improvement",
+        "Para jumbles and sentence rearrangement",
+        "Fill in the blanks (single and double)",
+        "Word swap, word usage and phrase replacement",
+        "Vocabulary: synonyms, antonyms, idioms and phrases",
+        "Sentence connectors and starters (mains)",
+        "Letter writing and essay (AAO mains)"
+      ]
+    },
+    {
+      "section": "General Knowledge and Current Affairs",
+      "subject": "general-awareness",
+      "topics": [
+        "Current affairs of the last six months",
+        "Indian economy and Union Budget",
+        "Government schemes",
+        "Awards, appointments, sports",
+        "Static GK: history, geography and polity basics"
+      ]
+    },
+    {
+      "section": "Insurance and Financial Market Awareness",
+      "subject": "banking-awareness",
+      "topics": [
+        "History and structure of insurance in India: LIC, GIC and the public sector general insurers",
+        "Principles of insurance: utmost good faith, insurable interest, indemnity, subrogation, contribution, proximate cause",
+        "Types of life and general insurance products",
+        "IRDAI: role, regulations and recent circulars",
+        "Insurance terms: premium, sum assured, surrender value, reinsurance, bancassurance",
+        "Government insurance and pension schemes: PMJJBY, PMSBY, PMFBY, APY",
+        "Financial markets: money market, capital market, SEBI and RBI basics",
+        "Current affairs of the insurance and financial sector"
+      ]
+    }
+  ],
+  "subjects": [
+    "reasoning",
+    "quantitative-aptitude",
+    "english",
+    "general-awareness",
+    "banking-awareness",
+    "indian-economy"
+  ],
+  "resources": [
+    {
+      "title": "LIC of India website (see the Careers section)",
+      "url": "https://licindia.in/",
+      "source": "LIC",
+      "type": "official",
+      "note": "Notifications, call letters and results for AAO and ADO are published here."
+    },
+    {
+      "title": "LIC AAO 2026 overview",
+      "url": "https://competition.careers360.com/articles/lic-aao-2026",
+      "source": "Careers360",
+      "type": "website",
+      "note": "Stages, pattern and eligibility summary."
+    },
+    {
+      "title": "LIC AAO eligibility criteria",
+      "url": "https://www.adda247.com/jobs/lic-aao-eligibility-criteria",
+      "source": "Adda247",
+      "type": "website",
+      "note": "Age, qualification and relaxation details from the last notification."
+    },
+    {
+      "title": "LIC AAO exam page",
+      "url": "https://www.ixambee.com/exams/lic-aao",
+      "source": "ixamBee",
+      "type": "website",
+      "note": "Free overview with syllabus and pattern; the site also offers free mock tests after sign-up."
+    },
+    {
+      "title": "LIC AAO exam overview",
+      "url": "https://testbook.com/lic-aao",
+      "source": "Testbook",
+      "type": "website",
+      "note": "Notification status, pattern and cut-offs from earlier cycles."
+    },
+    {
+      "title": "Reserve Bank of India: notifications, press releases and publications",
+      "url": "https://www.rbi.org.in/",
+      "source": "RBI",
+      "type": "official",
+      "note": "Primary source for banking awareness: policy rates, circulars, master directions and reports."
+    },
+    {
+      "title": "Union Budget and Economic Survey",
+      "url": "https://www.indiabudget.gov.in/",
+      "source": "Ministry of Finance",
+      "type": "pdf",
+      "note": "Budget speech, Budget at a Glance and Economic Survey; questions on these appear in mains general awareness."
+    }
+  ],
+  "channels": [
+    {
+      "name": "Career Definer (Kaushik Mohanty)",
+      "url": "https://www.youtube.com/@CareerDefiner",
+      "language": "Hinglish",
+      "why": "Quant from basics to mains level; the arithmetic playlist is the one Reddit aspirants recommend most often."
+    },
+    {
+      "name": "Banking Chronicle (Ankush Lamba)",
+      "url": "https://www.youtube.com/@BANKINGCHRONICLE20",
+      "language": "Hinglish",
+      "why": "Reasoning, especially puzzles and seating arrangement practice at prelims and mains level."
+    },
+    {
+      "name": "Nimisha Bansal",
+      "url": "https://www.youtube.com/@NIMISHABANSAL",
+      "language": "Hinglish",
+      "why": "English for bank exams: grammar rules, reading comprehension, error detection and vocabulary."
+    },
+    {
+      "name": "Adda247 Reasoning (Saurav Singh)",
+      "url": "https://www.youtube.com/@Adda247Reasoning",
+      "language": "Hinglish",
+      "why": "Concept-first reasoning classes ('Zero to Hero' and 'Back to Basics') suited to beginners."
+    },
+    {
+      "name": "Guidely - Bank & Insurance",
+      "url": "https://www.youtube.com/c/guidelybankinsurance",
+      "language": "Bilingual",
+      "why": "Formerly IBPSGuide; mains-level quant and reasoning, descriptive writing and live mock discussions."
+    },
+    {
+      "name": "Adda247 Bank Exams",
+      "url": "https://www.youtube.com/channel/UC1L2JoMpcY6MRLhFd3gg5Xg",
+      "language": "Hinglish",
+      "why": "Daily live classes in all four sections, exam analyses and computer awareness series."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "Complete Arithmetic Playlist",
+      "channel": "Career Definer (Kaushik Mohanty)",
+      "channelUrl": "https://www.youtube.com/@CareerDefiner",
+      "playlistId": "PLAr0hfIonl-E4U1e8cDXOk_WyjoYoeslr",
+      "language": "Hinglish",
+      "subject": "quantitative-aptitude",
+      "note": "Chapter-wise arithmetic from the foundation up; a good first playlist for quant."
+    },
+    {
+      "title": "Complete Quant For Bank Exams",
+      "channel": "Career Definer (Kaushik Mohanty)",
+      "channelUrl": "https://www.youtube.com/@CareerDefiner",
+      "playlistId": "PLAr0hfIonl-GxRd26o0YHhOb6czgvNN9M",
+      "language": "Hinglish",
+      "subject": "quantitative-aptitude",
+      "note": "Basic-to-advanced quant for all major bank exams, including DI and number series."
+    },
+    {
+      "title": "Mains Level Quant for SBI PO, IBPS PO, SBI Clerk, RBI Exams 2025-26",
+      "channel": "Guidely - Bank & Insurance",
+      "channelUrl": "https://www.youtube.com/c/guidelybankinsurance",
+      "playlistId": "PLEUMmAu7SqS84mYsGkkrYADLFd_5g0tlz",
+      "language": "Bilingual",
+      "subject": "quantitative-aptitude",
+      "note": "Mains-level data interpretation and arithmetic; use after finishing the basics."
+    },
+    {
+      "title": "Back to Basics (Reasoning)",
+      "channel": "Adda247 Bank Exams",
+      "channelUrl": "https://www.youtube.com/channel/UC1L2JoMpcY6MRLhFd3gg5Xg",
+      "playlistId": "PL4t_secZTPn4zWkKd3SFMB3BmwDkdxlU3",
+      "language": "Hinglish",
+      "subject": "reasoning",
+      "note": "Saurav Singh's beginner series: syllogism, inequality, coding and puzzles from first principles."
+    },
+    {
+      "title": "Reasoning",
+      "channel": "Adda247 Bank Exams",
+      "channelUrl": "https://www.youtube.com/channel/UC1L2JoMpcY6MRLhFd3gg5Xg",
+      "playlistId": "PL4t_secZTPn59VVBODG4IuLzLZ21IRwCZ",
+      "language": "Hinglish",
+      "subject": "reasoning",
+      "note": "Adda247's running reasoning playlist for bank exams; pick topics you are weak in."
+    },
+    {
+      "title": "Perfection Batch by Nimisha Ma'am",
+      "channel": "Nimisha Bansal",
+      "channelUrl": "https://www.youtube.com/@NIMISHABANSAL",
+      "playlistId": "PLQnVQWG46dr0nMn4z_VV5arO6Acvb4O5M",
+      "language": "Hinglish",
+      "subject": "english",
+      "note": "English concept and practice classes for bank exams."
+    },
+    {
+      "title": "Descriptive Writing for SBI PO Mains 2024",
+      "channel": "Guidely - Bank & Insurance",
+      "channelUrl": "https://www.youtube.com/c/guidelybankinsurance",
+      "playlistId": "PLEUMmAu7SqS-ms3PcpRGSuVJGXbnqgsCH",
+      "language": "Bilingual",
+      "subject": "english",
+      "note": "Essay and letter writing format, structure and sample answers for the descriptive paper."
+    }
+  ],
+  "communities": [
+    {
+      "name": "r/bankingexam",
+      "url": "https://www.reddit.com/r/bankingexam/",
+      "platform": "Reddit",
+      "note": "The main subreddit for SBI, IBPS, RRB, RBI and insurance exam aspirants: strategy threads, teacher recommendations and interview experiences."
+    },
+    {
+      "name": "r/beginnertobankerbatch",
+      "url": "https://www.reddit.com/r/beginnertobankerbatch/",
+      "platform": "Reddit",
+      "note": "Smaller subreddit where beginners ask how to start clerk and PO preparation."
+    }
+  ],
+  "tips": [
+    "Reasoning and quant are at bank PO level, so use the teachers Reddit's bank-exam community recommends: Kaushik Mohanty for quant, Ankush Lamba or Saurav Singh for reasoning and Nimisha Bansal for English.",
+    "English only qualifies in prelims, but you must still clear its cut-off. Do not skip it; a few sectional tests a week are enough.",
+    "Insurance and financial market awareness is the section bank aspirants have not studied. Cover the principles of insurance, IRDAI, LIC's history and products, and recent insurance news; the same notes serve NIACL, UIIC and other insurance exams.",
+    "In AAO mains, reasoning and data interpretation carry 90 marks each for 30 questions, so each question is worth three marks. Build mains-level puzzle and DI practice with mocks, as successful bank mains candidates advise.",
+    "Because LIC recruitment is irregular, prepare alongside SBI and IBPS exams and add insurance awareness when a notification is released.",
+    "ADO applicants should understand that it is a sales role with targets and a stipend-based apprenticeship before confirmation; it differs greatly from AAO."
+  ],
+  "lastVerified": "2026-12-16"
+}

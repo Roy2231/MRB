@@ -1,0 +1,142 @@
+{
+  "slug": "barc-oces-dgfs",
+  "number": 89,
+  "name": "BARC OCES / DGFS",
+  "fullName": "Bhabha Atomic Research Centre Orientation Course for Engineering Graduates and Science Postgraduates (OCES) and DAE Graduate Fellowship Scheme (DGFS)",
+  "category": "railways-psu-research",
+  "conductingBody": "Bhabha Atomic Research Centre (BARC) Training School, Department of Atomic Energy",
+  "officialSite": "https://barcocesexam.in/",
+  "overview": "OCES is a one-year orientation course at the BARC Training Schools for engineering graduates and science postgraduates; trainees who complete it are appointed as Scientific Officers (Group A) in units of the Department of Atomic Energy. DGFS selects from the same process: fellows first complete an M.Tech. at a partner institute with a DAE fellowship and then join as Scientific Officers. Screening is through BARC's online exam or a GATE score, and final selection is on interview performance alone.",
+  "frequency": "Annual. The brochure is usually released around December-January, the online exam is held in March and interviews follow in May-June.",
+  "mode": "Online computer-based screening test (or GATE score) followed by a selection interview",
+  "eligibility": {
+    "education": "B.E./B.Tech./B.Sc.(Engg.) or five-year integrated M.Tech. with at least 60% aggregate in the listed engineering disciplines; or M.Sc. with at least 60% (with 60% in B.Sc. as specified) in physics, chemistry, biosciences, geology or other listed science disciplines. Discipline-wise accepted degrees are tabulated in the brochure.",
+    "age": "General category: 26 years as on 1 August of the cycle year; OBC-NCL 29; SC/ST 31. Further relaxation for persons with benchmark disabilities and other categories as per the brochure.",
+    "other": "Final-year students can apply. DGFS additionally needs an M.Tech. admission at an approved institute and specialisation. Selected candidates must be medically fit."
+  },
+  "stages": [
+    "Screening through the BARC online exam (CBT) and/or GATE score",
+    "Selection interview (in Mumbai; Geology in Hyderabad)",
+    "Medical examination",
+    "Training: one year at a BARC Training School (OCES) or M.Tech. followed by orientation (DGFS)"
+  ],
+  "pattern": [
+    {
+      "name": "Online screening exam (CBT)",
+      "sections": "One paper in the discipline applied for, at B.E./B.Tech. level for engineers and M.Sc. level for science candidates. General English, general knowledge and aptitude are not tested.",
+      "questions": "100",
+      "marks": "300 in previous cycles (3 marks each)",
+      "duration": "120 minutes",
+      "negativeMarking": "1 mark deducted for each wrong answer in previous cycles; confirm in the current brochure"
+    },
+    {
+      "name": "GATE route",
+      "sections": "A valid GATE score in the corresponding paper from the years listed in the brochure can be used instead of, or along with, the online exam. GATE cut-offs for interview calls are fixed after the online exam."
+    },
+    {
+      "name": "Selection interview",
+      "sections": "Long technical interview on core subjects. Final selection is based solely on interview performance, subject to medical fitness."
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Engineering disciplines",
+      "topics": [
+        "Mechanical, Chemical, Metallurgical, Electrical, Electronics, Computer Science, Instrumentation, Civil and Nuclear Engineering and others listed in the brochure",
+        "Undergraduate core syllabus of the discipline; closely matches the GATE syllabus of the corresponding paper"
+      ]
+    },
+    {
+      "section": "Mechanical Engineering",
+      "subject": "mechanical-engineering",
+      "topics": [
+        "Engineering mechanics, strength of materials",
+        "Thermodynamics, heat transfer, fluid mechanics",
+        "Theory of machines, machine design",
+        "Manufacturing"
+      ]
+    },
+    {
+      "section": "Electrical and Electronics",
+      "subject": "electrical-engineering",
+      "topics": [
+        "Circuits, signals and systems, control systems",
+        "Electrical machines and power systems",
+        "Analog and digital electronics, communication"
+      ]
+    },
+    {
+      "section": "Science disciplines",
+      "subject": "physics",
+      "topics": [
+        "Physics: classical, quantum and statistical mechanics, electromagnetism, nuclear and solid-state physics, mathematical methods",
+        "Chemistry: physical, inorganic and organic chemistry at M.Sc. level",
+        "Biosciences, Radiological Safety, Geology and Geophysics as per the brochure"
+      ]
+    }
+  ],
+  "subjects": [
+    "mechanical-engineering",
+    "electrical-engineering",
+    "electronics-engineering",
+    "computer-science",
+    "civil-engineering",
+    "physics",
+    "chemistry",
+    "mathematics"
+  ],
+  "resources": [
+    {
+      "title": "BARC OCES/DGFS information brochure (current cycle)",
+      "url": "https://www.barc.gov.in/careers/barc_ts_OCES_DGFS_brochure.pdf",
+      "source": "BARC",
+      "type": "official",
+      "note": "Eligibility by discipline, screening routes, dates and interview process."
+    },
+    {
+      "title": "OCES/DGFS information brochure on the exam portal (2025 edition)",
+      "url": "https://barcocesexam.in/docs/Information_Brochure_OCES_DGFS-2025.pdf",
+      "source": "BARC",
+      "type": "official",
+      "note": "Useful for comparing rules across cycles; applications are made on this portal."
+    },
+    {
+      "title": "GATE 2027 official downloads: past GATE papers with keys",
+      "url": "https://gate2027.iitm.ac.in/download",
+      "source": "IIT Madras (GATE 2027)",
+      "type": "previous-papers",
+      "note": "BARC does not publish its papers; GATE papers of your discipline are the closest free practice."
+    },
+    {
+      "title": "GATE 2026 downloads: question papers 2007-2025",
+      "url": "https://gate2026.iitg.ac.in/download.html",
+      "source": "IIT Guwahati (GATE 2026)",
+      "type": "previous-papers"
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [
+    {
+      "name": "r/GATEtard",
+      "url": "https://www.reddit.com/r/GATEtard/",
+      "platform": "Reddit",
+      "note": "Main GATE subreddit; also hosts threads and AMAs on PSU, ISRO, DRDO and BARC recruitment."
+    },
+    {
+      "name": "r/GATE_EE_ECE_IN",
+      "url": "https://www.reddit.com/r/GATE_EE_ECE_IN/",
+      "platform": "Reddit",
+      "note": "Community for electrical, electronics and instrumentation GATE aspirants covering GATE, PSU recruitment and counselling."
+    }
+  ],
+  "tips": [
+    "Apply through both routes if you can. The online exam and the GATE score are independent chances of getting an interview call, and the GATE cut-off is fixed only after the online exam.",
+    "The online exam has no aptitude or English section; it is purely your discipline. GATE-level preparation covers it, but expect more direct conceptual and theory questions.",
+    "The interview alone decides selection and typically lasts 45 minutes or more. Candidates are asked to name favourite subjects and are then questioned from first principles, so know two or three core subjects thoroughly rather than everything superficially.",
+    "Practise explaining derivations and drawing diagrams on paper or a board; interviewers push until you reach the limit of your understanding, and saying so honestly is better than bluffing.",
+    "Revise basic undergraduate laboratory work and your project; simple questions on fundamentals (units, orders of magnitude, standard curves) are common.",
+    "Check the age cut-off date (1 August) and the 60% rule early; there is no rounding of marks."
+  ],
+  "lastVerified": "2026-12-16"
+}

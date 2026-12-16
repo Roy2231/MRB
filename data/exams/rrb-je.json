@@ -1,0 +1,212 @@
+{
+  "slug": "rrb-je",
+  "number": 86,
+  "name": "RRB JE",
+  "fullName": "Railway Recruitment Board Junior Engineer, Depot Material Superintendent and Chemical & Metallurgical Assistant Examination",
+  "category": "railways-psu-research",
+  "conductingBody": "Railway Recruitment Boards (RRBs), Ministry of Railways",
+  "officialSite": "https://www.rrbcdg.gov.in/",
+  "overview": "RRB JE recruits Junior Engineers (civil, mechanical, electrical, electronics, S&T and allied branches), Depot Material Superintendents and Chemical & Metallurgical Assistants at Level 6 in Indian Railways. The latest notice, CEN 05/2025 (October 2025), advertised roughly 2,570-2,590 posts. Selection is through two CBTs, with CBT 2 dominated by the technical subject.",
+  "frequency": "Not fixed; recent notices were CEN 03/2018, CEN 03/2024 and CEN 05/2025.",
+  "mode": "Online computer-based tests, objective type",
+  "eligibility": {
+    "education": "JE: three-year diploma or B.E./B.Tech. in the relevant engineering discipline. DMS: diploma or degree in any engineering discipline. CMA: B.Sc. with Physics and Chemistry (minimum 45%, as per earlier notices). Post-wise qualifications are in the CEN annexure.",
+    "age": "18-33 years in CEN 05/2025 as reported (CEN 03/2024 allowed up to 36 with a one-time relaxation); verify the cut-off date in the notice. Relaxation: OBC-NCL 3 years, SC/ST 5 years.",
+    "other": "Medical standards vary by post."
+  },
+  "stages": [
+    "CBT 1 (screening)",
+    "CBT 2 (merit)",
+    "Document verification",
+    "Medical examination"
+  ],
+  "pattern": [
+    {
+      "name": "CBT 1",
+      "sections": "Mathematics 30, General Intelligence and Reasoning 25, General Awareness 15, General Science 30",
+      "questions": "100",
+      "marks": "100",
+      "duration": "90 minutes (120 minutes for eligible PwBD candidates with scribe)",
+      "negativeMarking": "1/3 mark deducted for each wrong answer"
+    },
+    {
+      "name": "CBT 2",
+      "sections": "General Awareness 15, Physics and Chemistry 15, Basics of Computers and Applications 10, Basics of Environment and Pollution Control 10, Technical Abilities 100",
+      "questions": "150",
+      "marks": "150",
+      "duration": "120 minutes",
+      "negativeMarking": "1/3 mark deducted for each wrong answer"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Mathematics (CBT 1)",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Number system, BODMAS, decimals, fractions, LCM and HCF",
+        "Ratio and proportion, percentages",
+        "Mensuration, time and work, time and distance",
+        "Simple and compound interest, profit and loss",
+        "Algebra, geometry, trigonometry, elementary statistics",
+        "Square root, age calculations, calendar and clock, pipes and cisterns"
+      ]
+    },
+    {
+      "section": "General Intelligence and Reasoning (CBT 1)",
+      "subject": "reasoning",
+      "topics": [
+        "Analogies, series, coding and decoding",
+        "Mathematical operations, relationships, syllogism, jumbling",
+        "Venn diagrams, data interpretation and sufficiency",
+        "Conclusions and decision making, analytical reasoning, classification, directions"
+      ]
+    },
+    {
+      "section": "General Awareness",
+      "subject": "general-awareness",
+      "topics": [
+        "Current affairs",
+        "Indian geography, culture and history including the freedom struggle",
+        "Indian polity and Constitution, Indian economy",
+        "Environmental issues concerning India and the world",
+        "Sports, general scientific and technological developments"
+      ]
+    },
+    {
+      "section": "General Science / Physics and Chemistry",
+      "subject": "general-science",
+      "topics": [
+        "Physics, chemistry and life sciences up to Class 10 (CBSE)"
+      ]
+    },
+    {
+      "section": "Basics of Computers and Applications (CBT 2)",
+      "subject": "computer-awareness",
+      "topics": [
+        "Architecture of computers, input and output devices, storage devices",
+        "Networking, operating systems such as Windows, Unix and Linux",
+        "MS Office, data representation",
+        "Internet and email, websites and web browsers, computer viruses"
+      ]
+    },
+    {
+      "section": "Basics of Environment and Pollution Control (CBT 2)",
+      "subject": "environment",
+      "topics": [
+        "Basics of environment",
+        "Adverse effects of environmental pollution and control strategies",
+        "Air, water and noise pollution: effects and control",
+        "Waste management, global warming, acid rain, ozone depletion"
+      ]
+    },
+    {
+      "section": "Technical Abilities (CBT 2)",
+      "topics": [
+        "Diploma-level syllabus of the exam group chosen: Civil and Allied Engineering, Electrical and Allied Engineering, Electronics and Allied Engineering, Mechanical and Allied Engineering, Computer Science / IT, Printing Technology, or Chemical and Metallurgical",
+        "Full topic lists are in the annexures of the CEN"
+      ]
+    }
+  ],
+  "subjects": [
+    "civil-engineering",
+    "electrical-engineering",
+    "mechanical-engineering",
+    "electronics-engineering",
+    "computer-science",
+    "quantitative-aptitude",
+    "reasoning",
+    "general-science",
+    "general-awareness",
+    "computer-awareness",
+    "environment"
+  ],
+  "resources": [
+    {
+      "title": "RRB Chandigarh: CEN 05/2025 JE/DMS/CMA page (notification, schedule, results)",
+      "url": "https://www.rrbcdg.gov.in/2025-05-je.php",
+      "source": "Railway Recruitment Board",
+      "type": "official"
+    },
+    {
+      "title": "RRB Secunderabad: CEN 05/2025 notices",
+      "url": "https://rrbsecunderabad.gov.in/advertisement_category/cen-05-2025-je-dms-cma/",
+      "source": "Railway Recruitment Board, Secunderabad",
+      "type": "official"
+    },
+    {
+      "title": "SATHEE Railway: RRB JE exam pattern",
+      "url": "https://rrb.iitk.ac.in/sathee-railway-exams/rrb-exams/rrb-je/rrb-details/exam-pattern",
+      "source": "SATHEE (IIT Kanpur / Ministry of Education)",
+      "type": "syllabus"
+    },
+    {
+      "title": "Physics Wallah: RRB JE syllabus (free page)",
+      "url": "https://www.pw.live/ae-je/exams/rrb-je-syllabus",
+      "source": "Physics Wallah",
+      "type": "syllabus",
+      "note": "Section-wise syllabus for CBT 1 and CBT 2 in one place."
+    },
+    {
+      "title": "SATHEE Railway: Mathematics quick revision",
+      "url": "https://rrb.iitk.ac.in/sathee-railway-exams/student-corner/quick-revision/mathematics",
+      "source": "SATHEE (IIT Kanpur / Ministry of Education)",
+      "type": "notes",
+      "note": "Free topic-wise revision notes for RRB maths."
+    },
+    {
+      "title": "SATHEE Railway: Science quick revision",
+      "url": "https://www.rrb.iitk.ac.in/sathee-railway-exams/student-corner/quick-revision/science",
+      "source": "SATHEE (IIT Kanpur / Ministry of Education)",
+      "type": "notes",
+      "note": "Free revision notes for Class 10 level physics, chemistry and life science."
+    },
+    {
+      "title": "Physics Wallah: free railway exam video lectures",
+      "url": "https://www.pw.live/railway/youtube",
+      "source": "Physics Wallah",
+      "type": "website",
+      "note": "Index page of PW's free YouTube lectures for RRB exams (maths, reasoning, general awareness, general science)."
+    }
+  ],
+  "channels": [
+    {
+      "name": "Railway Adda247",
+      "url": "https://www.youtube.com/channel/UCnejwhgQB5D_H7envJJgbXQ",
+      "language": "Hinglish",
+      "why": "Free live classes, practice sessions and exam analysis for RRB NTPC, Group D, ALP, Technician and RPF exams."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "RRB NTPC 2024 Maths Classes by Abhinandan Sir",
+      "channel": "Railway Adda247",
+      "channelUrl": "https://www.youtube.com/channel/UCnejwhgQB5D_H7envJJgbXQ",
+      "playlistId": "PLYNn1rvJfK5Oh1VUAaA64ulM_SSn83xQ5",
+      "language": "Hinglish",
+      "subject": "quantitative-aptitude",
+      "note": "Topic-wise arithmetic and advanced maths classes at railway exam level; the same syllabus applies to Group D, ALP and JE CBT 1."
+    }
+  ],
+  "communities": [
+    {
+      "name": "r/RailwayExams",
+      "url": "https://www.reddit.com/r/RailwayExams/",
+      "platform": "Reddit",
+      "note": "Subreddit for RRB NTPC, Group D, ALP and JE aspirants: strategy threads, exam analysis and doubts."
+    },
+    {
+      "name": "r/GATEtard",
+      "url": "https://www.reddit.com/r/GATEtard/",
+      "platform": "Reddit",
+      "note": "Main GATE subreddit; also hosts threads and AMAs on PSU, ISRO, DRDO and BARC recruitment."
+    }
+  ],
+  "tips": [
+    "CBT 2 decides the merit and 100 of its 150 marks are technical. Build the technical subject from your diploma-level notes and standard objective books first, then add the general sections.",
+    "In CBT 1 Mathematics and General Science are 30 marks each, so 60% of the paper is Class 10 maths and science; these are the quickest marks to secure.",
+    "The small CBT 2 sections on computers and on environment and pollution control (10 marks each) are factual and repeat across shifts; revise them from previous papers.",
+    "RRB JE technical questions are mostly direct theory and one-step numericals, closer to SSC JE than to GATE. Use previous RRB JE and SSC JE papers of your branch for practice.",
+    "Keep accuracy high: with 1/3 negative marking and normalised scores across shifts, blind guessing in the technical section usually costs rank."
+  ],
+  "lastVerified": "2026-12-16"
+}

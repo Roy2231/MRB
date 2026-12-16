@@ -1,0 +1,212 @@
+{
+  "slug": "ssc-mts",
+  "number": 68,
+  "name": "SSC MTS",
+  "fullName": "Staff Selection Commission Multi Tasking (Non-Technical) Staff and Havaldar (CBIC & CBN) Examination",
+  "category": "ssc-central",
+  "conductingBody": "Staff Selection Commission (SSC)",
+  "officialSite": "https://ssc.gov.in/",
+  "overview": "SSC MTS recruits 10th-pass candidates as Multi Tasking Staff (Group C, non-technical) in central government offices and as Havaldar in the Central Board of Indirect Taxes and Customs (CBIC) and the Central Bureau of Narcotics (CBN). MTS selection is by computer-based exam alone; Havaldar candidates also take physical tests.",
+  "frequency": "Once a year, as per the SSC calendar. Notice and exam months have shifted between cycles.",
+  "mode": "Computer-based test (objective multiple choice) in two sessions on the same day, offered in Hindi, English and 13 regional languages.",
+  "eligibility": {
+    "education": "Passed matriculation (10th standard) or equivalent from a recognised board.",
+    "age": "18-25 years for MTS and Havaldar in CBN; 18-27 years for Havaldar in CBIC and a few MTS posts. Cut-off date as per the notice. Relaxation: OBC 3 years, SC/ST 5 years, PwBD 10 years.",
+    "other": "Havaldar posts have physical standards (height, and chest for men) and a walking or cycling efficiency test."
+  },
+  "stages": [
+    "Computer-based examination (Session I and Session II on the same day)",
+    "Physical Efficiency Test and Physical Standard Test, for Havaldar only",
+    "Document verification"
+  ],
+  "pattern": [
+    {
+      "name": "Session I",
+      "sections": "Numerical and Mathematical Ability (20), Reasoning Ability and Problem Solving (20)",
+      "questions": "40",
+      "marks": "120",
+      "duration": "45 minutes",
+      "negativeMarking": "None. Session I is qualifying."
+    },
+    {
+      "name": "Session II",
+      "sections": "General Awareness (25), English Language and Comprehension (25)",
+      "questions": "50",
+      "marks": "150",
+      "duration": "45 minutes",
+      "negativeMarking": "1 mark for each wrong answer"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Numerical and Mathematical Ability",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Integers and whole numbers, LCM and HCF",
+        "Decimals and fractions, BODMAS",
+        "Percentage, ratio and proportion, averages",
+        "Work and time, distance and time",
+        "Direct and inverse proportion",
+        "Simple interest, profit and loss, discount",
+        "Area and perimeter of basic figures",
+        "Lines and angles, squares and square roots",
+        "Interpretation of simple graphs and data"
+      ]
+    },
+    {
+      "section": "Reasoning Ability and Problem Solving",
+      "subject": "reasoning",
+      "topics": [
+        "Alpha-numeric series",
+        "Coding and decoding",
+        "Analogy and classification",
+        "Following directions",
+        "Similarities and differences",
+        "Jumbling",
+        "Problem solving and analysis",
+        "Non-verbal reasoning based on diagrams",
+        "Age calculations, calendar and clock"
+      ]
+    },
+    {
+      "section": "General Awareness",
+      "subject": "general-awareness",
+      "topics": [
+        "Social studies up to class 10: history, geography, art and culture, civics, economics",
+        "General science and environmental studies up to class 10",
+        "Current events and static GK"
+      ]
+    },
+    {
+      "section": "English Language and Comprehension",
+      "subject": "english",
+      "topics": [
+        "Basics of English: vocabulary and grammar",
+        "Sentence structure",
+        "Synonyms and antonyms and their correct usage",
+        "Reading comprehension of a simple paragraph"
+      ]
+    }
+  ],
+  "subjects": [
+    "quantitative-aptitude",
+    "reasoning",
+    "general-awareness",
+    "english",
+    "general-science",
+    "indian-history",
+    "geography"
+  ],
+  "resources": [
+    {
+      "title": "Staff Selection Commission website",
+      "url": "https://ssc.gov.in/",
+      "source": "SSC",
+      "type": "official",
+      "note": "Notices, application portal, admit cards, answer keys and results. Always check the notice board for the current cycle."
+    },
+    {
+      "title": "SSC syllabus page",
+      "url": "https://ssc.gov.in/for-candidates/syllabus",
+      "source": "SSC",
+      "type": "syllabus",
+      "note": "Official exam-wise syllabus listing on the SSC site."
+    },
+    {
+      "title": "SSC tentative vacancy page",
+      "url": "https://ssc.gov.in/for-candidates/tentative-vacancy",
+      "source": "SSC",
+      "type": "official",
+      "note": "Post-wise and category-wise vacancy lists published after each notice."
+    },
+    {
+      "title": "SSC tentative calendar of examinations 2026-27",
+      "url": "https://ssc.gov.in/api/attachment/uploads/masterData/ExamCalendar/Tentative_Calendar2026_27_08012026.pdf",
+      "source": "SSC",
+      "type": "pdf",
+      "note": "Planned notice and exam months for every SSC exam. Dates are tentative and are often revised."
+    },
+    {
+      "title": "SSC MTS and Havaldar examination: announcement summary",
+      "url": "https://sathee.iitk.ac.in/sathee-ssc/ssc-announcement/ssc-mts",
+      "source": "SATHEE (IIT Kanpur / Ministry of Education)",
+      "type": "website",
+      "note": "Free government-backed SATHEE portal page summarising the MTS and Havaldar notice."
+    },
+    {
+      "title": "SSC MTS overview page",
+      "url": "https://www.careerpower.in/ssc-mts.html",
+      "source": "Career Power (Adda247)",
+      "type": "website",
+      "note": "Free summary of dates, vacancies and cut-offs. Cross-check with the official notice."
+    }
+  ],
+  "channels": [
+    {
+      "name": "Rojgar with Ankit",
+      "url": "https://www.youtube.com/@RojgarwithAnkit/videos",
+      "language": "Hindi",
+      "why": "Hindi-medium classes and practice sets for SSC GD and other matric-level exams in maths, reasoning, GS and Hindi."
+    },
+    {
+      "name": "Maths Concept King Gagan Pratap",
+      "url": "https://www.youtube.com/channel/UCdrz9JHtp22L9fu44rm1mFw",
+      "language": "Hinglish",
+      "why": "Arithmetic and advanced maths for SSC exams, with chapter-wise classes and previous-year question sessions."
+    },
+    {
+      "name": "Reasoning By Piyush Varshney",
+      "url": "https://www.youtube.com/@reasoningbypiyushvarshney",
+      "language": "Hindi",
+      "why": "Topic-wise reasoning classes covering the question types asked in SSC exams."
+    },
+    {
+      "name": "English by Neetu Mam",
+      "url": "https://www.youtube.com/@EnglishNeetuSingh",
+      "language": "Hinglish",
+      "why": "English grammar rules and SSC previous-year question practice by Neetu Singh."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "SSC GD Maths + Reasoning Practice Set",
+      "channel": "Rojgar with Ankit",
+      "channelUrl": "https://www.youtube.com/@RojgarwithAnkit/videos",
+      "playlistId": "PLw2ZiQ6OwlOUFb96o5A39DWCniJLu18yZ",
+      "language": "Hindi",
+      "subject": "reasoning",
+      "note": "Made for SSC GD, but the matric-level maths and reasoning sets match MTS Session I."
+    },
+    {
+      "title": "SSC GD Maths Book Solution By Rahul Sir",
+      "channel": "Rojgar with Ankit",
+      "channelUrl": "https://www.youtube.com/@RojgarwithAnkit/videos",
+      "playlistId": "PLw2ZiQ6OwlOVgMoAOYw4z5cCiq9leb7l-",
+      "language": "Hindi",
+      "subject": "quantitative-aptitude",
+      "note": "Made for SSC GD; elementary maths at the same level as MTS Session I."
+    }
+  ],
+  "communities": [
+    {
+      "name": "r/ssc",
+      "url": "https://www.reddit.com/r/ssc/",
+      "platform": "Reddit",
+      "note": "General SSC subreddit: strategy threads, teacher and channel recommendations, exam-day reviews."
+    },
+    {
+      "name": "r/SSCCGL",
+      "url": "https://www.reddit.com/r/SSCCGL/",
+      "platform": "Reddit",
+      "note": "CGL-focused discussion; many threads also apply to CHSL and other SSC exams."
+    }
+  ],
+  "tips": [
+    "Session I has no negative marking, so attempt all 40 questions. Session II has 1 mark negative, so attempt only what you are reasonably sure of.",
+    "Final merit for MTS is decided on Session II marks, so General Awareness and English decide selection once you clear Session I.",
+    "The level is class 10. NCERT social science and science books for classes 6-10 cover most General Awareness questions.",
+    "Solve previous-year MTS papers and SSC GD papers; the maths and reasoning level is similar.",
+    "If you are applying for Havaldar, check the height and walking or cycling test standards in the notice before filling the form."
+  ],
+  "lastVerified": "2026-12-16"
+}

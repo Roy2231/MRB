@@ -1,0 +1,166 @@
+{
+  "slug": "dmrc-metro",
+  "number": 93,
+  "name": "DMRC / Metro Rail Recruitment",
+  "fullName": "Delhi Metro Rail Corporation and other Metro Rail Corporations: recruitment of Junior Engineers, Customer Relations Assistants, Station Controller / Train Operators and Maintainers",
+  "category": "railways-psu-research",
+  "conductingBody": "Delhi Metro Rail Corporation Ltd (DMRC); other metros (for example in Bengaluru, Chennai, Lucknow, Mumbai, Noida) recruit separately",
+  "officialSite": "https://www.delhimetrorail.com/",
+  "overview": "DMRC and other metro rail corporations recruit non-executive staff such as Junior Engineers, Customer Relations Assistants, Station Controller / Train Operators and Maintainers, and executives such as Assistant Managers. Large open recruitments with a computer-based test are occasional; many current DMRC advertisements are for single posts or experienced staff and use interviews. Pattern and eligibility must be read from the specific advertisement.",
+  "frequency": "Irregular. DMRC's last very large open recruitment was in 2019-20; since then advertisements have been post-specific (for example Advt. 205 of July 2025 for Junior Engineer/Civil).",
+  "mode": "Computer-based test for open non-executive recruitments; interview-based selection for many contract, deputation and executive posts",
+  "eligibility": {
+    "education": "Junior Engineer: three-year diploma in the relevant engineering branch. Customer Relations Assistant: graduation in any discipline plus a certificate in computer applications. Station Controller / Train Operator: diploma in electrical, electronics or equivalent, or B.Sc. (Hons.) in Physics, Chemistry or Mathematics. Maintainer: ITI (NCVT/SCVT) in the relevant trade. Assistant Manager: B.E./B.Tech. with 60%, with GATE score used for shortlisting in several cycles. Exact requirements vary by advertisement.",
+    "age": "Typically 18-28 years for general-category candidates in open non-executive recruitments, with relaxation as per rules; varies by post and advertisement.",
+    "other": "Strict medical categories apply, especially for train operators (vision and colour perception)."
+  },
+  "stages": [
+    "Computer-based test (two papers held in one sitting)",
+    "Psycho test for Station Controller / Train Operator and Customer Relations Assistant (qualifying)",
+    "Group discussion and interview for executive posts, where prescribed",
+    "Document verification",
+    "Medical examination in the prescribed category"
+  ],
+  "pattern": [
+    {
+      "name": "Paper I",
+      "sections": "General Awareness, Logical Ability, Quantitative Aptitude and knowledge of the relevant discipline or trade; bilingual",
+      "questions": "120",
+      "marks": "120",
+      "duration": "90 minutes",
+      "negativeMarking": "1/3 mark for each wrong answer in earlier DMRC recruitments"
+    },
+    {
+      "name": "Paper II",
+      "sections": "General English",
+      "questions": "60",
+      "marks": "60",
+      "duration": "45 minutes",
+      "negativeMarking": "1/3 mark for each wrong answer in earlier DMRC recruitments"
+    },
+    {
+      "name": "Note",
+      "sections": "This is the pattern DMRC used in its last open recruitments and that prep sites still report as expected. Other metros and newer advertisements may differ; some posts have only an interview. Varies by notification."
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "General Awareness",
+      "subject": "general-awareness",
+      "topics": [
+        "Current affairs",
+        "History, geography, polity and economy of India",
+        "General science",
+        "Basic facts about metro rail and Delhi"
+      ]
+    },
+    {
+      "section": "Logical Ability",
+      "subject": "reasoning",
+      "topics": [
+        "Series, analogies, classification",
+        "Coding-decoding, blood relations, directions",
+        "Syllogism, puzzles, statement and conclusion"
+      ]
+    },
+    {
+      "section": "Quantitative Aptitude",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Number system, simplification",
+        "Percentages, ratio and proportion, averages",
+        "Time and work, time and distance",
+        "Profit and loss, interest",
+        "Mensuration and data interpretation"
+      ]
+    },
+    {
+      "section": "General English (Paper II)",
+      "subject": "english",
+      "topics": [
+        "Reading comprehension",
+        "Grammar and error detection",
+        "Vocabulary, sentence rearrangement, fill in the blanks"
+      ]
+    },
+    {
+      "section": "Discipline / trade knowledge",
+      "topics": [
+        "Junior Engineer: diploma-level civil, electrical, electronics or mechanical engineering",
+        "Maintainer: ITI trade theory",
+        "Customer Relations Assistant: no technical section; general sections only"
+      ]
+    }
+  ],
+  "subjects": [
+    "quantitative-aptitude",
+    "reasoning",
+    "general-awareness",
+    "english",
+    "civil-engineering",
+    "electrical-engineering",
+    "electronics-engineering",
+    "mechanical-engineering"
+  ],
+  "resources": [
+    {
+      "title": "DMRC Advt. 205 (July 2025): Junior Engineer / Civil",
+      "url": "https://backend.delhimetrorail.com/documents/8937/Advt-205-JUNIOR-ENGINEER-CIVIL.pdf",
+      "source": "Delhi Metro Rail Corporation",
+      "type": "official",
+      "note": "Example of a recent post-specific advertisement; read it for the current eligibility and selection method."
+    },
+    {
+      "title": "DMRC Advt. 218 (December 2025): written examination based selection",
+      "url": "https://backend.delhimetrorail.com/documents/9890/Advt-218_SE_Traction.pdf",
+      "source": "Delhi Metro Rail Corporation",
+      "type": "official",
+      "note": "Shows the two-stage written test plus medical process used for some posts."
+    },
+    {
+      "title": "DMRC JE syllabus overview (free page)",
+      "url": "https://competition.careers360.com/articles/dmrc-je-syllabus",
+      "source": "Careers360",
+      "type": "syllabus"
+    },
+    {
+      "title": "DMRC recruitment overview (free page)",
+      "url": "https://competition.careers360.com/articles/dmrc-recruitment",
+      "source": "Careers360",
+      "type": "website",
+      "note": "Tracks DMRC advertisements and selection stages."
+    },
+    {
+      "title": "SATHEE Railway: Mathematics quick revision",
+      "url": "https://rrb.iitk.ac.in/sathee-railway-exams/student-corner/quick-revision/mathematics",
+      "source": "SATHEE (IIT Kanpur / Ministry of Education)",
+      "type": "notes",
+      "note": "Free topic-wise revision notes for RRB maths."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [
+    {
+      "name": "r/RailwayExams",
+      "url": "https://www.reddit.com/r/RailwayExams/",
+      "platform": "Reddit",
+      "note": "Subreddit for RRB NTPC, Group D, ALP and JE aspirants: strategy threads, exam analysis and doubts."
+    },
+    {
+      "name": "r/ssc",
+      "url": "https://www.reddit.com/r/ssc/",
+      "platform": "Reddit",
+      "note": "Large SSC community where railway exam questions are also discussed; the maths, reasoning and GK advice carries over."
+    }
+  ],
+  "tips": [
+    "Read the advertisement before preparing. Metro recruitments differ sharply by post: some have a two-paper CBT, some only an interview, and executive posts may use GATE scores.",
+    "For CBT-based posts the general sections match SSC and RRB level, so previous RRB JE, RRB NTPC and SSC papers are suitable practice when official metro papers are not available.",
+    "Paper II is a separate English paper with its own qualifying requirement in past recruitments; candidates from technical backgrounds often lose out here, so practise comprehension and grammar regularly.",
+    "For Junior Engineer and Maintainer posts the discipline section is the scoring part of Paper I; revise diploma or ITI theory with objective questions.",
+    "Station Controller / Train Operator and CRA candidates face a qualifying psycho test, and train operators a strict medical standard; check vision and colour-perception requirements before applying.",
+    "Vacancies also arise in other metros (Bengaluru, Chennai, Lucknow, Mumbai, Noida and others); follow each corporation's own careers page rather than relying on DMRC alone."
+  ],
+  "lastVerified": "2026-12-16"
+}

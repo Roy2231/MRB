@@ -1,0 +1,328 @@
+{
+  "slug": "ibps-so",
+  "number": 79,
+  "name": "IBPS SO",
+  "fullName": "IBPS Common Recruitment Process for Specialist Officers (CRP SPL)",
+  "category": "banking-insurance",
+  "conductingBody": "Institute of Banking Personnel Selection (IBPS)",
+  "officialSite": "https://www.ibps.in/",
+  "overview": "IBPS SO recruits Scale I Specialist Officers for the participating public sector banks: IT Officer, Agricultural Field Officer, Rajbhasha Adhikari, Law Officer, HR/Personnel Officer and Marketing Officer. Selection is through prelims, a mains test of professional knowledge and a common interview. The 2026 cycle was CRP SPL-XVI.",
+  "frequency": "Once a year. The CRP SPL-XVI notification was released on 30 June 2026, with prelims reported on 29 August 2026 and mains on 1 November 2026. Vacancies were revised upwards during the cycle.",
+  "mode": "Online (computer-based) for prelims and mains; common interview in person.",
+  "eligibility": {
+    "education": "Depends on the post. IT Officer: a four-year engineering/technology degree or post-graduation in computer science, IT, electronics or related fields. Agricultural Field Officer: a four-year degree in agriculture or an allied subject. Rajbhasha Adhikari: post-graduation in Hindi with English, or in Sanskrit with Hindi and English, at degree level. Law Officer: LLB with Bar Council enrolment. HR/Personnel Officer: graduation plus a two-year full-time PG degree or diploma in personnel management, HR, industrial relations, social work or labour law. Marketing Officer: graduation plus a two-year full-time MBA/PGDM in marketing. Take the exact wording from the notification.",
+    "age": "20 to 30 years on the cut-off date in the notification, with relaxation for SC/ST, OBC and PwBD as per rules.",
+    "other": "Not every post has vacancies every year; for CRP SPL-XVI one source noted zero vacancies for Marketing Officer in the vacancy table. Check the annexure before applying."
+  },
+  "stages": [
+    "Online Preliminary Examination (qualifying)",
+    "Online Main Examination (Professional Knowledge)",
+    "Common Interview",
+    "Provisional allotment to a participating bank"
+  ],
+  "pattern": [
+    {
+      "name": "Preliminary Examination: Law Officer and Rajbhasha Adhikari",
+      "sections": "English Language (50 questions, 25 marks), Reasoning (50, 50), General Awareness with special reference to the banking industry (50, 50); 40 minutes per section. Long-standing pattern; CRP SPL-XVI is reported to have revised the pattern, so confirm in the notification.",
+      "questions": "150",
+      "marks": "125",
+      "duration": "2 hours",
+      "negativeMarking": "0.25 of the marks for the question deducted for each wrong answer"
+    },
+    {
+      "name": "Preliminary Examination: IT Officer, Agricultural Field Officer, HR/Personnel Officer, Marketing Officer",
+      "sections": "English Language (50 questions, 25 marks), Reasoning (50, 50), Quantitative Aptitude (50, 50); 40 minutes per section. Long-standing pattern; confirm in the current notification.",
+      "questions": "150",
+      "marks": "125",
+      "duration": "2 hours",
+      "negativeMarking": "0.25 of the marks for the question deducted for each wrong answer"
+    },
+    {
+      "name": "Main Examination",
+      "sections": "Professional Knowledge of the post applied for. In the long-standing pattern: 60 objective questions for 60 marks in 45 minutes; for Rajbhasha Adhikari, 45 objective and 2 descriptive questions for 60 marks in 60 minutes. Confirm in the current notification.",
+      "questions": "60",
+      "marks": "60",
+      "duration": "45 minutes",
+      "negativeMarking": "0.25 of the marks for the question for wrong objective answers"
+    },
+    {
+      "name": "Common Interview",
+      "sections": "Conducted by the participating banks. Final merit combines mains and interview marks in the ratio given in the notification (80:20 in past cycles)."
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Reasoning",
+      "subject": "reasoning",
+      "topics": [
+        "Puzzles: floor, box, day/month/year, category based",
+        "Seating arrangement: linear, circular, square, uncertain number",
+        "Syllogism",
+        "Inequality (direct and coded)",
+        "Coding-decoding",
+        "Blood relations",
+        "Direction and distance",
+        "Order and ranking",
+        "Alphanumeric and symbol series",
+        "Input-output (mains)",
+        "Data sufficiency",
+        "Logical reasoning: statement and assumption, inference, course of action, cause and effect (mains)"
+      ]
+    },
+    {
+      "section": "English Language",
+      "subject": "english",
+      "topics": [
+        "Reading comprehension",
+        "Cloze test",
+        "Error detection and sentence improvement",
+        "Para jumbles and sentence rearrangement",
+        "Fill in the blanks (single and double)",
+        "Word swap, word usage and phrase replacement",
+        "Vocabulary: synonyms, antonyms, idioms and phrases",
+        "Sentence connectors and starters (mains)"
+      ]
+    },
+    {
+      "section": "Quantitative Aptitude (IT, AFO, HR, Marketing)",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Simplification and approximation",
+        "Number series (missing and wrong term)",
+        "Quadratic equations and quantity comparison",
+        "Percentage, ratio and proportion, average",
+        "Profit and loss, simple and compound interest",
+        "Time and work, pipes and cisterns",
+        "Time, speed and distance, boats and streams",
+        "Mixture and alligation, ages, partnership",
+        "Mensuration, permutation, combination and probability",
+        "Data interpretation: table, bar, line, pie, caselet"
+      ]
+    },
+    {
+      "section": "General Awareness with reference to the banking industry (Law, Rajbhasha)",
+      "subject": "banking-awareness",
+      "topics": [
+        "Current affairs of the last six months: national, international, appointments, awards, sports",
+        "Banking and financial awareness: RBI functions, monetary policy, types of banks and accounts, NPAs, Basel norms",
+        "Financial inclusion and government schemes",
+        "Union Budget and Economic Survey",
+        "RBI circulars and banking news",
+        "Static GK: headquarters, important days, national parks, currencies and capitals"
+      ]
+    },
+    {
+      "section": "Professional Knowledge: IT Officer",
+      "subject": "computer-science",
+      "topics": [
+        "Database management systems and SQL",
+        "Data communication and networking",
+        "Operating systems",
+        "Software engineering",
+        "Data structures and programming basics (C, C++, Java, OOP concepts)",
+        "Computer organisation and microprocessors",
+        "Network and information security",
+        "Web technologies and recent developments such as cloud and digital banking technology"
+      ]
+    },
+    {
+      "section": "Professional Knowledge: Agricultural Field Officer",
+      "topics": [
+        "Agronomy and crop production",
+        "Soil science and fertilisers",
+        "Horticulture",
+        "Plant pathology and entomology",
+        "Animal husbandry, dairy and fisheries",
+        "Agricultural economics, rural banking and government schemes",
+        "Irrigation and farm machinery",
+        "Current affairs in agriculture"
+      ]
+    },
+    {
+      "section": "Professional Knowledge: Law, HR, Marketing and Rajbhasha",
+      "topics": [
+        "Law Officer: banking regulation, negotiable instruments, contract, company law, SARFAESI, DRT, IBC, consumer protection, RTI",
+        "HR/Personnel Officer: human resource development, recruitment and selection, training, performance appraisal, industrial relations, labour laws",
+        "Marketing Officer: marketing management, consumer behaviour, branding, product life cycle, services and digital marketing, market research",
+        "Rajbhasha Adhikari: Hindi grammar, translation between Hindi and English, official language policy and the Rajbhasha Adhiniyam"
+      ]
+    }
+  ],
+  "subjects": [
+    "reasoning",
+    "english",
+    "quantitative-aptitude",
+    "banking-awareness",
+    "general-awareness",
+    "computer-science"
+  ],
+  "resources": [
+    {
+      "title": "IBPS official website",
+      "url": "https://www.ibps.in/",
+      "source": "IBPS",
+      "type": "official",
+      "note": "Notifications, call letters, information handouts and results for all Common Recruitment Processes."
+    },
+    {
+      "title": "IBPS Specialist Officers (CRP SPL) page",
+      "url": "https://www.ibps.in/index.php/specialist-officers/",
+      "source": "IBPS",
+      "type": "official",
+      "note": "Official page listing each Specialist Officer recruitment process."
+    },
+    {
+      "title": "IBPS CRP SPL-XVI notices",
+      "url": "https://www.ibps.in/index.php/specialist-officers-xvi/",
+      "source": "IBPS",
+      "type": "official",
+      "note": "Notification, handouts and mains scores for the 2026 cycle."
+    },
+    {
+      "title": "IBPS CRP updates",
+      "url": "https://www.ibps.in/index.php/crp-updates",
+      "source": "IBPS",
+      "type": "official",
+      "note": "Running list of notices for every CRP: notifications, handouts, score cards and allotment."
+    },
+    {
+      "title": "IBPS SO 2026 notification summary",
+      "url": "https://www.pw.live/banking/exams/ibps-so-2026-notification-out",
+      "source": "Physics Wallah",
+      "type": "website",
+      "note": "Post-wise vacancies, dates and eligibility as reported for CRP SPL-XVI."
+    },
+    {
+      "title": "IBPS SO overview",
+      "url": "https://www.adda247.com/ibps-so",
+      "source": "Adda247",
+      "type": "website",
+      "note": "Free overview of posts, pattern and syllabus."
+    },
+    {
+      "title": "Reserve Bank of India: notifications, press releases and publications",
+      "url": "https://www.rbi.org.in/",
+      "source": "RBI",
+      "type": "official",
+      "note": "Primary source for banking awareness: policy rates, circulars, master directions and reports."
+    }
+  ],
+  "channels": [
+    {
+      "name": "Career Definer (Kaushik Mohanty)",
+      "url": "https://www.youtube.com/@CareerDefiner",
+      "language": "Hinglish",
+      "why": "Quant from basics to mains level; the arithmetic playlist is the one Reddit aspirants recommend most often."
+    },
+    {
+      "name": "Banking Chronicle (Ankush Lamba)",
+      "url": "https://www.youtube.com/@BANKINGCHRONICLE20",
+      "language": "Hinglish",
+      "why": "Reasoning, especially puzzles and seating arrangement practice at prelims and mains level."
+    },
+    {
+      "name": "Nimisha Bansal",
+      "url": "https://www.youtube.com/@NIMISHABANSAL",
+      "language": "Hinglish",
+      "why": "English for bank exams: grammar rules, reading comprehension, error detection and vocabulary."
+    },
+    {
+      "name": "Adda247 Reasoning (Saurav Singh)",
+      "url": "https://www.youtube.com/@Adda247Reasoning",
+      "language": "Hinglish",
+      "why": "Concept-first reasoning classes ('Zero to Hero' and 'Back to Basics') suited to beginners."
+    },
+    {
+      "name": "Studyniti - Study with Smriti",
+      "url": "https://www.youtube.com/channel/UCx2bCaJoAeRb43M24DYvGfg",
+      "language": "Hinglish",
+      "why": "Banking and financial awareness and current affairs by Kapil Kathpal and Smriti Sethi."
+    },
+    {
+      "name": "Guidely - Bank & Insurance",
+      "url": "https://www.youtube.com/c/guidelybankinsurance",
+      "language": "Bilingual",
+      "why": "Formerly IBPSGuide; mains-level quant and reasoning, descriptive writing and live mock discussions."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "Complete Arithmetic Playlist",
+      "channel": "Career Definer (Kaushik Mohanty)",
+      "channelUrl": "https://www.youtube.com/@CareerDefiner",
+      "playlistId": "PLAr0hfIonl-E4U1e8cDXOk_WyjoYoeslr",
+      "language": "Hinglish",
+      "subject": "quantitative-aptitude",
+      "note": "Chapter-wise arithmetic from the foundation up; a good first playlist for quant."
+    },
+    {
+      "title": "Complete Quant For Bank Exams",
+      "channel": "Career Definer (Kaushik Mohanty)",
+      "channelUrl": "https://www.youtube.com/@CareerDefiner",
+      "playlistId": "PLAr0hfIonl-GxRd26o0YHhOb6czgvNN9M",
+      "language": "Hinglish",
+      "subject": "quantitative-aptitude",
+      "note": "Basic-to-advanced quant for all major bank exams, including DI and number series."
+    },
+    {
+      "title": "Back to Basics (Reasoning)",
+      "channel": "Adda247 Bank Exams",
+      "channelUrl": "https://www.youtube.com/channel/UC1L2JoMpcY6MRLhFd3gg5Xg",
+      "playlistId": "PL4t_secZTPn4zWkKd3SFMB3BmwDkdxlU3",
+      "language": "Hinglish",
+      "subject": "reasoning",
+      "note": "Saurav Singh's beginner series: syllogism, inequality, coding and puzzles from first principles."
+    },
+    {
+      "title": "Reasoning",
+      "channel": "Adda247 Bank Exams",
+      "channelUrl": "https://www.youtube.com/channel/UC1L2JoMpcY6MRLhFd3gg5Xg",
+      "playlistId": "PL4t_secZTPn59VVBODG4IuLzLZ21IRwCZ",
+      "language": "Hinglish",
+      "subject": "reasoning",
+      "note": "Adda247's running reasoning playlist for bank exams; pick topics you are weak in."
+    },
+    {
+      "title": "Perfection Batch by Nimisha Ma'am",
+      "channel": "Nimisha Bansal",
+      "channelUrl": "https://www.youtube.com/@NIMISHABANSAL",
+      "playlistId": "PLQnVQWG46dr0nMn4z_VV5arO6Acvb4O5M",
+      "language": "Hinglish",
+      "subject": "english",
+      "note": "English concept and practice classes for bank exams."
+    },
+    {
+      "title": "Banking Awareness lectures by Kapil Kathpal",
+      "channel": "Studyniti - Study with Smriti",
+      "channelUrl": "https://www.youtube.com/channel/UCx2bCaJoAeRb43M24DYvGfg",
+      "playlistId": "PLmz9BtTzmQg3D6S8J7GRGlKLAr19spo-J",
+      "language": "Hinglish",
+      "subject": "banking-awareness",
+      "videoCount": 14,
+      "note": "Static banking awareness: RBI, monetary policy, types of accounts and banking terms."
+    }
+  ],
+  "communities": [
+    {
+      "name": "r/bankingexam",
+      "url": "https://www.reddit.com/r/bankingexam/",
+      "platform": "Reddit",
+      "note": "The main subreddit for SBI, IBPS, RRB, RBI and insurance exam aspirants: strategy threads, teacher recommendations and interview experiences."
+    },
+    {
+      "name": "r/beginnertobankerbatch",
+      "url": "https://www.reddit.com/r/beginnertobankerbatch/",
+      "platform": "Reddit",
+      "note": "Smaller subreddit where beginners ask how to start clerk and PO preparation."
+    }
+  ],
+  "tips": [
+    "Prelims only qualifies you; mains is a short professional knowledge paper and decides the ranking along with the interview. Start your professional subject from day one, using your degree textbooks and previous-year questions.",
+    "For the aptitude sections, use the same teachers bank PO aspirants recommend on r/bankingexam (Kaushik Mohanty for quant, Ankush Lamba or Saurav Singh for reasoning, Nimisha Bansal for English). SO prelims is easier than PO prelims but has 150 questions.",
+    "Law and Rajbhasha candidates face banking-focused general awareness instead of quant. Cover the last six months of banking news and static banking awareness.",
+    "Practise full-length prelims mocks under sectional timing; aspirants report that mock tests and their analysis helped more than extra video lectures.",
+    "Check the vacancy annexure and the latest pattern in the notification before planning. Vacancies per post change every year and the pattern was reported as revised for CRP SPL-XVI.",
+    "IT Officer candidates should prioritise DBMS, networking and operating systems, which dominate memory-based papers; free university-level lectures on these subjects are sufficient."
+  ],
+  "lastVerified": "2026-12-16"
+}

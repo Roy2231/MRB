@@ -1,0 +1,197 @@
+{
+  "slug": "upsc-capf",
+  "number": 60,
+  "name": "UPSC CAPF (Assistant Commandants)",
+  "fullName": "Central Armed Police Forces (Assistant Commandants) Examination",
+  "category": "defence",
+  "conductingBody": "Union Public Service Commission (UPSC)",
+  "officialSite": "https://www.upsc.gov.in/",
+  "overview": "UPSC conducts this examination to recruit Assistant Commandants (Group A officers) in the BSF, CRPF, CISF, ITBP and SSB. Selection is through two written papers, physical and medical tests and an interview.",
+  "frequency": "Once a year. The 2026 notification (No. 08/2026-CAPF) was issued on 20 February 2026 and the written exam was held on 19 July 2026.",
+  "mode": "Offline: Paper I objective (OMR), Paper II descriptive (pen and paper)",
+  "eligibility": {
+    "education": "Bachelor's degree from a recognised university. Final-year students may apply subject to conditions in the notification.",
+    "age": "20-25 years as on 1 August of the examination year. Relaxation of up to 5 years for SC/ST, 3 years for OBC and for other categories as per government rules.",
+    "other": "Men and women are both eligible. Physical and medical standards (height, chest, weight, eyesight) are prescribed in the notification. NCC 'B' or 'C' certificate is a desirable qualification considered at the interview stage."
+  },
+  "stages": [
+    "Written examination: Paper I (250 marks) and Paper II (200 marks) on the same day",
+    "Physical Standards Test and Physical Efficiency Test (qualifying)",
+    "Medical Standards Test",
+    "Interview / Personality Test - 150 marks",
+    "Final merit on written plus interview marks"
+  ],
+  "pattern": [
+    {
+      "name": "Paper I: General Ability and Intelligence",
+      "sections": "General mental ability, general science, current events, Indian polity and economy, history of India, Indian and world geography (objective, English and Hindi)",
+      "questions": "125",
+      "marks": "250",
+      "duration": "2 hours",
+      "negativeMarking": "Yes. One-third of the marks assigned to the question is deducted for each wrong answer."
+    },
+    {
+      "name": "Paper II: General Studies, Essay and Comprehension",
+      "sections": "Part A: essay questions (80 marks, in English or Hindi). Part B: comprehension, precis writing and other language skills (120 marks, English only)",
+      "questions": "Descriptive",
+      "marks": "200",
+      "duration": "3 hours",
+      "negativeMarking": "No"
+    },
+    {
+      "name": "Physical Efficiency Test (qualifying)",
+      "sections": "Men: 100 m in 16 seconds, 800 m in 3 minutes 45 seconds, plus long jump and shot put. Women: 100 m in 18 seconds, plus 800 m and long jump. Full standards are in the notification."
+    },
+    {
+      "name": "Interview / Personality Test",
+      "sections": "Assessment of suitability for a career in the forces",
+      "marks": "150"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Paper I: General Mental Ability",
+      "subject": "reasoning",
+      "topics": [
+        "Logical reasoning",
+        "Quantitative aptitude including numerical ability",
+        "Data interpretation"
+      ]
+    },
+    {
+      "section": "Paper I: General Science",
+      "subject": "general-science",
+      "topics": [
+        "General awareness and scientific temper",
+        "Everyday science",
+        "New areas such as information technology, biotechnology and environmental science"
+      ]
+    },
+    {
+      "section": "Paper I: Current Events of National and International Importance",
+      "subject": "general-awareness",
+      "topics": [
+        "Culture, music, arts, literature, sports",
+        "Governance, societal and developmental issues",
+        "Industry, business, globalisation and relations among nations"
+      ]
+    },
+    {
+      "section": "Paper I: Indian Polity and Economy",
+      "subject": "indian-polity",
+      "topics": [
+        "Political system and the Constitution of India",
+        "Social systems and public administration",
+        "Economic development in India",
+        "Regional and international security issues and human rights"
+      ]
+    },
+    {
+      "section": "Paper I: History of India",
+      "subject": "indian-history",
+      "topics": [
+        "Social, economic and political aspects",
+        "Growth of nationalism and the freedom movement"
+      ]
+    },
+    {
+      "section": "Paper I: Indian and World Geography",
+      "subject": "geography",
+      "topics": [
+        "Physical, social and economic geography of India and the world"
+      ]
+    },
+    {
+      "section": "Paper II Part A: Essay",
+      "topics": [
+        "Modern Indian history, especially the freedom struggle",
+        "Geography, polity and economy",
+        "Security and human rights issues",
+        "Analytical ability"
+      ]
+    },
+    {
+      "section": "Paper II Part B: Comprehension, precis and language skills",
+      "subject": "english",
+      "topics": [
+        "Comprehension passages",
+        "Precis writing",
+        "Developing counter-arguments",
+        "Simple grammar and other aspects of language testing"
+      ]
+    }
+  ],
+  "subjects": [
+    "general-awareness",
+    "indian-polity",
+    "indian-history",
+    "geography",
+    "indian-economy",
+    "general-science",
+    "reasoning",
+    "quantitative-aptitude",
+    "english",
+    "environment"
+  ],
+  "resources": [
+    {
+      "title": "UPSC official website",
+      "url": "https://www.upsc.gov.in/home/",
+      "source": "UPSC",
+      "type": "official",
+      "note": "Notifications, admit cards and results."
+    },
+    {
+      "title": "CAPF (ACs) Examination, 2026: exam page",
+      "url": "https://www.upsc.gov.in/active-examinations/central-armed-police-forces-acs-examination-2026/",
+      "source": "UPSC",
+      "type": "official",
+      "note": "Notice, timetable, results and the 2026 question papers for both papers."
+    },
+    {
+      "title": "CAPF (ACs) Examination, 2026 notification (PDF)",
+      "url": "https://www.upsc.gov.in/sites/default/files/ExamNotifi_CAPF_AC_Exam_2026_Eng_20022026.pdf",
+      "source": "UPSC",
+      "type": "syllabus",
+      "note": "Eligibility, physical standards, scheme of examination and syllabus."
+    },
+    {
+      "title": "CAPF (AC) Examination information page",
+      "url": "https://upsc.gov.in/content/capf-ac-examination",
+      "source": "UPSC",
+      "type": "previous-papers",
+      "note": "Model question-cum-answer booklet for the descriptive paper and related documents."
+    },
+    {
+      "title": "NCERT textbooks (PDF), Classes I-XII",
+      "url": "https://ncert.nic.in/textbook.php?keph1=0-7",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free chapter-wise PDFs of every NCERT textbook; choose class and subject from the drop-downs."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [
+    {
+      "name": "r/CDSTards",
+      "url": "https://www.reddit.com/r/CDSTards/",
+      "platform": "Reddit",
+      "note": "CDS-focused subreddit; strategy posts and resource threads for English, GK and maths."
+    },
+    {
+      "name": "r/NDATards",
+      "url": "https://www.reddit.com/r/NDATards/",
+      "platform": "Reddit",
+      "note": "Active subreddit of NDA, CDS and AFCAT aspirants; frequent threads on free YouTube channels, books and SSB."
+    }
+  ],
+  "tips": [
+    "Paper I overlaps heavily with UPSC Civil Services prelims General Studies; standard NCERTs plus the official CAPF papers of past years cover most of it.",
+    "Do not leave Paper II for the end. Essay, precis and comprehension need regular handwritten practice under a three-hour limit, and Paper II marks decide the final rank for many candidates.",
+    "In essays, examiners look for structure and balanced argument on security, polity and social issues; prepare outlines on internal security, border management and the role of each force.",
+    "Start running and jumping practice months ahead. The physical test is qualifying, but fit candidates are still eliminated at this stage every year.",
+    "Paper I has one-third negative marking, so use previous papers to find a sensible number of attempts."
+  ],
+  "lastVerified": "2026-12-16"
+}

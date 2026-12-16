@@ -1,0 +1,256 @@
+{
+  "slug": "state-tets",
+  "number": 96,
+  "name": "State TETs",
+  "fullName": "State Teacher Eligibility Tests (e.g., OTET, UPTET, HTET, REET, MAHA TET)",
+  "category": "teaching-specialized",
+  "conductingBody": "State education boards or state-designated agencies, under NCTE guidelines (for example BSE Odisha for OTET, Board of School Education Haryana for HTET, Maharashtra State Council of Examination for MAHA TET)",
+  "officialSite": "https://dsel.education.gov.in/states",
+  "overview": "Each state holds its own Teacher Eligibility Test for people who want to teach classes I to VIII in schools of that state. All of them follow the NCTE framework that CTET also uses: Paper I for primary classes and Paper II for upper primary classes. A TET pass is only an eligibility condition; states then recruit through a separate merit list or recruitment exam.",
+  "frequency": "Varies by state; many states aim for once a year but gaps of two years or more are common",
+  "mode": "Mostly offline OMR based; a few states use computer-based tests. Check the state notification.",
+  "eligibility": {
+    "education": "Follows NCTE norms. Paper I (classes I-V): Senior Secondary with at least 50% marks plus a 2-year D.El.Ed or equivalent. Paper II (classes VI-VIII): graduation plus D.El.Ed, or graduation with at least 50% marks plus B.Ed, or equivalent. States add their own details, so read the state notification.",
+    "age": "Most states set a minimum age of 18 and no upper limit for the TET itself; age limits apply at the recruitment stage. Varies by notification.",
+    "other": "Some states have extra levels or language conditions, for example HTET has a Level 3 for PGT, and the regional language is usually Language I. Domicile is generally not needed to sit the test but matters in recruitment."
+  },
+  "stages": [
+    "Paper I (classes I-V) and/or Paper II (classes VI-VIII); some states add a level for higher classes",
+    "Qualifying marks: generally 60% for general category, with relaxation for reserved categories as decided by the state",
+    "Eligibility certificate; NCTE made TET certificates valid for life in 2021 and most states follow this",
+    "Separate state recruitment process for actual appointment"
+  ],
+  "pattern": [
+    {
+      "name": "Paper I (classes I-V): common NCTE structure",
+      "sections": "Child Development and Pedagogy 30; Language I (usually the state language) 30; Language II (usually English) 30; Mathematics 30; Environmental Studies 30",
+      "questions": "150 MCQs",
+      "marks": "150",
+      "duration": "2 hours 30 minutes in most states",
+      "negativeMarking": "Usually none; varies by state notification"
+    },
+    {
+      "name": "Paper II (classes VI-VIII): common NCTE structure",
+      "sections": "Child Development and Pedagogy 30; Language I 30; Language II 30; Mathematics and Science 60 or Social Studies 60 (some states add other subject options)",
+      "questions": "150 MCQs",
+      "marks": "150",
+      "duration": "2 hours 30 minutes in most states",
+      "negativeMarking": "Usually none; varies by state notification"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Child Development and Pedagogy",
+      "subject": "child-development-pedagogy",
+      "topics": [
+        "Child development and learning theories (Piaget, Vygotsky, Kohlberg)",
+        "Inclusive education and children with special needs",
+        "Learning, motivation and assessment"
+      ]
+    },
+    {
+      "section": "Language I (state / regional language)",
+      "subject": "hindi",
+      "topics": [
+        "Unseen passages",
+        "Grammar",
+        "Pedagogy of language development"
+      ]
+    },
+    {
+      "section": "Language II (usually English)",
+      "subject": "english",
+      "topics": [
+        "Comprehension",
+        "Grammar and usage",
+        "Pedagogy of language teaching"
+      ]
+    },
+    {
+      "section": "Mathematics",
+      "subject": "mathematics",
+      "topics": [
+        "Number system, arithmetic, algebra, geometry, mensuration, data handling",
+        "Pedagogy of mathematics"
+      ]
+    },
+    {
+      "section": "Environmental Studies (Paper I)",
+      "subject": "environment",
+      "topics": [
+        "Family, food, shelter, water, travel",
+        "State-specific geography, history and culture in several states",
+        "Pedagogy of EVS"
+      ]
+    },
+    {
+      "section": "Science (Paper II option)",
+      "subject": "general-science",
+      "topics": [
+        "Food, materials, living world, natural phenomena, natural resources",
+        "Pedagogy of science"
+      ]
+    },
+    {
+      "section": "Social Studies (Paper II option)",
+      "subject": "indian-history",
+      "topics": [
+        "History, geography, civics and economics based on state board and NCERT textbooks",
+        "Pedagogy of social science"
+      ]
+    }
+  ],
+  "subjects": [
+    "child-development-pedagogy",
+    "mathematics",
+    "environment",
+    "hindi",
+    "english",
+    "general-science",
+    "indian-history",
+    "geography",
+    "indian-polity"
+  ],
+  "resources": [
+    {
+      "title": "States and UTs education websites",
+      "url": "https://dsel.education.gov.in/states",
+      "source": "Department of School Education and Literacy, Ministry of Education",
+      "type": "official",
+      "note": "Government directory of state education departments and SCERTs; use it to reach the body that runs your state's TET."
+    },
+    {
+      "title": "Teacher Eligibility Test (overview and state list)",
+      "url": "https://www.wikipedia.org/wiki/Teacher_Eligibility_Test",
+      "source": "Wikipedia",
+      "type": "website",
+      "note": "Background on the NCTE framework and the list of state TETs."
+    },
+    {
+      "title": "List of TET exams in India",
+      "url": "https://www.collegedekho.com/articles/list-of-tet-exams-in-india",
+      "source": "CollegeDekho",
+      "type": "website",
+      "note": "State-by-state table of TETs with conducting bodies and their websites."
+    },
+    {
+      "title": "Upcoming TET exams: state-wise list",
+      "url": "https://competition.careers360.com/articles/tet-exams",
+      "source": "Careers360",
+      "type": "website",
+      "note": "Tracks notification and exam dates for the state TETs."
+    },
+    {
+      "title": "Teaching eligibility exams hub",
+      "url": "https://career.aglasem.com/tet",
+      "source": "AglaSem",
+      "type": "website",
+      "note": "Links to notifications, syllabus and past papers for individual state TETs."
+    },
+    {
+      "title": "CTET Information Bulletins",
+      "url": "https://ctet.nic.in/information-bulletin/",
+      "source": "CBSE",
+      "type": "syllabus",
+      "note": "The CTET syllabus is the model that state TET syllabi follow, so it is a sound base for any state."
+    }
+  ],
+  "channels": [
+    {
+      "name": "Teaching Pariksha",
+      "url": "https://www.youtube.com/channel/UC88s854iaGReKSEJiT5qOeQ",
+      "language": "Hindi",
+      "why": "Covers CTET, UPTET, REET, Bihar and other state teaching exams in Hindi."
+    },
+    {
+      "name": "Let's LEARN (Himanshi Singh)",
+      "url": "https://www.youtube.com/channel/UCCUoz5ivpW5fbZIDGUTacbQ",
+      "language": "Hinglish",
+      "why": "CDP and pedagogy, which are common to every state TET."
+    },
+    {
+      "name": "Adda247 Teaching Exams",
+      "url": "https://www.youtube.com/channel/UCoiiIMZUxu0LxabtFk6PfVA",
+      "language": "Hinglish",
+      "why": "Separate batches and paper analysis for many state TETs."
+    },
+    {
+      "name": "Sachin With Exam",
+      "url": "https://www.youtube.com/channel/UC5-GQG64hAh6Q4hX6rIg3ZA",
+      "language": "Hindi",
+      "why": "CDP, previous-year analysis and practice sets for CTET, UPTET and other TETs."
+    },
+    {
+      "name": "Prateek Shivalik",
+      "url": "https://www.youtube.com/c/PrateekShivalik",
+      "language": "Hinglish",
+      "why": "Concept-based CDP that transfers to all TETs."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "CTET CDP: Child Development Pedagogy and Subject Pedagogy by Sanjeev Sir",
+      "channel": "Teaching Pariksha",
+      "channelUrl": "https://www.youtube.com/channel/UC88s854iaGReKSEJiT5qOeQ",
+      "playlistId": "PLapuBWGrq2_u-ZhxCNFHvoWR8FCgcjE8U",
+      "language": "Hindi",
+      "subject": "child-development-pedagogy",
+      "note": "Theory with MCQs for CDP and subject pedagogy in Hindi."
+    },
+    {
+      "title": "Child Development & Pedagogy by CTET Topper Prateek Shivalik",
+      "channel": "Prateek Shivalik",
+      "channelUrl": "https://www.youtube.com/c/PrateekShivalik",
+      "playlistId": "PLPOW4yzC55Nnn1l7T5LuCrBAyOzwgjQKe",
+      "language": "Hinglish",
+      "subject": "child-development-pedagogy",
+      "note": "Concept-first CDP series that starts from the basics."
+    },
+    {
+      "title": "CTET December 2026 Free Online Classes by Himanshi Singh",
+      "channel": "Let's LEARN (Himanshi Singh)",
+      "channelUrl": "https://www.youtube.com/channel/UCCUoz5ivpW5fbZIDGUTacbQ",
+      "playlistId": "PLydk8qNdwOVSxn4FYQVTgMHg_Dmw63vrP",
+      "language": "Hinglish",
+      "subject": "child-development-pedagogy",
+      "note": "Most recent CTET batch on the channel: CDP plus language and maths pedagogy classes."
+    },
+    {
+      "title": "Pedagogy Practice Series for CTET, DSSSB, KVS, REET",
+      "channel": "Let's LEARN (Himanshi Singh)",
+      "channelUrl": "https://www.youtube.com/channel/UCCUoz5ivpW5fbZIDGUTacbQ",
+      "playlistId": "PLydk8qNdwOVR_2Tzx6do5wZCjXR3B2hDj",
+      "language": "Hinglish",
+      "subject": "child-development-pedagogy",
+      "note": "MCQ practice on pedagogy; older (2021) but the question style has not changed much."
+    },
+    {
+      "title": "CTET Maths Paper 1 + 2 Complete Playlist",
+      "channel": "Teaching Pariksha",
+      "channelUrl": "https://www.youtube.com/channel/UC88s854iaGReKSEJiT5qOeQ",
+      "playlistId": "PLapuBWGrq2_uKHXQ1-dumjmwBHnFGuvVs",
+      "language": "Hindi",
+      "subject": "mathematics",
+      "note": "Maths content for both papers, made for the 2026 CTET cycle."
+    },
+    {
+      "title": "CTET EVS Paper 1 Complete Playlist",
+      "channel": "Teaching Pariksha",
+      "channelUrl": "https://www.youtube.com/channel/UC88s854iaGReKSEJiT5qOeQ",
+      "playlistId": "PLapuBWGrq2_vZhS_PSCtKMqSjMajV8KTL",
+      "language": "Hindi",
+      "subject": "environment",
+      "note": "Environmental Studies for Paper I, made for the 2026 CTET cycle."
+    }
+  ],
+  "communities": [],
+  "tips": [
+    "Download the syllabus from your own state's notification. The structure is common, but Language I, state-specific EVS or social studies content and subject options differ.",
+    "Prepare CDP and pedagogy once, properly; they carry over unchanged to CTET and every state TET.",
+    "Use your state board textbooks for classes I to VIII along with NCERT, because content questions are set from them.",
+    "Solve the last few years of your state's papers; each state has its own style and repeats themes.",
+    "Take CTET as well if you are eligible. It keeps central school options open and many states accept it.",
+    "Follow only the official site of the conducting body for dates; TET schedules are often postponed or challenged in court."
+  ],
+  "lastVerified": "2026-12-16"
+}

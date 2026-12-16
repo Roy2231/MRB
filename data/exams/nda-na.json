@@ -1,0 +1,227 @@
+{
+  "slug": "nda-na",
+  "number": 57,
+  "name": "NDA & NA",
+  "fullName": "National Defence Academy and Naval Academy Examination",
+  "category": "defence",
+  "conductingBody": "Union Public Service Commission (UPSC)",
+  "officialSite": "https://www.upsc.gov.in/",
+  "overview": "The NDA & NA examination selects candidates straight after Class 12 for the Army, Navy and Air Force wings of the National Defence Academy and for the 10+2 Cadet Entry Scheme of the Indian Naval Academy. A written test by UPSC is followed by the SSB interview; selected cadets train at the academy, earn a degree and are commissioned as officers.",
+  "frequency": "Twice a year (NDA & NA I and II). For 2027, the NDA & NA (I) notification was issued on 2 December 2026 with the written exam on 11 April 2027.",
+  "mode": "Offline, objective-type papers (OMR)",
+  "eligibility": {
+    "education": "Army wing: Class 12 pass (10+2 pattern) from a recognised board, any stream. Air Force and Naval wings of NDA and the 10+2 Cadet Entry Scheme at the Naval Academy: Class 12 with Physics, Chemistry and Mathematics. Candidates appearing in Class 12 may also apply.",
+    "age": "Roughly 16.5 to 19.5 years. Each notification fixes an exact date-of-birth window, and there is no upper-age relaxation for any category.",
+    "other": "Only unmarried male and female candidates are eligible. Physical and medical standards are laid down in the notification."
+  },
+  "stages": [
+    "Written examination: Mathematics (300 marks) and General Ability Test (600 marks)",
+    "SSB interview (five days): Stage I screening (Officer Intelligence Rating test and Picture Perception and Description Test), Stage II psychology tests, group testing officer tasks, personal interview and conference - 900 marks",
+    "Medical examination",
+    "Final merit list on written plus SSB marks, subject to medical fitness and vacancies"
+  ],
+  "pattern": [
+    {
+      "name": "Paper I: Mathematics",
+      "sections": "Algebra, matrices and determinants, trigonometry, analytical geometry, calculus, vector algebra, statistics and probability",
+      "questions": "120",
+      "marks": "300",
+      "duration": "2 hours 30 minutes",
+      "negativeMarking": "Yes. One-third of the marks assigned to the question is deducted for each wrong answer (check the current notification)."
+    },
+    {
+      "name": "Paper II: General Ability Test",
+      "sections": "Part A English (200 marks); Part B General Knowledge (400 marks): Physics, Chemistry, General Science, History and freedom movement, Geography, Current Events",
+      "questions": "150",
+      "marks": "600",
+      "duration": "2 hours 30 minutes",
+      "negativeMarking": "Yes. One-third of the marks assigned to the question is deducted for each wrong answer (check the current notification)."
+    },
+    {
+      "name": "SSB Test / Interview",
+      "sections": "Intelligence and personality test in two stages",
+      "marks": "900",
+      "duration": "About five days"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Paper I: Mathematics",
+      "subject": "mathematics",
+      "topics": [
+        "Algebra: sets, complex numbers, quadratic equations, progressions, permutations and combinations, binomial theorem, logarithms",
+        "Matrices and determinants",
+        "Trigonometry and inverse trigonometric functions, properties of triangles",
+        "Analytical geometry of two and three dimensions: lines, circles, conics, planes, sphere",
+        "Differential calculus: functions, limits, continuity, derivatives, maxima and minima",
+        "Integral calculus and differential equations",
+        "Vector algebra",
+        "Statistics and probability"
+      ]
+    },
+    {
+      "section": "GAT Part A: English",
+      "subject": "english",
+      "topics": [
+        "Grammar and usage",
+        "Vocabulary: synonyms, antonyms, idioms",
+        "Comprehension and cohesion in extended text",
+        "Spotting errors, sentence improvement, ordering of sentences"
+      ]
+    },
+    {
+      "section": "GAT Part B Section A: Physics",
+      "subject": "physics",
+      "topics": [
+        "Motion, Newton's laws, work, power and energy",
+        "Heat and its effects",
+        "Sound waves",
+        "Light: reflection, refraction, lenses, the human eye",
+        "Electricity and magnetism, Ohm's law, simple circuits",
+        "Working of simple instruments such as pendulum, pulleys, siphon, levers, telescope, microscope"
+      ]
+    },
+    {
+      "section": "GAT Part B Section B: Chemistry",
+      "subject": "chemistry",
+      "topics": [
+        "Physical and chemical changes; elements, mixtures and compounds",
+        "Symbols, formulae and simple equations; laws of chemical combination",
+        "Properties of air and water; hydrogen, oxygen, nitrogen and carbon dioxide",
+        "Acids, bases and salts; oxidation and reduction",
+        "Carbon and its forms; fertilisers; structure of the atom; valency"
+      ]
+    },
+    {
+      "section": "GAT Part B Section C: General Science",
+      "subject": "general-science",
+      "topics": [
+        "Living and non-living; cells, protoplasm and tissues",
+        "Growth and reproduction in plants and animals",
+        "Human body and its important organs",
+        "Common epidemics, their causes and prevention",
+        "Food and balanced diet",
+        "The solar system; achievements of eminent scientists"
+      ]
+    },
+    {
+      "section": "GAT Part B Section D: History, Freedom Movement etc.",
+      "subject": "indian-history",
+      "topics": [
+        "Broad survey of Indian history and culture",
+        "Freedom movement in India",
+        "Indian Constitution and administration, Five Year Plans, Panchayati Raj",
+        "Renaissance, American and French revolutions, Industrial Revolution, Russian Revolution",
+        "United Nations, Panchsheel, democracy, socialism"
+      ]
+    },
+    {
+      "section": "GAT Part B Section E: Geography",
+      "subject": "geography",
+      "topics": [
+        "The Earth: shape, size, latitudes and longitudes, time",
+        "Rocks, weathering, earthquakes and volcanoes",
+        "Atmosphere, winds, cyclones, humidity, climate types",
+        "Ocean currents and tides",
+        "Regional geography of India: climate, vegetation, minerals, agriculture, industries",
+        "Important sea ports and trade routes"
+      ]
+    },
+    {
+      "section": "GAT Part B Section F: Current Events",
+      "subject": "general-awareness",
+      "topics": [
+        "Important events in India in recent years",
+        "Current world events",
+        "Prominent personalities including those in culture and sports"
+      ]
+    }
+  ],
+  "subjects": [
+    "mathematics",
+    "english",
+    "physics",
+    "chemistry",
+    "general-science",
+    "indian-history",
+    "geography",
+    "indian-polity",
+    "general-awareness"
+  ],
+  "resources": [
+    {
+      "title": "UPSC official website",
+      "url": "https://www.upsc.gov.in/home/",
+      "source": "UPSC",
+      "type": "official",
+      "note": "Notifications, admit cards, results and the annual examination calendar."
+    },
+    {
+      "title": "NDA & NA Examination (I), 2027 notification (PDF)",
+      "url": "https://www.upsc.gov.in/uploads/2026/09/Notif-NDANA-I-27-Engl-02122027.pdf",
+      "source": "UPSC",
+      "type": "syllabus",
+      "note": "Official notice with eligibility, scheme of examination and the full syllabus in the appendix."
+    },
+    {
+      "title": "NDA & NA previous year question papers",
+      "url": "https://upsc.gov.in/examinations/previous-question-papers?field_exam_name_value=National+Defence+Academy",
+      "source": "UPSC",
+      "type": "previous-papers",
+      "note": "Official Mathematics and GAT papers for recent sessions."
+    },
+    {
+      "title": "NDA & NA question paper archive",
+      "url": "https://upsc.gov.in/examinations/previous-question-papers/archives?field_exam_name_value=National+Defence+Academy",
+      "source": "UPSC",
+      "type": "previous-papers",
+      "note": "Older official papers, going back several years."
+    },
+    {
+      "title": "NCERT Mathematics, Class XI (PDF)",
+      "url": "https://ncert.nic.in/textbook.php?kemh1=2-16",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Chapter-wise PDFs of the Class XI mathematics textbook."
+    },
+    {
+      "title": "NCERT textbooks (PDF), Classes I-XII",
+      "url": "https://ncert.nic.in/textbook.php?keph1=0-7",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free chapter-wise PDFs of every NCERT textbook; choose class and subject from the drop-downs."
+    },
+    {
+      "title": "NIOS Senior Secondary syllabus and sample question papers",
+      "url": "https://www.nios.ac.in/student-information-section/syllabus-sample-question-paper(sr-secondary).aspx",
+      "source": "NIOS",
+      "type": "pdf",
+      "note": "Free subject-wise syllabus and sample papers with marking schemes (Mathematics 311, Physics 312 and others)."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [
+    {
+      "name": "r/NDATards",
+      "url": "https://www.reddit.com/r/NDATards/",
+      "platform": "Reddit",
+      "note": "Active subreddit of NDA, CDS and AFCAT aspirants; frequent threads on free YouTube channels, books and SSB."
+    },
+    {
+      "name": "r/CDSTards",
+      "url": "https://www.reddit.com/r/CDSTards/",
+      "platform": "Reddit",
+      "note": "CDS-focused subreddit; strategy posts and resource threads for English, GK and maths."
+    }
+  ],
+  "tips": [
+    "Start with the official UPSC papers of the last several years. Regulars on r/NDATards repeatedly say question types repeat, and solving them shows which chapters carry the paper.",
+    "Mathematics decides most results: it is 120 questions in 150 minutes, so practise timed sets and learn which questions to skip. Class 11-12 NCERT is the base.",
+    "English is worth 200 of the 600 GAT marks and is the cheapest to score in; do a little vocabulary and error-spotting practice every day.",
+    "For the GK part, students commonly suggest NCERT science of Classes 9-10 plus one compact static GK book such as Lucent rather than many sources.",
+    "Free YouTube lectures are enough for the written test according to many Reddit threads; pick one teacher per subject and finish the playlist instead of switching channels.",
+    "Wrong answers cost a third of the question's marks in both papers, so avoid blind guessing, and begin SSB preparation (speaking, fitness, self-awareness) before the written result."
+  ],
+  "lastVerified": "2026-12-16"
+}

@@ -1,0 +1,271 @@
+{
+  "slug": "kvs",
+  "number": 97,
+  "name": "KVS Recruitment",
+  "fullName": "Kendriya Vidyalaya Sangathan Recruitment (PRT, TGT, PGT and other posts)",
+  "category": "teaching-specialized",
+  "conductingBody": "Kendriya Vidyalaya Sangathan; the 2025-26 examination was conducted by CBSE jointly for KVS and NVS",
+  "officialSite": "https://kvs.gov.in/",
+  "overview": "KVS recruits Primary Teachers (PRT), Trained Graduate Teachers (TGT), Post Graduate Teachers (PGT), principals, librarians and non-teaching staff for Kendriya Vidyalayas across India. In the 2025-26 cycle KVS and NVS vacancies were advertised together and the examination was run by CBSE in two tiers followed by an interview. Selected teachers have an all-India transfer liability.",
+  "frequency": "Not fixed; depends on vacancies. The latest combined KVS-NVS notification came in November 2025, with Tier 1 in January 2026 and Tier 2 in March 2026.",
+  "mode": "Tier 1 on OMR sheets; Tier 2 written (objective plus descriptive); then interview. Mode has changed between cycles, so check the notification.",
+  "eligibility": {
+    "education": "PRT: Senior Secondary with at least 50% marks plus a 2-year D.El.Ed (or equivalent such as B.El.Ed) and a pass in CTET Paper I. TGT: bachelor's degree with at least 50% marks in the relevant subjects plus B.Ed and a pass in CTET Paper II. PGT: master's degree with at least 50% marks in the relevant subject plus B.Ed. Subject combinations are listed post-wise in the notification.",
+    "age": "Upper age limit in the latest cycle: PRT 30 years, TGT 35 years, PGT 40 years, with relaxations for reserved categories, women (for some posts) and serving employees as per the notification.",
+    "other": "Proficiency in teaching through Hindi and English is required. Knowledge of computer applications is desirable."
+  },
+  "stages": [
+    "Tier 1: common screening test (qualifying; marks not counted in final merit)",
+    "Tier 2: subject knowledge test with objective and descriptive questions",
+    "Interview (or skill test for some posts)",
+    "Document verification and medical examination"
+  ],
+  "pattern": [
+    {
+      "name": "Tier 1 (screening, OMR based)",
+      "sections": "General Reasoning; Numeric Ability; Basic Computer Literacy; General Knowledge; English Language; Modern Indian Language",
+      "questions": "100 MCQs",
+      "marks": "300 (3 marks each)",
+      "duration": "2 hours",
+      "negativeMarking": "1 mark deducted for each wrong answer (one-third)"
+    },
+    {
+      "name": "Tier 2 (subject knowledge)",
+      "sections": "Objective and descriptive questions on the subject of the post applied for",
+      "questions": "60 objective + 10 descriptive",
+      "marks": "100 (objective 60, descriptive 40)",
+      "duration": "2 hours 30 minutes",
+      "negativeMarking": "Applies to the objective part as stated in the notification; check the current notification"
+    },
+    {
+      "name": "Interview / skill test",
+      "sections": "Teaching aptitude, subject depth and communication; final merit is drawn from Tier 2 and the interview, Tier 1 marks are not added"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Tier 1: General Reasoning",
+      "subject": "reasoning",
+      "topics": [
+        "Analogies, series, coding-decoding",
+        "Blood relations, direction sense, ranking",
+        "Syllogism, Venn diagrams",
+        "Non-verbal reasoning"
+      ]
+    },
+    {
+      "section": "Tier 1: Numeric Ability",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Number system, simplification",
+        "Percentage, ratio, average",
+        "Profit and loss, simple and compound interest",
+        "Time and work, time and distance",
+        "Data interpretation"
+      ]
+    },
+    {
+      "section": "Tier 1: Basic Computer Literacy",
+      "subject": "computer-awareness",
+      "topics": [
+        "Hardware and software basics",
+        "Operating systems, MS Office",
+        "Internet, e-mail and cyber safety"
+      ]
+    },
+    {
+      "section": "Tier 1: General Knowledge",
+      "subject": "general-awareness",
+      "topics": [
+        "Current affairs",
+        "History, geography, polity and economy of India",
+        "General science",
+        "Education policy and schemes"
+      ]
+    },
+    {
+      "section": "Tier 1: English Language",
+      "subject": "english",
+      "topics": [
+        "Grammar and usage",
+        "Vocabulary",
+        "Reading comprehension"
+      ]
+    },
+    {
+      "section": "Tier 1: Modern Indian Language",
+      "subject": "hindi",
+      "topics": [
+        "Grammar, vocabulary and comprehension in the chosen language (Hindi for most candidates)"
+      ]
+    },
+    {
+      "section": "Tier 2: Subject knowledge",
+      "topics": [
+        "PRT: core content of primary classes (Hindi, English, Mathematics, EVS) with pedagogy",
+        "TGT: subject content up to class X level with deeper graduate-level understanding",
+        "PGT: subject content of classes XI-XII with postgraduate-level depth",
+        "Descriptive answers test explanation and application, not recall"
+      ]
+    },
+    {
+      "section": "Pedagogy and education (Tier 2 / interview)",
+      "subject": "child-development-pedagogy",
+      "topics": [
+        "Understanding the learner, child development",
+        "Teaching-learning process and assessment",
+        "Inclusive education",
+        "National Education Policy 2020 and school organisation"
+      ]
+    }
+  ],
+  "subjects": [
+    "reasoning",
+    "quantitative-aptitude",
+    "general-awareness",
+    "english",
+    "hindi",
+    "computer-awareness",
+    "child-development-pedagogy"
+  ],
+  "resources": [
+    {
+      "title": "Kendriya Vidyalaya Sangathan official website",
+      "url": "https://kvs.gov.in/",
+      "source": "KVS",
+      "type": "official",
+      "note": "Recruitment notices, results and appointment orders are posted here."
+    },
+    {
+      "title": "CBSE public notice on KVS-NVS recruitment (26 November 2025)",
+      "url": "https://www.cbse.gov.in/cbsenew/documents/KVS_NVS_Public_Notice_26112025.pdf",
+      "source": "CBSE",
+      "type": "pdf",
+      "note": "Official notice from the body that conducted the 2025-26 examination."
+    },
+    {
+      "title": "CBSE press note on KVS-NVS 2025 recruitment",
+      "url": "https://www.cbse.gov.in/cbsenew/documents/Press_Note_9_KVS_NVS_2025_01092026.pdf",
+      "source": "CBSE",
+      "type": "pdf",
+      "note": "Later official update on the same recruitment cycle."
+    },
+    {
+      "title": "CTET official website",
+      "url": "https://ctet.nic.in/",
+      "source": "CBSE",
+      "type": "official",
+      "note": "CTET qualification is compulsory for PRT and TGT posts."
+    },
+    {
+      "title": "KVS exam pattern (Tier 1 and Tier 2)",
+      "url": "https://prepp.in/kvs-recruitment-exam/exam-pattern",
+      "source": "Prepp",
+      "type": "website",
+      "note": "Free summary of the tier-wise pattern for teaching and non-teaching posts."
+    },
+    {
+      "title": "KVS TGT previous year papers",
+      "url": "https://testbook.com/kvs-tgt/previous-year-papers",
+      "source": "Testbook",
+      "type": "previous-papers",
+      "note": "Free PDFs of earlier KVS TGT papers; sign-in may be needed for some."
+    },
+    {
+      "title": "KVS-NVS Tier 2 syllabus overview",
+      "url": "https://www.freejobalert.com/articles/kvs-nvs-tier-2-syllabus-3039368",
+      "source": "FreeJobAlert",
+      "type": "syllabus",
+      "note": "Post-wise summary of the Tier 2 syllabus."
+    }
+  ],
+  "channels": [
+    {
+      "name": "Adda247 Teaching Exams",
+      "url": "https://www.youtube.com/channel/UCoiiIMZUxu0LxabtFk6PfVA",
+      "language": "Hinglish",
+      "why": "Daily KVS/NVS classes for Tier 1 sections and subject papers, plus paper analysis."
+    },
+    {
+      "name": "Teaching Pariksha",
+      "url": "https://www.youtube.com/channel/UC88s854iaGReKSEJiT5qOeQ",
+      "language": "Hindi",
+      "why": "Hindi-medium classes for KVS, CTET and other teaching exams, including GK and current affairs."
+    },
+    {
+      "name": "TGT PGT Testbook",
+      "url": "https://www.youtube.com/channel/UCUdYrLrnPFVpvWM6hNJSnJg",
+      "language": "Hinglish",
+      "why": "Subject-wise TGT/PGT lessons and solved previous papers."
+    },
+    {
+      "name": "Let's LEARN (Himanshi Singh)",
+      "url": "https://www.youtube.com/channel/UCCUoz5ivpW5fbZIDGUTacbQ",
+      "language": "Hinglish",
+      "why": "Best known for pedagogy and child development, needed for CTET, Tier 2 and the interview."
+    },
+    {
+      "name": "Prateek Shivalik",
+      "url": "https://www.youtube.com/c/PrateekShivalik",
+      "language": "Hinglish",
+      "why": "Concept-based pedagogy teaching; useful for interview preparation too."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "CTET CDP: Child Development Pedagogy and Subject Pedagogy by Sanjeev Sir",
+      "channel": "Teaching Pariksha",
+      "channelUrl": "https://www.youtube.com/channel/UC88s854iaGReKSEJiT5qOeQ",
+      "playlistId": "PLapuBWGrq2_u-ZhxCNFHvoWR8FCgcjE8U",
+      "language": "Hindi",
+      "subject": "child-development-pedagogy",
+      "note": "Theory with MCQs for CDP and subject pedagogy in Hindi."
+    },
+    {
+      "title": "Child Development & Pedagogy by CTET Topper Prateek Shivalik",
+      "channel": "Prateek Shivalik",
+      "channelUrl": "https://www.youtube.com/c/PrateekShivalik",
+      "playlistId": "PLPOW4yzC55Nnn1l7T5LuCrBAyOzwgjQKe",
+      "language": "Hinglish",
+      "subject": "child-development-pedagogy",
+      "note": "Concept-first CDP series that starts from the basics."
+    },
+    {
+      "title": "Pedagogy Practice Series for CTET, DSSSB, KVS, REET",
+      "channel": "Let's LEARN (Himanshi Singh)",
+      "channelUrl": "https://www.youtube.com/channel/UCCUoz5ivpW5fbZIDGUTacbQ",
+      "playlistId": "PLydk8qNdwOVR_2Tzx6do5wZCjXR3B2hDj",
+      "language": "Hinglish",
+      "subject": "child-development-pedagogy",
+      "note": "MCQ practice on pedagogy; older (2021) but the question style has not changed much."
+    },
+    {
+      "title": "CTET Maths Paper 1 + 2 Complete Playlist",
+      "channel": "Teaching Pariksha",
+      "channelUrl": "https://www.youtube.com/channel/UC88s854iaGReKSEJiT5qOeQ",
+      "playlistId": "PLapuBWGrq2_uKHXQ1-dumjmwBHnFGuvVs",
+      "language": "Hindi",
+      "subject": "mathematics",
+      "note": "Maths content for both papers, made for the 2026 CTET cycle."
+    },
+    {
+      "title": "CTET EVS Paper 1 Complete Playlist",
+      "channel": "Teaching Pariksha",
+      "channelUrl": "https://www.youtube.com/channel/UC88s854iaGReKSEJiT5qOeQ",
+      "playlistId": "PLapuBWGrq2_vZhS_PSCtKMqSjMajV8KTL",
+      "language": "Hindi",
+      "subject": "environment",
+      "note": "Environmental Studies for Paper I, made for the 2026 CTET cycle."
+    }
+  ],
+  "communities": [],
+  "tips": [
+    "Clear CTET first if you are aiming at PRT or TGT; without it the application is not valid.",
+    "Tier 1 is only a screening stage but has heavy negative marking (3 marks for right, minus 1 for wrong). Accuracy matters more than attempts.",
+    "Final merit comes from Tier 2 and the interview, so start subject preparation and answer writing well before Tier 1.",
+    "For Tier 2 descriptive answers, practise writing short structured answers by hand from NCERT textbooks of your subject.",
+    "Read the notification for your exact post: subject combinations at graduation level decide eligibility and many applications are rejected on this point.",
+    "Prepare for the interview with a demo lesson plan and basic knowledge of NEP 2020 and KVS as an organisation."
+  ],
+  "lastVerified": "2026-12-16"
+}

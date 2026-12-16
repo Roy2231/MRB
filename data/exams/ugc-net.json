@@ -1,0 +1,359 @@
+{
+  "slug": "ugc-net",
+  "number": 94,
+  "name": "UGC NET",
+  "fullName": "University Grants Commission National Eligibility Test (JRF / Assistant Professor)",
+  "category": "teaching-specialized",
+  "conductingBody": "National Testing Agency (NTA), on behalf of the University Grants Commission",
+  "officialSite": "https://ugcnet.nta.nic.in/",
+  "overview": "UGC NET decides whether Indian nationals are eligible for Assistant Professor posts and for the Junior Research Fellowship (JRF) in Indian universities and colleges. The score is also used for PhD admission. Candidates sit Paper I (general teaching and research aptitude) and Paper II (their own postgraduate subject) in one sitting.",
+  "frequency": "Twice a year (June and December cycles)",
+  "mode": "Computer Based Test (CBT), held subject-wise over several days and shifts",
+  "eligibility": {
+    "education": "Master's degree or equivalent with at least 55% marks (50% for reserved categories) from a recognised university; final-year students may apply. Recent bulletins also admit candidates with a four-year bachelor's degree with at least 75% marks. Confirm the exact wording in the current Information Bulletin.",
+    "age": "JRF: generally not more than 30 years on the cut-off date, with relaxations for reserved categories, women and research experience. Assistant Professor and PhD admission: no upper age limit. Check the current bulletin for the cut-off date.",
+    "other": "Paper II must normally be taken in the subject of the candidate's postgraduate degree or a related subject. Results are declared in three categories: JRF and Assistant Professor; Assistant Professor and PhD admission; PhD admission only."
+  },
+  "stages": [
+    "Single computer-based test containing Paper I and Paper II, taken without a break",
+    "Result as percentile and category of qualification (JRF / Assistant Professor / PhD admission)",
+    "Certificate issued by NTA; actual recruitment or PhD admission is done by universities and colleges under their own rules"
+  ],
+  "pattern": [
+    {
+      "name": "Paper I: General Paper on Teaching and Research Aptitude",
+      "sections": "Ten units of five questions each: teaching aptitude, research aptitude, comprehension, communication, mathematical reasoning, logical reasoning, data interpretation, ICT, people-development-environment, higher education system",
+      "questions": "50 MCQs",
+      "marks": "100 (2 marks each)",
+      "duration": "Papers I and II share one sitting of 3 hours",
+      "negativeMarking": "No negative marking"
+    },
+    {
+      "name": "Paper II: Subject paper",
+      "sections": "The subject chosen by the candidate (80-plus subjects such as Commerce, English, Political Science, Computer Science, Education)",
+      "questions": "100 MCQs",
+      "marks": "200 (2 marks each)",
+      "duration": "Shared 3-hour sitting with Paper I",
+      "negativeMarking": "No negative marking"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Paper I - Unit I: Teaching Aptitude",
+      "subject": "teaching-research-aptitude",
+      "topics": [
+        "Nature, objectives and levels of teaching",
+        "Learner characteristics",
+        "Factors affecting teaching",
+        "Methods of teaching, including online methods (SWAYAM, MOOCs)",
+        "Teaching support systems",
+        "Evaluation systems, choice-based credit system"
+      ]
+    },
+    {
+      "section": "Paper I - Unit II: Research Aptitude",
+      "subject": "teaching-research-aptitude",
+      "topics": [
+        "Meaning, types and characteristics of research",
+        "Positivism and post-positivism",
+        "Methods of research",
+        "Steps of research",
+        "Thesis and article writing, referencing styles",
+        "ICT in research",
+        "Research ethics"
+      ]
+    },
+    {
+      "section": "Paper I - Unit III: Comprehension",
+      "subject": "english",
+      "topics": [
+        "A passage followed by questions"
+      ]
+    },
+    {
+      "section": "Paper I - Unit IV: Communication",
+      "subject": "teaching-research-aptitude",
+      "topics": [
+        "Meaning, types and characteristics of communication",
+        "Effective communication: verbal, non-verbal, intercultural, group and classroom communication",
+        "Barriers to communication",
+        "Mass media and society"
+      ]
+    },
+    {
+      "section": "Paper I - Unit V: Mathematical Reasoning and Aptitude",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Types of reasoning",
+        "Number series, letter series, codes and relationships",
+        "Fractions, time and distance, ratio, proportion, percentage, profit and loss, interest, averages"
+      ]
+    },
+    {
+      "section": "Paper I - Unit VI: Logical Reasoning",
+      "subject": "reasoning",
+      "topics": [
+        "Structure of arguments, categorical propositions, square of opposition",
+        "Deductive and inductive reasoning, analogies",
+        "Venn diagrams",
+        "Indian logic: pramanas, anumana, hetvabhasa"
+      ]
+    },
+    {
+      "section": "Paper I - Unit VII: Data Interpretation",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Sources, acquisition and classification of data",
+        "Quantitative and qualitative data",
+        "Bar chart, histogram, pie chart, table chart, line chart",
+        "Data and governance"
+      ]
+    },
+    {
+      "section": "Paper I - Unit VIII: Information and Communication Technology (ICT)",
+      "subject": "computer-awareness",
+      "topics": [
+        "General abbreviations and terminology",
+        "Basics of the internet, intranet, e-mail, audio and video conferencing",
+        "Digital initiatives in higher education",
+        "ICT and governance"
+      ]
+    },
+    {
+      "section": "Paper I - Unit IX: People, Development and Environment",
+      "subject": "environment",
+      "topics": [
+        "Millennium and Sustainable Development Goals",
+        "Human-environment interaction",
+        "Pollution and its impact, climate change",
+        "Natural and energy resources",
+        "Natural hazards and disasters",
+        "Environment Protection Act, national action plans, international agreements"
+      ]
+    },
+    {
+      "section": "Paper I - Unit X: Higher Education System",
+      "subject": "teaching-research-aptitude",
+      "topics": [
+        "Institutions of higher learning in ancient India",
+        "Evolution of higher education after independence",
+        "Oriental, conventional and non-conventional learning programmes",
+        "Professional, technical and skill-based education",
+        "Value and environmental education",
+        "Policies, governance and administration"
+      ]
+    },
+    {
+      "section": "Paper II: Subject",
+      "topics": [
+        "Ten units set out in the UGC syllabus for the chosen subject",
+        "Level is that of a master's degree in the subject",
+        "Download the subject syllabus linked from the Information Bulletin"
+      ]
+    }
+  ],
+  "subjects": [
+    "teaching-research-aptitude",
+    "reasoning",
+    "quantitative-aptitude",
+    "computer-awareness",
+    "environment",
+    "english"
+  ],
+  "resources": [
+    {
+      "title": "UGC NET official website",
+      "url": "https://ugcnet.nta.nic.in/",
+      "source": "NTA",
+      "type": "official",
+      "note": "Notices, application, city slip, admit card, answer keys and results for each cycle."
+    },
+    {
+      "title": "UGC NET Information Bulletins",
+      "url": "https://ugcnet.nta.nic.in/information-bulletin/",
+      "source": "NTA",
+      "type": "official",
+      "note": "Lists the bulletin for the current cycle; read it for eligibility, subjects, fees and the scheme of examination."
+    },
+    {
+      "title": "Updated Information Bulletin, UGC NET December 2026 (as on 16.10.2026)",
+      "url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/20261016860019603.pdf",
+      "source": "NTA",
+      "type": "pdf",
+      "note": "Full official bulletin for the December 2026 cycle (about 9 MB)."
+    },
+    {
+      "title": "UGC NET Public Notices 2026",
+      "url": "https://ugcnet.nta.nic.in/document-category/public-notices-2026/",
+      "source": "NTA",
+      "type": "official",
+      "note": "Subject-wise schedule, corrigenda and correction-window notices."
+    },
+    {
+      "title": "UGC NET introduction page (NTA)",
+      "url": "https://ugcnet.nta.ac.in/",
+      "source": "NTA",
+      "type": "official",
+      "note": "Short official description of the test and the JRF / Assistant Professor categories."
+    },
+    {
+      "title": "UGC NET Paper 1 preparation tips",
+      "url": "https://testbook.com/ugc-net/paper-1-preparation-tips",
+      "source": "Testbook",
+      "type": "website",
+      "note": "Free article that walks through the ten Paper I units."
+    },
+    {
+      "title": "UGC NET mock test guide",
+      "url": "https://competition.careers360.com/articles/ugc-net-mock-test",
+      "source": "Careers360",
+      "type": "mock-test",
+      "note": "Explains how to reach the NTA practice test and other free mocks."
+    }
+  ],
+  "channels": [
+    {
+      "name": "Arpita Karwa",
+      "url": "https://www.youtube.com/arpitakarwa",
+      "language": "Hinglish",
+      "why": "Well-known for Paper I crash courses and for English Literature Paper II; has cleared NET several times herself."
+    },
+    {
+      "name": "JRFAdda",
+      "url": "https://www.youtube.com/channel/UCqBFYKgcg_dVlON26pj62qw",
+      "language": "Hinglish",
+      "why": "Aditi Mam and team: short Paper I revision videos, marathons and PYQ sessions."
+    },
+    {
+      "name": "Adda247 UGC NET",
+      "url": "https://www.youtube.com/channel/UCeOoUjlLiP5qKBozcdIjnGA",
+      "language": "Hinglish",
+      "why": "Daily live classes for Paper I and many Paper II subjects."
+    },
+    {
+      "name": "Unacademy UGC NET",
+      "url": "https://www.youtube.com/channel/UCNE5xD_X2WNelbnkRWTYvQg",
+      "language": "Hinglish",
+      "why": "Covers Paper I units and several Paper II subjects through free live classes."
+    },
+    {
+      "name": "UGC NET Spotlight by JRFAdda",
+      "url": "https://www.youtube.com/channel/UCM5iYZEbBrEf3COHoNkRVTA",
+      "language": "Hinglish",
+      "why": "JRFAdda sister channel for Commerce, Management and Paper I."
+    },
+    {
+      "name": "Kumar Bharat - UGC-NET",
+      "url": "https://www.youtube.com/@KumarBharat",
+      "language": "Hinglish",
+      "why": "Long-running Paper I channel with free unit-wise lecture series built around the syllabus and PYQs."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "UGC NET Paper 1: Crash Course (From Zero to Hero)",
+      "channel": "Arpita Karwa",
+      "channelUrl": "https://www.youtube.com/arpitakarwa",
+      "playlistId": "PLBvU0y-YRdFStGmRdMnSK6s_VjCJaFZkm",
+      "language": "Hinglish",
+      "subject": "teaching-research-aptitude",
+      "videoCount": 12,
+      "note": "One long video per unit plus syllabus and strategy; good first pass through Paper I."
+    },
+    {
+      "title": "UGC NET Paper 1 in 10 Mins by Aditi Mam",
+      "channel": "JRFAdda",
+      "channelUrl": "https://www.youtube.com/channel/UCqBFYKgcg_dVlON26pj62qw",
+      "playlistId": "PLNEKQLUgrcIAM9jOvjWlnM4oKBiuIbqIa",
+      "language": "Hinglish",
+      "subject": "teaching-research-aptitude",
+      "note": "Ten-minute videos on high-frequency Paper I topics; suited to revision."
+    },
+    {
+      "title": "UGC NET Teaching Aptitude by Kumar Bharat",
+      "channel": "Kumar Bharat - UGC-NET",
+      "channelUrl": "https://www.youtube.com/@KumarBharat",
+      "playlistId": "PLp2XwX40sXwVVu365F_mxzNe4z4gW8Ig8",
+      "language": "Hinglish",
+      "subject": "teaching-research-aptitude",
+      "note": "Full free lesson series for Unit I."
+    },
+    {
+      "title": "UGC NET Research Aptitude by Kumar Bharat",
+      "channel": "Kumar Bharat - UGC-NET",
+      "channelUrl": "https://www.youtube.com/@KumarBharat",
+      "playlistId": "PLp2XwX40sXwU0cdC9g4RMIMp9ikp-B09N",
+      "language": "Hinglish",
+      "subject": "teaching-research-aptitude",
+      "note": "Full free lesson series for Unit II."
+    },
+    {
+      "title": "UGC NET Communication by Kumar Bharat",
+      "channel": "Kumar Bharat - UGC-NET",
+      "channelUrl": "https://www.youtube.com/@KumarBharat",
+      "playlistId": "PLp2XwX40sXwVbk3NTXbwq9yBWk2ixv42E",
+      "language": "Hinglish",
+      "subject": "teaching-research-aptitude",
+      "note": "Unit IV lessons; older uploads but the unit has changed little."
+    },
+    {
+      "title": "UGC NET Maths and Reasoning by Kumar Bharat",
+      "channel": "Kumar Bharat - UGC-NET",
+      "channelUrl": "https://www.youtube.com/@KumarBharat",
+      "playlistId": "PLp2XwX40sXwXwHwYdI9uHJgS6rngpBndN",
+      "language": "Hinglish",
+      "subject": "reasoning",
+      "note": "Mathematical and logical reasoning lessons for Units V and VI."
+    },
+    {
+      "title": "UGC NET ICT by Kumar Bharat",
+      "channel": "Kumar Bharat - UGC-NET",
+      "channelUrl": "https://www.youtube.com/@KumarBharat",
+      "playlistId": "PLp2XwX40sXwXeAfP08OzuO6c8C5KNuerW",
+      "language": "Hinglish",
+      "subject": "computer-awareness",
+      "note": "Unit VIII lessons on ICT terms and basics."
+    },
+    {
+      "title": "UGC NET Reading Comprehension by Kumar Bharat",
+      "channel": "Kumar Bharat - UGC-NET",
+      "channelUrl": "https://www.youtube.com/@KumarBharat",
+      "playlistId": "PLp2XwX40sXwWYZO4WSFVLsJARYidfQGLf",
+      "language": "Hinglish",
+      "subject": "english",
+      "note": "Approach to the Unit III passage with practice."
+    },
+    {
+      "title": "Teaching Aptitude UGC NET Paper 1",
+      "channel": "JRFAdda",
+      "channelUrl": "https://www.youtube.com/channel/UCqBFYKgcg_dVlON26pj62qw",
+      "playlistId": "PLNEKQLUgrcIBu4UhhFne7kxl9WQ_DZUrQ",
+      "language": "Hinglish",
+      "subject": "teaching-research-aptitude",
+      "note": "Unit I (Teaching Aptitude) classes."
+    }
+  ],
+  "communities": [
+    {
+      "name": "UGC-NET Exam group",
+      "url": "https://www.goodreads.com/group/show/178398-ugc-net-exam",
+      "platform": "Forum",
+      "note": "Public Goodreads discussion group for NET aspirants; low traffic but open to all."
+    },
+    {
+      "name": "JRFAdda Official",
+      "url": "https://t.me/jrfaddaofficial",
+      "platform": "Telegram",
+      "note": "Channel run by the JRFAdda team for class schedules and exam updates."
+    }
+  ],
+  "tips": [
+    "Start from the official syllabus and tick off each of the ten Paper I units; every unit carries five questions, so none can be skipped.",
+    "Solve previous years' papers for both papers early. Questions on Indian logic, research methods and higher-education bodies repeat in closely similar form.",
+    "Paper II decides JRF. Give it roughly two-thirds of your time and build it from standard postgraduate textbooks, not only from coaching notes.",
+    "There is no negative marking, so attempt every question and keep a few minutes to fill unanswered ones.",
+    "Practise full 3-hour mocks on a computer; Paper I data interpretation and comprehension take longer on screen than on paper.",
+    "After the exam, check the provisional answer key and challenge wrong keys within the window; final keys do change."
+  ],
+  "lastVerified": "2026-12-16"
+}

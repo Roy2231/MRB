@@ -1,0 +1,152 @@
+{
+  "slug": "army-tes",
+  "number": 63,
+  "name": "Indian Army TES (Technical Entry Scheme)",
+  "fullName": "Indian Army 10+2 Technical Entry Scheme",
+  "category": "defence",
+  "conductingBody": "Indian Army (Directorate General of Recruiting)",
+  "officialSite": "https://joinindianarmy.nic.in/Alpha/Default.aspx/",
+  "overview": "The 10+2 Technical Entry Scheme takes Class 12 science students directly into the Army for engineering training and a permanent commission as an officer. There is no separate written exam: candidates are shortlisted on JEE (Main) and Class 12 PCM performance and then face the SSB interview.",
+  "frequency": "Twice a year, for courses starting in January and July (about 90 vacancies per course). TES-56 (January 2027) took applications in May-June 2026; TES-57 (July 2027) was notified in October 2026.",
+  "mode": "Online application; no written test by the Army. JEE (Main), conducted by the National Testing Agency, is computer-based.",
+  "eligibility": {
+    "education": "Class 12 (10+2) with Physics, Chemistry and Mathematics with at least 60% aggregate in PCM, and must have appeared in JEE (Main) of the year named in the notification.",
+    "age": "16.5 to 19.5 years on the first day of the month in which the course starts; the notification gives the exact date-of-birth window.",
+    "other": "Unmarried male candidates only, as per the TES-56 notification. Medical standards as per Army rules."
+  },
+  "stages": [
+    "Online application on the Join Indian Army website",
+    "Shortlisting on a cut-off based on JEE (Main) and Class 12 PCM marks",
+    "SSB interview (five days): Stage I screening (Officer Intelligence Rating test and Picture Perception and Description Test), Stage II psychology tests, group testing officer tasks, personal interview and conference",
+    "Medical examination",
+    "Final merit list based on SSB marks, subject to vacancies"
+  ],
+  "pattern": [
+    {
+      "name": "JEE (Main) Paper 1 (B.E./B.Tech), conducted by NTA - used for shortlisting",
+      "sections": "Physics, Chemistry and Mathematics of Classes 11 and 12",
+      "questions": "75 (as per recent NTA pattern)",
+      "marks": "300",
+      "duration": "3 hours",
+      "negativeMarking": "Yes. +4 for a correct answer and -1 for a wrong answer, as per recent NTA information bulletins."
+    },
+    {
+      "name": "SSB interview",
+      "sections": "Stage I: Officer Intelligence Rating test and Picture Perception and Description Test. Stage II: psychology tests, group tasks, personal interview and conference",
+      "duration": "Five days"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Physics (Classes 11-12)",
+      "subject": "physics",
+      "topics": [
+        "Mechanics: kinematics, laws of motion, work and energy, rotation, gravitation",
+        "Properties of matter, thermodynamics and kinetic theory",
+        "Oscillations and waves",
+        "Electrostatics, current electricity, magnetism, electromagnetic induction and alternating current",
+        "Optics and modern physics, semiconductor devices"
+      ]
+    },
+    {
+      "section": "Chemistry (Classes 11-12)",
+      "subject": "chemistry",
+      "topics": [
+        "Physical chemistry: mole concept, atomic structure, thermodynamics, equilibrium, electrochemistry, kinetics",
+        "Inorganic chemistry: periodicity, chemical bonding, coordination compounds, p-, d- and f-block elements",
+        "Organic chemistry: basic principles, hydrocarbons, functional groups, biomolecules"
+      ]
+    },
+    {
+      "section": "Mathematics (Classes 11-12)",
+      "subject": "mathematics",
+      "topics": [
+        "Sets, relations and functions; complex numbers and quadratic equations",
+        "Matrices and determinants; permutations, combinations and binomial theorem",
+        "Sequences and series; limits, continuity and differentiability",
+        "Integral calculus and differential equations",
+        "Coordinate geometry, vectors and three-dimensional geometry",
+        "Statistics, probability and trigonometry"
+      ]
+    },
+    {
+      "section": "SSB interview",
+      "topics": [
+        "Verbal and non-verbal reasoning for the Officer Intelligence Rating test",
+        "Picture perception: story writing and group discussion",
+        "Thematic Apperception Test, Word Association Test, Situation Reaction Test, self-description",
+        "Group discussion, group planning exercise, outdoor tasks, lecturette and personal interview"
+      ]
+    }
+  ],
+  "subjects": [
+    "physics",
+    "chemistry",
+    "mathematics",
+    "reasoning",
+    "english",
+    "general-awareness"
+  ],
+  "resources": [
+    {
+      "title": "Join Indian Army: official website",
+      "url": "https://joinindianarmy.nic.in/Alpha/Default.aspx/",
+      "source": "Indian Army",
+      "type": "official",
+      "note": "Notifications, online application, SSB call-up details and merit lists for officer entries."
+    },
+    {
+      "title": "Officers Selection: Intermediate (10+2) entries",
+      "url": "https://joinindianarmy.nic.in/alpha/Intermediate.htm",
+      "source": "Indian Army",
+      "type": "official",
+      "note": "Official summary of the 10+2 TES entry: vacancies, schedule and how to apply."
+    },
+    {
+      "title": "NCERT Mathematics, Class XI (PDF)",
+      "url": "https://ncert.nic.in/textbook.php?kemh1=2-16",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Chapter-wise PDFs of the Class XI mathematics textbook."
+    },
+    {
+      "title": "NCERT Physics Part I, Class XI (PDF)",
+      "url": "https://ncert.nic.in/textbook.php?keph1=0-7",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Chapter-wise PDFs; Part II, Class XII and Chemistry books are on the same page selector."
+    },
+    {
+      "title": "NCERT Physics Part I, Class XII (PDF)",
+      "url": "https://ncert.nic.in/textbook.php?leph1=2-8",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Chapter-wise PDFs; Part II and Class XI books are on the same page selector."
+    },
+    {
+      "title": "NIOS Senior Secondary syllabus and sample question papers",
+      "url": "https://www.nios.ac.in/student-information-section/syllabus-sample-question-paper(sr-secondary).aspx",
+      "source": "NIOS",
+      "type": "pdf",
+      "note": "Free subject-wise syllabus and sample papers with marking schemes (Mathematics 311, Physics 312 and others)."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [
+    {
+      "name": "r/NDATards",
+      "url": "https://www.reddit.com/r/NDATards/",
+      "platform": "Reddit",
+      "note": "Active subreddit of NDA, CDS and AFCAT aspirants; frequent threads on free YouTube channels, books and SSB."
+    }
+  ],
+  "tips": [
+    "Your JEE (Main) result decides whether you are called for SSB, and the cut-off changes with every course, so treat JEE preparation as the written stage of this entry.",
+    "Keep Class 12 PCM marks above 60%: a good JEE score does not help if the board aggregate falls short.",
+    "The final merit list is driven by SSB performance. Start early on fitness, spoken communication, current affairs and practice of the psychology tests.",
+    "Many TES aspirants also sit the NDA exam since the age band and syllabus overlap; preparing for both together is common advice on r/NDATards.",
+    "Apply as soon as the window opens and enter marks exactly as on your mark sheet; mismatches are caught at document checking during SSB."
+  ],
+  "lastVerified": "2026-12-16"
+}

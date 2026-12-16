@@ -1,0 +1,210 @@
+{
+  "slug": "rrb-ntpc",
+  "number": 83,
+  "name": "RRB NTPC",
+  "fullName": "Railway Recruitment Board Non-Technical Popular Categories (Graduate and Undergraduate) Examination",
+  "category": "railways-psu-research",
+  "conductingBody": "Railway Recruitment Boards (RRBs), Ministry of Railways",
+  "officialSite": "https://www.rrbcdg.gov.in/",
+  "overview": "RRB NTPC recruits for non-technical posts in Indian Railways such as Station Master, Goods Train Manager, Commercial cum Ticket Clerk, Junior Clerk cum Typist and Trains Clerk. Graduate-level and undergraduate (12th-level) posts are notified under separate Centralised Employment Notices (CEN 06/2025 and CEN 07/2025 in the latest completed cycle) but share the same two-stage CBT structure.",
+  "frequency": "Not fixed; notified when vacancies are sanctioned. Recent notices came in 2019, 2024, 2025 and 2026.",
+  "mode": "Online computer-based test (CBT), objective type, available in English, Hindi and regional languages",
+  "eligibility": {
+    "education": "Graduate-level posts: a degree in any discipline from a recognised university. Undergraduate-level posts: Class 12 (10+2) or equivalent. Typist posts also need typing proficiency.",
+    "age": "18-33 years for graduate-level posts and 18-30 years for undergraduate-level posts in the 2025 and 2026 notices, reckoned on 1 January of the year stated in the CEN. The 2024 cycle allowed a one-time three-year extension (36 / 33). Relaxation: OBC-NCL 3 years, SC/ST 5 years, PwBD 10 years or more.",
+    "other": "Medical standards differ by post (A-2 for Station Master, for example). Apply to only one RRB per CEN."
+  },
+  "stages": [
+    "CBT 1 (screening; candidates shortlisted at about 15 times the vacancies)",
+    "CBT 2 (main merit)",
+    "Computer Based Aptitude Test for Station Master / Traffic Assistant, or Typing Skill Test for typist posts, where the notice prescribes it",
+    "Document verification",
+    "Medical examination"
+  ],
+  "pattern": [
+    {
+      "name": "CBT 1",
+      "sections": "General Awareness 40, Mathematics 30, General Intelligence and Reasoning 30",
+      "questions": "100",
+      "marks": "100",
+      "duration": "90 minutes (120 minutes for eligible PwBD candidates with scribe)",
+      "negativeMarking": "1/3 mark deducted for each wrong answer"
+    },
+    {
+      "name": "CBT 2",
+      "sections": "General Awareness 50, Mathematics 35, General Intelligence and Reasoning 35",
+      "questions": "120",
+      "marks": "120",
+      "duration": "90 minutes (120 minutes for eligible PwBD candidates with scribe)",
+      "negativeMarking": "1/3 mark deducted for each wrong answer"
+    },
+    {
+      "name": "CBAT / Typing Skill Test",
+      "sections": "CBAT (aptitude batteries) only for Station Master and Traffic Assistant; typing test (30 wpm English or 25 wpm Hindi) for typist posts. Whether these stages apply varies by notification.",
+      "negativeMarking": "No negative marking in CBAT"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Mathematics",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Number system, decimals and fractions",
+        "LCM and HCF",
+        "Ratio and proportion, percentages",
+        "Mensuration",
+        "Time and work, time and distance",
+        "Simple and compound interest, profit and loss",
+        "Elementary algebra, geometry and trigonometry",
+        "Elementary statistics"
+      ]
+    },
+    {
+      "section": "General Intelligence and Reasoning",
+      "subject": "reasoning",
+      "topics": [
+        "Analogies, number and alphabet series",
+        "Coding and decoding",
+        "Mathematical operations, relationships",
+        "Syllogism, Venn diagrams",
+        "Puzzles, data sufficiency",
+        "Statement-conclusion, statement-courses of action",
+        "Decision making, maps, interpretation of graphs"
+      ]
+    },
+    {
+      "section": "General Awareness",
+      "subject": "general-awareness",
+      "topics": [
+        "Current events of national and international importance",
+        "Games and sports, art and culture of India",
+        "Indian history and freedom struggle",
+        "Physical, social and economic geography of India and the world",
+        "Indian polity and governance, Constitution",
+        "General science and life science up to Class 10",
+        "UN and other world organisations",
+        "Basics of computers, common abbreviations",
+        "Transport systems in India, Indian economy",
+        "Flagship government programmes, flora and fauna"
+      ]
+    }
+  ],
+  "subjects": [
+    "general-awareness",
+    "quantitative-aptitude",
+    "reasoning",
+    "general-science",
+    "indian-history",
+    "indian-polity",
+    "geography",
+    "indian-economy",
+    "computer-awareness"
+  ],
+  "resources": [
+    {
+      "title": "RRB Chandigarh official website (CENs, notices, results)",
+      "url": "https://www.rrbcdg.gov.in/",
+      "source": "Railway Recruitment Board",
+      "type": "official",
+      "note": "Each regional RRB site carries the same central notices."
+    },
+    {
+      "title": "CEN 07/2025 NTPC (Undergraduate) detailed notification",
+      "url": "https://rrb.iitk.ac.in/pdf/CEN-07-2025-NTPC-Under-Graduate-English.pdf",
+      "source": "Railway Recruitment Boards",
+      "type": "official",
+      "note": "Full notice with posts, eligibility, exam pattern and syllabus."
+    },
+    {
+      "title": "CEN 07/2025 NTPC (UG) Corrigendum 1",
+      "url": "https://www.rrbcdg.gov.in/uploads/2025/07-NTPCUG/072025NTPCUG-Corrigendum1.pdf",
+      "source": "Railway Recruitment Board",
+      "type": "official"
+    },
+    {
+      "title": "SATHEE Railway: RRB NTPC exam pattern",
+      "url": "https://rrb.iitk.ac.in/sathee-railway-exams/rrb-exams/rrb-ntpc/rrb-details/exam-pattern",
+      "source": "SATHEE (IIT Kanpur / Ministry of Education)",
+      "type": "syllabus",
+      "note": "Government-backed free preparation portal for railway exams."
+    },
+    {
+      "title": "SATHEE Railway: RRB NTPC practice sets",
+      "url": "https://sathee.iitk.ac.in/sathee-railway-exams/student-corner/practice-set/rrb-ntpc",
+      "source": "SATHEE (IIT Kanpur / Ministry of Education)",
+      "type": "mock-test",
+      "note": "Free practice sets on the government-backed SATHEE platform."
+    },
+    {
+      "title": "SATHEE Railway: Mathematics quick revision",
+      "url": "https://rrb.iitk.ac.in/sathee-railway-exams/student-corner/quick-revision/mathematics",
+      "source": "SATHEE (IIT Kanpur / Ministry of Education)",
+      "type": "notes",
+      "note": "Free topic-wise revision notes for RRB maths."
+    },
+    {
+      "title": "SATHEE Railway: Science quick revision",
+      "url": "https://www.rrb.iitk.ac.in/sathee-railway-exams/student-corner/quick-revision/science",
+      "source": "SATHEE (IIT Kanpur / Ministry of Education)",
+      "type": "notes",
+      "note": "Free revision notes for Class 10 level physics, chemistry and life science."
+    },
+    {
+      "title": "Physics Wallah: free railway exam video lectures",
+      "url": "https://www.pw.live/railway/youtube",
+      "source": "Physics Wallah",
+      "type": "website",
+      "note": "Index page of PW's free YouTube lectures for RRB exams (maths, reasoning, general awareness, general science)."
+    }
+  ],
+  "channels": [
+    {
+      "name": "Railway Adda247",
+      "url": "https://www.youtube.com/channel/UCnejwhgQB5D_H7envJJgbXQ",
+      "language": "Hinglish",
+      "why": "Free live classes, practice sessions and exam analysis for RRB NTPC, Group D, ALP, Technician and RPF exams."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "RRB NTPC 2024 Maths Classes by Abhinandan Sir",
+      "channel": "Railway Adda247",
+      "channelUrl": "https://www.youtube.com/channel/UCnejwhgQB5D_H7envJJgbXQ",
+      "playlistId": "PLYNn1rvJfK5Oh1VUAaA64ulM_SSn83xQ5",
+      "language": "Hinglish",
+      "subject": "quantitative-aptitude",
+      "note": "Topic-wise arithmetic and advanced maths classes at railway exam level; the same syllabus applies to Group D, ALP and JE CBT 1."
+    },
+    {
+      "title": "RRB NTPC Undergraduate Exam Analysis 2025",
+      "channel": "Railway Adda247",
+      "channelUrl": "https://www.youtube.com/channel/UCnejwhgQB5D_H7envJJgbXQ",
+      "playlistId": "PLYNn1rvJfK5NE4oza4A1WzDMgYnuclUvT",
+      "language": "Hinglish",
+      "note": "Shift-wise reviews of the 2025 undergraduate-level CBT: questions asked and difficulty level."
+    }
+  ],
+  "communities": [
+    {
+      "name": "r/RailwayExams",
+      "url": "https://www.reddit.com/r/RailwayExams/",
+      "platform": "Reddit",
+      "note": "Subreddit for RRB NTPC, Group D, ALP and JE aspirants: strategy threads, exam analysis and doubts."
+    },
+    {
+      "name": "r/ssc",
+      "url": "https://www.reddit.com/r/ssc/",
+      "platform": "Reddit",
+      "note": "Large SSC community where railway exam questions are also discussed; the maths, reasoning and GK advice carries over."
+    }
+  ],
+  "tips": [
+    "General Awareness is 40 of 100 marks in CBT 1 and 50 of 120 in CBT 2, so it decides the merit. Give static GK, general science and current affairs daily time rather than leaving them for the end.",
+    "Solve previous shifts. RRB papers repeat question types heavily, so shift-wise previous-year papers are worth more than another new book.",
+    "Maths and reasoning are of Class 10 level but the cut-offs are high; aim for accuracy first because every wrong answer costs 1/3 mark.",
+    "Students on Reddit commonly point to free YouTube batches for railway maths and reasoning (for example Gagan Pratap's and Careerwill's classes) instead of paid courses; pick one teacher per subject and finish the series.",
+    "CBT 1 only screens; the final merit comes from CBT 2. Keep preparing between stages, since the syllabus is the same and only the weightage shifts towards General Awareness.",
+    "If you are applying for Station Master, practise CBAT-style aptitude batteries early; a minimum T-score is needed in each battery and it carries weight in the final merit for those posts."
+  ],
+  "lastVerified": "2026-12-16"
+}

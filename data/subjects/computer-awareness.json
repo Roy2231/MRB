@@ -1,0 +1,255 @@
+{
+  "slug": "computer-awareness",
+  "name": "Computer Awareness",
+  "description": "Basic computer knowledge as asked in bank exams (IBPS RRB, SBI and insurance mains), SSC (CGL Tier II computer module, CHSL) and many state exams: hardware, software, memory, networking, MS Office, security and abbreviations. It is a factual, high-scoring section that rewards short daily revision.",
+  "topics": [
+    {
+      "name": "History and Generations of Computers",
+      "points": [
+        "Charles Babbage is called the father of the computer (Difference Engine, Analytical Engine); Ada Lovelace is regarded as the first programmer; Alan Turing is the father of modern computer science.",
+        "Generations: first - vacuum tubes; second - transistors; third - integrated circuits (ICs); fourth - microprocessors (VLSI); fifth - artificial intelligence (ULSI).",
+        "ENIAC (1946) was the first general-purpose electronic computer; UNIVAC I was the first commercial computer; EDVAC and EDSAC used the stored-program concept (von Neumann).",
+        "Types by size: micro, mini, mainframe, supercomputer. By working: analog, digital, hybrid.",
+        "India's first supercomputer was PARAM 8000, built by C-DAC, Pune (1991). Supercomputer speed is measured in FLOPS.",
+        "The integrated circuit was invented by Jack Kilby (and independently Robert Noyce); the first microprocessor was the Intel 4004 (1971).",
+        "Programming language generations: machine language (1GL, binary), assembly (2GL), high-level (3GL: C, COBOL, FORTRAN, Java), 4GL (SQL)."
+      ]
+    },
+    {
+      "name": "Hardware: CPU, Input and Output Devices",
+      "points": [
+        "The CPU is the brain of the computer and has three parts: Arithmetic Logic Unit (ALU), Control Unit (CU) and registers (memory unit).",
+        "Processor speed is measured in hertz (MHz, GHz); the machine cycle is fetch → decode → execute → store.",
+        "Input devices: keyboard, mouse, scanner, joystick, light pen, microphone, webcam, barcode reader, OCR, OMR (answer sheets), MICR (cheques).",
+        "Output devices: monitor, printer, plotter, speaker, projector. A touch screen is both input and output.",
+        "Printers: impact (dot matrix, daisy wheel, line printer) and non-impact (inkjet, laser, thermal). Printer resolution is in DPI; speed in PPM.",
+        "The motherboard is the main circuit board; a port connects external devices (USB, HDMI, VGA, Ethernet RJ-45).",
+        "Soft copy is output on screen; hard copy is printed output. Monitor quality depends on resolution (pixels) and refresh rate.",
+        "The physical parts are hardware; programs are software; software stored permanently in ROM is firmware."
+      ]
+    },
+    {
+      "name": "Memory and Storage",
+      "points": [
+        "Units: 1 nibble = 4 bits; 1 byte = 8 bits; 1 KB = 1024 bytes; then MB, GB, TB, PB, EB, ZB, YB, each 1024 times the previous.",
+        "Primary memory: RAM (volatile, read-write) and ROM (non-volatile). RAM types: SRAM (faster, used in cache) and DRAM (needs refreshing).",
+        "ROM types: PROM (programmable once), EPROM (erased by ultraviolet light), EEPROM (erased electrically). BIOS is stored in ROM/flash.",
+        "Cache memory sits between the CPU and RAM and is the fastest after registers. Speed order: registers > cache > RAM > secondary storage.",
+        "Secondary storage is non-volatile: hard disk (magnetic), SSD and pen drive (flash), CD/DVD/Blu-ray (optical). Typical capacities: CD 700 MB, DVD 4.7 GB, Blu-ray 25 GB (single layer).",
+        "Virtual memory uses hard disk space as an extension of RAM.",
+        "A hard disk is divided into tracks and sectors; formatting prepares a disk for use; access time = seek time + latency.",
+        "Trap: a bit is the smallest unit of data, but a byte is the basic addressable unit of storage."
+      ]
+    },
+    {
+      "name": "Software and Operating Systems",
+      "points": [
+        "System software runs the computer (operating system, device drivers, utilities, language translators); application software does user tasks (MS Word, browsers, Tally).",
+        "An operating system is the interface between user and hardware. Functions: process, memory, file and device management, and security.",
+        "Examples of operating systems: Windows, Linux (open source), UNIX, macOS, Android, iOS. MS-DOS is a single-user, command-line OS.",
+        "Types of OS: batch, multiprogramming, multitasking, multiprocessing, time-sharing, real-time (RTOS), distributed.",
+        "Translators: a compiler translates the whole program at once; an interpreter translates line by line; an assembler converts assembly language into machine code.",
+        "Booting is loading the OS into RAM: cold boot (power on) and warm boot (restart). The first check is POST (power-on self test).",
+        "Open-source software has freely available source code (Linux, LibreOffice, Firefox); freeware is free to use but closed; shareware is free only for a trial period.",
+        "A bug is an error in a program; debugging removes it. The kernel is the core of the OS."
+      ]
+    },
+    {
+      "name": "Number Systems and Data Representation",
+      "points": [
+        "Bases: binary 2 (digits 0-1), octal 8 (0-7), decimal 10, hexadecimal 16 (0-9 and A-F, where A = 10 and F = 15).",
+        "Decimal to binary: divide by 2 repeatedly and read the remainders bottom to top (13 = 1101₂). Binary to decimal: add the place values 1, 2, 4, 8, ...",
+        "One octal digit = 3 binary bits; one hexadecimal digit = 4 binary bits (a nibble).",
+        "ASCII is a 7-bit code (128 characters; extended ASCII uses 8 bits): 'A' = 65, 'a' = 97, '0' = 48. Unicode covers the characters of all languages.",
+        "Other codes: BCD (4 bits per decimal digit), EBCDIC (8-bit, IBM mainframes).",
+        "Logic gates: AND, OR, NOT are basic; NAND and NOR are universal gates; XOR gives 1 when the inputs differ.",
+        "Binary addition: 1 + 1 = 10 (0 with carry 1); 1 + 1 + 1 = 11."
+      ]
+    },
+    {
+      "name": "Networking and the Internet",
+      "points": [
+        "Network types by area: PAN < LAN < MAN < WAN. The Internet is the largest WAN; it grew out of ARPANET (1969).",
+        "Topologies: bus, star (central hub or switch), ring, mesh (every node connected), tree, hybrid.",
+        "Devices: hub (broadcasts to all), switch (uses MAC addresses), router (connects different networks, uses IP addresses), modem (modulator-demodulator), repeater (regenerates signals), gateway (connects dissimilar networks).",
+        "OSI model has 7 layers: Physical, Data Link, Network, Transport, Session, Presentation, Application. TCP/IP has 4 layers.",
+        "Protocols: HTTP/HTTPS (web; ports 80/443), FTP (file transfer), SMTP (sending mail), POP3 and IMAP (receiving mail), TCP/IP (basic Internet protocol), DNS (domain name to IP address), DHCP (assigns IP addresses automatically).",
+        "An IPv4 address is 32 bits (four octets); IPv6 is 128 bits; a MAC address is 48 bits.",
+        "The World Wide Web was invented by Tim Berners-Lee (1989). URL = Uniform Resource Locator; a browser (Chrome, Firefox, Edge) displays web pages written in HTML.",
+        "Domain suffixes: .com commercial, .org organisation, .gov government, .edu education, .in India. Email fields: To, Cc (carbon copy), Bcc (blind carbon copy)."
+      ]
+    },
+    {
+      "name": "MS Office: Word, Excel and PowerPoint",
+      "points": [
+        "Default extensions (2007 onwards): Word .docx, Excel .xlsx, PowerPoint .pptx, Access .accdb. Older versions: .doc, .xls, .ppt.",
+        "Word: default orientation is portrait; features include mail merge, header and footer, track changes, and spell check (F7). Red wavy underline = spelling error; green/blue = grammar.",
+        "Excel: a workbook contains worksheets; the intersection of a row and column is a cell; the cell address is column letter + row number (e.g. C5).",
+        "Excel (2007 onwards) has 1,048,576 rows and 16,384 columns (last column XFD).",
+        "Every Excel formula starts with '='. Common functions: SUM, AVERAGE, COUNT, MAX, MIN, IF, VLOOKUP. Absolute reference uses $ (as in $A$1).",
+        "PowerPoint: F5 starts the slide show from the beginning; Shift + F5 from the current slide; Ctrl + M inserts a new slide. Views: Normal, Slide Sorter, Reading, Slide Show.",
+        "In PowerPoint, a transition is the effect between slides; an animation is the effect on objects within a slide.",
+        "Trap: 'Save As' (F12) saves a copy under a new name or format; 'Save' (Ctrl + S) overwrites the current file."
+      ]
+    },
+    {
+      "name": "Keyboard Shortcuts",
+      "points": [
+        "Ctrl + C copy; Ctrl + X cut; Ctrl + V paste; Ctrl + Z undo; Ctrl + Y redo; Ctrl + A select all.",
+        "Ctrl + S save; Ctrl + N new; Ctrl + O open; Ctrl + P print; Ctrl + F find; Ctrl + H replace.",
+        "Ctrl + B bold; Ctrl + I italic; Ctrl + U underline; Ctrl + K insert hyperlink.",
+        "Alignment in Word: Ctrl + L left; Ctrl + E centre; Ctrl + R right; Ctrl + J justify.",
+        "Alt + Tab switches between open windows; Alt + F4 closes the active window; Ctrl + Shift + Esc opens Task Manager.",
+        "F1 help; F2 rename; F5 refresh (or start slide show); F7 spelling check in Word; F12 Save As.",
+        "Shift + Delete deletes permanently, bypassing the Recycle Bin. Windows + D shows the desktop; Windows + L locks the computer; Windows + E opens File Explorer.",
+        "A standard keyboard has 12 function keys (F1-F12); the layout is called QWERTY. Toggle keys: Caps Lock, Num Lock, Scroll Lock. Modifier keys: Ctrl, Alt, Shift."
+      ]
+    },
+    {
+      "name": "Database Management Basics",
+      "points": [
+        "A database is an organised collection of related data; a DBMS is the software that manages it (MySQL, Oracle, MS Access, SQL Server, PostgreSQL).",
+        "Hierarchy of data: bit → byte (character) → field → record → file (table) → database.",
+        "In a relational database, a table is a relation, a row is a tuple (record) and a column is an attribute (field).",
+        "Primary key uniquely identifies each record and cannot be null or duplicate; a foreign key refers to the primary key of another table; candidate keys are all fields that could serve as the primary key.",
+        "SQL = Structured Query Language. DDL: CREATE, ALTER, DROP; DML: INSERT, UPDATE, DELETE; DQL: SELECT; DCL: GRANT, REVOKE.",
+        "Normalisation reduces redundancy; ACID properties of transactions: Atomicity, Consistency, Isolation, Durability.",
+        "Data warehousing stores large volumes of historical data; data mining finds patterns in it."
+      ]
+    },
+    {
+      "name": "Cyber Security",
+      "points": [
+        "Malware types: virus (attaches to files, needs a host), worm (self-replicates over networks), Trojan horse (disguised as useful software), spyware (secretly records activity), ransomware (encrypts data and demands payment), adware.",
+        "Phishing: fraudulent emails or websites that trick users into giving passwords or card details. Vishing uses phone calls; smishing uses SMS.",
+        "Spoofing is pretending to be a trusted source; a keylogger records keystrokes; a DoS/DDoS attack floods a server to make it unavailable.",
+        "A firewall (hardware or software) filters traffic between a trusted network and the Internet; antivirus software detects and removes malware.",
+        "Encryption converts plain text into cipher text; decryption reverses it. HTTPS uses SSL/TLS encryption (padlock symbol).",
+        "Authentication verifies identity (password, OTP, biometrics); two-factor authentication uses two of these. A digital signature verifies the sender and the integrity of a document.",
+        "Hackers: white hat (ethical), black hat (malicious, also called crackers), grey hat.",
+        "In India, cyber crimes fall under the Information Technology Act, 2000; CERT-In is the national agency for cyber security incidents."
+      ]
+    },
+    {
+      "name": "Abbreviations, File Extensions and Current Technology",
+      "points": [
+        "Hardware and memory: CPU, ALU, RAM, ROM, BIOS (Basic Input Output System), USB (Universal Serial Bus), SSD (Solid State Drive), LCD, LED, UPS (Uninterruptible Power Supply).",
+        "Internet: HTTP (HyperText Transfer Protocol), HTML (HyperText Markup Language), URL, WWW, ISP (Internet Service Provider), DNS (Domain Name System), IP (Internet Protocol), Wi-Fi, VPN (Virtual Private Network), VoIP.",
+        "Others: PDF (Portable Document Format), GUI (Graphical User Interface), OCR (Optical Character Recognition), OMR (Optical Mark Recognition), MICR (Magnetic Ink Character Recognition), SIM (Subscriber Identity Module), OTP (One Time Password).",
+        "File extensions: .txt text; .pdf document; .jpg/.png/.gif images; .mp3/.wav audio; .mp4/.avi video; .exe executable; .zip/.rar compressed; .html web page; .csv comma-separated values.",
+        "Cloud computing delivers storage and software over the Internet: SaaS (Gmail, Google Docs), PaaS, IaaS. Examples of cloud storage: Google Drive, OneDrive, Dropbox.",
+        "Artificial Intelligence makes machines mimic human intelligence; Machine Learning is its subset; IoT (Internet of Things) connects everyday devices; blockchain is a distributed ledger used by cryptocurrencies such as Bitcoin.",
+        "Uploading sends data from your computer to a server; downloading brings it to your computer. Bandwidth is measured in bits per second (bps)."
+      ]
+    }
+  ],
+  "playlists": [],
+  "resources": [],
+  "questions": [
+    {
+      "q": "Third-generation computers were based on:",
+      "options": ["Vacuum tubes", "Transistors", "Integrated circuits", "Microprocessors"],
+      "answer": 2,
+      "explanation": "First generation - vacuum tubes; second - transistors; third - integrated circuits; fourth - microprocessors.",
+      "topic": "History and Generations of Computers"
+    },
+    {
+      "q": "Which part of the CPU performs calculations and logical comparisons?",
+      "options": ["Control Unit", "Arithmetic Logic Unit", "Cache", "BIOS"],
+      "answer": 1,
+      "explanation": "The ALU does arithmetic and logic operations; the Control Unit directs the flow of operations.",
+      "topic": "Hardware: CPU, Input and Output Devices"
+    },
+    {
+      "q": "Which technology is used to read the code line printed at the bottom of bank cheques?",
+      "options": ["OCR", "OMR", "MICR", "Barcode reader"],
+      "answer": 2,
+      "explanation": "Magnetic Ink Character Recognition (MICR) reads the magnetic-ink characters on cheques. OMR reads marked bubbles on answer sheets.",
+      "topic": "Hardware: CPU, Input and Output Devices"
+    },
+    {
+      "q": "1 kilobyte (KB) is equal to:",
+      "options": ["1000 bits", "1024 bits", "1024 bytes", "1024 megabytes"],
+      "answer": 2,
+      "explanation": "In computer memory terms 1 KB = 1024 bytes (2¹⁰ bytes).",
+      "topic": "Memory and Storage"
+    },
+    {
+      "q": "Which of the following is volatile memory?",
+      "options": ["ROM", "RAM", "Hard disk", "Pen drive"],
+      "answer": 1,
+      "explanation": "RAM loses its contents when power is switched off. ROM, hard disks and flash drives are non-volatile.",
+      "topic": "Memory and Storage"
+    },
+    {
+      "q": "Linux is an example of:",
+      "options": ["Application software", "An open-source operating system", "A programming language", "A web browser"],
+      "answer": 1,
+      "explanation": "Linux is a free, open-source operating system (system software).",
+      "topic": "Software and Operating Systems"
+    },
+    {
+      "q": "A program that translates an entire high-level language program into machine code at once is called:",
+      "options": ["An interpreter", "An assembler", "A compiler", "A loader"],
+      "answer": 2,
+      "explanation": "A compiler translates the whole program in one go; an interpreter works line by line; an assembler handles assembly language.",
+      "topic": "Software and Operating Systems"
+    },
+    {
+      "q": "The binary equivalent of the decimal number 13 is:",
+      "options": ["1011", "1101", "1110", "1001"],
+      "answer": 1,
+      "explanation": "13 = 8 + 4 + 0 + 1 = 1101₂. (1011 is 11, 1110 is 14, 1001 is 9.)",
+      "topic": "Number Systems and Data Representation"
+    },
+    {
+      "q": "The hexadecimal number 1F is equal to which decimal number?",
+      "options": ["16", "25", "31", "115"],
+      "answer": 2,
+      "explanation": "1F = 1 × 16 + 15 = 31.",
+      "topic": "Number Systems and Data Representation"
+    },
+    {
+      "q": "Which protocol is used for sending email?",
+      "options": ["FTP", "SMTP", "HTTP", "DHCP"],
+      "answer": 1,
+      "explanation": "Simple Mail Transfer Protocol (SMTP) sends mail; POP3 and IMAP are used to receive it.",
+      "topic": "Networking and the Internet"
+    },
+    {
+      "q": "How many bits are there in an IPv4 address?",
+      "options": ["16", "32", "64", "128"],
+      "answer": 1,
+      "explanation": "IPv4 addresses are 32 bits (four 8-bit octets). IPv6 addresses are 128 bits.",
+      "topic": "Networking and the Internet"
+    },
+    {
+      "q": "In MS Excel, the cell in the third column and fifth row is referred to as:",
+      "options": ["5C", "C5", "E3", "3E"],
+      "answer": 1,
+      "explanation": "A cell address is the column letter followed by the row number. The third column is C, so the cell is C5.",
+      "topic": "MS Office: Word, Excel and PowerPoint"
+    },
+    {
+      "q": "Which shortcut key is used to undo the last action?",
+      "options": ["Ctrl + Y", "Ctrl + U", "Ctrl + Z", "Ctrl + X"],
+      "answer": 2,
+      "explanation": "Ctrl + Z is undo. Ctrl + Y is redo, Ctrl + U underlines and Ctrl + X cuts.",
+      "topic": "Keyboard Shortcuts"
+    },
+    {
+      "q": "In a database table, the field that uniquely identifies each record is called the:",
+      "options": ["Foreign key", "Primary key", "Attribute", "Tuple"],
+      "answer": 1,
+      "explanation": "A primary key is unique and not null for every record. A foreign key links to the primary key of another table.",
+      "topic": "Database Management Basics"
+    },
+    {
+      "q": "Sending fraudulent emails that appear to come from a bank in order to steal passwords or card details is called:",
+      "options": ["Phishing", "Spamming", "Hacking", "Debugging"],
+      "answer": 0,
+      "explanation": "Phishing tricks users into revealing confidential information through fake emails or websites.",
+      "topic": "Cyber Security"
+    }
+  ]
+}

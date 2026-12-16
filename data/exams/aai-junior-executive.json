@@ -1,0 +1,174 @@
+{
+  "slug": "aai-junior-executive",
+  "number": 92,
+  "name": "AAI Junior Executive",
+  "fullName": "Airports Authority of India Junior Executive (Air Traffic Control and Engineering disciplines) Recruitment",
+  "category": "railways-psu-research",
+  "conductingBody": "Airports Authority of India (AAI)",
+  "officialSite": "https://www.aai.aero/",
+  "overview": "AAI recruits Junior Executives (E-1 level) for Air Traffic Control through its own computer-based test, followed by voice, psychoactive-substance and psychological tests. Junior Executives in engineering disciplines (civil, electrical, electronics, IT and others) have in recent years been recruited mainly on the basis of GATE scores under separate advertisements. The latest ATC advertisement seen is No. 02/2025/CHQ.",
+  "frequency": "Not fixed; ATC advertisements were issued in 2020, 2022, 2023 and 2025.",
+  "mode": "Computer-based test in English and Hindi (ATC); GATE score-based shortlisting for most engineering disciplines",
+  "eligibility": {
+    "education": "JE (ATC): three-year full-time B.Sc. with Physics and Mathematics, or a full-time engineering degree in any discipline with Physics and Mathematics as subjects in at least one semester; plus a minimum standard of spoken and written English (English as a subject at 10+2 or equivalent). Engineering JEs: B.E./B.Tech. in the relevant discipline with a valid GATE score as specified in the advertisement.",
+    "age": "Maximum 27 years on the cut-off date in the advertisement; relaxation of 3 years for OBC-NCL, 5 years for SC/ST, 10 years for PwBD and as per rules for AAI employees and ex-servicemen.",
+    "other": "ATC candidates must meet medical, voice and psychological assessment standards for air traffic controllers."
+  },
+  "stages": [
+    "Computer-based test",
+    "Application / document verification",
+    "Voice test",
+    "Psychoactive substances test",
+    "Psychological assessment test",
+    "Medical examination and background verification"
+  ],
+  "pattern": [
+    {
+      "name": "JE (ATC) CBT: Part A",
+      "sections": "English Language, General Intelligence and Reasoning, General Aptitude / Numerical Ability, General Knowledge and Awareness",
+      "questions": "60",
+      "marks": "60",
+      "duration": "Combined 2 hours for both parts",
+      "negativeMarking": "None according to AAI syllabus documents for earlier cycles; confirm in the current advertisement"
+    },
+    {
+      "name": "JE (ATC) CBT: Part B",
+      "sections": "Physics and Mathematics of 10+2 / graduation-entry level",
+      "questions": "60",
+      "marks": "60",
+      "duration": "Combined 2 hours for both parts",
+      "negativeMarking": "As for Part A"
+    },
+    {
+      "name": "Engineering disciplines",
+      "sections": "Shortlisting on GATE score in the relevant paper in recent advertisements; where AAI holds its own CBT, Part A is general (as above) and Part B covers the professional subject. Varies by notification."
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "English Language",
+      "subject": "english",
+      "topics": [
+        "Comprehension",
+        "Vocabulary: synonyms, antonyms, idioms and phrases",
+        "Grammar: error spotting, sentence improvement, fill in the blanks"
+      ]
+    },
+    {
+      "section": "General Intelligence and Reasoning",
+      "subject": "reasoning",
+      "topics": [
+        "Series, analogies, classification",
+        "Coding-decoding, blood relations, directions",
+        "Syllogism, seating arrangement, puzzles"
+      ]
+    },
+    {
+      "section": "General Aptitude / Numerical Ability",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Number system, percentages, ratio and proportion",
+        "Time and work, time and distance",
+        "Simple and compound interest, profit and loss",
+        "Data interpretation"
+      ]
+    },
+    {
+      "section": "General Knowledge and Awareness",
+      "subject": "general-awareness",
+      "topics": [
+        "Current affairs",
+        "History, geography, polity and economy of India",
+        "Basic aviation and airport awareness"
+      ]
+    },
+    {
+      "section": "Physics (Part B)",
+      "subject": "physics",
+      "topics": [
+        "Mechanics, properties of matter",
+        "Heat and thermodynamics",
+        "Electrostatics, current electricity, magnetism and electromagnetic induction",
+        "Optics and waves",
+        "Modern physics and semiconductor basics"
+      ]
+    },
+    {
+      "section": "Mathematics (Part B)",
+      "subject": "mathematics",
+      "topics": [
+        "Algebra, matrices and determinants",
+        "Trigonometry and coordinate geometry",
+        "Differential and integral calculus, differential equations",
+        "Vectors and three-dimensional geometry",
+        "Probability and statistics"
+      ]
+    }
+  ],
+  "subjects": [
+    "physics",
+    "mathematics",
+    "english",
+    "reasoning",
+    "quantitative-aptitude",
+    "general-awareness",
+    "electronics-engineering",
+    "civil-engineering",
+    "electrical-engineering"
+  ],
+  "resources": [
+    {
+      "title": "AAI recruitment: syllabus notice for JE (ATC), Advt. 02/2025/CHQ",
+      "url": "https://www.aai.aero/en/recruitment/syllabus/580603",
+      "source": "Airports Authority of India",
+      "type": "official"
+    },
+    {
+      "title": "Syllabus and weightage for JE (ATC) computer-based test, Advt. 02/2025/CHQ",
+      "url": "https://www.aai.aero/sites/default/files/examdashboard-syllabus/Syllabus%20JE(ATC)%2002-2025-CHQ.pdf",
+      "source": "Airports Authority of India",
+      "type": "syllabus",
+      "note": "Official topic list for Part A and Part B with weightage."
+    },
+    {
+      "title": "Syllabus and weightage for JE (ATC), Advt. 05/2023",
+      "url": "https://www.aai.aero/sites/default/files/examdashboard-syllabus/Syllabus%20JE(ATC)%2005-2023.pdf",
+      "source": "Airports Authority of India",
+      "type": "syllabus",
+      "note": "Earlier cycle, same Part A / Part B structure."
+    },
+    {
+      "title": "AAI ATC exam overview and selection process (free page)",
+      "url": "https://www.pw.live/ssc/exams/aai-atc-selection-process",
+      "source": "Physics Wallah",
+      "type": "website",
+      "note": "Explains the voice, psychoactive-substance and psychological tests."
+    },
+    {
+      "title": "GATE 2027 official downloads: past GATE papers with keys",
+      "url": "https://gate2027.iitm.ac.in/download",
+      "source": "IIT Madras (GATE 2027)",
+      "type": "previous-papers",
+      "note": "For the GATE-based engineering JE posts."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [
+    {
+      "name": "r/ssc",
+      "url": "https://www.reddit.com/r/ssc/",
+      "platform": "Reddit",
+      "note": "Large SSC community where railway exam questions are also discussed; the maths, reasoning and GK advice carries over."
+    }
+  ],
+  "tips": [
+    "Part B (physics and mathematics) is half the paper and separates candidates; revise NCERT Class 11 and 12 physics and mathematics fully, including formula-based numericals.",
+    "Part A is of bank/SSC level. If you already prepare for those exams, a few sectional tests are enough; otherwise spend time on English and reasoning, which are quick to improve.",
+    "With 120 questions in 120 minutes, time per question is the constraint. Practise full-length papers and attempt Part A quickly to leave time for numericals.",
+    "The later stages eliminate people: the voice test checks clear spoken English and the psychological assessment has timed cognitive tasks. Read the official stage description and practise speaking and basic memory/attention tasks.",
+    "Any prescribed or recreational psychoactive substance can cause rejection at the screening stage; read the list in the advertisement well in advance.",
+    "For engineering JE posts, your GATE score in the notified year is what counts, so prepare for GATE rather than waiting for an AAI test."
+  ],
+  "lastVerified": "2026-12-16"
+}

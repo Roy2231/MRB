@@ -1,0 +1,149 @@
+{
+  "slug": "territorial-army",
+  "number": 62,
+  "name": "Territorial Army Officer Exam",
+  "fullName": "Territorial Army Officers' Entry (Civilian Candidates) - Preliminary Interview Board Written Examination",
+  "category": "defence",
+  "conductingBody": "Territorial Army Directorate, Indian Army",
+  "officialSite": "https://indianarmy.nic.in/career/careers-site-main/join-the-territorial-army",
+  "overview": "The Territorial Army commissions gainfully employed civilians as part-time officers who serve for a period each year while keeping their main occupation. Civilian candidates take a written test, then a Preliminary Interview Board, the SSB and a medical board before being commissioned as Lieutenants.",
+  "frequency": "Usually once a year. The 2026 notification was reported in April-May 2026 with the written test in July 2026.",
+  "mode": "Objective-type written test. The 2026 cycle was reported as a computer-based test; earlier cycles were on OMR sheets.",
+  "eligibility": {
+    "education": "Graduate from a recognised university.",
+    "age": "18 to 42 years on the date given in the notification.",
+    "other": "Indian citizens who are gainfully employed (salaried or self-employed) and medically fit. Serving members of the regular forces, police and paramilitary forces are generally not eligible. Ex-service officers and departmental candidates follow separate routes."
+  },
+  "stages": [
+    "Written examination (two papers)",
+    "Preliminary Interview Board (PIB) at a Territorial Army Group Headquarters",
+    "Services Selection Board (SSB) interview",
+    "Medical board, followed by police verification",
+    "Commission as Lieutenant in the Territorial Army"
+  ],
+  "pattern": [
+    {
+      "name": "Paper I: Reasoning and Elementary Mathematics",
+      "sections": "Part 1 Reasoning, Part 2 Elementary Mathematics",
+      "questions": "100 (50 in each part), as per earlier notifications",
+      "marks": "100",
+      "duration": "2 hours",
+      "negativeMarking": "Yes, wrong answers are penalised. The size of the penalty is given differently by different sources, so check the notification."
+    },
+    {
+      "name": "Paper II: General Knowledge and English",
+      "sections": "Part 1 General Knowledge, Part 2 English",
+      "questions": "100 (50 in each part), as per earlier notifications",
+      "marks": "100",
+      "duration": "2 hours",
+      "negativeMarking": "Yes, wrong answers are penalised. The size of the penalty is given differently by different sources, so check the notification."
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Reasoning",
+      "subject": "reasoning",
+      "topics": [
+        "Number, letter and figure series",
+        "Analogy, classification and coding-decoding",
+        "Direction, blood relations and ranking",
+        "Logical deduction and non-verbal reasoning"
+      ]
+    },
+    {
+      "section": "Elementary Mathematics",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Arithmetic: number system, percentages, ratio, time and work, time and distance, interest",
+        "Algebra: basic operations, linear and quadratic equations",
+        "Trigonometry: ratios, identities, heights and distances",
+        "Geometry and mensuration",
+        "Statistics: graphs, mean, median and mode"
+      ]
+    },
+    {
+      "section": "General Knowledge",
+      "subject": "general-awareness",
+      "topics": [
+        "Current events",
+        "History of India and geography",
+        "Indian polity and economy",
+        "Everyday science",
+        "Defence awareness, sports and awards"
+      ]
+    },
+    {
+      "section": "English",
+      "subject": "english",
+      "topics": [
+        "Comprehension",
+        "Spotting errors and sentence improvement",
+        "Synonyms, antonyms, idioms",
+        "Fill in the blanks and sentence arrangement"
+      ]
+    }
+  ],
+  "subjects": [
+    "reasoning",
+    "quantitative-aptitude",
+    "general-awareness",
+    "english",
+    "indian-history",
+    "geography",
+    "indian-polity"
+  ],
+  "resources": [
+    {
+      "title": "Join the Territorial Army: official page",
+      "url": "https://indianarmy.nic.in/career/careers-site-main/join-the-territorial-army",
+      "source": "Indian Army",
+      "type": "official",
+      "note": "Eligibility, selection procedure and links to the syllabus and past papers of the written exam. Applications are made on the Territorial Army recruitment portal named in the advertisement."
+    },
+    {
+      "title": "UPSC CDS previous year question papers",
+      "url": "https://www.upsc.gov.in/examinations/previous-question-papers?field_exam_name_value=Combined+Defence+Services+Examination",
+      "source": "UPSC",
+      "type": "previous-papers",
+      "note": "Not the TA paper, but CDS English, GK and Elementary Mathematics papers are of similar level and useful for practice."
+    },
+    {
+      "title": "NCERT Mathematics, Class IX (PDF)",
+      "url": "https://ncert.nic.in/textbook.php?iemh1=11-12",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Class IX-X mathematics covers most of the elementary maths asked; other classes are on the same selector."
+    },
+    {
+      "title": "NCERT textbooks (PDF), Classes I-XII",
+      "url": "https://ncert.nic.in/textbook.php?keph1=0-7",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free chapter-wise PDFs of every NCERT textbook; choose class and subject from the drop-downs."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [
+    {
+      "name": "r/CDSTards",
+      "url": "https://www.reddit.com/r/CDSTards/",
+      "platform": "Reddit",
+      "note": "CDS-focused subreddit; strategy posts and resource threads for English, GK and maths."
+    },
+    {
+      "name": "r/NDATards",
+      "url": "https://www.reddit.com/r/NDATards/",
+      "platform": "Reddit",
+      "note": "Active subreddit of NDA, CDS and AFCAT aspirants; frequent threads on free YouTube channels, books and SSB."
+    }
+  ],
+  "tips": [
+    "The syllabus is close to CDS: aspirants generally prepare from CDS material and previous CDS and TA papers.",
+    "Qualifying marks have applied to each part separately as well as overall in earlier notifications, so keep all four parts balanced instead of relying on one strong area.",
+    "As a working candidate, fix a short daily slot: one reasoning or maths set and one English or GK set, with a full mock at the weekend.",
+    "Vacancies are very few, so the PIB and SSB matter as much as the written test. Be ready to explain your job, why you want part-time service and how you will manage both.",
+    "Keep employment proof, income documents and a no-objection certificate from your employer ready; they are checked during selection."
+  ],
+  "lastVerified": "2026-12-16"
+}

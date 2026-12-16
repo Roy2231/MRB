@@ -1,0 +1,182 @@
+{
+  "slug": "afcat",
+  "number": 59,
+  "name": "AFCAT",
+  "fullName": "Air Force Common Admission Test",
+  "category": "defence",
+  "conductingBody": "Indian Air Force",
+  "officialSite": "https://afcat.edcil.co.in/",
+  "overview": "AFCAT is the Indian Air Force's entrance test for commissioned officers in the Flying Branch and the Ground Duty (Technical and Non-Technical) branches. Candidates who clear the online test are called to an Air Force Selection Board (AFSB); the same notification also covers NCC Special Entry.",
+  "frequency": "Twice a year (AFCAT 01 and 02). The AFCAT 01/2027 notification opened applications in November 2026 and lists the online exam for 31 January 2027.",
+  "mode": "Online, computer-based test",
+  "eligibility": {
+    "education": "Flying Branch: graduation with at least 60% (or BE/BTech with 60%) and Physics and Mathematics at 10+2 level. Ground Duty (Technical): engineering degree in the specified disciplines. Ground Duty (Non-Technical): graduation with 60%, with branch-specific requirements (for example commerce for Accounts). Exact percentages and subjects are in the notification.",
+    "age": "Flying Branch: 20-24 years (relaxable to 26 for holders of a valid Commercial Pilot Licence). Ground Duty branches: 20-26 years. The reference date is fixed in each notification.",
+    "other": "Candidates below 25 years must be unmarried at the start of the course. Flying Branch candidates must clear the Computerised Pilot Selection System (CPSS), which can be attempted only once."
+  },
+  "stages": [
+    "AFCAT online test (100 questions, 300 marks)",
+    "AFSB testing: Stage I (Officer Intelligence Rating test, Picture Perception and Discussion Test), Stage II (psychological tests, group tests, interview)",
+    "Computerised Pilot Selection System (CPSS) for Flying Branch candidates",
+    "Medical examination",
+    "All-India merit list"
+  ],
+  "pattern": [
+    {
+      "name": "AFCAT",
+      "sections": "General Awareness, Verbal Ability in English, Numerical Ability, Reasoning and Military Aptitude Test (section-wise question counts are not fixed)",
+      "questions": "100",
+      "marks": "300",
+      "duration": "2 hours",
+      "negativeMarking": "Yes. +3 for a correct answer, -1 for a wrong answer."
+    },
+    {
+      "name": "Engineering Knowledge Test (EKT), where the notification prescribes it for Ground Duty (Technical)",
+      "sections": "Mechanical, Computer Science, or Electrical and Electronics, plus engineering fundamentals",
+      "questions": "50",
+      "marks": "150",
+      "duration": "45 minutes",
+      "negativeMarking": "Yes. +3 for a correct answer, -1 for a wrong answer."
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "General Awareness",
+      "subject": "general-awareness",
+      "topics": [
+        "History",
+        "Geography",
+        "Polity and civics",
+        "Economy",
+        "Basic science and science and technology",
+        "Environment",
+        "Sports, art and culture, personalities",
+        "Defence and current affairs",
+        "National and international organisations"
+      ]
+    },
+    {
+      "section": "Verbal Ability in English",
+      "subject": "english",
+      "topics": [
+        "Comprehension",
+        "Error detection and sentence completion",
+        "Synonyms and antonyms",
+        "Cloze test and sentence rearrangement",
+        "Idioms and phrases, one-word substitution, analogy"
+      ]
+    },
+    {
+      "section": "Numerical Ability",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Decimal fractions, simplification, number system and number series",
+        "Average, percentage, ratio and proportion",
+        "Profit and loss, simple and compound interest",
+        "Time and work, time and distance (trains, boats and streams)",
+        "Area and perimeter",
+        "Probability, mixtures and alligation, clocks"
+      ]
+    },
+    {
+      "section": "Reasoning and Military Aptitude Test",
+      "subject": "reasoning",
+      "topics": [
+        "Verbal reasoning: analogy, classification, series, coding",
+        "Spatial ability: embedded figures, missing figures, rotated blocks, hidden figures",
+        "Dot situation and figure-pattern questions"
+      ]
+    }
+  ],
+  "subjects": [
+    "general-awareness",
+    "english",
+    "quantitative-aptitude",
+    "reasoning",
+    "general-science",
+    "indian-history",
+    "geography"
+  ],
+  "resources": [
+    {
+      "title": "AFCAT official website",
+      "url": "https://afcat.edcil.co.in/",
+      "source": "Indian Air Force",
+      "type": "official",
+      "note": "Applications, admit cards, results and a free online practice test."
+    },
+    {
+      "title": "AFCAT 01/2027 notification (PDF)",
+      "url": "https://afcat.edcil.co.in/assets/images/news/Notification%20for%20AFCAT%2001%20of%202027%20Final.pdf",
+      "source": "Indian Air Force",
+      "type": "official",
+      "note": "Branch-wise eligibility, vacancies and selection procedure."
+    },
+    {
+      "title": "AFCAT and EKT scheme of syllabus (PDF)",
+      "url": "https://afcat.edcil.co.in/assets/images/guidelines/download/afcatsektsyllabus.pdf",
+      "source": "Indian Air Force",
+      "type": "syllabus",
+      "note": "Official marking scheme and topic list."
+    },
+    {
+      "title": "AFCAT model question papers with answer keys",
+      "url": "https://afcat.edcil.co.in/modelQuestionPaper.html",
+      "source": "Indian Air Force",
+      "type": "previous-papers",
+      "note": "The IAF does not release actual papers; these official model papers show the format."
+    },
+    {
+      "title": "AFCAT candidate guidelines",
+      "url": "https://afcat.edcil.co.in/guidelines.html",
+      "source": "Indian Air Force",
+      "type": "official",
+      "note": "Exam-day rules, AFSB procedure and medical standards."
+    },
+    {
+      "title": "Career in the Indian Air Force",
+      "url": "https://indianairforce.nic.in/career-in-iaf/",
+      "source": "Indian Air Force",
+      "type": "website",
+      "note": "Overview of officer entries and branches."
+    },
+    {
+      "title": "NCERT textbooks (PDF), Classes I-XII",
+      "url": "https://ncert.nic.in/textbook.php?keph1=0-7",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free chapter-wise PDFs of every NCERT textbook; choose class and subject from the drop-downs."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [
+    {
+      "name": "r/AFCATprep",
+      "url": "https://www.reddit.com/r/AFCATprep/",
+      "platform": "Reddit",
+      "note": "AFCAT aspirants discussing channels, books, test series and AFSB."
+    },
+    {
+      "name": "r/CDSTards",
+      "url": "https://www.reddit.com/r/CDSTards/",
+      "platform": "Reddit",
+      "note": "CDS-focused subreddit; strategy posts and resource threads for English, GK and maths."
+    },
+    {
+      "name": "r/NDATards",
+      "url": "https://www.reddit.com/r/NDATards/",
+      "platform": "Reddit",
+      "note": "Active subreddit of NDA, CDS and AFCAT aspirants; frequent threads on free YouTube channels, books and SSB."
+    }
+  ],
+  "tips": [
+    "Actual AFCAT papers are not published, so use the official model papers and the free practice test on the AFCAT site, then memory-based papers from recent shifts.",
+    "Reasoning and the military aptitude (spatial) questions are quick marks once the question types are familiar; practise them daily, as aspirants on r/AFCATprep advise.",
+    "Numerical ability is limited to a few arithmetic chapters; master those fully rather than studying a wide maths syllabus.",
+    "General awareness is the least predictable section: cover static GK basics, defence topics (exercises, aircraft, ranks) and recent current affairs.",
+    "Each wrong answer costs one mark against three for a right one. Attempt only what you can narrow down, and take full-length timed mocks in the computer-based format.",
+    "Cut-offs vary from cycle to cycle, so aim well above the previous cut-off and prepare for the AFSB alongside."
+  ],
+  "lastVerified": "2026-12-16"
+}

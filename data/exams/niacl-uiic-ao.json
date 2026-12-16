@@ -1,0 +1,315 @@
+{
+  "slug": "niacl-uiic-ao",
+  "number": 82,
+  "name": "NIACL AO / UIIC AO",
+  "fullName": "New India Assurance Administrative Officer (Scale I) and United India Insurance Administrative Officer (Scale I) Recruitment",
+  "category": "banking-insurance",
+  "conductingBody": "The New India Assurance Company Ltd (NIACL) and United India Insurance Company Ltd (UIIC), each for its own recruitment",
+  "officialSite": "https://www.newindia.co.in/",
+  "overview": "NIACL and UIIC are public sector general insurance companies that separately recruit Administrative Officers (Scale I) in Generalist and Specialist streams such as legal, finance, IT, engineering, medical and risk management. The exams are close to bank PO level, with an added descriptive English paper and, for specialists, a test of professional knowledge. Selected officers serve a probation and can be posted anywhere in India.",
+  "frequency": "Irregular; each company issues its own notification when vacancies arise, in most years but not on a fixed calendar. Check the recruitment sections of both company websites.",
+  "mode": "Online (computer-based) objective and descriptive tests; interview in person.",
+  "eligibility": {
+    "education": "Generalist: graduation or post-graduation in any discipline with at least 60% marks (55% for SC/ST/PwBD) as per recent notifications. Specialist: the relevant degree or professional qualification (for example law, CA/MBA Finance, engineering, MBBS) with the same minimum marks. Confirm in the current notification.",
+    "age": "21 to 30 years on the cut-off date in the notification, with relaxation for SC/ST, OBC, PwBD and other categories as per rules.",
+    "other": "Selected candidates usually sign a service bond for a minimum period. NIACL and UIIC patterns differ, so read each notification separately."
+  },
+  "stages": [
+    "NIACL AO: Phase I Preliminary Examination (qualifying)",
+    "NIACL AO: Phase II Main Examination (objective test plus descriptive English paper)",
+    "NIACL AO: Phase III Interview",
+    "UIIC AO: Online examination followed by interview (stages and section split vary by notification)"
+  ],
+  "pattern": [
+    {
+      "name": "NIACL AO Phase I: Preliminary Examination",
+      "sections": "English Language (30 questions, 30 marks), Reasoning Ability (35, 35), Quantitative Aptitude (35, 35); 20 minutes per section. As per recent notifications.",
+      "questions": "100",
+      "marks": "100",
+      "duration": "1 hour",
+      "negativeMarking": "1/4 of the marks for the question deducted for each wrong answer"
+    },
+    {
+      "name": "NIACL AO Phase II: Main Examination (Generalist)",
+      "sections": "Objective: Reasoning (50 questions, 50 marks), English Language (50, 50), General Awareness (50, 50), Quantitative Aptitude (50, 50). Specialists also take a test of technical and professional knowledge in their discipline. As per recent notifications.",
+      "questions": "200",
+      "marks": "200",
+      "duration": "2 hours 30 minutes",
+      "negativeMarking": "1/4 of the marks for the question deducted for each wrong answer"
+    },
+    {
+      "name": "NIACL AO Phase II: Descriptive Test",
+      "sections": "English: letter writing (10 marks) and essay (20 marks), typed online. Qualifying in nature; marks are not added to the merit. As per recent notifications.",
+      "questions": "2",
+      "marks": "30",
+      "duration": "30 minutes",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "UIIC AO: Online Examination",
+      "sections": "Objective test of Reasoning, English Language, General Awareness and Quantitative Aptitude for Generalists, with professional knowledge for Specialists. Number of questions, marks and duration vary by notification.",
+      "negativeMarking": "1/4 of the marks for the question in recent notifications; confirm in the current one"
+    },
+    {
+      "name": "Interview",
+      "sections": "Final selection combines the online examination (mains) and interview marks in the ratio given in each notification (75:25 in recent NIACL cycles)."
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Reasoning",
+      "subject": "reasoning",
+      "topics": [
+        "Puzzles: floor, box, day/month/year, category based",
+        "Seating arrangement: linear, circular, square, uncertain number",
+        "Syllogism",
+        "Inequality (direct and coded)",
+        "Coding-decoding",
+        "Blood relations",
+        "Direction and distance",
+        "Order and ranking",
+        "Alphanumeric and symbol series",
+        "Input-output (mains)",
+        "Data sufficiency",
+        "Logical reasoning: statement and assumption, inference, course of action, cause and effect (mains)"
+      ]
+    },
+    {
+      "section": "Quantitative Aptitude",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Simplification and approximation",
+        "Number series (missing and wrong term)",
+        "Quadratic equations and quantity comparison",
+        "Percentage, ratio and proportion, average",
+        "Profit and loss, simple and compound interest",
+        "Time and work, pipes and cisterns",
+        "Time, speed and distance, boats and streams",
+        "Mixture and alligation, ages, partnership",
+        "Mensuration, permutation, combination and probability",
+        "Data interpretation: table, bar, line, pie, caselet"
+      ]
+    },
+    {
+      "section": "English Language",
+      "subject": "english",
+      "topics": [
+        "Reading comprehension",
+        "Cloze test",
+        "Error detection and sentence improvement",
+        "Para jumbles and sentence rearrangement",
+        "Fill in the blanks (single and double)",
+        "Word swap, word usage and phrase replacement",
+        "Vocabulary: synonyms, antonyms, idioms and phrases",
+        "Sentence connectors and starters (mains)"
+      ]
+    },
+    {
+      "section": "General Awareness",
+      "subject": "general-awareness",
+      "topics": [
+        "Current affairs of the last six months: national, international, appointments, awards, sports",
+        "Banking and financial awareness: RBI functions, monetary policy, types of banks and accounts, NPAs, Basel norms",
+        "Financial inclusion and government schemes",
+        "Union Budget and Economic Survey",
+        "RBI circulars and banking news",
+        "Static GK: headquarters, important days, national parks, currencies and capitals",
+        "Insurance sector news, IRDAI and general insurance basics"
+      ]
+    },
+    {
+      "section": "Insurance Awareness (asked within General Awareness and in the interview)",
+      "subject": "banking-awareness",
+      "topics": [
+        "History and structure of insurance in India: LIC, GIC and the public sector general insurers",
+        "Principles of insurance: utmost good faith, insurable interest, indemnity, subrogation, contribution, proximate cause",
+        "Types of life and general insurance products",
+        "IRDAI: role, regulations and recent circulars",
+        "Insurance terms: premium, sum assured, surrender value, reinsurance, bancassurance",
+        "Government insurance and pension schemes: PMJJBY, PMSBY, PMFBY, APY",
+        "Financial markets: money market, capital market, SEBI and RBI basics",
+        "Current affairs of the insurance and financial sector"
+      ]
+    },
+    {
+      "section": "Descriptive English",
+      "subject": "english",
+      "topics": [
+        "Letter writing",
+        "Essay writing"
+      ]
+    }
+  ],
+  "subjects": [
+    "reasoning",
+    "quantitative-aptitude",
+    "english",
+    "general-awareness",
+    "banking-awareness",
+    "indian-economy"
+  ],
+  "resources": [
+    {
+      "title": "The New India Assurance Co. Ltd website (see Recruitment)",
+      "url": "https://www.newindia.co.in/",
+      "source": "NIACL",
+      "type": "official",
+      "note": "NIACL AO notifications, call letters and results."
+    },
+    {
+      "title": "United India Insurance Co. Ltd website (see Recruitment)",
+      "url": "https://uiic.co.in/",
+      "source": "UIIC",
+      "type": "official",
+      "note": "UIIC AO notifications, call letters and results."
+    },
+    {
+      "title": "Reserve Bank of India: notifications, press releases and publications",
+      "url": "https://www.rbi.org.in/",
+      "source": "RBI",
+      "type": "official",
+      "note": "Primary source for banking awareness: policy rates, circulars, master directions and reports."
+    },
+    {
+      "title": "Union Budget and Economic Survey",
+      "url": "https://www.indiabudget.gov.in/",
+      "source": "Ministry of Finance",
+      "type": "pdf",
+      "note": "Budget speech, Budget at a Glance and Economic Survey; questions on these appear in mains general awareness."
+    },
+    {
+      "title": "Press Information Bureau",
+      "url": "https://www.pib.gov.in/",
+      "source": "Government of India",
+      "type": "website",
+      "note": "Official press releases on government schemes, appointments and economy news for current affairs."
+    }
+  ],
+  "channels": [
+    {
+      "name": "Career Definer (Kaushik Mohanty)",
+      "url": "https://www.youtube.com/@CareerDefiner",
+      "language": "Hinglish",
+      "why": "Quant from basics to mains level; the arithmetic playlist is the one Reddit aspirants recommend most often."
+    },
+    {
+      "name": "Banking Chronicle (Ankush Lamba)",
+      "url": "https://www.youtube.com/@BANKINGCHRONICLE20",
+      "language": "Hinglish",
+      "why": "Reasoning, especially puzzles and seating arrangement practice at prelims and mains level."
+    },
+    {
+      "name": "Nimisha Bansal",
+      "url": "https://www.youtube.com/@NIMISHABANSAL",
+      "language": "Hinglish",
+      "why": "English for bank exams: grammar rules, reading comprehension, error detection and vocabulary."
+    },
+    {
+      "name": "Adda247 Reasoning (Saurav Singh)",
+      "url": "https://www.youtube.com/@Adda247Reasoning",
+      "language": "Hinglish",
+      "why": "Concept-first reasoning classes ('Zero to Hero' and 'Back to Basics') suited to beginners."
+    },
+    {
+      "name": "Guidely - Bank & Insurance",
+      "url": "https://www.youtube.com/c/guidelybankinsurance",
+      "language": "Bilingual",
+      "why": "Formerly IBPSGuide; mains-level quant and reasoning, descriptive writing and live mock discussions."
+    },
+    {
+      "name": "Adda247 Bank Exams",
+      "url": "https://www.youtube.com/channel/UC1L2JoMpcY6MRLhFd3gg5Xg",
+      "language": "Hinglish",
+      "why": "Daily live classes in all four sections, exam analyses and computer awareness series."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "Complete Arithmetic Playlist",
+      "channel": "Career Definer (Kaushik Mohanty)",
+      "channelUrl": "https://www.youtube.com/@CareerDefiner",
+      "playlistId": "PLAr0hfIonl-E4U1e8cDXOk_WyjoYoeslr",
+      "language": "Hinglish",
+      "subject": "quantitative-aptitude",
+      "note": "Chapter-wise arithmetic from the foundation up; a good first playlist for quant."
+    },
+    {
+      "title": "Complete Quant For Bank Exams",
+      "channel": "Career Definer (Kaushik Mohanty)",
+      "channelUrl": "https://www.youtube.com/@CareerDefiner",
+      "playlistId": "PLAr0hfIonl-GxRd26o0YHhOb6czgvNN9M",
+      "language": "Hinglish",
+      "subject": "quantitative-aptitude",
+      "note": "Basic-to-advanced quant for all major bank exams, including DI and number series."
+    },
+    {
+      "title": "Back to Basics (Reasoning)",
+      "channel": "Adda247 Bank Exams",
+      "channelUrl": "https://www.youtube.com/channel/UC1L2JoMpcY6MRLhFd3gg5Xg",
+      "playlistId": "PL4t_secZTPn4zWkKd3SFMB3BmwDkdxlU3",
+      "language": "Hinglish",
+      "subject": "reasoning",
+      "note": "Saurav Singh's beginner series: syllogism, inequality, coding and puzzles from first principles."
+    },
+    {
+      "title": "Reasoning",
+      "channel": "Adda247 Bank Exams",
+      "channelUrl": "https://www.youtube.com/channel/UC1L2JoMpcY6MRLhFd3gg5Xg",
+      "playlistId": "PL4t_secZTPn59VVBODG4IuLzLZ21IRwCZ",
+      "language": "Hinglish",
+      "subject": "reasoning",
+      "note": "Adda247's running reasoning playlist for bank exams; pick topics you are weak in."
+    },
+    {
+      "title": "Perfection Batch by Nimisha Ma'am",
+      "channel": "Nimisha Bansal",
+      "channelUrl": "https://www.youtube.com/@NIMISHABANSAL",
+      "playlistId": "PLQnVQWG46dr0nMn4z_VV5arO6Acvb4O5M",
+      "language": "Hinglish",
+      "subject": "english",
+      "note": "English concept and practice classes for bank exams."
+    },
+    {
+      "title": "Descriptive Writing for SBI PO Mains 2024",
+      "channel": "Guidely - Bank & Insurance",
+      "channelUrl": "https://www.youtube.com/c/guidelybankinsurance",
+      "playlistId": "PLEUMmAu7SqS-ms3PcpRGSuVJGXbnqgsCH",
+      "language": "Bilingual",
+      "subject": "english",
+      "note": "Essay and letter writing format, structure and sample answers for the descriptive paper."
+    },
+    {
+      "title": "Banking Awareness lectures by Kapil Kathpal",
+      "channel": "Studyniti - Study with Smriti",
+      "channelUrl": "https://www.youtube.com/channel/UCx2bCaJoAeRb43M24DYvGfg",
+      "playlistId": "PLmz9BtTzmQg3D6S8J7GRGlKLAr19spo-J",
+      "language": "Hinglish",
+      "subject": "banking-awareness",
+      "videoCount": 14,
+      "note": "Static banking awareness: RBI, monetary policy, types of accounts and banking terms."
+    }
+  ],
+  "communities": [
+    {
+      "name": "r/bankingexam",
+      "url": "https://www.reddit.com/r/bankingexam/",
+      "platform": "Reddit",
+      "note": "The main subreddit for SBI, IBPS, RRB, RBI and insurance exam aspirants: strategy threads, teacher recommendations and interview experiences."
+    },
+    {
+      "name": "r/beginnertobankerbatch",
+      "url": "https://www.reddit.com/r/beginnertobankerbatch/",
+      "platform": "Reddit",
+      "note": "Smaller subreddit where beginners ask how to start clerk and PO preparation."
+    }
+  ],
+  "tips": [
+    "The aptitude sections match bank PO exams, so the usual r/bankingexam recommendations apply: Kaushik Mohanty for quant, Ankush Lamba or Saurav Singh for reasoning, Nimisha Bansal for English, one teacher per subject.",
+    "English carries far more weight here than in bank mains (50 of 200 marks in NIACL mains plus a descriptive paper). Daily reading and regular grammar practice pay off.",
+    "Add insurance awareness to your bank-exam general awareness: principles of insurance, IRDAI, the four public sector general insurers, and recent insurance news. It is also asked in the interview.",
+    "Practise typing a letter and an essay in 30 minutes. The descriptive paper is qualifying, but failing it removes you from the list regardless of your objective score.",
+    "Rely on mocks and their analysis rather than more videos; candidates who cleared bank mains on Reddit credit full-length mocks for time management and accuracy.",
+    "Read each company's notification on its own: NIACL holds a prelims and mains, while UIIC's stages and section split have differed between cycles."
+  ],
+  "lastVerified": "2026-12-16"
+}

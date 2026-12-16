@@ -1,0 +1,258 @@
+{
+  "slug": "mathematics",
+  "name": "Mathematics",
+  "description": "Class 11-12 level mathematics as tested in NDA, the technical entry schemes, Agniveer (technical) and Coast Guard papers: algebra, trigonometry, coordinate geometry, calculus, vectors, statistics and probability. Speed matters, so learn standard results and practise previous papers against the clock.",
+  "topics": [
+    {
+      "name": "Sets, Relations and Functions",
+      "points": [
+        "A set with n elements has 2ⁿ subsets and 2ⁿ − 1 proper subsets. n(A ∪ B) = n(A) + n(B) − n(A ∩ B).",
+        "De Morgan's laws: (A ∪ B)′ = A′ ∩ B′ and (A ∩ B)′ = A′ ∪ B′.",
+        "If n(A) = m and n(B) = n, then A × B has mn elements and the number of relations from A to B is 2^(mn).",
+        "Equivalence relation = reflexive + symmetric + transitive.",
+        "Number of functions from A (m elements) to B (n elements) is nᵐ; number of bijections from an n-element set to itself is n!.",
+        "One-one (injective): different inputs give different outputs. Onto (surjective): range = codomain. Only a bijection has an inverse.",
+        "Domain checks: denominator ≠ 0, quantity under an even root ≥ 0, argument of log > 0.",
+        "Even function: f(−x) = f(x) (cos x, x²). Odd function: f(−x) = −f(x) (sin x, x³)."
+      ]
+    },
+    {
+      "name": "Complex Numbers and Quadratic Equations",
+      "points": [
+        "i² = −1, i³ = −i, i⁴ = 1; powers of i repeat with period 4, so reduce the exponent mod 4.",
+        "For z = a + ib: conjugate z̄ = a − ib, modulus |z| = √(a² + b²), z·z̄ = |z|². |z₁z₂| = |z₁||z₂|.",
+        "Polar form: z = r(cos θ + i sin θ). De Moivre: (cos θ + i sin θ)ⁿ = cos nθ + i sin nθ.",
+        "Cube roots of unity: 1, ω, ω² with 1 + ω + ω² = 0 and ω³ = 1.",
+        "For ax² + bx + c = 0: roots = [−b ± √(b² − 4ac)]/2a; sum of roots = −b/a; product = c/a.",
+        "Discriminant D = b² − 4ac: D > 0 real and distinct roots, D = 0 real and equal, D < 0 complex conjugate pair (for real coefficients).",
+        "Equation with roots α and β: x² − (α + β)x + αβ = 0. Useful: α² + β² = (α + β)² − 2αβ.",
+        "Trap: when multiplying or dividing an inequality by a negative number, reverse the sign."
+      ]
+    },
+    {
+      "name": "Sequences, Series, Logarithms and Binary Numbers",
+      "points": [
+        "AP: nth term aₙ = a + (n − 1)d; sum Sₙ = n/2 [2a + (n − 1)d] = n/2 (first + last).",
+        "GP: aₙ = arⁿ⁻¹; Sₙ = a(rⁿ − 1)/(r − 1) for r ≠ 1; sum to infinity = a/(1 − r) when |r| < 1.",
+        "For two positive numbers AM ≥ GM ≥ HM and GM² = AM × HM.",
+        "Σn = n(n + 1)/2; Σn² = n(n + 1)(2n + 1)/6; Σn³ = [n(n + 1)/2]².",
+        "Logarithms: log(mn) = log m + log n; log(m/n) = log m − log n; log mⁿ = n log m; change of base log_a b = log b / log a; log_a 1 = 0; log_a a = 1.",
+        "Decimal to binary: divide repeatedly by 2 and read remainders from bottom to top. Binary to decimal: add place values 1, 2, 4, 8, ... (e.g. 1011₂ = 8 + 2 + 1 = 11).",
+        "Binary fractions use place values ½, ¼, ⅛, ...: 0.101₂ = 0.5 + 0.125 = 0.625."
+      ]
+    },
+    {
+      "name": "Permutations, Combinations and Binomial Theorem",
+      "points": [
+        "ⁿPᵣ = n!/(n − r)! (order matters); ⁿCᵣ = n!/[r!(n − r)!] (order does not matter). ⁿCᵣ = ⁿCₙ₋ᵣ; 0! = 1.",
+        "Arrangements of n objects with p alike of one kind and q alike of another: n!/(p! q!).",
+        "Circular arrangements of n distinct objects: (n − 1)!; for a necklace or garland (flips identical): (n − 1)!/2.",
+        "ⁿCᵣ + ⁿCᵣ₋₁ = ⁿ⁺¹Cᵣ (Pascal's rule).",
+        "(a + b)ⁿ has n + 1 terms; general term Tᵣ₊₁ = ⁿCᵣ aⁿ⁻ʳ bʳ.",
+        "Sum of binomial coefficients: C₀ + C₁ + ... + Cₙ = 2ⁿ; sum of the even-position coefficients = sum of the odd-position ones = 2ⁿ⁻¹.",
+        "Middle term: if n is even, the (n/2 + 1)th term; if n is odd, there are two middle terms.",
+        "Trap: for the sum of all coefficients of an expansion, put every variable equal to 1."
+      ]
+    },
+    {
+      "name": "Matrices and Determinants",
+      "points": [
+        "Matrix product AB is defined only if columns of A = rows of B; in general AB ≠ BA.",
+        "(AB)ᵀ = BᵀAᵀ and (AB)⁻¹ = B⁻¹A⁻¹. Symmetric: Aᵀ = A; skew-symmetric: Aᵀ = −A (diagonal entries are zero).",
+        "For an n × n matrix: |kA| = kⁿ|A|; |AB| = |A||B|; |Aᵀ| = |A|; |A⁻¹| = 1/|A|.",
+        "A⁻¹ = adj A / |A|, and it exists only if |A| ≠ 0 (non-singular). |adj A| = |A|ⁿ⁻¹.",
+        "A determinant is zero if two rows (or columns) are identical or proportional; interchanging two rows changes its sign.",
+        "Determinant of a skew-symmetric matrix of odd order is zero.",
+        "Area of a triangle with vertices (x₁, y₁), (x₂, y₂), (x₃, y₃) = ½ |x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)|.",
+        "System AX = B: unique solution if |A| ≠ 0 (Cramer's rule / X = A⁻¹B); if |A| = 0 there is either no solution or infinitely many."
+      ]
+    },
+    {
+      "name": "Trigonometry",
+      "points": [
+        "π radians = 180°. Arc length l = rθ and sector area = ½r²θ, with θ in radians.",
+        "Identities: sin²θ + cos²θ = 1; 1 + tan²θ = sec²θ; 1 + cot²θ = cosec²θ.",
+        "Compound angles: sin(A ± B) = sin A cos B ± cos A sin B; cos(A ± B) = cos A cos B ∓ sin A sin B; tan(A ± B) = (tan A ± tan B)/(1 ∓ tan A tan B).",
+        "Double angle: sin 2A = 2 sin A cos A; cos 2A = cos²A − sin²A = 1 − 2 sin²A = 2 cos²A − 1; tan 2A = 2 tan A/(1 − tan²A).",
+        "Triple angle: sin 3A = 3 sin A − 4 sin³A; cos 3A = 4 cos³A − 3 cos A.",
+        "Sine rule: a/sin A = b/sin B = c/sin C = 2R. Cosine rule: cos A = (b² + c² − a²)/2bc. Area of triangle = ½ bc sin A.",
+        "Range of a sin x + b cos x is [−√(a² + b²), √(a² + b²)].",
+        "Principal value ranges: sin⁻¹x ∈ [−π/2, π/2]; cos⁻¹x ∈ [0, π]; tan⁻¹x ∈ (−π/2, π/2). sin⁻¹x + cos⁻¹x = π/2."
+      ]
+    },
+    {
+      "name": "Coordinate Geometry (Two Dimensions)",
+      "points": [
+        "Distance = √[(x₂ − x₁)² + (y₂ − y₁)²]; section formula (internal, m:n): ((mx₂ + nx₁)/(m + n), (my₂ + ny₁)/(m + n)); centroid = average of the three vertices.",
+        "Line forms: y = mx + c; y − y₁ = m(x − x₁); x/a + y/b = 1. Slope of ax + by + c = 0 is −a/b.",
+        "Parallel lines: m₁ = m₂; perpendicular lines: m₁m₂ = −1. Angle between lines: tan θ = |(m₁ − m₂)/(1 + m₁m₂)|.",
+        "Distance of (x₁, y₁) from ax + by + c = 0 is |ax₁ + by₁ + c|/√(a² + b²); distance between parallel lines ax + by + c₁ = 0 and ax + by + c₂ = 0 is |c₁ − c₂|/√(a² + b²).",
+        "Circle x² + y² + 2gx + 2fy + c = 0 has centre (−g, −f) and radius √(g² + f² − c).",
+        "Parabola y² = 4ax: focus (a, 0), directrix x = −a, latus rectum 4a, eccentricity e = 1.",
+        "Ellipse x²/a² + y²/b² = 1 (a > b): b² = a²(1 − e²), foci (±ae, 0), latus rectum 2b²/a, e < 1.",
+        "Hyperbola x²/a² − y²/b² = 1: b² = a²(e² − 1), e > 1; rectangular hyperbola has e = √2."
+      ]
+    },
+    {
+      "name": "Three-Dimensional Geometry and Vectors",
+      "points": [
+        "Dot product a·b = |a||b| cos θ (a scalar); a·b = 0 means perpendicular vectors. In components: a₁b₁ + a₂b₂ + a₃b₃.",
+        "Cross product |a × b| = |a||b| sin θ; a × b is perpendicular to both; a × b = 0 means parallel vectors; a × b = −(b × a).",
+        "Area of parallelogram with adjacent sides a, b = |a × b|; area of triangle = ½|a × b|.",
+        "Scalar triple product [a b c] = a·(b × c) = volume of the parallelepiped; it is zero for coplanar vectors.",
+        "Projection of a on b = (a·b)/|b|. Unit vector along a = a/|a|.",
+        "Direction cosines satisfy l² + m² + n² = 1; direction ratios are any numbers proportional to them.",
+        "Line through (x₁, y₁, z₁) with direction ratios a, b, c: (x − x₁)/a = (y − y₁)/b = (z − z₁)/c.",
+        "Plane ax + by + cz + d = 0 has normal (a, b, c); distance of (x₁, y₁, z₁) from it = |ax₁ + by₁ + cz₁ + d|/√(a² + b² + c²). Sphere: (x − a)² + (y − b)² + (z − c)² = r²."
+      ]
+    },
+    {
+      "name": "Differential Calculus",
+      "points": [
+        "Standard limits (x → 0): sin x/x → 1; tan x/x → 1; (eˣ − 1)/x → 1; (aˣ − 1)/x → ln a; (1 + x)^(1/x) → e. Also (xⁿ − aⁿ)/(x − a) → naⁿ⁻¹ as x → a.",
+        "A function is continuous at a if LHL = RHL = f(a). Differentiable implies continuous, but not the reverse (|x| at 0).",
+        "Derivatives: xⁿ → nxⁿ⁻¹; sin x → cos x; cos x → −sin x; tan x → sec²x; eˣ → eˣ; ln x → 1/x; aˣ → aˣ ln a.",
+        "Product rule (uv)′ = u′v + uv′; quotient rule (u/v)′ = (u′v − uv′)/v²; chain rule dy/dx = (dy/du)(du/dx).",
+        "Inverse trigonometric derivatives: sin⁻¹x → 1/√(1 − x²); cos⁻¹x → −1/√(1 − x²); tan⁻¹x → 1/(1 + x²).",
+        "f′(x) > 0 means increasing, f′(x) < 0 decreasing. At a stationary point (f′ = 0): f″ < 0 gives a local maximum, f″ > 0 a local minimum.",
+        "Slope of tangent = dy/dx at the point; slope of normal = −1/(dy/dx).",
+        "Use L'Hôpital's rule only for 0/0 or ∞/∞ forms."
+      ]
+    },
+    {
+      "name": "Integral Calculus and Differential Equations",
+      "points": [
+        "∫xⁿ dx = xⁿ⁺¹/(n + 1) + C (n ≠ −1); ∫(1/x) dx = ln|x| + C; ∫eˣ dx = eˣ + C; ∫sin x dx = −cos x + C; ∫cos x dx = sin x + C; ∫sec²x dx = tan x + C.",
+        "∫dx/(x² + a²) = (1/a) tan⁻¹(x/a) + C; ∫dx/√(a² − x²) = sin⁻¹(x/a) + C.",
+        "Integration by parts: ∫u v dx = u∫v dx − ∫(u′ ∫v dx) dx; choose u by the ILATE order.",
+        "∫eˣ[f(x) + f′(x)] dx = eˣ f(x) + C.",
+        "Definite integral properties: ∫₀ᵃ f(x) dx = ∫₀ᵃ f(a − x) dx; over [−a, a] the integral is 0 for an odd function and 2∫₀ᵃ for an even function.",
+        "Area under y = f(x) from a to b is ∫ₐᵇ |f(x)| dx; area between two curves = ∫(upper − lower) dx.",
+        "Order of a differential equation = order of the highest derivative; degree = power of that highest derivative once the equation is polynomial in derivatives.",
+        "Linear equation dy/dx + Py = Q: integrating factor = e^(∫P dx); solution y·IF = ∫Q·IF dx + C. Variable separable equations: separate and integrate both sides."
+      ]
+    },
+    {
+      "name": "Statistics and Probability",
+      "points": [
+        "Mean = Σx/n; median = middle value of ordered data; mode = most frequent value. Empirical relation: mode ≈ 3 median − 2 mean.",
+        "Variance σ² = Σ(x − x̄)²/n = Σx²/n − x̄²; standard deviation = √variance.",
+        "Adding a constant to every observation leaves variance unchanged; multiplying every observation by k multiplies variance by k² and standard deviation by |k|.",
+        "Coefficient of variation = (σ/x̄) × 100; a smaller value means more consistent data.",
+        "P(A ∪ B) = P(A) + P(B) − P(A ∩ B); P(A′) = 1 − P(A). Mutually exclusive: P(A ∩ B) = 0. Independent: P(A ∩ B) = P(A)P(B).",
+        "Conditional probability P(A|B) = P(A ∩ B)/P(B). Bayes' theorem: P(Eᵢ|A) = P(Eᵢ)P(A|Eᵢ)/ΣP(Eⱼ)P(A|Eⱼ).",
+        "Binomial distribution: P(X = r) = ⁿCᵣ pʳ qⁿ⁻ʳ, mean = np, variance = npq (variance is always less than the mean).",
+        "Trap: mutually exclusive events with non-zero probabilities are never independent. Two dice have 36 outcomes; a pack has 52 cards with 13 per suit and 12 face cards."
+      ]
+    }
+  ],
+  "playlists": [],
+  "resources": [],
+  "questions": [
+    {
+      "q": "How many subsets does a set with 5 elements have?",
+      "options": ["10", "25", "31", "32"],
+      "answer": 3,
+      "explanation": "A set with n elements has 2ⁿ subsets: 2⁵ = 32 (31 would be the number of proper subsets).",
+      "topic": "Sets, Relations and Functions"
+    },
+    {
+      "q": "The value of i²⁰²³ (where i = √−1) is:",
+      "options": ["1", "−1", "i", "−i"],
+      "answer": 3,
+      "explanation": "2023 = 4 × 505 + 3, so i²⁰²³ = i³ = −i.",
+      "topic": "Complex Numbers and Quadratic Equations"
+    },
+    {
+      "q": "If α and β are the roots of x² − 5x + 6 = 0, then α² + β² equals:",
+      "options": ["13", "19", "25", "37"],
+      "answer": 0,
+      "explanation": "α + β = 5, αβ = 6. α² + β² = (α + β)² − 2αβ = 25 − 12 = 13 (roots are 2 and 3: 4 + 9 = 13).",
+      "topic": "Complex Numbers and Quadratic Equations"
+    },
+    {
+      "q": "The sum of the first 20 terms of the AP 3, 7, 11, ... is:",
+      "options": ["780", "800", "820", "840"],
+      "answer": 2,
+      "explanation": "a = 3, d = 4. S₂₀ = 20/2 [2 × 3 + 19 × 4] = 10 × 82 = 820.",
+      "topic": "Sequences, Series, Logarithms and Binary Numbers"
+    },
+    {
+      "q": "The sum to infinity of the series 1 + 1/3 + 1/9 + 1/27 + ... is:",
+      "options": ["4/3", "3/2", "2", "3"],
+      "answer": 1,
+      "explanation": "Infinite GP with a = 1, r = 1/3: sum = a/(1 − r) = 1/(2/3) = 3/2.",
+      "topic": "Sequences, Series, Logarithms and Binary Numbers"
+    },
+    {
+      "q": "In how many distinct ways can the letters of the word LEVEL be arranged?",
+      "options": ["20", "30", "60", "120"],
+      "answer": 1,
+      "explanation": "5 letters with L repeated twice and E repeated twice: 5!/(2! × 2!) = 120/4 = 30.",
+      "topic": "Permutations, Combinations and Binomial Theorem"
+    },
+    {
+      "q": "The coefficient of x² in the expansion of (1 + 2x)⁵ is:",
+      "options": ["10", "20", "40", "80"],
+      "answer": 2,
+      "explanation": "Term with x²: ⁵C₂ (2x)² = 10 × 4x² = 40x².",
+      "topic": "Permutations, Combinations and Binomial Theorem"
+    },
+    {
+      "q": "If A is a 3 × 3 matrix with |A| = 4, then |2A| equals:",
+      "options": ["8", "16", "32", "64"],
+      "answer": 2,
+      "explanation": "|kA| = kⁿ|A| for an n × n matrix: 2³ × 4 = 32.",
+      "topic": "Matrices and Determinants"
+    },
+    {
+      "q": "The value of tan 15° is:",
+      "options": ["2 − √3", "2 + √3", "√3 − 1", "(√3 − 1)/2"],
+      "answer": 0,
+      "explanation": "tan(45° − 30°) = (1 − 1/√3)/(1 + 1/√3) = (√3 − 1)/(√3 + 1) = (√3 − 1)²/2 = (4 − 2√3)/2 = 2 − √3.",
+      "topic": "Trigonometry"
+    },
+    {
+      "q": "The distance between the parallel lines 3x + 4y + 5 = 0 and 3x + 4y − 10 = 0 is:",
+      "options": ["1", "2", "3", "5"],
+      "answer": 2,
+      "explanation": "Distance = |c₁ − c₂|/√(a² + b²) = |5 − (−10)|/√(9 + 16) = 15/5 = 3.",
+      "topic": "Coordinate Geometry (Two Dimensions)"
+    },
+    {
+      "q": "The radius of the circle x² + y² − 4x + 6y − 12 = 0 is:",
+      "options": ["4", "5", "√12", "25"],
+      "answer": 1,
+      "explanation": "Here g = −2, f = 3, c = −12. Centre (2, −3); radius = √(g² + f² − c) = √(4 + 9 + 12) = 5.",
+      "topic": "Coordinate Geometry (Two Dimensions)"
+    },
+    {
+      "q": "For what value of λ are the vectors 2i + λj + k and i − 2j + 4k perpendicular?",
+      "options": ["−3", "2", "3", "6"],
+      "answer": 2,
+      "explanation": "Perpendicular vectors have zero dot product: 2(1) + λ(−2) + 1(4) = 0, so 6 − 2λ = 0 and λ = 3.",
+      "topic": "Three-Dimensional Geometry and Vectors"
+    },
+    {
+      "q": "The local maximum value of f(x) = x³ − 3x is:",
+      "options": ["−2", "0", "2", "4"],
+      "answer": 2,
+      "explanation": "f′(x) = 3x² − 3 = 0 gives x = ±1. f″(x) = 6x is negative at x = −1, so that is a local maximum: f(−1) = −1 + 3 = 2.",
+      "topic": "Differential Calculus"
+    },
+    {
+      "q": "The value of ∫₀¹ (3x² + 2x) dx is:",
+      "options": ["1", "2", "3", "5"],
+      "answer": 1,
+      "explanation": "Antiderivative is x³ + x². Evaluated from 0 to 1: (1 + 1) − 0 = 2.",
+      "topic": "Integral Calculus and Differential Equations"
+    },
+    {
+      "q": "Two fair dice are thrown together. The probability that the sum of the numbers is 8 is:",
+      "options": ["1/9", "5/36", "1/6", "7/36"],
+      "answer": 1,
+      "explanation": "Favourable outcomes: (2,6), (3,5), (4,4), (5,3), (6,2) = 5 out of 36.",
+      "topic": "Statistics and Probability"
+    }
+  ]
+}

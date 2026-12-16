@@ -1,0 +1,172 @@
+{
+  "slug": "ssc-cpo",
+  "number": 64,
+  "name": "SSC CPO (Delhi Police & CAPF SI)",
+  "fullName": "Sub-Inspector in Delhi Police and Central Armed Police Forces Examination",
+  "category": "defence",
+  "conductingBody": "Staff Selection Commission (SSC)",
+  "officialSite": "https://ssc.gov.in/",
+  "overview": "SSC CPO recruits Sub-Inspectors (Executive) in Delhi Police and Sub-Inspectors (General Duty) in the CAPFs (BSF, CISF, CRPF, ITBP, SSB). The 2026 notice also added Sub-Inspector (Fire) in CISF. Selection is through two computer-based papers, a physical test and a medical examination.",
+  "frequency": "Once a year. The 2026 notice was issued in September 2026 and Paper I was held from 23 to 28 November 2026.",
+  "mode": "Online, computer-based test (Paper I and Paper II)",
+  "eligibility": {
+    "education": "Bachelor's degree from a recognised university.",
+    "age": "20-25 years for SI in Delhi Police and CAPFs (cut-off date 1 August 2026 for the 2026 exam); 18-30 years for SI (Fire) in CISF. Relaxation of 5 years for SC/ST, 3 years for OBC and for other categories as per rules.",
+    "other": "Male candidates for Delhi Police must hold a valid LMV driving licence (motorcycle and car) by the date of the physical test. Height: generally 170 cm for men and 157 cm for women, with relaxations for certain categories; confirm in the notice."
+  },
+  "stages": [
+    "Paper I (computer-based)",
+    "Physical Standard Test and Physical Endurance Test (qualifying)",
+    "Paper II (computer-based)",
+    "Detailed Medical Examination",
+    "Document verification and final merit"
+  ],
+  "pattern": [
+    {
+      "name": "Paper I (2026 pattern)",
+      "sections": "General Intelligence and Reasoning, General Knowledge and General Awareness, Quantitative Aptitude, English Comprehension - 25 questions each, with a 15-minute timer per section",
+      "questions": "100",
+      "marks": "100",
+      "duration": "1 hour",
+      "negativeMarking": "Yes. 0.25 mark per wrong answer."
+    },
+    {
+      "name": "Paper II (2026 pattern)",
+      "sections": "English language and comprehension (100 questions, 200 marks) plus Reasoning, General Awareness and Quantitative Aptitude (20 questions, 40 marks each), as reported by most sources; one source gives a different total, so confirm in the notice",
+      "questions": "160",
+      "marks": "320",
+      "duration": "2 hours",
+      "negativeMarking": "Yes. 0.50 mark per wrong answer."
+    },
+    {
+      "name": "Physical Endurance Test (qualifying; long-standing standards, confirm in the notice)",
+      "sections": "Men: 100 m in 16 seconds, 1.6 km in 6.5 minutes, long jump 3.65 m, high jump 1.2 m, shot put (16 lb) 4.5 m. Women: 100 m in 18 seconds, 800 m in 4 minutes, long jump 2.7 m, high jump 0.9 m"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "General Intelligence and Reasoning",
+      "subject": "reasoning",
+      "topics": [
+        "Analogies, similarities and differences",
+        "Series: number, letter and figure",
+        "Coding-decoding, blood relations, directions",
+        "Syllogism, statement and conclusion",
+        "Spatial visualisation, paper folding, mirror images",
+        "Arithmetical reasoning and classification"
+      ]
+    },
+    {
+      "section": "General Knowledge and General Awareness",
+      "subject": "general-awareness",
+      "topics": [
+        "Current events",
+        "History and culture of India",
+        "Geography",
+        "Indian polity and Constitution",
+        "Economic scene",
+        "General science and scientific research"
+      ]
+    },
+    {
+      "section": "Quantitative Aptitude",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Number system, decimals and fractions",
+        "Percentage, ratio and proportion, average",
+        "Interest, profit and loss, discount",
+        "Time and work, time and distance, mixture and alligation",
+        "Algebra and basic identities, linear graphs",
+        "Geometry and mensuration",
+        "Trigonometry, heights and distances",
+        "Data interpretation: histogram, bar and pie charts"
+      ]
+    },
+    {
+      "section": "English Comprehension / English Language",
+      "subject": "english",
+      "topics": [
+        "Error recognition and sentence improvement",
+        "Fill in the blanks, cloze test",
+        "Synonyms, antonyms, spellings, idioms and phrases",
+        "One-word substitution",
+        "Active-passive voice, direct-indirect speech",
+        "Sentence rearrangement and reading comprehension"
+      ]
+    }
+  ],
+  "subjects": [
+    "english",
+    "reasoning",
+    "quantitative-aptitude",
+    "general-awareness",
+    "indian-history",
+    "geography",
+    "indian-polity",
+    "indian-economy",
+    "general-science"
+  ],
+  "resources": [
+    {
+      "title": "SSC official website",
+      "url": "https://ssc.gov.in/",
+      "source": "SSC",
+      "type": "official",
+      "note": "Notices, application, admit cards and results."
+    },
+    {
+      "title": "SI in Delhi Police and CAPFs Examination, 2026: notice (PDF)",
+      "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_capf_2026.pdf",
+      "source": "SSC",
+      "type": "syllabus",
+      "note": "Official notice with posts, eligibility, the revised scheme of examination, syllabus and physical standards."
+    },
+    {
+      "title": "SSC notice board",
+      "url": "https://ssc.gov.in/home/notice-board",
+      "source": "SSC",
+      "type": "official",
+      "note": "Exam dates, revisions and result notices."
+    },
+    {
+      "title": "SSC answer keys and response sheets",
+      "url": "https://ssc.gov.in/home/answer-key",
+      "source": "SSC",
+      "type": "previous-papers",
+      "note": "After each exam SSC releases tentative answer keys with candidates' question papers and responses; these are the official source of past questions."
+    },
+    {
+      "title": "SSC examination calendar",
+      "url": "https://ssc.gov.in/for-candidates/examination-calendar?mode=light",
+      "source": "SSC",
+      "type": "official",
+      "note": "Tentative schedule of notices and exams for the year."
+    },
+    {
+      "title": "SATHEE SSC: SSC CPO pages",
+      "url": "https://sathee.iitk.ac.in/sathee-ssc/ssc-exams/ssc-cpo/ssc-details/exam-pattern",
+      "source": "SATHEE (Ministry of Education and IIT Kanpur)",
+      "type": "website",
+      "note": "Free government-backed preparation portal. Its pattern page may still show the pre-2026 scheme, so rely on the SSC notice for the pattern."
+    },
+    {
+      "title": "NCERT Mathematics, Class IX (PDF)",
+      "url": "https://ncert.nic.in/textbook.php?iemh1=11-12",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Class IX-X mathematics covers most of the elementary maths asked; other classes are on the same selector."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "Read the 2026 notice before using older material: Paper I was cut to 100 questions in one hour with sectional timers, and Paper II now carries reasoning, awareness and maths in addition to English.",
+    "English has the largest share of Paper II, which is reported to weigh heavily in the final merit; build grammar, vocabulary and comprehension from the start instead of after Paper I.",
+    "Sectional timers mean you cannot borrow time from a strong section; practise 25 questions in 15 minutes for each subject.",
+    "Previous SSC questions repeat in style across CPO, CGL and CHSL, so solving past shift papers topic-wise is the most efficient practice.",
+    "Begin running and jumping practice with your studies. The physical test falls between the two papers and removes many candidates who cleared Paper I.",
+    "Male candidates aiming at Delhi Police should get the LMV driving licence well before the physical test date."
+  ],
+  "lastVerified": "2026-12-16"
+}

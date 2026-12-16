@@ -1,0 +1,175 @@
+{
+  "slug": "upsc-cms",
+  "number": 72,
+  "name": "UPSC CMS (Combined Medical Services)",
+  "fullName": "Union Public Service Commission Combined Medical Services Examination",
+  "category": "ssc-central",
+  "conductingBody": "Union Public Service Commission (UPSC)",
+  "officialSite": "https://www.upsc.gov.in/",
+  "overview": "UPSC CMS recruits MBBS graduates as medical officers in central government services: the General Duty Medical Officer sub-cadre of the Central Health Service, Indian Railways, and bodies such as the New Delhi Municipal Council and the Municipal Corporation of Delhi. The list of services and vacancies is given in each year's notification.",
+  "frequency": "Once a year. For 2026 the notification was issued on 11 March 2026 and the exam was held on 2 August 2026.",
+  "mode": "Computer-based test (objective multiple choice, English only), followed by a personality test.",
+  "eligibility": {
+    "education": "Passed the written and practical parts of the final MBBS examination. Candidates who are appearing in the final MBBS exam can apply provisionally; the compulsory rotating internship must be completed before appointment.",
+    "age": "Below 32 years on 1 August of the exam year; up to 35 years for the General Duty Medical Officer sub-cadre of the Central Health Service. Relaxation: OBC 3 years, SC/ST 5 years, plus other categories in the notification.",
+    "other": "Indian citizenship or the other categories listed in the notification. Candidates must meet the prescribed medical fitness standards."
+  },
+  "stages": [
+    "Computer-based examination: two papers, 500 marks",
+    "Personality test (interview): 100 marks",
+    "Medical examination"
+  ],
+  "pattern": [
+    {
+      "name": "Paper I",
+      "sections": "General Medicine (96 questions) and Paediatrics (24 questions)",
+      "questions": "120",
+      "marks": "250",
+      "duration": "2 hours",
+      "negativeMarking": "One-third of the marks of the question for each wrong answer"
+    },
+    {
+      "name": "Paper II",
+      "sections": "Surgery (40), Gynaecology and Obstetrics (40), Preventive and Social Medicine (40)",
+      "questions": "120",
+      "marks": "250",
+      "duration": "2 hours",
+      "negativeMarking": "One-third of the marks of the question for each wrong answer"
+    },
+    {
+      "name": "Personality test",
+      "sections": "Interview by a UPSC board assessing general knowledge, academic ability, judgement and suitability",
+      "marks": "100"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "General Medicine",
+      "topics": [
+        "Cardiology, respiratory diseases, gastro-intestinal diseases",
+        "Genito-urinary, neurology, haematology, endocrinology",
+        "Metabolic disorders, infections and communicable diseases (viral, bacterial, parasitic, fungal)",
+        "Nutrition and growth, dermatology, musculoskeletal system",
+        "Psychiatry, general topics and emergency medicine",
+        "Common poisoning, snake bite, tropical medicine",
+        "Critical care medicine, medical procedures, patho-physiological basis of disease",
+        "Vaccine-preventable diseases, vitamin deficiency diseases"
+      ]
+    },
+    {
+      "section": "Paediatrics",
+      "topics": [
+        "Common childhood emergencies",
+        "Basic newborn care",
+        "Normal developmental milestones",
+        "Accidents and poisonings in children",
+        "Birth defects and counselling, including autism",
+        "Immunisation in children",
+        "Children with special needs and their management",
+        "National programmes related to child health"
+      ]
+    },
+    {
+      "section": "Surgery (including ENT, Ophthalmology, Traumatology and Orthopaedics)",
+      "topics": [
+        "General surgery: wounds, infections, tumours, lymphatics, blood vessels, hernia",
+        "Alimentary tract, liver, bile, pancreas, spleen, peritoneum, abdominal injuries",
+        "Urological surgery, neurosurgery, thoracic surgery",
+        "Otorhinolaryngology (ENT) and ophthalmology",
+        "Orthopaedic surgery and traumatology",
+        "Anaesthesiology",
+        "Diagnosis and management of common surgical ailments, pre- and post-operative care, shock, fluid and electrolyte balance",
+        "Medico-legal and ethical issues of surgery"
+      ]
+    },
+    {
+      "section": "Gynaecology and Obstetrics",
+      "topics": [
+        "Obstetrics: ante-natal, intra-natal and post-natal conditions, management of normal and complicated labour",
+        "Gynaecology: applied anatomy and physiology of menstruation and fertilisation",
+        "Infections, neoplasms and displacements of the genital tract",
+        "Family planning: conventional contraceptives, IUD, oral pills, sterilisation",
+        "Medical termination of pregnancy",
+        "High-risk pregnancy, rape and its medico-legal aspects"
+      ]
+    },
+    {
+      "section": "Preventive and Social Medicine",
+      "topics": [
+        "Social and community medicine; concept of health, disease and preventive medicine",
+        "Health administration and planning",
+        "General epidemiology, demography and health statistics",
+        "Communicable and non-communicable diseases",
+        "Environmental health, nutrition and health",
+        "Occupational health, genetics and health",
+        "International health, medical sociology and health education",
+        "Maternal and child health, national health programmes",
+        "Management of common health problems and of primary health centres"
+      ]
+    }
+  ],
+  "subjects": [],
+  "resources": [
+    {
+      "title": "Union Public Service Commission website",
+      "url": "https://www.upsc.gov.in/",
+      "source": "UPSC",
+      "type": "official",
+      "note": "Notifications, exam calendar, e-admit cards and results."
+    },
+    {
+      "title": "Combined Medical Services Examination, 2026",
+      "url": "https://www.upsc.gov.in/active-examinations/combined-medical-services-examination-2026/",
+      "source": "UPSC",
+      "type": "official",
+      "note": "Official exam page: notification, timetable, results and other documents for the 2026 cycle. The notification contains the scheme and syllabus."
+    },
+    {
+      "title": "UPSC previous question papers archive",
+      "url": "https://upsc.gov.in/examinations/previous-question-papers/archives",
+      "source": "UPSC",
+      "type": "previous-papers",
+      "note": "Official question papers by examination, including Combined Medical Services and Engineering Services."
+    },
+    {
+      "title": "UPSC previous exam details",
+      "url": "https://upsc.gov.in/previous-exam-details/",
+      "source": "UPSC",
+      "type": "official",
+      "note": "Past notifications, results and other documents for completed examinations."
+    },
+    {
+      "title": "Combined Medical Services Examination: background",
+      "url": "https://en.wikipedia.org/wiki/Combined_Medical_Services_Examination",
+      "source": "Wikipedia",
+      "type": "website",
+      "note": "Short overview of the exam, its papers and the services it recruits for. Use the notification for anything official."
+    },
+    {
+      "title": "UPSC CMS syllabus summary",
+      "url": "https://www.pw.live/upsc/exams/upsc-cms-syllabus",
+      "source": "Physics Wallah",
+      "type": "website",
+      "note": "Free page listing the paper-wise syllabus; cross-check with the notification."
+    }
+  ],
+  "channels": [
+    {
+      "name": "PSM PULSE By Dr.Chetan",
+      "url": "https://www.youtube.com/@gmc.neemuch",
+      "language": "Hinglish",
+      "why": "Community medicine (PSM) teaching built around previous-year questions, including UPSC CMS."
+    }
+  ],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "Solve the last 10 years of official CMS papers first. They are free on the UPSC site and questions and themes are repeated often.",
+    "General Medicine alone is 96 of 240 questions, and PSM, Surgery and OBG carry 40 each. Weight your revision time the same way.",
+    "PSM is scoring and predictable: national health programmes, epidemiology, biostatistics and vaccines come up every year.",
+    "Use the standard MBBS textbooks and the notes you already have from NEET PG or INI-CET preparation rather than starting new sources.",
+    "Wrong answers cost one-third of the marks, so practise timed 120-question papers and decide in advance how you will treat doubtful questions.",
+    "The 100-mark personality test counts in the final merit. Revise your internship experience, public health basics and current health policy before it."
+  ],
+  "lastVerified": "2026-12-16"
+}

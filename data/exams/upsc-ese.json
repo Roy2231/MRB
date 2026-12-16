@@ -1,0 +1,277 @@
+{
+  "slug": "upsc-ese",
+  "number": 73,
+  "name": "UPSC ESE / IES (Engineering Services)",
+  "fullName": "Union Public Service Commission Engineering Services Examination",
+  "category": "ssc-central",
+  "conductingBody": "Union Public Service Commission (UPSC)",
+  "officialSite": "https://www.upsc.gov.in/",
+  "overview": "UPSC ESE, still widely called IES, recruits engineers to Group A and Group B services of the Government of India in four branches: Civil, Mechanical, Electrical, and Electronics and Telecommunication. Services include the Central Engineering Service, Central Water Engineering Service, Indian Defence Service of Engineers, Indian Telecommunication Service and railway engineering posts, as listed in each year's notification.",
+  "frequency": "Once a year. The notification usually comes in September or October of the previous year (the ESE 2026 notice was dated 26 September 2025), with the preliminary exam early in the year and the main exam in mid-year.",
+  "mode": "Offline, pen and paper. Preliminary: objective OMR papers. Main: conventional (written) papers. Then a personality test.",
+  "eligibility": {
+    "education": "Degree in engineering from a recognised university or an equivalent qualification listed in the notification (for example Sections A and B of the Institution of Engineers examinations). Certain posts also accept an M.Sc. in specified subjects such as wireless communication, electronics, radio physics or radio engineering.",
+    "age": "21-30 years on 1 January of the exam year. Relaxation: OBC 3 years, SC/ST 5 years, and specified government employees up to 5 years, plus other categories in the notification.",
+    "other": "Indian citizenship or the other categories listed in the notification. Candidates must meet the physical and medical standards in the rules."
+  },
+  "stages": [
+    "Stage I: Engineering Services (Preliminary) Examination, 500 marks, objective",
+    "Stage II: Engineering Services (Main) Examination, 600 marks, conventional",
+    "Stage III: Personality test, 200 marks",
+    "Final merit on the total of 1300 marks, followed by medical examination"
+  ],
+  "pattern": [
+    {
+      "name": "Preliminary Paper I: General Studies and Engineering Aptitude",
+      "sections": "Common to all branches",
+      "marks": "200",
+      "duration": "2 hours",
+      "negativeMarking": "One-third of the marks of the question for each wrong answer"
+    },
+    {
+      "name": "Preliminary Paper II: Engineering discipline",
+      "sections": "Civil, Mechanical, Electrical, or Electronics and Telecommunication Engineering",
+      "marks": "300",
+      "duration": "3 hours",
+      "negativeMarking": "One-third of the marks of the question for each wrong answer"
+    },
+    {
+      "name": "Main Paper I: Engineering discipline (conventional)",
+      "sections": "First half of the branch syllabus",
+      "marks": "300",
+      "duration": "3 hours",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Main Paper II: Engineering discipline (conventional)",
+      "sections": "Second half of the branch syllabus",
+      "marks": "300",
+      "duration": "3 hours",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Personality test",
+      "sections": "Interview by a UPSC board",
+      "marks": "200"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "General Studies and Engineering Aptitude (Preliminary Paper I)",
+      "topics": [
+        "Current issues of national and international importance relating to social, economic and industrial development",
+        "Engineering aptitude: logical reasoning and analytical ability",
+        "Engineering mathematics and numerical analysis",
+        "General principles of design, drawing and importance of safety",
+        "Standards and quality practices in production, construction, maintenance and services",
+        "Basics of energy and environment: conservation, pollution, climate change, environmental impact assessment",
+        "Basics of project management",
+        "Basics of material science and engineering",
+        "Information and communication technologies (ICT) based tools and their applications",
+        "Ethics and values in the engineering profession"
+      ]
+    },
+    {
+      "section": "Civil Engineering",
+      "subject": "civil-engineering",
+      "topics": [
+        "Building materials",
+        "Solid mechanics and structural analysis",
+        "Design of steel structures",
+        "Design of concrete and masonry structures",
+        "Construction practice, planning and management",
+        "Flow of fluids, hydraulic machines and hydro power",
+        "Hydrology and water resources engineering",
+        "Environmental engineering",
+        "Geo-technical engineering and foundation engineering",
+        "Surveying and geology",
+        "Transportation engineering"
+      ]
+    },
+    {
+      "section": "Mechanical Engineering",
+      "subject": "mechanical-engineering",
+      "topics": [
+        "Fluid mechanics",
+        "Thermodynamics and heat transfer",
+        "IC engines, refrigeration and air conditioning",
+        "Turbo machinery",
+        "Power plant engineering",
+        "Renewable sources of energy",
+        "Engineering mechanics",
+        "Engineering materials",
+        "Mechanisms and machines",
+        "Design of machine elements",
+        "Manufacturing, industrial and maintenance engineering",
+        "Mechatronics and robotics"
+      ]
+    },
+    {
+      "section": "Electrical Engineering",
+      "subject": "electrical-engineering",
+      "topics": [
+        "Engineering mathematics",
+        "Electrical materials",
+        "Electric circuits and fields",
+        "Electrical and electronic measurements",
+        "Computer fundamentals",
+        "Basic electronics engineering",
+        "Analog and digital electronics",
+        "Systems and signal processing",
+        "Control systems",
+        "Electrical machines",
+        "Power systems",
+        "Power electronics and drives"
+      ]
+    },
+    {
+      "section": "Electronics and Telecommunication Engineering",
+      "subject": "electronics-engineering",
+      "topics": [
+        "Basic electronics engineering",
+        "Basic electrical engineering",
+        "Materials science",
+        "Electronic measurements and instrumentation",
+        "Network theory",
+        "Analog and digital circuits",
+        "Analog and digital communication systems",
+        "Control systems",
+        "Computer organisation and architecture",
+        "Electromagnetics",
+        "Advanced electronics topics",
+        "Advanced communication topics"
+      ]
+    }
+  ],
+  "subjects": [
+    "civil-engineering",
+    "mechanical-engineering",
+    "electrical-engineering",
+    "electronics-engineering",
+    "mathematics",
+    "environment",
+    "reasoning"
+  ],
+  "resources": [
+    {
+      "title": "Union Public Service Commission website",
+      "url": "https://www.upsc.gov.in/",
+      "source": "UPSC",
+      "type": "official",
+      "note": "Notifications, exam calendar, e-admit cards and results."
+    },
+    {
+      "title": "Engineering Services (Main) Examination, 2026",
+      "url": "https://www.upsc.gov.in/active-examinations/engineering-services-main-examination-2026/",
+      "source": "UPSC",
+      "type": "official",
+      "note": "Official exam page for the 2026 main examination: timetable, documents and results."
+    },
+    {
+      "title": "UPSC previous question papers archive",
+      "url": "https://upsc.gov.in/examinations/previous-question-papers/archives",
+      "source": "UPSC",
+      "type": "previous-papers",
+      "note": "Official question papers by examination, including Combined Medical Services and Engineering Services."
+    },
+    {
+      "title": "UPSC previous exam details",
+      "url": "https://upsc.gov.in/previous-exam-details/",
+      "source": "UPSC",
+      "type": "official",
+      "note": "Past notifications, results and other documents for completed examinations."
+    },
+    {
+      "title": "UPSC ESE exam details",
+      "url": "https://www.madeeasy.in/examdetail.aspx?examid=9&mpgid=11&pgidtrail=11",
+      "source": "MADE EASY",
+      "type": "website",
+      "note": "Free page summarising the three stages, marks and branch-wise syllabus. Cross-check with the UPSC notification."
+    },
+    {
+      "title": "ESE previous year question papers",
+      "url": "https://blog.madeeasy.in/ese-previous-year-question-papers",
+      "source": "MADE EASY",
+      "type": "previous-papers",
+      "note": "Free branch-wise collection of past ESE papers on the MADE EASY blog; the official source is the UPSC archive."
+    },
+    {
+      "title": "Tips for the ESE preliminary and conventional exams",
+      "url": "https://blog.madeeasy.in/ese-tips-preliminary-conventional-exam",
+      "source": "MADE EASY",
+      "type": "website",
+      "note": "Free article on approaching the objective and conventional papers."
+    }
+  ],
+  "channels": [
+    {
+      "name": "NPTEL (nptelhrd)",
+      "url": "https://www.youtube.com/user/nptelhrd/playlists",
+      "language": "English",
+      "why": "Full semester lecture series from IIT and IISc faculty; best for building concepts in core engineering subjects."
+    },
+    {
+      "name": "GATE Wallah - ME, CE, XE, CH, PI & ES",
+      "url": "https://www.youtube.com/channel/UCGrrw9x3_B_fItUIBMvqAUw/playlists",
+      "language": "Hinglish",
+      "why": "Physics Wallah's channel for mechanical and civil engineering subjects aimed at GATE, ESE and PSU exams."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "Civil - Strength of Materials (Prof. S.K. Bhattacharyya, IIT Kharagpur)",
+      "channel": "NPTEL (nptelhrd)",
+      "channelUrl": "https://www.youtube.com/user/nptelhrd/playlists",
+      "playlistId": "PL27C4A6AEA552F9E6",
+      "language": "English",
+      "subject": "civil-engineering",
+      "note": "Stress, strain, beams, torsion and columns; common to the civil and mechanical syllabus."
+    },
+    {
+      "title": "Civil - Advanced Structural Analysis (Prof. Devdas Menon, IIT Madras)",
+      "channel": "NPTEL (nptelhrd)",
+      "channelUrl": "https://www.youtube.com/user/nptelhrd/playlists",
+      "playlistId": "PLEE5D02698EAAF2C0",
+      "language": "English",
+      "subject": "civil-engineering",
+      "note": "Matrix methods and indeterminate structures; useful for the conventional papers."
+    },
+    {
+      "title": "Electronics - Basic Electrical Circuits (Dr. Nagendra Krishnapura, IIT Madras)",
+      "channel": "NPTEL (nptelhrd)",
+      "channelUrl": "https://www.youtube.com/user/nptelhrd/playlists",
+      "playlistId": "PLbMVogVj5nJRaU59wJO58RA6UOrJTYG5q",
+      "language": "English",
+      "subject": "electrical-engineering",
+      "note": "Circuit laws, network theorems and transient analysis from first principles."
+    },
+    {
+      "title": "Electronics - Signals and Systems",
+      "channel": "NPTEL (nptelhrd)",
+      "channelUrl": "https://www.youtube.com/user/nptelhrd/playlists",
+      "playlistId": "PLbMVogVj5nJQQZbah2uRZIRZ_9kfoqZyx",
+      "language": "English",
+      "subject": "electronics-engineering",
+      "note": "Signals, LTI systems, Fourier and Laplace transforms."
+    },
+    {
+      "title": "Electrical - Communication Engineering",
+      "channel": "NPTEL (nptelhrd)",
+      "channelUrl": "https://www.youtube.com/user/nptelhrd/playlists",
+      "playlistId": "PL7748E9BEC4ED83CA",
+      "language": "English",
+      "subject": "electronics-engineering",
+      "note": "Analog and digital communication fundamentals."
+    }
+  ],
+  "communities": [],
+  "tips": [
+    "Solve previous-year ESE papers, both objective and conventional, for your branch. Coaching guides and toppers alike suggest at least the last 10-15 years.",
+    "Prepare for the main exam from the start. Conventional papers reward derivations, neat diagrams and stepwise working, which cannot be built in the weeks after the preliminary result.",
+    "Paper I (General Studies and Engineering Aptitude) is 200 of 500 preliminary marks. Topics such as ethics, project management, standards and quality, ICT and environment are short and scoring.",
+    "The technical syllabus overlaps heavily with GATE, so prepare both together, but add the theory-heavy ESE-only topics and practise long written answers.",
+    "Wrong answers in the preliminary exam cost one-third of the marks. Practise full-length timed papers and track accuracy.",
+    "Keep short formula and theory notes per subject and revise them repeatedly; the syllabus is too wide to re-read from textbooks before each stage."
+  ],
+  "lastVerified": "2026-12-16"
+}

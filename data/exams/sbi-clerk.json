@@ -1,0 +1,315 @@
+{
+  "slug": "sbi-clerk",
+  "number": 75,
+  "name": "SBI Clerk",
+  "fullName": "State Bank of India Junior Associate (Customer Support and Sales) Recruitment",
+  "category": "banking-insurance",
+  "conductingBody": "State Bank of India (Central Recruitment & Promotion Department)",
+  "officialSite": "https://sbi.bank.in/web/careers/current-openings",
+  "overview": "SBI Clerk recruits Junior Associates (Customer Support and Sales) for SBI branches. Candidates apply for the vacancies of one state or union territory and must know that state's specified local language. Selection is through an online prelims and mains with no interview.",
+  "frequency": "Usually once a year, though timing shifts between cycles. For 2026, sources report applications in August 2026 with prelims and mains planned for the following months; a separate backlog drive was also reported. Check the SBI careers page for confirmed dates.",
+  "mode": "Online (computer-based) objective tests, followed by a local language test where required.",
+  "eligibility": {
+    "education": "Graduation in any discipline from a recognised university. Final-year students can apply provisionally subject to passing by the date in the notification (31 December 2026 was reported for the 2026 cycle).",
+    "age": "20 to 28 years on the cut-off date in the notification, with relaxation for SC/ST, OBC, PwBD and ex-servicemen as per rules. The reference date varies by notification.",
+    "other": "Candidates can apply for one state/UT only and must be proficient in its specified local language (reading, writing, speaking and understanding). No inter-state or inter-circle transfer is normally allowed."
+  },
+  "stages": [
+    "Phase I: Preliminary examination (qualifying)",
+    "Phase II: Main examination (decides merit)",
+    "Local language proficiency test for those who did not study the language in Class 10 or 12 (qualifying)",
+    "Document verification and appointment"
+  ],
+  "pattern": [
+    {
+      "name": "Phase I: Preliminary Examination",
+      "sections": "English Language (30), Numerical Ability (35), Reasoning Ability (35); 20 minutes per section. Marks are not counted in the final merit.",
+      "questions": "100",
+      "marks": "100",
+      "duration": "1 hour",
+      "negativeMarking": "1/4 mark deducted for each wrong answer"
+    },
+    {
+      "name": "Phase II: Main Examination",
+      "sections": "General/Financial Awareness (50 questions, 50 marks, 35 minutes); General English (40, 40, 35 minutes); Quantitative Aptitude (50, 50, 45 minutes); Reasoning Ability and Computer Aptitude (50, 60, 45 minutes). This is the long-standing split; confirm in the current notification.",
+      "questions": "190",
+      "marks": "200",
+      "duration": "2 hours 40 minutes",
+      "negativeMarking": "1/4 of the marks for the question deducted for each wrong answer"
+    },
+    {
+      "name": "Local Language Test",
+      "sections": "Test of the opted local language, held after provisional selection and before joining. Candidates who produce a Class 10 or 12 mark sheet showing the language are exempt. Failing the test means no appointment."
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Reasoning Ability and Computer Aptitude",
+      "subject": "reasoning",
+      "topics": [
+        "Puzzles: floor, box, day/month/year, category based",
+        "Seating arrangement: linear, circular, square, uncertain number",
+        "Syllogism",
+        "Inequality (direct and coded)",
+        "Coding-decoding",
+        "Blood relations",
+        "Direction and distance",
+        "Order and ranking",
+        "Alphanumeric and symbol series",
+        "Input-output (mains)",
+        "Data sufficiency",
+        "Logical reasoning: statement and assumption, inference, course of action, cause and effect (mains)"
+      ]
+    },
+    {
+      "section": "Numerical Ability / Quantitative Aptitude",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Simplification and approximation",
+        "Number series (missing and wrong term)",
+        "Quadratic equations and quantity comparison",
+        "Percentage, ratio and proportion, average",
+        "Profit and loss, simple and compound interest",
+        "Time and work, pipes and cisterns",
+        "Time, speed and distance, boats and streams",
+        "Mixture and alligation, ages, partnership",
+        "Mensuration, permutation, combination and probability",
+        "Data interpretation: table, bar, line, pie, caselet"
+      ]
+    },
+    {
+      "section": "English Language / General English",
+      "subject": "english",
+      "topics": [
+        "Reading comprehension",
+        "Cloze test",
+        "Error detection and sentence improvement",
+        "Para jumbles and sentence rearrangement",
+        "Fill in the blanks (single and double)",
+        "Word swap, word usage and phrase replacement",
+        "Vocabulary: synonyms, antonyms, idioms and phrases",
+        "Sentence connectors and starters (mains)"
+      ]
+    },
+    {
+      "section": "General / Financial Awareness (Mains)",
+      "subject": "banking-awareness",
+      "topics": [
+        "Current affairs of the last six months: national, international, appointments, awards, sports",
+        "Banking and financial awareness: RBI functions, monetary policy, types of banks and accounts, NPAs, Basel norms",
+        "Financial inclusion and government schemes",
+        "Union Budget and Economic Survey",
+        "RBI circulars and banking news",
+        "Static GK: headquarters, important days, national parks, currencies and capitals"
+      ]
+    },
+    {
+      "section": "Computer Aptitude (Mains, with Reasoning)",
+      "subject": "computer-awareness",
+      "topics": [
+        "Computer fundamentals: generations, hardware and software",
+        "Operating systems and MS Office",
+        "Networking, internet and email",
+        "Database basics",
+        "Number system and logic gates",
+        "Computer security: viruses, malware and cyber safety",
+        "Abbreviations and keyboard shortcuts"
+      ]
+    }
+  ],
+  "subjects": [
+    "quantitative-aptitude",
+    "reasoning",
+    "english",
+    "banking-awareness",
+    "general-awareness",
+    "computer-awareness"
+  ],
+  "resources": [
+    {
+      "title": "SBI Careers: current openings",
+      "url": "https://sbi.bank.in/web/careers/current-openings",
+      "source": "State Bank of India",
+      "type": "official",
+      "note": "All live SBI advertisements with the notification PDF, apply link and call letters."
+    },
+    {
+      "title": "SBI Clerk 2026: notification, eligibility and selection process",
+      "url": "https://www.adda247.com/sbi-clerk",
+      "source": "Adda247",
+      "type": "website",
+      "note": "Free summary page; use it to find the notification PDF and then read the PDF itself."
+    },
+    {
+      "title": "SBI Clerk notification 2026",
+      "url": "https://www.pw.live/banking/exams/sbi-clerk-notification-2026",
+      "source": "Physics Wallah",
+      "type": "website",
+      "note": "Dates, vacancies and pattern as reported for the 2026 cycle."
+    },
+    {
+      "title": "SBI Clerk notification overview",
+      "url": "https://www.oliveboard.in/sbi-clerk-notification/",
+      "source": "Oliveboard",
+      "type": "website",
+      "note": "Notification highlights and state-wise vacancy tables."
+    },
+    {
+      "title": "Reserve Bank of India: notifications, press releases and publications",
+      "url": "https://www.rbi.org.in/",
+      "source": "RBI",
+      "type": "official",
+      "note": "Primary source for banking awareness: policy rates, circulars, master directions and reports."
+    },
+    {
+      "title": "Press Information Bureau",
+      "url": "https://www.pib.gov.in/",
+      "source": "Government of India",
+      "type": "website",
+      "note": "Official press releases on government schemes, appointments and economy news for current affairs."
+    },
+    {
+      "title": "Union Budget and Economic Survey",
+      "url": "https://www.indiabudget.gov.in/",
+      "source": "Ministry of Finance",
+      "type": "pdf",
+      "note": "Budget speech, Budget at a Glance and Economic Survey; questions on these appear in mains general awareness."
+    }
+  ],
+  "channels": [
+    {
+      "name": "Career Definer (Kaushik Mohanty)",
+      "url": "https://www.youtube.com/@CareerDefiner",
+      "language": "Hinglish",
+      "why": "Quant from basics to mains level; the arithmetic playlist is the one Reddit aspirants recommend most often."
+    },
+    {
+      "name": "Adda247 Reasoning (Saurav Singh)",
+      "url": "https://www.youtube.com/@Adda247Reasoning",
+      "language": "Hinglish",
+      "why": "Concept-first reasoning classes ('Zero to Hero' and 'Back to Basics') suited to beginners."
+    },
+    {
+      "name": "Nimisha Bansal",
+      "url": "https://www.youtube.com/@NIMISHABANSAL",
+      "language": "Hinglish",
+      "why": "English for bank exams: grammar rules, reading comprehension, error detection and vocabulary."
+    },
+    {
+      "name": "Banking Chronicle (Ankush Lamba)",
+      "url": "https://www.youtube.com/@BANKINGCHRONICLE20",
+      "language": "Hinglish",
+      "why": "Reasoning, especially puzzles and seating arrangement practice at prelims and mains level."
+    },
+    {
+      "name": "Adda247 Bank Exams",
+      "url": "https://www.youtube.com/channel/UC1L2JoMpcY6MRLhFd3gg5Xg",
+      "language": "Hinglish",
+      "why": "Daily live classes in all four sections, exam analyses and computer awareness series."
+    },
+    {
+      "name": "Studyniti - Study with Smriti",
+      "url": "https://www.youtube.com/channel/UCx2bCaJoAeRb43M24DYvGfg",
+      "language": "Hinglish",
+      "why": "Banking and financial awareness and current affairs by Kapil Kathpal and Smriti Sethi."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "Complete Arithmetic Playlist",
+      "channel": "Career Definer (Kaushik Mohanty)",
+      "channelUrl": "https://www.youtube.com/@CareerDefiner",
+      "playlistId": "PLAr0hfIonl-E4U1e8cDXOk_WyjoYoeslr",
+      "language": "Hinglish",
+      "subject": "quantitative-aptitude",
+      "note": "Chapter-wise arithmetic from the foundation up; a good first playlist for quant."
+    },
+    {
+      "title": "Complete Quant For Bank Exams",
+      "channel": "Career Definer (Kaushik Mohanty)",
+      "channelUrl": "https://www.youtube.com/@CareerDefiner",
+      "playlistId": "PLAr0hfIonl-GxRd26o0YHhOb6czgvNN9M",
+      "language": "Hinglish",
+      "subject": "quantitative-aptitude",
+      "note": "Basic-to-advanced quant for all major bank exams, including DI and number series."
+    },
+    {
+      "title": "Back to Basics (Reasoning)",
+      "channel": "Adda247 Bank Exams",
+      "channelUrl": "https://www.youtube.com/channel/UC1L2JoMpcY6MRLhFd3gg5Xg",
+      "playlistId": "PL4t_secZTPn4zWkKd3SFMB3BmwDkdxlU3",
+      "language": "Hinglish",
+      "subject": "reasoning",
+      "note": "Saurav Singh's beginner series: syllogism, inequality, coding and puzzles from first principles."
+    },
+    {
+      "title": "Reasoning",
+      "channel": "Adda247 Bank Exams",
+      "channelUrl": "https://www.youtube.com/channel/UC1L2JoMpcY6MRLhFd3gg5Xg",
+      "playlistId": "PL4t_secZTPn59VVBODG4IuLzLZ21IRwCZ",
+      "language": "Hinglish",
+      "subject": "reasoning",
+      "note": "Adda247's running reasoning playlist for bank exams; pick topics you are weak in."
+    },
+    {
+      "title": "Perfection Batch by Nimisha Ma'am",
+      "channel": "Nimisha Bansal",
+      "channelUrl": "https://www.youtube.com/@NIMISHABANSAL",
+      "playlistId": "PLQnVQWG46dr0nMn4z_VV5arO6Acvb4O5M",
+      "language": "Hinglish",
+      "subject": "english",
+      "note": "English concept and practice classes for bank exams."
+    },
+    {
+      "title": "Banking Awareness lectures by Kapil Kathpal",
+      "channel": "Studyniti - Study with Smriti",
+      "channelUrl": "https://www.youtube.com/channel/UCx2bCaJoAeRb43M24DYvGfg",
+      "playlistId": "PLmz9BtTzmQg3D6S8J7GRGlKLAr19spo-J",
+      "language": "Hinglish",
+      "subject": "banking-awareness",
+      "videoCount": 14,
+      "note": "Static banking awareness: RBI, monetary policy, types of accounts and banking terms."
+    },
+    {
+      "title": "Computer Awareness for Bank Exams 2024",
+      "channel": "Adda247 Bank Exams",
+      "channelUrl": "https://www.youtube.com/channel/UC1L2JoMpcY6MRLhFd3gg5Xg",
+      "playlistId": "PL4t_secZTPn6tkR_Yzl0sKYBBYzppqcP2",
+      "language": "Hinglish",
+      "subject": "computer-awareness",
+      "note": "Computer fundamentals, networking, MS Office and security basics for mains."
+    },
+    {
+      "title": "Mains Level Quant for SBI PO, IBPS PO, SBI Clerk, RBI Exams 2025-26",
+      "channel": "Guidely - Bank & Insurance",
+      "channelUrl": "https://www.youtube.com/c/guidelybankinsurance",
+      "playlistId": "PLEUMmAu7SqS84mYsGkkrYADLFd_5g0tlz",
+      "language": "Bilingual",
+      "subject": "quantitative-aptitude",
+      "note": "Mains-level data interpretation and arithmetic; use after finishing the basics."
+    }
+  ],
+  "communities": [
+    {
+      "name": "r/bankingexam",
+      "url": "https://www.reddit.com/r/bankingexam/",
+      "platform": "Reddit",
+      "note": "The main subreddit for SBI, IBPS, RRB, RBI and insurance exam aspirants: strategy threads, teacher recommendations and interview experiences."
+    },
+    {
+      "name": "r/beginnertobankerbatch",
+      "url": "https://www.reddit.com/r/beginnertobankerbatch/",
+      "platform": "Reddit",
+      "note": "Smaller subreddit where beginners ask how to start clerk and PO preparation."
+    }
+  ],
+  "tips": [
+    "Prelims is about speed: 100 questions in 60 minutes with sectional timing. Reddit aspirants advise taking a mock almost every day in the last month and working on question selection rather than learning new tricks.",
+    "Follow one teacher per subject. The names that come up most on r/bankingexam are Kaushik Mohanty for quant, Saurav Singh or Ankush Lamba for reasoning and Nimisha Bansal for English.",
+    "Watch topic-wise one-shot or concept videos first, then stay with one teacher's practice classes and sectional tests. Finishing a playlist without practice is the most common complaint in beginner threads.",
+    "Mains decides selection and there is no interview, so general and financial awareness can lift your score cheaply. Revise the last six months of current affairs and static banking awareness several times.",
+    "Choose your state carefully. Cut-offs vary widely by state, and you must clear the local language test for the state you apply to.",
+    "Do the easy, high-scoring topics first in every section: simplification, number series, inequality, syllogism and cloze test, before attempting puzzles and long DI sets."
+  ],
+  "lastVerified": "2026-12-16"
+}

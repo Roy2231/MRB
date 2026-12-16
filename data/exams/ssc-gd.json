@@ -1,0 +1,240 @@
+{
+  "slug": "ssc-gd",
+  "number": 69,
+  "name": "SSC GD Constable",
+  "fullName": "Constable (GD) in Central Armed Police Forces (CAPFs), SSF, and Rifleman (GD) in Assam Rifles Examination",
+  "category": "ssc-central",
+  "conductingBody": "Staff Selection Commission (SSC), with physical and medical tests run by the CAPFs",
+  "officialSite": "https://ssc.gov.in/",
+  "overview": "SSC GD recruits 10th-pass candidates as Constable (General Duty) in BSF, CISF, CRPF, SSB, ITBP and SSF, and as Rifleman (GD) in Assam Rifles. The list of forces and the vacancies change with each notice. Selection is by a computer-based exam followed by physical tests and a medical examination.",
+  "frequency": "Usually once a year, as per the SSC calendar.",
+  "mode": "Computer-based test (objective multiple choice) in English, Hindi and 13 regional languages.",
+  "eligibility": {
+    "education": "Passed matriculation (10th standard) from a recognised board.",
+    "age": "18-23 years on the cut-off date given in the notice. Relaxation: OBC 3 years, SC/ST 5 years.",
+    "other": "Physical standards apply: height 170 cm for men and 157 cm for women in the general case, with chest measurement for men and relaxations for specified regions and categories. Vacancies are state-wise and you need domicile of the state you apply from. NCC certificate holders get bonus marks."
+  },
+  "stages": [
+    "Computer-based examination",
+    "Physical Efficiency Test (PET) and Physical Standard Test (PST)",
+    "Document verification and detailed medical examination",
+    "Final merit list based on computer-based exam marks"
+  ],
+  "pattern": [
+    {
+      "name": "Computer-based examination",
+      "sections": "General Intelligence and Reasoning (20), General Knowledge and General Awareness (20), Elementary Mathematics (20), English or Hindi (20)",
+      "questions": "80",
+      "marks": "160",
+      "duration": "60 minutes",
+      "negativeMarking": "0.25 mark for each wrong answer"
+    },
+    {
+      "name": "Physical Efficiency Test",
+      "sections": "Race: 5 km in 24 minutes for men, 1.6 km in 8 minutes 30 seconds for women (different distances for Ladakh region candidates)",
+      "negativeMarking": "Qualifying only"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "General Intelligence and Reasoning",
+      "subject": "reasoning",
+      "topics": [
+        "Analogies, similarities and differences",
+        "Spatial visualisation and orientation",
+        "Visual memory, discrimination, observation",
+        "Relationship concepts",
+        "Arithmetical reasoning and figural classification",
+        "Arithmetic number series, non-verbal series",
+        "Coding and decoding"
+      ]
+    },
+    {
+      "section": "General Knowledge and General Awareness",
+      "subject": "general-awareness",
+      "topics": [
+        "India and its neighbouring countries",
+        "Sports, history, culture, geography",
+        "Economic scene, general polity, Indian Constitution",
+        "Scientific research and everyday science",
+        "Current events"
+      ]
+    },
+    {
+      "section": "Elementary Mathematics",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Number systems, whole numbers, decimals and fractions",
+        "Fundamental arithmetical operations",
+        "Percentages, ratio and proportion, averages",
+        "Interest, profit and loss, discount",
+        "Mensuration",
+        "Time and distance, ratio and time, time and work"
+      ]
+    },
+    {
+      "section": "English",
+      "subject": "english",
+      "topics": [
+        "Basic comprehension",
+        "Error spotting, fill in the blanks",
+        "Synonyms, antonyms, spellings",
+        "Idioms and phrases, one-word substitution"
+      ]
+    },
+    {
+      "section": "Hindi",
+      "subject": "hindi",
+      "topics": [
+        "Sandhi, samas, upsarg and pratyay",
+        "Paryayvachi and vilom shabd",
+        "Muhavare and lokoktiyan",
+        "Vakya shuddhi and vartani",
+        "Apathit gadyansh (comprehension)"
+      ]
+    }
+  ],
+  "subjects": [
+    "reasoning",
+    "general-awareness",
+    "quantitative-aptitude",
+    "hindi",
+    "english",
+    "general-science",
+    "indian-history",
+    "geography",
+    "indian-polity"
+  ],
+  "resources": [
+    {
+      "title": "Staff Selection Commission website",
+      "url": "https://ssc.gov.in/",
+      "source": "SSC",
+      "type": "official",
+      "note": "Notices, application portal, admit cards, answer keys and results. Always check the notice board for the current cycle."
+    },
+    {
+      "title": "SSC syllabus page",
+      "url": "https://ssc.gov.in/for-candidates/syllabus",
+      "source": "SSC",
+      "type": "syllabus",
+      "note": "Official exam-wise syllabus listing on the SSC site."
+    },
+    {
+      "title": "SSC tentative vacancy page",
+      "url": "https://ssc.gov.in/for-candidates/tentative-vacancy",
+      "source": "SSC",
+      "type": "official",
+      "note": "Post-wise and category-wise vacancy lists published after each notice."
+    },
+    {
+      "title": "SSC tentative calendar of examinations 2026-27",
+      "url": "https://ssc.gov.in/api/attachment/uploads/masterData/ExamCalendar/Tentative_Calendar2026_27_08012026.pdf",
+      "source": "SSC",
+      "type": "pdf",
+      "note": "Planned notice and exam months for every SSC exam. Dates are tentative and are often revised."
+    },
+    {
+      "title": "SSC Constable (GD) exam pattern",
+      "url": "https://sathee.iitk.ac.in/sathee-ssc/ssc-exams/ssc-cgd/ssc-details/exam-pattern",
+      "source": "SATHEE (IIT Kanpur / Ministry of Education)",
+      "type": "website",
+      "note": "Free government-backed page explaining the GD exam pattern."
+    },
+    {
+      "title": "SSC GD exam pattern and marking scheme",
+      "url": "https://www.adda247.com/ssc-gd/exam-pattern",
+      "source": "Adda247",
+      "type": "website",
+      "note": "Free page with section-wise marks and PET/PST details. Cross-check with the official notice."
+    },
+    {
+      "title": "SSC GD overview page",
+      "url": "https://www.careerpower.in/ssc-gd.html",
+      "source": "Career Power (Adda247)",
+      "type": "website",
+      "note": "Free summary of dates, vacancies and cut-offs."
+    }
+  ],
+  "channels": [
+    {
+      "name": "Rojgar with Ankit",
+      "url": "https://www.youtube.com/@RojgarwithAnkit/videos",
+      "language": "Hindi",
+      "why": "Hindi-medium classes and practice sets for SSC GD and other matric-level exams in maths, reasoning, GS and Hindi."
+    },
+    {
+      "name": "Maths Concept King Gagan Pratap",
+      "url": "https://www.youtube.com/channel/UCdrz9JHtp22L9fu44rm1mFw",
+      "language": "Hinglish",
+      "why": "Arithmetic and advanced maths for SSC exams, with chapter-wise classes and previous-year question sessions."
+    },
+    {
+      "name": "Reasoning By Piyush Varshney",
+      "url": "https://www.youtube.com/@reasoningbypiyushvarshney",
+      "language": "Hindi",
+      "why": "Topic-wise reasoning classes covering the question types asked in SSC exams."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "SSC GD Maths + Reasoning Practice Set",
+      "channel": "Rojgar with Ankit",
+      "channelUrl": "https://www.youtube.com/@RojgarwithAnkit/videos",
+      "playlistId": "PLw2ZiQ6OwlOUFb96o5A39DWCniJLu18yZ",
+      "language": "Hindi",
+      "subject": "reasoning",
+      "note": "Mixed maths and reasoning practice sets at matric level."
+    },
+    {
+      "title": "(Surya Batch) SSC GD Maths by Ankit Bhati Sir",
+      "channel": "Rojgar with Ankit",
+      "channelUrl": "https://www.youtube.com/@RojgarwithAnkit/videos",
+      "playlistId": "PLw2ZiQ6OwlOXRBMQ3hWCSPoHpGDZ4182Z",
+      "language": "Hindi",
+      "subject": "quantitative-aptitude",
+      "note": "Older full maths batch for SSC GD; useful for building basics in Hindi."
+    },
+    {
+      "title": "SSC GD Maths Book Solution By Rahul Sir",
+      "channel": "Rojgar with Ankit",
+      "channelUrl": "https://www.youtube.com/@RojgarwithAnkit/videos",
+      "playlistId": "PLw2ZiQ6OwlOVgMoAOYw4z5cCiq9leb7l-",
+      "language": "Hindi",
+      "subject": "quantitative-aptitude",
+      "note": "Worked solutions of elementary maths questions, chapter by chapter."
+    },
+    {
+      "title": "SSC GD Hindi Special Practice Set",
+      "channel": "Rojgar with Ankit",
+      "channelUrl": "https://www.youtube.com/@RojgarwithAnkit/videos",
+      "playlistId": "PLw2ZiQ6OwlOUm8L0FOnOAFqECMageJxru",
+      "language": "Hindi",
+      "subject": "hindi",
+      "note": "Hindi practice sets for candidates who choose Hindi instead of English in the GD paper."
+    }
+  ],
+  "communities": [
+    {
+      "name": "r/ssc",
+      "url": "https://www.reddit.com/r/ssc/",
+      "platform": "Reddit",
+      "note": "General SSC subreddit: strategy threads, teacher and channel recommendations, exam-day reviews."
+    },
+    {
+      "name": "r/SSCCGL",
+      "url": "https://www.reddit.com/r/SSCCGL/",
+      "platform": "Reddit",
+      "note": "CGL-focused discussion; many threads also apply to CHSL and other SSC exams."
+    }
+  ],
+  "tips": [
+    "Start running along with studies. The PET is qualifying, but many candidates who clear the written exam fail the 5 km or 1.6 km run.",
+    "Each question carries 2 marks with only 0.25 negative, so a high attempt count with decent accuracy is rewarded. Practise full 60-minute sets.",
+    "Choose English or Hindi in the form according to your stronger language and practise only that section.",
+    "Cut-offs are state-wise and category-wise. Look at the previous cut-off for your own state, not the all-India figure.",
+    "Solve previous-year GD papers by shift; GK and reasoning question types repeat.",
+    "Check height, chest and medical standards (eyesight, tattoos, flat foot and so on) in the notice before investing months in preparation."
+  ],
+  "lastVerified": "2026-12-16"
+}

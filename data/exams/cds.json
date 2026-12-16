@@ -1,0 +1,171 @@
+{
+  "slug": "cds",
+  "number": 58,
+  "name": "CDS",
+  "fullName": "Combined Defence Services Examination",
+  "category": "defence",
+  "conductingBody": "Union Public Service Commission (UPSC)",
+  "officialSite": "https://www.upsc.gov.in/",
+  "overview": "The CDS examination is the graduate-level entry to the Indian Military Academy (IMA), Indian Naval Academy (INA), Air Force Academy (AFA) and the Officers' Training Academy (OTA). Candidates who clear the UPSC written test and the SSB interview are trained and commissioned as officers; OTA leads to a Short Service Commission.",
+  "frequency": "Twice a year (CDS I and II). The CDS (I) 2027 notification was issued on 2 December 2026, applications close on 22 December 2026 and the exam is on 11 April 2027.",
+  "mode": "Offline, objective-type papers (OMR)",
+  "eligibility": {
+    "education": "IMA and OTA: degree from a recognised university. INA: degree in engineering. AFA: degree with Physics and Mathematics at 10+2 level, or a Bachelor of Engineering. Final-year students may apply subject to conditions in the notification.",
+    "age": "Approximately 19-24 years for IMA and INA, 20-24 years for AFA and 19-25 years for OTA. Exact date-of-birth windows are given in each notification.",
+    "other": "IMA, INA and OTA candidates must be unmarried; conditions for AFA depend on age. Women are considered for OTA (Short Service Commission, non-technical) only, as per recent notifications. No limit on attempts within the age window."
+  },
+  "stages": [
+    "Written examination: 300 marks for IMA/INA/AFA (English, General Knowledge, Elementary Mathematics); 200 marks for OTA (English, General Knowledge)",
+    "SSB interview (five days): Stage I screening (Officer Intelligence Rating test and Picture Perception and Description Test), Stage II psychology tests, group testing officer tasks, personal interview and conference - 300 marks for IMA/INA/AFA, 200 marks for OTA",
+    "Medical examination (AFA candidates also take the Computerised Pilot Selection System test)",
+    "Final merit list on written plus SSB marks"
+  ],
+  "pattern": [
+    {
+      "name": "English (all academies)",
+      "sections": "Comprehension, grammar, vocabulary, sentence arrangement",
+      "questions": "120",
+      "marks": "100",
+      "duration": "2 hours",
+      "negativeMarking": "Yes. One-third of the marks assigned to the question is deducted for each wrong answer."
+    },
+    {
+      "name": "General Knowledge (all academies)",
+      "sections": "Current events, history, geography, polity, economy, general science, defence",
+      "questions": "120",
+      "marks": "100",
+      "duration": "2 hours",
+      "negativeMarking": "Yes. One-third of the marks assigned to the question is deducted for each wrong answer."
+    },
+    {
+      "name": "Elementary Mathematics (IMA, INA and AFA only)",
+      "sections": "Arithmetic, algebra, trigonometry, geometry, mensuration, statistics (matriculation level)",
+      "questions": "100",
+      "marks": "100",
+      "duration": "2 hours",
+      "negativeMarking": "Yes. One-third of the marks assigned to the question is deducted for each wrong answer."
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "English",
+      "subject": "english",
+      "topics": [
+        "Reading comprehension",
+        "Spotting errors and sentence improvement",
+        "Synonyms, antonyms, idioms and phrases",
+        "Ordering of words and sentences",
+        "Fill in the blanks and cloze passages"
+      ]
+    },
+    {
+      "section": "General Knowledge",
+      "subject": "general-awareness",
+      "topics": [
+        "Current events of national and international importance",
+        "History of India and the freedom movement",
+        "Indian and world geography",
+        "Indian polity and economy",
+        "Everyday science: physics, chemistry and biology",
+        "Defence-related awareness, awards, sports and personalities"
+      ]
+    },
+    {
+      "section": "Elementary Mathematics",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Arithmetic: number system, HCF and LCM, percentages, ratio, time and work, time and distance, interest, profit and loss",
+        "Algebra: polynomials, linear and quadratic equations, laws of indices, set language",
+        "Trigonometry: ratios, identities, heights and distances",
+        "Geometry: lines, angles, triangles, quadrilaterals, circles and loci",
+        "Mensuration: areas and volumes of plane figures and solids",
+        "Statistics: tabulation, graphs, measures of central tendency"
+      ]
+    }
+  ],
+  "subjects": [
+    "english",
+    "general-awareness",
+    "quantitative-aptitude",
+    "indian-history",
+    "geography",
+    "indian-polity",
+    "indian-economy",
+    "general-science"
+  ],
+  "resources": [
+    {
+      "title": "UPSC official website",
+      "url": "https://www.upsc.gov.in/home/",
+      "source": "UPSC",
+      "type": "official",
+      "note": "Notifications, admit cards and results."
+    },
+    {
+      "title": "CDS Examination (I), 2027: exam page",
+      "url": "https://www.upsc.gov.in/active-examinations/combined-defence-services-examination-i-2027/",
+      "source": "UPSC",
+      "type": "official",
+      "note": "Notice, application link and later updates for the current cycle."
+    },
+    {
+      "title": "CDS Examination (I), 2027 notification (PDF)",
+      "url": "https://www.upsc.gov.in/uploads/2026/09/Notif-CDSE-I-27-Engl-02122027.pdf",
+      "source": "UPSC",
+      "type": "syllabus",
+      "note": "Eligibility by academy, scheme of examination and syllabus."
+    },
+    {
+      "title": "CDS previous year question papers",
+      "url": "https://www.upsc.gov.in/examinations/previous-question-papers?field_exam_name_value=Combined+Defence+Services+Examination",
+      "source": "UPSC",
+      "type": "previous-papers",
+      "note": "Official English, General Knowledge and Elementary Mathematics papers by session."
+    },
+    {
+      "title": "NCERT Mathematics, Class IX (PDF)",
+      "url": "https://ncert.nic.in/textbook.php?iemh1=11-12",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Class IX-X mathematics covers most of the elementary maths asked; other classes are on the same selector."
+    },
+    {
+      "title": "NCERT textbooks (PDF), Classes I-XII",
+      "url": "https://ncert.nic.in/textbook.php?keph1=0-7",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free chapter-wise PDFs of every NCERT textbook; choose class and subject from the drop-downs."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [
+    {
+      "name": "r/CDSTards",
+      "url": "https://www.reddit.com/r/CDSTards/",
+      "platform": "Reddit",
+      "note": "CDS-focused subreddit; strategy posts and resource threads for English, GK and maths."
+    },
+    {
+      "name": "r/CDScadets",
+      "url": "https://www.reddit.com/r/CDScadets/",
+      "platform": "Reddit",
+      "note": "Smaller CDS community with subject-wise resource questions."
+    },
+    {
+      "name": "r/NDATards",
+      "url": "https://www.reddit.com/r/NDATards/",
+      "platform": "Reddit",
+      "note": "Active subreddit of NDA, CDS and AFCAT aspirants; frequent threads on free YouTube channels, books and SSB."
+    }
+  ],
+  "tips": [
+    "Solve the official UPSC papers of the last five to ten sessions first; r/CDSTards regulars treat previous papers as the main source, especially for English and maths.",
+    "English is the most reliable scorer and counts for both IMA and OTA merit; practise error spotting, ordering of sentences and vocabulary from past papers.",
+    "Elementary Mathematics is Class 10 level but long; geometry, mensuration and trigonometry carry a large share, so do timed practice.",
+    "For GK, combine static basics from NCERTs with six to twelve months of current affairs and defence news; do not try to cover every source.",
+    "With one-third negative marking, accuracy matters more than attempts. Decide a target attempt for each paper from your mock scores.",
+    "The SSB carries as many marks as the written test, so start working on communication, fitness and general awareness early."
+  ],
+  "lastVerified": "2026-12-16"
+}

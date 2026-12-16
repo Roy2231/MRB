@@ -1,0 +1,230 @@
+{
+  "slug": "isi-admission-test",
+  "number": 99,
+  "name": "ISI Admission Test",
+  "fullName": "Indian Statistical Institute Admission Test",
+  "category": "teaching-specialized",
+  "conductingBody": "Indian Statistical Institute (ISI), Kolkata",
+  "officialSite": "https://admission.isical.ac.in/",
+  "overview": "The ISI Admission Test selects students for the institute's degree programmes: B.Stat (Hons) and B.Math (Hons) after class XII, and M.Stat, M.Math, MS in Quantitative Economics, M.Tech in Computer Science and other postgraduate and research programmes. Most programmes carry a stipend. The written papers are known for testing mathematical reasoning and proof-writing well beyond routine board or JEE practice.",
+  "frequency": "Once a year; the 2026 test was held on Sunday, 10 May 2026",
+  "mode": "Offline written test at centres across India: an objective paper and a descriptive paper for most programmes, followed by an interview for shortlisted candidates",
+  "eligibility": {
+    "education": "B.Stat / B.Math: passed or appearing in 10+2 with Mathematics and English. M.Stat: three-year bachelor's degree or BE/B.Tech with Statistics as a subject (B.Stat graduates of ISI get direct admission). Other postgraduate programmes have their own degree requirements, listed in the prospectus.",
+    "age": "No general age limit is stated for the degree programmes; check the prospectus for the programme you want.",
+    "other": "The BSDS programme has a separate application route and is not covered by the common application portal. Reservation follows Government of India rules."
+  },
+  "stages": [
+    "Online application on the ISI admission portal",
+    "Written admission test: an objective paper and a descriptive paper for most programmes, held on the same day",
+    "Interview for candidates shortlisted from the written test",
+    "Final selection on combined performance; offer of admission"
+  ],
+  "pattern": [
+    {
+      "name": "UGA (B.Stat / B.Math, forenoon)",
+      "sections": "Multiple-choice questions on algebra, geometry, trigonometry, calculus and elementary number theory and combinatorics at 10+2 level",
+      "questions": "30 MCQs",
+      "duration": "2 hours",
+      "negativeMarking": "Marking scheme is printed on the question paper and has changed over the years; check the latest sample paper"
+    },
+    {
+      "name": "UGB (B.Stat / B.Math, afternoon)",
+      "sections": "Descriptive problems needing full written solutions and proofs on the same syllabus",
+      "questions": "About 8 long-answer questions",
+      "duration": "2 hours"
+    },
+    {
+      "name": "Postgraduate papers (for example PSA and PSB for M.Stat)",
+      "sections": "An objective paper and a descriptive paper specific to each programme: mathematics and statistics for M.Stat, mathematics for M.Math, economics and mathematics for MS(QE), mathematics and computer science for M.Tech (CS)",
+      "questions": "Varies by programme",
+      "duration": "2 hours per paper"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "UGA / UGB: Algebra",
+      "subject": "mathematics",
+      "topics": [
+        "Sets, functions and relations",
+        "Permutations and combinations, binomial theorem",
+        "Arithmetic, geometric and harmonic progressions",
+        "Inequalities",
+        "Polynomials and theory of equations",
+        "Complex numbers",
+        "Matrices and determinants",
+        "Elementary number theory: divisibility, primes, congruences"
+      ]
+    },
+    {
+      "section": "UGA / UGB: Geometry",
+      "subject": "mathematics",
+      "topics": [
+        "Plane geometry: triangles, circles, similarity",
+        "Coordinate geometry of straight lines, circles and conics",
+        "Mensuration"
+      ]
+    },
+    {
+      "section": "UGA / UGB: Trigonometry",
+      "subject": "mathematics",
+      "topics": [
+        "Trigonometric functions and identities",
+        "Properties of triangles",
+        "Heights and distances"
+      ]
+    },
+    {
+      "section": "UGA / UGB: Calculus",
+      "subject": "mathematics",
+      "topics": [
+        "Sequences and limits",
+        "Continuity and differentiability",
+        "Maxima and minima",
+        "Integration and its use in finding areas"
+      ]
+    },
+    {
+      "section": "M.Stat (PSA / PSB)",
+      "subject": "statistics-actuarial",
+      "topics": [
+        "Mathematics at bachelor's level: real analysis, linear algebra, calculus",
+        "Probability theory",
+        "Statistical inference, linear models, sampling and design of experiments"
+      ]
+    },
+    {
+      "section": "Other postgraduate programmes",
+      "topics": [
+        "Each programme has its own syllabus and sample questions on the official Syllabus and Sample Questions page"
+      ]
+    }
+  ],
+  "subjects": [
+    "mathematics",
+    "statistics-actuarial"
+  ],
+  "resources": [
+    {
+      "title": "ISI Admission portal",
+      "url": "https://admission.isical.ac.in/",
+      "source": "Indian Statistical Institute",
+      "type": "official",
+      "note": "Announcements, dates, prospectus and the application portal."
+    },
+    {
+      "title": "Syllabus and Sample Questions (all programmes)",
+      "url": "https://admission.isical.ac.in/syllabus-qp.html",
+      "source": "Indian Statistical Institute",
+      "type": "syllabus",
+      "note": "Programme-wise pages with syllabus and question papers of earlier years."
+    },
+    {
+      "title": "B.Stat: syllabus and past papers 2015-2026",
+      "url": "https://admission.isical.ac.in/Programs/BStat.html",
+      "source": "Indian Statistical Institute",
+      "type": "previous-papers",
+      "note": "Year-wise UGA and UGB papers; the same papers are used for B.Math."
+    },
+    {
+      "title": "UGA / UGB syllabus 2026",
+      "url": "https://admission.isical.ac.in/Syllabus/BStat-BMath-Syllabus-UGA-UGB-2026.pdf",
+      "source": "Indian Statistical Institute",
+      "type": "pdf",
+      "note": "Official syllabus for the undergraduate test."
+    },
+    {
+      "title": "UGA question paper 2026",
+      "url": "https://admission.isical.ac.in/PreviousQuestion/BStat-BMath-UGA-2026.pdf",
+      "source": "Indian Statistical Institute",
+      "type": "previous-papers",
+      "note": "Latest objective paper."
+    },
+    {
+      "title": "UGB question paper 2026",
+      "url": "https://admission.isical.ac.in/PreviousQuestion/BStat-BMath-UGB-2026.pdf",
+      "source": "Indian Statistical Institute",
+      "type": "previous-papers",
+      "note": "Latest descriptive paper."
+    },
+    {
+      "title": "ISI Admission Test: overview of programmes and eligibility",
+      "url": "https://www.pw.live/olympiad/exams/isi-admission-test",
+      "source": "Physics Wallah",
+      "type": "website",
+      "note": "Free summary of programmes, eligibility and pattern."
+    }
+  ],
+  "channels": [
+    {
+      "name": "Vedantu Olympiad School",
+      "url": "https://www.youtube.com/c/vedantuolympiadschool",
+      "language": "English",
+      "why": "Runs ISI and CMI entrance preparation covering both UGA and UGB, alongside olympiad mathematics."
+    },
+    {
+      "name": "Sourav Sir's Classes",
+      "url": "https://www.youtube.com/channel/UC-VS4yxf5t8tu-SGvhl3EOw",
+      "language": "Hinglish",
+      "why": "Kolkata-based coaching channel with year-wise ISI B.Stat/B.Math paper solutions and a crash course."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "ISI B.Stat & B.Math 2026 Complete Paper Solutions",
+      "channel": "Sourav Sir's Classes",
+      "channelUrl": "https://www.youtube.com/channel/UC-VS4yxf5t8tu-SGvhl3EOw",
+      "playlistId": "PLjwNEPIJDOece1qzJ8q1O10mZ-fk8xcbD",
+      "language": "Hinglish",
+      "subject": "mathematics",
+      "note": "Worked solutions to the 2026 admission test."
+    },
+    {
+      "title": "ISI B.Stat / B.Math UGA 2026 model sample: complete solutions",
+      "channel": "Sourav Sir's Classes",
+      "channelUrl": "https://www.youtube.com/channel/UC-VS4yxf5t8tu-SGvhl3EOw",
+      "playlistId": "PLjwNEPIJDOec8hq3kC4t75zzaYMo7Ex67",
+      "language": "Hinglish",
+      "subject": "mathematics",
+      "note": "Solutions to the 2026 UGA sample paper."
+    },
+    {
+      "title": "ISI B.Stat / B.Math 2024 UGA solutions with explanation",
+      "channel": "Sourav Sir's Classes",
+      "channelUrl": "https://www.youtube.com/channel/UC-VS4yxf5t8tu-SGvhl3EOw",
+      "playlistId": "PLjwNEPIJDOedMNckRLeS3n7dXPBCVGx0S",
+      "language": "Hinglish",
+      "subject": "mathematics",
+      "note": "Question-by-question UGA 2024 solutions."
+    },
+    {
+      "title": "ISI B.Stat / B.Math past year solutions: objective and subjective 2018-2020",
+      "channel": "Sourav Sir's Classes",
+      "channelUrl": "https://www.youtube.com/channel/UC-VS4yxf5t8tu-SGvhl3EOw",
+      "playlistId": "PLjwNEPIJDOecDVyWDynPSrUpWRCehRrTv",
+      "language": "Hinglish",
+      "subject": "mathematics",
+      "videoCount": 45,
+      "note": "Older UGA and UGB papers solved; about 45 videos."
+    },
+    {
+      "title": "ISI B.Stat / B.Math / BSDS crash course classes",
+      "channel": "Sourav Sir's Classes",
+      "channelUrl": "https://www.youtube.com/channel/UC-VS4yxf5t8tu-SGvhl3EOw",
+      "playlistId": "PLjwNEPIJDOeehtf19k2fqUTeKmGVCG1CN",
+      "language": "Hinglish",
+      "subject": "mathematics",
+      "note": "Topic classes aimed at the undergraduate test."
+    }
+  ],
+  "communities": [],
+  "tips": [
+    "Work through every official UGA and UGB paper on the ISI site; they are the best guide to level and style, and no coaching material matches them.",
+    "UGB rewards complete, clearly argued solutions. Write out full proofs when you practise and compare them with published solutions.",
+    "Go beyond the JEE style of problem: number theory, combinatorics, inequalities and functional reasoning from olympiad-level books are what separate candidates.",
+    "Do not ignore UGA; it is used to shortlist candidates before UGB scripts count, so speed and accuracy in the objective paper are essential.",
+    "The interview asks you to solve problems at the board and explain your thinking. Practise talking through solutions aloud.",
+    "Apply to the Chennai Mathematical Institute entrance as well; the preparation overlaps almost completely."
+  ],
+  "lastVerified": "2026-12-16"
+}

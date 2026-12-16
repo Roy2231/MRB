@@ -1,0 +1,224 @@
+{
+  "slug": "acet-actuarial",
+  "number": 100,
+  "name": "ACET / IAI Actuarial Exams",
+  "fullName": "Actuarial Common Entrance Test and Institute of Actuaries of India examinations",
+  "category": "teaching-specialized",
+  "conductingBody": "Institute of Actuaries of India (IAI)",
+  "officialSite": "https://www.actuariesindia.org/acet",
+  "overview": "ACET is the entrance test for becoming a student member of the Institute of Actuaries of India. After admission, students clear the IAI's actuarial papers in stages (Core Principles, Core Practices, Specialist Principles and Specialist Advanced) to qualify as Associates and then Fellows. Actuaries work mainly in insurance, pensions, risk management and consulting.",
+  "frequency": "ACET is normally held two or three times a year (the latest sitting was on 5 December 2026); the IAI's own subject examinations are held in two sessions a year",
+  "mode": "Online examination, held within India only, in a single slot on one day",
+  "eligibility": {
+    "education": "Passed 10+2 or an equivalent examination, or appeared and awaiting the result; anyone with a higher qualification may also apply. No particular stream is required, though the paper assumes class XII mathematics and statistics.",
+    "age": "No age limit is stated.",
+    "other": "Certain categories of applicants listed by the IAI (for example holders of specified professional or academic qualifications) can become student members without ACET. An ACET pass stays valid for 3 years from the date of the result."
+  },
+  "stages": [
+    "ACET: single online paper",
+    "Student membership of the IAI within the validity period",
+    "Core Principles papers (actuarial statistics, actuarial mathematics and business subjects)",
+    "Core Practices papers",
+    "Specialist Principles and Specialist Advanced papers, leading to Associate and Fellow membership"
+  ],
+  "pattern": [
+    {
+      "name": "ACET",
+      "sections": "Mathematics 30 marks; Statistics 30 marks; English 15 marks; Data Interpretation 15 marks; Logical Reasoning 10 marks",
+      "questions": "70 MCQs (45 of 1 mark, 20 of 2 marks, 5 of 3 marks)",
+      "marks": "100",
+      "duration": "3 hours",
+      "negativeMarking": "Check the current ACET instructions on the IAI site"
+    },
+    {
+      "name": "IAI subject examinations (after admission)",
+      "sections": "Written papers for each subject of the Core Principles, Core Practices, Specialist Principles and Specialist Advanced stages; some subjects also have a computer-based practical paper",
+      "marks": "100 per paper",
+      "duration": "Varies by paper"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Mathematics",
+      "subject": "mathematics",
+      "topics": [
+        "Notation and standard functions",
+        "Numerical methods",
+        "Algebra",
+        "Differentiation",
+        "Integration",
+        "Vectors",
+        "Matrices"
+      ]
+    },
+    {
+      "section": "Statistics",
+      "subject": "statistics-actuarial",
+      "topics": [
+        "Permutations and combinations",
+        "Types of data, measures of location and spread",
+        "Probability, conditional probability and Bayes' theorem",
+        "Discrete and continuous random variables",
+        "Standard discrete and continuous distributions",
+        "Correlation and regression"
+      ]
+    },
+    {
+      "section": "English",
+      "subject": "english",
+      "topics": [
+        "Vocabulary",
+        "Grammar and sentence correction",
+        "Fill in the blanks",
+        "Cloze passage",
+        "Reading comprehension"
+      ]
+    },
+    {
+      "section": "Data Interpretation",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Tables",
+        "Column graphs and bar graphs",
+        "Line charts",
+        "Pie charts",
+        "Venn diagrams",
+        "Caselets and combined data sets"
+      ]
+    },
+    {
+      "section": "Logical Reasoning",
+      "subject": "reasoning",
+      "topics": [
+        "Number and letter series",
+        "Calendars and clocks",
+        "Cubes",
+        "Venn diagrams",
+        "Binary logic",
+        "Seating arrangement",
+        "Logical sequence, matching and connectives",
+        "Syllogism",
+        "Blood relations"
+      ]
+    }
+  ],
+  "subjects": [
+    "statistics-actuarial",
+    "mathematics",
+    "quantitative-aptitude",
+    "reasoning",
+    "english"
+  ],
+  "resources": [
+    {
+      "title": "ACET: official page",
+      "url": "https://www.actuariesindia.org/acet",
+      "source": "Institute of Actuaries of India",
+      "type": "official",
+      "note": "Salient features, mark distribution and syllabus outline."
+    },
+    {
+      "title": "About ACET: eligibility",
+      "url": "https://www.actuariesindia.org/about-acet",
+      "source": "Institute of Actuaries of India",
+      "type": "official",
+      "note": "Who can apply and current registration dates."
+    },
+    {
+      "title": "ACET exam structure",
+      "url": "https://www.actuariesindia.org/acet-exam-structure",
+      "source": "Institute of Actuaries of India",
+      "type": "official",
+      "note": "Number of questions, marks and duration."
+    },
+    {
+      "title": "ACET syllabus",
+      "url": "https://www.actuariesindia.org/syllabus",
+      "source": "Institute of Actuaries of India",
+      "type": "syllabus",
+      "note": "Topic lists for Mathematics, Statistics, English, Data Interpretation and Logical Reasoning."
+    },
+    {
+      "title": "ACET examination dates, past question papers and solutions",
+      "url": "https://www.actuariesindia.org/examination-dates-1",
+      "source": "Institute of Actuaries of India",
+      "type": "previous-papers",
+      "note": "Sitting-wise links to syllabus, question papers with solutions and results."
+    },
+    {
+      "title": "ACET guide: eligibility, syllabus and pattern",
+      "url": "https://theacademicjunction.co.in/acet-exam-preparation/",
+      "source": "The Academic Junction",
+      "type": "website",
+      "note": "Free explanatory article from a coaching institute; the article itself is free to read."
+    }
+  ],
+  "channels": [
+    {
+      "name": "TAJ - Actuarial Science Classes",
+      "url": "https://www.youtube.com/channel/UCG-sBwMazjxEgf1ZQ9DfoNg",
+      "language": "Hinglish",
+      "why": "Actuarial science classes for ACET and for IAI and IFoA papers."
+    },
+    {
+      "name": "Actuators Educational Institute",
+      "url": "https://www.youtube.com/channel/UCZxL_G6sEOFl0WbTMDo6tnQ",
+      "language": "Hinglish",
+      "why": "Actuarial coaching institute's channel with ACET and core-paper guidance."
+    },
+    {
+      "name": "Sourav Sir's Classes",
+      "url": "https://www.youtube.com/channel/UC-VS4yxf5t8tu-SGvhl3EOw",
+      "language": "Hinglish",
+      "why": "Posts solved ACET papers and crash-course sessions for each sitting."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "ACET 2026 Exam Paper Solutions",
+      "channel": "Sourav Sir's Classes",
+      "channelUrl": "https://www.youtube.com/channel/UC-VS4yxf5t8tu-SGvhl3EOw",
+      "playlistId": "PLjwNEPIJDOeeEL71M9_G_SVgRUILrza_x",
+      "language": "Hinglish",
+      "subject": "statistics-actuarial",
+      "note": "Step-by-step solutions to the 2026 ACET paper."
+    },
+    {
+      "title": "ACET 2024 complete solution and ACET 2025 crash course",
+      "channel": "Sourav Sir's Classes",
+      "channelUrl": "https://www.youtube.com/channel/UC-VS4yxf5t8tu-SGvhl3EOw",
+      "playlistId": "PLjwNEPIJDOeefbZ1l8sjFHoG2N76X3hXo",
+      "language": "Hinglish",
+      "subject": "statistics-actuarial",
+      "note": "Solved 2024 paper followed by crash-course classes."
+    },
+    {
+      "title": "ACET past solved papers",
+      "channel": "Sourav Sir's Classes",
+      "channelUrl": "https://www.youtube.com/channel/UC-VS4yxf5t8tu-SGvhl3EOw",
+      "playlistId": "PLjwNEPIJDOedBd9UY3E1OpQ39zauuFgE8",
+      "language": "Hinglish",
+      "subject": "statistics-actuarial",
+      "note": "Collection of earlier ACET papers worked through."
+    },
+    {
+      "title": "ACET special sessions: past year solutions",
+      "channel": "Sourav Sir's Classes",
+      "channelUrl": "https://www.youtube.com/channel/UC-VS4yxf5t8tu-SGvhl3EOw",
+      "playlistId": "PLjwNEPIJDOeeRdbIx_qEkAXVypYf86jfZ",
+      "language": "Hinglish",
+      "subject": "statistics-actuarial",
+      "note": "Sample sessions from the channel's ACET lecture series."
+    }
+  ],
+  "communities": [],
+  "tips": [
+    "Mathematics and Statistics carry 60 of the 100 marks. Revise class XI-XII calculus, matrices, probability and distributions first.",
+    "Solve the past ACET papers with solutions published by the IAI under timed conditions; the question style is stable from sitting to sitting.",
+    "Read the IAI instructions for the online test (system check, permitted aids, timing) well before the day and take any trial test offered.",
+    "Do the 1-mark questions first and return to the 3-mark ones; the higher-mark questions take disproportionately long.",
+    "Do not neglect English, data interpretation and reasoning: together they are 40 marks and are the quickest to improve.",
+    "Before committing, look at the Core Principles syllabus on the IAI site. ACET is the easy part; the later papers need sustained study alongside college or work."
+  ],
+  "lastVerified": "2026-12-16"
+}

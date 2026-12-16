@@ -1,0 +1,211 @@
+{
+  "slug": "ssc-chsl",
+  "number": 67,
+  "name": "SSC CHSL",
+  "fullName": "Staff Selection Commission Combined Higher Secondary (10+2) Level Examination",
+  "category": "ssc-central",
+  "conductingBody": "Staff Selection Commission (SSC)",
+  "officialSite": "https://ssc.gov.in/",
+  "overview": "SSC CHSL recruits 12th-pass candidates to Group C posts in central government offices: Lower Division Clerk (LDC), Junior Secretariat Assistant (JSA) and Data Entry Operator (DEO). Selection is through two computer-based tiers, with a typing or skill test in Tier II.",
+  "frequency": "Once a year, as per the SSC calendar.",
+  "mode": "Computer-based test (objective multiple choice). Tier I is offered in English, Hindi and the regional languages listed in the notice.",
+  "eligibility": {
+    "education": "Passed 12th standard (10+2) or equivalent from a recognised board. DEO posts in some departments (for example the office of the C&AG) need 12th in the science stream with mathematics.",
+    "age": "18-27 years on the cut-off date given in the notice (1 August of the exam year in recent cycles). Relaxation: OBC 3 years, SC/ST 5 years, PwBD 10 years.",
+    "other": "Indian citizenship or the other categories listed in the notice."
+  },
+  "stages": [
+    "Tier I: computer-based test",
+    "Tier II: computer-based test in two sessions, including the Computer Knowledge module and the skill test or typing test",
+    "Document verification by the user department"
+  ],
+  "pattern": [
+    {
+      "name": "Tier I",
+      "sections": "English Language (25), General Intelligence (25), Quantitative Aptitude (25), General Awareness (25)",
+      "questions": "100",
+      "marks": "200",
+      "duration": "60 minutes",
+      "negativeMarking": "0.50 mark for each wrong answer"
+    },
+    {
+      "name": "Tier II Session I",
+      "sections": "Section I: Mathematical Abilities (30) and Reasoning and General Intelligence (30). Section II: English Language and Comprehension (40) and General Awareness (20). Section III: Computer Knowledge (15)",
+      "questions": "135",
+      "marks": "405 (3 marks per question); the Computer Knowledge module is qualifying",
+      "duration": "1 hour each for Sections I and II, 15 minutes for Section III",
+      "negativeMarking": "1 mark for each wrong answer"
+    },
+    {
+      "name": "Tier II Session II: Skill Test / Typing Test",
+      "sections": "DEO: data entry at 8,000 key depressions per hour (15,000 for DEO in C&AG). LDC/JSA: typing at 35 wpm in English or 30 wpm in Hindi",
+      "duration": "15 minutes for the DEO skill test, 10 minutes for the typing test",
+      "negativeMarking": "Qualifying only"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "English Language",
+      "subject": "english",
+      "topics": [
+        "Spotting errors and sentence improvement",
+        "Fill in the blanks, cloze test",
+        "Synonyms, antonyms, spellings",
+        "Idioms and phrases, one-word substitution",
+        "Active and passive voice, direct and indirect speech",
+        "Para jumbles",
+        "Reading comprehension"
+      ]
+    },
+    {
+      "section": "General Intelligence",
+      "subject": "reasoning",
+      "topics": [
+        "Analogies and classification (semantic, symbolic, figural)",
+        "Number, letter and figure series",
+        "Coding-decoding",
+        "Blood relations, direction sense, ranking",
+        "Syllogism and Venn diagrams",
+        "Statement-conclusion, critical thinking",
+        "Paper folding, cutting, mirror and embedded figures",
+        "Matrix, dice, counting figures"
+      ]
+    },
+    {
+      "section": "Quantitative Aptitude",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Number system, LCM and HCF, simplification",
+        "Percentage, ratio and proportion, averages",
+        "Profit, loss and discount; simple and compound interest",
+        "Time and work, time and distance, mixture and alligation",
+        "Algebra and linear equations",
+        "Geometry: triangles, circles, quadrilaterals",
+        "Mensuration (2D and 3D)",
+        "Trigonometry, heights and distances",
+        "Data interpretation: tables, bar charts, pie charts, histograms"
+      ]
+    },
+    {
+      "section": "General Awareness",
+      "subject": "general-awareness",
+      "topics": [
+        "History, culture and freedom movement",
+        "Indian and world geography",
+        "Indian polity and Constitution",
+        "Economy and government schemes",
+        "General science (physics, chemistry, biology)",
+        "Static GK: books, awards, sports, important days",
+        "Current affairs of the last 6-12 months"
+      ]
+    },
+    {
+      "section": "Computer Knowledge (Tier II)",
+      "subject": "computer-awareness",
+      "topics": [
+        "Computer basics: CPU, memory, input/output devices",
+        "Windows and MS Office (Word, Excel, PowerPoint)",
+        "Internet, e-mail and web browsers",
+        "Networking basics and cyber security",
+        "Keyboard shortcuts"
+      ]
+    }
+  ],
+  "subjects": [
+    "quantitative-aptitude",
+    "reasoning",
+    "english",
+    "general-awareness",
+    "computer-awareness",
+    "general-science",
+    "indian-history",
+    "geography",
+    "indian-polity"
+  ],
+  "resources": [
+    {
+      "title": "Staff Selection Commission website",
+      "url": "https://ssc.gov.in/",
+      "source": "SSC",
+      "type": "official",
+      "note": "Notices, application portal, admit cards, answer keys and results. Always check the notice board for the current cycle."
+    },
+    {
+      "title": "Notice: Combined Higher Secondary (10+2) Level Examination, 2026",
+      "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_chsl_2026.pdf",
+      "source": "SSC",
+      "type": "official",
+      "note": "Full official notice with posts, age limits, scheme of examination and syllabus."
+    },
+    {
+      "title": "SSC syllabus page",
+      "url": "https://ssc.gov.in/for-candidates/syllabus",
+      "source": "SSC",
+      "type": "syllabus",
+      "note": "Official exam-wise syllabus listing on the SSC site."
+    },
+    {
+      "title": "SSC tentative vacancy page",
+      "url": "https://ssc.gov.in/for-candidates/tentative-vacancy",
+      "source": "SSC",
+      "type": "official",
+      "note": "Post-wise and category-wise vacancy lists published after each notice."
+    },
+    {
+      "title": "SSC tentative calendar of examinations 2026-27",
+      "url": "https://ssc.gov.in/api/attachment/uploads/masterData/ExamCalendar/Tentative_Calendar2026_27_08012026.pdf",
+      "source": "SSC",
+      "type": "pdf",
+      "note": "Planned notice and exam months for every SSC exam. Dates are tentative and are often revised."
+    }
+  ],
+  "channels": [
+    {
+      "name": "Maths Concept King Gagan Pratap",
+      "url": "https://www.youtube.com/channel/UCdrz9JHtp22L9fu44rm1mFw",
+      "language": "Hinglish",
+      "why": "Arithmetic and advanced maths for SSC exams, with chapter-wise classes and previous-year question sessions."
+    },
+    {
+      "name": "Reasoning By Piyush Varshney",
+      "url": "https://www.youtube.com/@reasoningbypiyushvarshney",
+      "language": "Hindi",
+      "why": "Topic-wise reasoning classes covering the question types asked in SSC exams."
+    },
+    {
+      "name": "English by Neetu Mam",
+      "url": "https://www.youtube.com/@EnglishNeetuSingh",
+      "language": "Hinglish",
+      "why": "English grammar rules and SSC previous-year question practice by Neetu Singh."
+    },
+    {
+      "name": "Gopal Verma English",
+      "url": "https://www.youtube.com/c/ENGLISHWITHGOPALVERMA/playlists",
+      "language": "Hinglish",
+      "why": "English from basics to vocabulary, comprehension and PYQ practice for SSC exams."
+    }
+  ],
+  "playlists": [],
+  "communities": [
+    {
+      "name": "r/ssc",
+      "url": "https://www.reddit.com/r/ssc/",
+      "platform": "Reddit",
+      "note": "General SSC subreddit: strategy threads, teacher and channel recommendations, exam-day reviews."
+    },
+    {
+      "name": "r/SSCCGL",
+      "url": "https://www.reddit.com/r/SSCCGL/",
+      "platform": "Reddit",
+      "note": "CGL-focused discussion; many threads also apply to CHSL and other SSC exams."
+    }
+  ],
+  "tips": [
+    "The syllabus overlaps almost fully with SSC CGL at a slightly lower level, so one set of notes and one teacher per subject is enough for both exams.",
+    "Start typing practice on day one. 35 wpm in English or 30 wpm in Hindi takes weeks of daily practice and the test is compulsory for LDC/JSA.",
+    "Solve CHSL and CGL Tier I previous-year papers by shift. Vocabulary, idioms and one-word substitutions are repeated often.",
+    "Tier II has 1 mark negative on 3-mark questions. Skip doubtful questions instead of guessing.",
+    "Give General Awareness 30-40 minutes daily; it takes the least time in the exam and is hard to cover in the last month."
+  ],
+  "lastVerified": "2026-12-16"
+}

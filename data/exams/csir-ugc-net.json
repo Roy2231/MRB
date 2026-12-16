@@ -1,0 +1,204 @@
+{
+  "slug": "csir-ugc-net",
+  "number": 90,
+  "name": "CSIR UGC NET",
+  "fullName": "Joint CSIR-UGC National Eligibility Test for Junior Research Fellowship, Assistant Professor and Ph.D. admission",
+  "category": "railways-psu-research",
+  "conductingBody": "National Testing Agency (NTA), on behalf of CSIR and UGC",
+  "officialSite": "https://csirnet.nta.ac.in/",
+  "overview": "The Joint CSIR-UGC NET decides eligibility for Junior Research Fellowship, appointment as Assistant Professor and admission to Ph.D. programmes in science subjects. It is held in five subjects: Chemical Sciences; Earth, Atmospheric, Ocean and Planetary Sciences; Life Sciences; Mathematical Sciences; and Physical Sciences.",
+  "frequency": "Twice a year (June and December cycles); actual dates often shift.",
+  "mode": "Computer-based test, objective type (MCQ), bilingual (English and Hindi)",
+  "eligibility": {
+    "education": "M.Sc. or equivalent (including integrated BS-MS, four-year BS, B.E./B.Tech., B.Pharm., MBBS) with at least 55% marks for General/EWS/OBC and 50% for SC/ST/PwD. Candidates with a four-year bachelor's degree with 75% and final-year students are covered by conditions in the information bulletin.",
+    "age": "JRF: maximum 30 years on the cut-off date in recent bulletins, with relaxation of 5 years for SC/ST/OBC-NCL/PwD/third gender and women candidates. No upper age limit for Assistant Professor or Ph.D. admission categories. Verify in the current bulletin.",
+    "other": "A candidate may apply for only one of the five subjects in a cycle."
+  },
+  "stages": [
+    "Single computer-based test of three hours (Parts A, B and C)",
+    "Result in categories: JRF and Assistant Professor; Assistant Professor and Ph.D. admission; Ph.D. admission only"
+  ],
+  "pattern": [
+    {
+      "name": "Part A (common to all subjects)",
+      "sections": "General aptitude: logical reasoning, graphical analysis, analytical and numerical ability, quantitative comparison, series, puzzles",
+      "questions": "20 (attempt any 15)",
+      "marks": "30",
+      "duration": "Within the 3-hour paper",
+      "negativeMarking": "0.5 mark per wrong answer (25%)"
+    },
+    {
+      "name": "Life Sciences: Parts B and C",
+      "sections": "Part B: 50 questions, attempt 35, 2 marks each. Part C: 75 questions, attempt 25, 4 marks each.",
+      "questions": "145 in total, attempt 75",
+      "marks": "200",
+      "duration": "3 hours",
+      "negativeMarking": "25% in every part"
+    },
+    {
+      "name": "Chemical Sciences: Parts B and C",
+      "sections": "Part B: 40 questions, attempt 35, 2 marks each. Part C: 60 questions, attempt 25, 4 marks each.",
+      "questions": "120 in total, attempt 75",
+      "marks": "200",
+      "duration": "3 hours",
+      "negativeMarking": "25% in every part"
+    },
+    {
+      "name": "Physical Sciences: Parts B and C",
+      "sections": "Part B: 25 questions, attempt 20, 3.5 marks each. Part C: 30 questions, attempt 20, 5 marks each.",
+      "questions": "75 in total, attempt 55",
+      "marks": "200",
+      "duration": "3 hours",
+      "negativeMarking": "25% in every part"
+    },
+    {
+      "name": "Mathematical Sciences: Parts B and C",
+      "sections": "Part B: 40 questions, attempt 25, 3 marks each. Part C: 60 questions, attempt 20, 4.75 marks each; Part C questions may have more than one correct option.",
+      "questions": "120 in total, attempt 60",
+      "marks": "200",
+      "duration": "3 hours",
+      "negativeMarking": "25% in Parts A and B; none in Part C"
+    },
+    {
+      "name": "Earth, Atmospheric, Ocean and Planetary Sciences: Parts B and C",
+      "sections": "Part B: 50 questions, attempt 35, 2 marks each. Part C: 80 questions, attempt 25, 4 marks each.",
+      "questions": "150 in total, attempt 75",
+      "marks": "200",
+      "duration": "3 hours",
+      "negativeMarking": "25% in Parts A and B; 33% in Part C"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Part A: General Aptitude",
+      "subject": "reasoning",
+      "topics": [
+        "Numerical ability and quantitative comparison",
+        "Logical reasoning, series formation, puzzles",
+        "Graphical analysis and data interpretation"
+      ]
+    },
+    {
+      "section": "Chemical Sciences",
+      "subject": "chemistry",
+      "topics": [
+        "Inorganic chemistry: periodicity, bonding, coordination and organometallic compounds, bioinorganic chemistry",
+        "Physical chemistry: quantum mechanics, spectroscopy, thermodynamics, kinetics, electrochemistry",
+        "Organic chemistry: stereochemistry, reaction mechanisms, reagents, pericyclic reactions, spectroscopy of organic compounds",
+        "Interdisciplinary topics"
+      ]
+    },
+    {
+      "section": "Physical Sciences",
+      "subject": "physics",
+      "topics": [
+        "Mathematical methods of physics",
+        "Classical mechanics",
+        "Electromagnetic theory",
+        "Quantum mechanics",
+        "Thermodynamics and statistical physics",
+        "Electronics and experimental methods",
+        "Atomic and molecular physics, condensed matter physics, nuclear and particle physics"
+      ]
+    },
+    {
+      "section": "Mathematical Sciences",
+      "subject": "mathematics",
+      "topics": [
+        "Analysis and linear algebra",
+        "Complex analysis, algebra and topology",
+        "Ordinary and partial differential equations, numerical analysis, calculus of variations, linear integral equations, classical mechanics",
+        "Descriptive statistics, probability, inference, linear models, operations research"
+      ]
+    },
+    {
+      "section": "Life Sciences",
+      "topics": [
+        "Molecules and their interaction relevant to biology",
+        "Cellular organisation and fundamental processes",
+        "Cell communication and cell signalling",
+        "Developmental biology",
+        "System physiology: plant and animal",
+        "Inheritance biology, diversity of life forms",
+        "Ecological principles, evolution and behaviour",
+        "Applied biology and methods in biology"
+      ]
+    },
+    {
+      "section": "Earth, Atmospheric, Ocean and Planetary Sciences",
+      "subject": "geography",
+      "topics": [
+        "The Earth and the solar system, interior of the Earth",
+        "Geology, geophysics, physical geography",
+        "Meteorology and ocean sciences"
+      ]
+    }
+  ],
+  "subjects": [
+    "chemistry",
+    "physics",
+    "mathematics",
+    "reasoning",
+    "statistics-actuarial",
+    "geography"
+  ],
+  "resources": [
+    {
+      "title": "NTA: Joint CSIR-UGC NET information bulletin (June 2025)",
+      "url": "https://csirnet.nta.ac.in/images/infomration-bulletin-of-csir-june-2025.pdf",
+      "source": "NTA",
+      "type": "official",
+      "note": "Eligibility, age limits, subject codes and the scheme of examination; a fresh bulletin is issued for each cycle."
+    },
+    {
+      "title": "CSIR HRDG: model question papers and scheme of examination",
+      "url": "https://csirhrdg.res.in/Home/Index/1/Default/2725/79",
+      "source": "CSIR Human Resource Development Group",
+      "type": "syllabus",
+      "note": "Subject-wise exam scheme and model papers; the syllabus is also published on this site."
+    },
+    {
+      "title": "Official question papers: December 2024, all subjects",
+      "url": "https://csirhrdg.res.in/SiteContent/ManagedContent/ContentFiles/20251007153240433Question_Papers_-All_Subjects_Dec-2024_07Oct2025.pdf",
+      "source": "CSIR Human Resource Development Group",
+      "type": "previous-papers"
+    },
+    {
+      "title": "Official question papers: June 2024, all subjects",
+      "url": "https://csirhrdg.res.in/SiteContent/ManagedContent/ContentFiles/20251007135201799Question_Papers_-All_Subjects_June-2024_07Oct2025.pdf",
+      "source": "CSIR Human Resource Development Group",
+      "type": "previous-papers"
+    },
+    {
+      "title": "Official question papers: December 2023, all subjects",
+      "url": "https://www.csirhrdg.res.in/SiteContent/ManagedContent/ContentFiles/20251007153207770Question_Papers_-All_Subjects_Dec-2023_07Oct2025.pdf",
+      "source": "CSIR Human Resource Development Group",
+      "type": "previous-papers"
+    },
+    {
+      "title": "Official question papers: June 2022, all subjects",
+      "url": "https://csirhrdg.res.in/SiteContent/ManagedContent/ContentFiles/20251007134515514Question_Papers_-All_Subjects_June-2022_07Oct2025.pdf",
+      "source": "CSIR Human Resource Development Group",
+      "type": "previous-papers"
+    },
+    {
+      "title": "Proposed revised syllabus for Life Sciences and Biotechnology (2025 draft)",
+      "url": "https://www.csirhrdg.res.in/SiteContent/ManagedContent/ATContent/Proposed_Revised_Syllabus_Life_Sciences_and_Biotechnology__LS_BT__20250508102536945.pdf",
+      "source": "CSIR Human Resource Development Group",
+      "type": "syllabus",
+      "note": "A draft; check the CSIR HRDG site for which syllabus applies to your cycle."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "You do not have to attempt everything: each part has a fixed number of questions to answer out of a larger set. Use the choice to skip weak units and avoid negative marks.",
+    "Part C carries the most marks per question and tests application, so it decides JRF. Build it from previous papers, which CSIR HRDG publishes free for every cycle.",
+    "Part A is 30 marks of Class 10 level aptitude and is the same for all subjects; a couple of weeks of practice from past Part A sets is a reliable way to lift the total.",
+    "In Life Sciences and Chemical Sciences it is common to prepare eight or nine units very well rather than all thirteen thinly, because of the internal choice.",
+    "In Mathematical Sciences Part C has no negative marking but needs every correct option marked; attempt it carefully rather than widely.",
+    "Download the current NTA information bulletin for each cycle: age limit, fee, qualifying categories and syllabus changes are announced there, not on coaching sites."
+  ],
+  "lastVerified": "2026-12-16"
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "slug": "defence",
+    "number": 7,
+    "name": "Defence & Paramilitary",
+    "short": "Defence",
+    "description": "Officer and soldier entries for the Army, Navy, Air Force, Coast Guard and central armed police forces.",
+    "color": "emerald",
+    "icon": "shield"
+  },
+  {
+    "slug": "ssc-central",
+    "number": 8,
+    "name": "SSC & Central Govt.",
+    "short": "SSC",
+    "description": "Staff Selection Commission exams and UPSC's technical and medical services.",
+    "color": "blue",
+    "icon": "landmark"
+  },
+  {
+    "slug": "banking-insurance",
+    "number": 9,
+    "name": "Banking & Insurance",
+    "short": "Banking",
+    "description": "Officer and clerk recruitment for SBI, public sector banks, RBI and insurers.",
+    "color": "amber",
+    "icon": "bank"
+  },
+  {
+    "slug": "railways-psu-research",
+    "number": 10,
+    "name": "Railways, PSUs & Research",
+    "short": "Railways & PSU",
+    "description": "Railway recruitment boards, public sector undertakings and scientific research organisations.",
+    "color": "rose",
+    "icon": "train"
+  },
+  {
+    "slug": "teaching-specialized",
+    "number": 11,
+    "name": "Teaching, Actuarial & Specialized",
+    "short": "Teaching",
+    "description": "Teacher eligibility and recruitment, UGC NET, and statistics and actuarial entrance tests.",
+    "color": "violet",
+    "icon": "book"
+  }
+]

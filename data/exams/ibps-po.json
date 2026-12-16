@@ -1,0 +1,338 @@
+{
+  "slug": "ibps-po",
+  "number": 76,
+  "name": "IBPS PO",
+  "fullName": "IBPS Common Recruitment Process for Probationary Officers / Management Trainees (CRP PO/MT)",
+  "category": "banking-insurance",
+  "conductingBody": "Institute of Banking Personnel Selection (IBPS)",
+  "officialSite": "https://www.ibps.in/",
+  "overview": "IBPS PO is the common recruitment process for Probationary Officers and Management Trainees in the participating public sector banks (all nationalised banks other than SBI). Candidates who clear prelims, mains and the interview stage are provisionally allotted to a bank on the basis of merit and preference. The 2026 cycle was CRP PO/MT-XVI.",
+  "frequency": "Once a year. The CRP PO/MT-XVI notification was released on 1 July 2026 and the main examination was held on 4 October 2026.",
+  "mode": "Online (computer-based) for prelims and mains, including a typed descriptive paper; personality test and interview in person.",
+  "eligibility": {
+    "education": "Graduation in any discipline from a recognised university, with the result declared on or before the date given in the notification.",
+    "age": "20 to 30 years on the cut-off date in the notification, with relaxation of 5 years for SC/ST, 3 years for OBC (non-creamy layer) and 10 years for PwBD, plus other categories as per rules.",
+    "other": "A sound credit history is expected at the time of joining, as per the participating bank's policy. Read the notification for nationality and other conditions."
+  },
+  "stages": [
+    "Online Preliminary Examination (qualifying)",
+    "Online Main Examination (objective tests plus descriptive paper)",
+    "Personality test and interview (as per the CRP PO/MT-XVI information handout)",
+    "Provisional allotment to a participating bank"
+  ],
+  "pattern": [
+    {
+      "name": "Preliminary Examination",
+      "sections": "English Language (30 questions), Quantitative Aptitude (35), Reasoning Ability (35); 20 minutes per section. Sources differ on whether the three sections carry 30/35/35 or 30/30/40 marks in the latest cycle, so check the notification.",
+      "questions": "100",
+      "marks": "100",
+      "duration": "1 hour",
+      "negativeMarking": "0.25 of the marks for the question deducted for each wrong answer"
+    },
+    {
+      "name": "Main Examination (Objective)",
+      "sections": "As per the CRP PO/MT-XVI information handout: Reasoning (40 questions, 60 marks, 45 minutes); General/Economy/Banking/Digital/Financial Awareness including RBI circulars (50, 60, 35 minutes); English Language (40, 20, 35 minutes); Data Analysis and Interpretation (40, 60, 45 minutes).",
+      "questions": "170",
+      "marks": "200",
+      "duration": "2 hours 40 minutes",
+      "negativeMarking": "0.25 of the marks for the question deducted for each wrong answer"
+    },
+    {
+      "name": "Main Examination (Descriptive)",
+      "sections": "Essay and comprehension in English, typed on the computer straight after the objective tests. Total mains duration is 3 hours 10 minutes.",
+      "questions": "2",
+      "marks": "25",
+      "duration": "30 minutes",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Personality Test and Interview",
+      "sections": "Conducted by the participating banks and coordinated by a nodal bank in each state. Candidates need a minimum score in each mains test and in total to be shortlisted. Weightage and marks are given in the notification."
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Reasoning Ability",
+      "subject": "reasoning",
+      "topics": [
+        "Puzzles: floor, box, day/month/year, category based",
+        "Seating arrangement: linear, circular, square, uncertain number",
+        "Syllogism",
+        "Inequality (direct and coded)",
+        "Coding-decoding",
+        "Blood relations",
+        "Direction and distance",
+        "Order and ranking",
+        "Alphanumeric and symbol series",
+        "Input-output (mains)",
+        "Data sufficiency",
+        "Logical reasoning: statement and assumption, inference, course of action, cause and effect (mains)"
+      ]
+    },
+    {
+      "section": "Quantitative Aptitude (Prelims)",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Simplification and approximation",
+        "Number series (missing and wrong term)",
+        "Quadratic equations and quantity comparison",
+        "Percentage, ratio and proportion, average",
+        "Profit and loss, simple and compound interest",
+        "Time and work, pipes and cisterns",
+        "Time, speed and distance, boats and streams",
+        "Mixture and alligation, ages, partnership",
+        "Mensuration, permutation, combination and probability",
+        "Data interpretation: table, bar, line, pie, caselet"
+      ]
+    },
+    {
+      "section": "Data Analysis and Interpretation (Mains)",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Data interpretation: caselet, radar, mixed and missing-data sets",
+        "Data sufficiency and quantity comparison (two and three statement)",
+        "Arithmetic-based DI and logical DI",
+        "Number series, quadratic and approximation",
+        "Arithmetic word problems at mains level",
+        "Probability, permutation and combination"
+      ]
+    },
+    {
+      "section": "English Language",
+      "subject": "english",
+      "topics": [
+        "Reading comprehension",
+        "Cloze test",
+        "Error detection and sentence improvement",
+        "Para jumbles and sentence rearrangement",
+        "Fill in the blanks (single and double)",
+        "Word swap, word usage and phrase replacement",
+        "Vocabulary: synonyms, antonyms, idioms and phrases",
+        "Sentence connectors and starters (mains)"
+      ]
+    },
+    {
+      "section": "General/Economy/Banking/Digital/Financial Awareness (Mains)",
+      "subject": "banking-awareness",
+      "topics": [
+        "Current affairs of the last six months: national, international, appointments, awards, sports",
+        "Banking and financial awareness: RBI functions, monetary policy, types of banks and accounts, NPAs, Basel norms",
+        "Financial inclusion and government schemes",
+        "Union Budget and Economic Survey",
+        "RBI circulars and banking news",
+        "Static GK: headquarters, important days, national parks, currencies and capitals",
+        "Digital banking and payment systems: UPI, NEFT, RTGS, IMPS, cards"
+      ]
+    },
+    {
+      "section": "Descriptive Paper",
+      "subject": "english",
+      "topics": [
+        "Essay writing",
+        "Comprehension"
+      ]
+    }
+  ],
+  "subjects": [
+    "quantitative-aptitude",
+    "reasoning",
+    "english",
+    "banking-awareness",
+    "general-awareness",
+    "indian-economy"
+  ],
+  "resources": [
+    {
+      "title": "IBPS official website",
+      "url": "https://www.ibps.in/",
+      "source": "IBPS",
+      "type": "official",
+      "note": "Notifications, call letters, information handouts and results for all Common Recruitment Processes."
+    },
+    {
+      "title": "IBPS CRP PO/MT (Probationary Officers / Management Trainees) page",
+      "url": "https://www.ibps.in/index.php/management-trainees/",
+      "source": "IBPS",
+      "type": "official",
+      "note": "Official page for the PO/MT recruitment process: notification, handouts and result notices."
+    },
+    {
+      "title": "CRP PO/MT-XVI Information Handout: Online Main Examination",
+      "url": "https://www.ibps.in/wp-content/uploads/IBPS-MAIN-PO-MT-XV-IH-Eng-2026.pdf",
+      "source": "IBPS",
+      "type": "pdf",
+      "note": "Official handout with the mains pattern, sample questions for each test and exam-day instructions."
+    },
+    {
+      "title": "IBPS CRP updates",
+      "url": "https://www.ibps.in/index.php/crp-updates",
+      "source": "IBPS",
+      "type": "official",
+      "note": "Running list of notices for every CRP: notifications, handouts, score cards and allotment."
+    },
+    {
+      "title": "IBPS PO syllabus and exam pattern 2026",
+      "url": "https://www.bankersadda.com/ibps-po-syllabus/",
+      "source": "Bankersadda",
+      "type": "syllabus",
+      "note": "Topic-wise syllabus for prelims and mains with the revised mains pattern."
+    },
+    {
+      "title": "IBPS PO previous year question papers",
+      "url": "https://www.careerpower.in/ibps-po-previous-year-question-paper.html",
+      "source": "Career Power",
+      "type": "previous-papers",
+      "note": "Memory-based papers from earlier cycles; IBPS does not publish its question papers."
+    },
+    {
+      "title": "Reserve Bank of India: notifications, press releases and publications",
+      "url": "https://www.rbi.org.in/",
+      "source": "RBI",
+      "type": "official",
+      "note": "Primary source for banking awareness: policy rates, circulars, master directions and reports."
+    },
+    {
+      "title": "Union Budget and Economic Survey",
+      "url": "https://www.indiabudget.gov.in/",
+      "source": "Ministry of Finance",
+      "type": "pdf",
+      "note": "Budget speech, Budget at a Glance and Economic Survey; questions on these appear in mains general awareness."
+    }
+  ],
+  "channels": [
+    {
+      "name": "Career Definer (Kaushik Mohanty)",
+      "url": "https://www.youtube.com/@CareerDefiner",
+      "language": "Hinglish",
+      "why": "Quant from basics to mains level; the arithmetic playlist is the one Reddit aspirants recommend most often."
+    },
+    {
+      "name": "Banking Chronicle (Ankush Lamba)",
+      "url": "https://www.youtube.com/@BANKINGCHRONICLE20",
+      "language": "Hinglish",
+      "why": "Reasoning, especially puzzles and seating arrangement practice at prelims and mains level."
+    },
+    {
+      "name": "Nimisha Bansal",
+      "url": "https://www.youtube.com/@NIMISHABANSAL",
+      "language": "Hinglish",
+      "why": "English for bank exams: grammar rules, reading comprehension, error detection and vocabulary."
+    },
+    {
+      "name": "Adda247 Reasoning (Saurav Singh)",
+      "url": "https://www.youtube.com/@Adda247Reasoning",
+      "language": "Hinglish",
+      "why": "Concept-first reasoning classes ('Zero to Hero' and 'Back to Basics') suited to beginners."
+    },
+    {
+      "name": "Guidely - Bank & Insurance",
+      "url": "https://www.youtube.com/c/guidelybankinsurance",
+      "language": "Bilingual",
+      "why": "Formerly IBPSGuide; mains-level quant and reasoning, descriptive writing and live mock discussions."
+    },
+    {
+      "name": "Studyniti - Study with Smriti",
+      "url": "https://www.youtube.com/channel/UCx2bCaJoAeRb43M24DYvGfg",
+      "language": "Hinglish",
+      "why": "Banking and financial awareness and current affairs by Kapil Kathpal and Smriti Sethi."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "Complete Arithmetic Playlist",
+      "channel": "Career Definer (Kaushik Mohanty)",
+      "channelUrl": "https://www.youtube.com/@CareerDefiner",
+      "playlistId": "PLAr0hfIonl-E4U1e8cDXOk_WyjoYoeslr",
+      "language": "Hinglish",
+      "subject": "quantitative-aptitude",
+      "note": "Chapter-wise arithmetic from the foundation up; a good first playlist for quant."
+    },
+    {
+      "title": "Complete Quant For Bank Exams",
+      "channel": "Career Definer (Kaushik Mohanty)",
+      "channelUrl": "https://www.youtube.com/@CareerDefiner",
+      "playlistId": "PLAr0hfIonl-GxRd26o0YHhOb6czgvNN9M",
+      "language": "Hinglish",
+      "subject": "quantitative-aptitude",
+      "note": "Basic-to-advanced quant for all major bank exams, including DI and number series."
+    },
+    {
+      "title": "Mains Level Quant for SBI PO, IBPS PO, SBI Clerk, RBI Exams 2025-26",
+      "channel": "Guidely - Bank & Insurance",
+      "channelUrl": "https://www.youtube.com/c/guidelybankinsurance",
+      "playlistId": "PLEUMmAu7SqS84mYsGkkrYADLFd_5g0tlz",
+      "language": "Bilingual",
+      "subject": "quantitative-aptitude",
+      "note": "Mains-level data interpretation and arithmetic; use after finishing the basics."
+    },
+    {
+      "title": "Back to Basics (Reasoning)",
+      "channel": "Adda247 Bank Exams",
+      "channelUrl": "https://www.youtube.com/channel/UC1L2JoMpcY6MRLhFd3gg5Xg",
+      "playlistId": "PL4t_secZTPn4zWkKd3SFMB3BmwDkdxlU3",
+      "language": "Hinglish",
+      "subject": "reasoning",
+      "note": "Saurav Singh's beginner series: syllogism, inequality, coding and puzzles from first principles."
+    },
+    {
+      "title": "Reasoning",
+      "channel": "Adda247 Bank Exams",
+      "channelUrl": "https://www.youtube.com/channel/UC1L2JoMpcY6MRLhFd3gg5Xg",
+      "playlistId": "PL4t_secZTPn59VVBODG4IuLzLZ21IRwCZ",
+      "language": "Hinglish",
+      "subject": "reasoning",
+      "note": "Adda247's running reasoning playlist for bank exams; pick topics you are weak in."
+    },
+    {
+      "title": "Perfection Batch by Nimisha Ma'am",
+      "channel": "Nimisha Bansal",
+      "channelUrl": "https://www.youtube.com/@NIMISHABANSAL",
+      "playlistId": "PLQnVQWG46dr0nMn4z_VV5arO6Acvb4O5M",
+      "language": "Hinglish",
+      "subject": "english",
+      "note": "English concept and practice classes for bank exams."
+    },
+    {
+      "title": "Descriptive Writing for SBI PO Mains 2024",
+      "channel": "Guidely - Bank & Insurance",
+      "channelUrl": "https://www.youtube.com/c/guidelybankinsurance",
+      "playlistId": "PLEUMmAu7SqS-ms3PcpRGSuVJGXbnqgsCH",
+      "language": "Bilingual",
+      "subject": "english",
+      "note": "Essay and letter writing format, structure and sample answers for the descriptive paper."
+    },
+    {
+      "title": "Banking Awareness lectures by Kapil Kathpal",
+      "channel": "Studyniti - Study with Smriti",
+      "channelUrl": "https://www.youtube.com/channel/UCx2bCaJoAeRb43M24DYvGfg",
+      "playlistId": "PLmz9BtTzmQg3D6S8J7GRGlKLAr19spo-J",
+      "language": "Hinglish",
+      "subject": "banking-awareness",
+      "videoCount": 14,
+      "note": "Static banking awareness: RBI, monetary policy, types of accounts and banking terms."
+    }
+  ],
+  "communities": [
+    {
+      "name": "r/bankingexam",
+      "url": "https://www.reddit.com/r/bankingexam/",
+      "platform": "Reddit",
+      "note": "The main subreddit for SBI, IBPS, RRB, RBI and insurance exam aspirants: strategy threads, teacher recommendations and interview experiences."
+    },
+    {
+      "name": "r/beginnertobankerbatch",
+      "url": "https://www.reddit.com/r/beginnertobankerbatch/",
+      "platform": "Reddit",
+      "note": "Smaller subreddit where beginners ask how to start clerk and PO preparation."
+    }
+  ],
+  "tips": [
+    "Stick to one teacher per subject. Threads on r/bankingexam repeatedly name Kaushik Mohanty (Career Definer) for quant, Ankush Lamba or Saurav Singh for reasoning and Nimisha Bansal for English.",
+    "Free playlists cover concepts, but mains qualifiers on Reddit say their selection came from mock tests and analysis. Oliveboard, Smartkeeda and Guidely are the mock platforms mentioned most often.",
+    "The mains awareness test now carries 60 marks in 35 minutes and explicitly includes RBI circulars and digital banking. Read RBI press releases and a monthly current affairs compilation, and revise them repeatedly.",
+    "Mains sections are separately timed and you need a minimum score in each test, so do not ignore a weak section. English carries only 20 marks but still has a cut-off.",
+    "Prepare for prelims and mains together. Caselet DI, mains-level puzzles and long reading comprehension take months to build and cannot be learnt between the two stages.",
+    "Read the official information handout before each stage. It gives the exact section order, timing and sample questions, which coaching summaries sometimes get wrong."
+  ],
+  "lastVerified": "2026-12-16"
+}

@@ -1,0 +1,362 @@
+{
+  "slug": "sbi-po",
+  "number": 74,
+  "name": "SBI PO",
+  "fullName": "State Bank of India Probationary Officer Recruitment",
+  "category": "banking-insurance",
+  "conductingBody": "State Bank of India (Central Recruitment & Promotion Department)",
+  "officialSite": "https://sbi.bank.in/web/careers/probationary-officers",
+  "overview": "SBI PO is the State Bank of India's own recruitment for Probationary Officers, who join in Junior Management Grade Scale I and serve a two-year probation. It is held separately from the IBPS process and is usually seen as the hardest of the bank PO exams, with a three-phase selection: prelims, mains and a final phase of psychometric test, group exercise and interview.",
+  "frequency": "Once a year. The 2026 notification was reported as released on 18 June 2026, with prelims on 1-2 August and mains on 12 September 2026.",
+  "mode": "Online (computer-based) for prelims and mains, including a typed descriptive paper; Phase III is held in person.",
+  "eligibility": {
+    "education": "Graduation in any discipline from a recognised university. Final-year students can usually apply provisionally if they can produce proof of passing by the date given in the notification.",
+    "age": "21 to 30 years on the cut-off date in the notification (1 April of the recruitment year in recent cycles), with relaxation for SC/ST, OBC (non-creamy layer), PwBD and ex-servicemen as per government rules.",
+    "other": "The number of attempts is capped by category, with no cap for SC/ST. Sources seen for the 2026 cycle disagree on the cap for General/EWS and OBC/PwBD candidates, so check the current notification. Indian nationality or other categories listed in the notification."
+  },
+  "stages": [
+    "Phase I: Preliminary examination (qualifying, objective)",
+    "Phase II: Main examination (objective test plus descriptive paper)",
+    "Phase III: Psychometric test, group exercise and interview",
+    "Final merit list from Phase II and Phase III marks (prelims marks are not counted)"
+  ],
+  "pattern": [
+    {
+      "name": "Phase I: Preliminary Examination",
+      "sections": "English Language, Quantitative Aptitude, Reasoning Ability. Recent notifications are reported as 40 + 30 + 30 questions with 20 minutes per section; SBI's general careers page still shows the older 30 + 35 + 35 split, so confirm in the notification.",
+      "questions": "100",
+      "marks": "100",
+      "duration": "1 hour",
+      "negativeMarking": "0.25 of the marks for the question deducted for each wrong answer"
+    },
+    {
+      "name": "Phase II: Main Examination (Objective)",
+      "sections": "Reasoning and Computer Aptitude; Data Analysis and Interpretation; General Awareness/Economy/Banking Knowledge; English Language. Each section is separately timed.",
+      "questions": "170 (2026 cycle as reported; earlier cycles had 155)",
+      "marks": "200",
+      "duration": "3 hours",
+      "negativeMarking": "0.25 of the marks for the question deducted for each wrong answer"
+    },
+    {
+      "name": "Phase II: Descriptive Paper",
+      "sections": "English writing typed on the computer immediately after the objective test (letter and essay; recent cycles add further tasks).",
+      "questions": "2 to 3 tasks",
+      "marks": "30 in the 2026 cycle as reported (50 in earlier cycles)",
+      "duration": "30 minutes",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Phase III: Psychometric Test, Group Exercise and Interview",
+      "sections": "Psychometric test (used for personality profiling), group exercise (20 marks) and interview (30 marks). For the final list, mains marks are normalised to 75 and Phase III marks to 25.",
+      "marks": "50"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Reasoning Ability / Reasoning and Computer Aptitude",
+      "subject": "reasoning",
+      "topics": [
+        "Puzzles: floor, box, day/month/year, category based",
+        "Seating arrangement: linear, circular, square, uncertain number",
+        "Syllogism",
+        "Inequality (direct and coded)",
+        "Coding-decoding",
+        "Blood relations",
+        "Direction and distance",
+        "Order and ranking",
+        "Alphanumeric and symbol series",
+        "Input-output (mains)",
+        "Data sufficiency",
+        "Logical reasoning: statement and assumption, inference, course of action, cause and effect (mains)"
+      ]
+    },
+    {
+      "section": "Quantitative Aptitude (Prelims)",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Simplification and approximation",
+        "Number series (missing and wrong term)",
+        "Quadratic equations and quantity comparison",
+        "Percentage, ratio and proportion, average",
+        "Profit and loss, simple and compound interest",
+        "Time and work, pipes and cisterns",
+        "Time, speed and distance, boats and streams",
+        "Mixture and alligation, ages, partnership",
+        "Mensuration, permutation, combination and probability",
+        "Data interpretation: table, bar, line, pie, caselet"
+      ]
+    },
+    {
+      "section": "Data Analysis and Interpretation (Mains)",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Data interpretation: caselet, radar, mixed and missing-data sets",
+        "Data sufficiency and quantity comparison (two and three statement)",
+        "Arithmetic-based DI and logical DI",
+        "Number series, quadratic and approximation",
+        "Arithmetic word problems at mains level",
+        "Probability, permutation and combination"
+      ]
+    },
+    {
+      "section": "English Language",
+      "subject": "english",
+      "topics": [
+        "Reading comprehension",
+        "Cloze test",
+        "Error detection and sentence improvement",
+        "Para jumbles and sentence rearrangement",
+        "Fill in the blanks (single and double)",
+        "Word swap, word usage and phrase replacement",
+        "Vocabulary: synonyms, antonyms, idioms and phrases",
+        "Sentence connectors and starters (mains)"
+      ]
+    },
+    {
+      "section": "General Awareness / Economy / Banking Knowledge (Mains)",
+      "subject": "banking-awareness",
+      "topics": [
+        "Current affairs of the last six months: national, international, appointments, awards, sports",
+        "Banking and financial awareness: RBI functions, monetary policy, types of banks and accounts, NPAs, Basel norms",
+        "Financial inclusion and government schemes",
+        "Union Budget and Economic Survey",
+        "RBI circulars and banking news",
+        "Static GK: headquarters, important days, national parks, currencies and capitals"
+      ]
+    },
+    {
+      "section": "Computer Aptitude (Mains, merged with Reasoning)",
+      "subject": "computer-awareness",
+      "topics": [
+        "Computer fundamentals: generations, hardware and software",
+        "Operating systems and MS Office",
+        "Networking, internet and email",
+        "Database basics",
+        "Number system and logic gates",
+        "Computer security: viruses, malware and cyber safety",
+        "Abbreviations and keyboard shortcuts"
+      ]
+    },
+    {
+      "section": "Descriptive Paper",
+      "subject": "english",
+      "topics": [
+        "Essay writing on banking, economy, social and technology topics",
+        "Letter writing: formal and informal",
+        "Reading comprehension, precis and situation analysis in cycles that include them"
+      ]
+    }
+  ],
+  "subjects": [
+    "quantitative-aptitude",
+    "reasoning",
+    "english",
+    "banking-awareness",
+    "general-awareness",
+    "computer-awareness",
+    "indian-economy"
+  ],
+  "resources": [
+    {
+      "title": "SBI Careers: Probationary Officers",
+      "url": "https://sbi.bank.in/web/careers/probationary-officers",
+      "source": "State Bank of India",
+      "type": "official",
+      "note": "SBI's own description of the selection procedure, phases, final merit calculation and career path. Figures on this page are from an older cycle."
+    },
+    {
+      "title": "SBI Careers: current openings",
+      "url": "https://sbi.bank.in/web/careers/current-openings",
+      "source": "State Bank of India",
+      "type": "official",
+      "note": "All live SBI advertisements with the notification PDF, apply link and call letters."
+    },
+    {
+      "title": "SBI PO syllabus (free page)",
+      "url": "https://www.adda247.com/sbi-po/syllabus",
+      "source": "Adda247",
+      "type": "syllabus",
+      "note": "Topic lists for prelims and mains; cross-check the pattern with the notification."
+    },
+    {
+      "title": "SBI PO 2026: notification summary and exam pattern",
+      "url": "https://www.bankersadda.com/sbi-po/",
+      "source": "Bankersadda",
+      "type": "website",
+      "note": "Free summary of the 2026 notification, including the changes to the mains and descriptive paper."
+    },
+    {
+      "title": "SBI PO eligibility explained",
+      "url": "https://www.oliveboard.in/sbi-po-eligibility/",
+      "source": "Oliveboard",
+      "type": "website",
+      "note": "Age, qualification and attempt rules in plain language."
+    },
+    {
+      "title": "Reserve Bank of India: notifications, press releases and publications",
+      "url": "https://www.rbi.org.in/",
+      "source": "RBI",
+      "type": "official",
+      "note": "Primary source for banking awareness: policy rates, circulars, master directions and reports."
+    },
+    {
+      "title": "Union Budget and Economic Survey",
+      "url": "https://www.indiabudget.gov.in/",
+      "source": "Ministry of Finance",
+      "type": "pdf",
+      "note": "Budget speech, Budget at a Glance and Economic Survey; questions on these appear in mains general awareness."
+    },
+    {
+      "title": "Press Information Bureau",
+      "url": "https://www.pib.gov.in/",
+      "source": "Government of India",
+      "type": "website",
+      "note": "Official press releases on government schemes, appointments and economy news for current affairs."
+    }
+  ],
+  "channels": [
+    {
+      "name": "Career Definer (Kaushik Mohanty)",
+      "url": "https://www.youtube.com/@CareerDefiner",
+      "language": "Hinglish",
+      "why": "Quant from basics to mains level; the arithmetic playlist is the one Reddit aspirants recommend most often."
+    },
+    {
+      "name": "Banking Chronicle (Ankush Lamba)",
+      "url": "https://www.youtube.com/@BANKINGCHRONICLE20",
+      "language": "Hinglish",
+      "why": "Reasoning, especially puzzles and seating arrangement practice at prelims and mains level."
+    },
+    {
+      "name": "Nimisha Bansal",
+      "url": "https://www.youtube.com/@NIMISHABANSAL",
+      "language": "Hinglish",
+      "why": "English for bank exams: grammar rules, reading comprehension, error detection and vocabulary."
+    },
+    {
+      "name": "Adda247 Reasoning (Saurav Singh)",
+      "url": "https://www.youtube.com/@Adda247Reasoning",
+      "language": "Hinglish",
+      "why": "Concept-first reasoning classes ('Zero to Hero' and 'Back to Basics') suited to beginners."
+    },
+    {
+      "name": "Guidely - Bank & Insurance",
+      "url": "https://www.youtube.com/c/guidelybankinsurance",
+      "language": "Bilingual",
+      "why": "Formerly IBPSGuide; mains-level quant and reasoning, descriptive writing and live mock discussions."
+    },
+    {
+      "name": "Studyniti - Study with Smriti",
+      "url": "https://www.youtube.com/channel/UCx2bCaJoAeRb43M24DYvGfg",
+      "language": "Hinglish",
+      "why": "Banking and financial awareness and current affairs by Kapil Kathpal and Smriti Sethi."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "Complete Arithmetic Playlist",
+      "channel": "Career Definer (Kaushik Mohanty)",
+      "channelUrl": "https://www.youtube.com/@CareerDefiner",
+      "playlistId": "PLAr0hfIonl-E4U1e8cDXOk_WyjoYoeslr",
+      "language": "Hinglish",
+      "subject": "quantitative-aptitude",
+      "note": "Chapter-wise arithmetic from the foundation up; a good first playlist for quant."
+    },
+    {
+      "title": "Complete Quant For Bank Exams",
+      "channel": "Career Definer (Kaushik Mohanty)",
+      "channelUrl": "https://www.youtube.com/@CareerDefiner",
+      "playlistId": "PLAr0hfIonl-GxRd26o0YHhOb6czgvNN9M",
+      "language": "Hinglish",
+      "subject": "quantitative-aptitude",
+      "note": "Basic-to-advanced quant for all major bank exams, including DI and number series."
+    },
+    {
+      "title": "Mains Level Quant for SBI PO, IBPS PO, SBI Clerk, RBI Exams 2025-26",
+      "channel": "Guidely - Bank & Insurance",
+      "channelUrl": "https://www.youtube.com/c/guidelybankinsurance",
+      "playlistId": "PLEUMmAu7SqS84mYsGkkrYADLFd_5g0tlz",
+      "language": "Bilingual",
+      "subject": "quantitative-aptitude",
+      "note": "Mains-level data interpretation and arithmetic; use after finishing the basics."
+    },
+    {
+      "title": "Back to Basics (Reasoning)",
+      "channel": "Adda247 Bank Exams",
+      "channelUrl": "https://www.youtube.com/channel/UC1L2JoMpcY6MRLhFd3gg5Xg",
+      "playlistId": "PL4t_secZTPn4zWkKd3SFMB3BmwDkdxlU3",
+      "language": "Hinglish",
+      "subject": "reasoning",
+      "note": "Saurav Singh's beginner series: syllogism, inequality, coding and puzzles from first principles."
+    },
+    {
+      "title": "Reasoning",
+      "channel": "Adda247 Bank Exams",
+      "channelUrl": "https://www.youtube.com/channel/UC1L2JoMpcY6MRLhFd3gg5Xg",
+      "playlistId": "PL4t_secZTPn59VVBODG4IuLzLZ21IRwCZ",
+      "language": "Hinglish",
+      "subject": "reasoning",
+      "note": "Adda247's running reasoning playlist for bank exams; pick topics you are weak in."
+    },
+    {
+      "title": "Perfection Batch by Nimisha Ma'am",
+      "channel": "Nimisha Bansal",
+      "channelUrl": "https://www.youtube.com/@NIMISHABANSAL",
+      "playlistId": "PLQnVQWG46dr0nMn4z_VV5arO6Acvb4O5M",
+      "language": "Hinglish",
+      "subject": "english",
+      "note": "English concept and practice classes for bank exams."
+    },
+    {
+      "title": "Descriptive Writing for SBI PO Mains 2024",
+      "channel": "Guidely - Bank & Insurance",
+      "channelUrl": "https://www.youtube.com/c/guidelybankinsurance",
+      "playlistId": "PLEUMmAu7SqS-ms3PcpRGSuVJGXbnqgsCH",
+      "language": "Bilingual",
+      "subject": "english",
+      "note": "Essay and letter writing format, structure and sample answers for the descriptive paper."
+    },
+    {
+      "title": "Banking Awareness lectures by Kapil Kathpal",
+      "channel": "Studyniti - Study with Smriti",
+      "channelUrl": "https://www.youtube.com/channel/UCx2bCaJoAeRb43M24DYvGfg",
+      "playlistId": "PLmz9BtTzmQg3D6S8J7GRGlKLAr19spo-J",
+      "language": "Hinglish",
+      "subject": "banking-awareness",
+      "videoCount": 14,
+      "note": "Static banking awareness: RBI, monetary policy, types of accounts and banking terms."
+    },
+    {
+      "title": "Computer Awareness for Bank Exams 2024",
+      "channel": "Adda247 Bank Exams",
+      "channelUrl": "https://www.youtube.com/channel/UC1L2JoMpcY6MRLhFd3gg5Xg",
+      "playlistId": "PL4t_secZTPn6tkR_Yzl0sKYBBYzppqcP2",
+      "language": "Hinglish",
+      "subject": "computer-awareness",
+      "note": "Computer fundamentals, networking, MS Office and security basics for mains."
+    }
+  ],
+  "communities": [
+    {
+      "name": "r/bankingexam",
+      "url": "https://www.reddit.com/r/bankingexam/",
+      "platform": "Reddit",
+      "note": "The main subreddit for SBI, IBPS, RRB, RBI and insurance exam aspirants: strategy threads, teacher recommendations and interview experiences."
+    },
+    {
+      "name": "r/beginnertobankerbatch",
+      "url": "https://www.reddit.com/r/beginnertobankerbatch/",
+      "platform": "Reddit",
+      "note": "Smaller subreddit where beginners ask how to start clerk and PO preparation."
+    }
+  ],
+  "tips": [
+    "Pick one teacher per subject and finish that playlist instead of hopping between channels. On r/bankingexam the usual picks are Kaushik Mohanty (Career Definer) for quant, Ankush Lamba or Saurav Singh for reasoning and Nimisha Bansal for English.",
+    "YouTube playlists teach concepts but do not give enough practice on their own. Aspirants who cleared mains say they paired videos with daily sectional tests and full-length mocks on platforms such as Oliveboard, Smartkeeda or Guidely.",
+    "Analyse every mock: note which questions cost time and which you should have skipped. Prelims is a speed test with a tight sectional clock, so question selection matters as much as accuracy.",
+    "Start mains topics (caselet DI, logical reasoning, long reading comprehension) before the prelims result. The gap between SBI PO prelims and mains is only a few weeks.",
+    "For general awareness, cover the last five to six months of current affairs plus banking awareness, and read the Budget and Economic Survey highlights. Revise several times rather than reading new sources.",
+    "Practise typing essays and letters within 30 minutes on a computer. The descriptive paper is typed, and its marks count towards the final merit."
+  ],
+  "lastVerified": "2026-12-16"
+}

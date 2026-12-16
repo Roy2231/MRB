@@ -1,0 +1,345 @@
+{
+  "slug": "ibps-rrb",
+  "number": 78,
+  "name": "IBPS RRB (PO & Clerk)",
+  "fullName": "IBPS Common Recruitment Process for Regional Rural Banks: Officer Scale I (PO) and Office Assistant (Multipurpose)",
+  "category": "banking-insurance",
+  "conductingBody": "Institute of Banking Personnel Selection (IBPS)",
+  "officialSite": "https://www.ibps.in/",
+  "overview": "IBPS RRB is the common recruitment process for Regional Rural Banks. It fills Office Assistant (Multipurpose) posts, commonly called RRB Clerk, and Officer Scale I posts, commonly called RRB PO, along with Scale II and III officers through a separate single exam. The 2026 cycle was CRP RRBs-XV with 13,706 indicative vacancies across 43 RRBs.",
+  "frequency": "Once a year. For CRP RRBs-XV, registration ran from 1 to 21 September 2026, with prelims in November/December 2026 and mains between December 2026 and February 2027 as per the notification.",
+  "mode": "Online (computer-based) objective tests; interview for Officer posts only.",
+  "eligibility": {
+    "education": "Bachelor's degree in any discipline from a recognised university for both Office Assistant and Officer Scale I. For Officer Scale I, preference is given to degrees in agriculture, horticulture, forestry, animal husbandry, veterinary science, agricultural engineering, pisciculture, agricultural marketing and cooperation, IT, management, law, economics or accountancy.",
+    "age": "Office Assistant: 18 to 28 years. Officer Scale I: 18 to 30 years. Counted on the cut-off date in the notification (1 September 2026 for CRP RRBs-XV as reported), with relaxation for SC/ST, OBC and PwBD as per rules. These are the long-standing limits; confirm in the current notification.",
+    "other": "Proficiency in the local language of the state for which you apply is required, and working knowledge of computers is desirable. Candidates can apply for both Office Assistant and Officer posts in the same cycle."
+  },
+  "stages": [
+    "Online Preliminary Examination (qualifying)",
+    "Online Main Examination",
+    "Interview (Officer Scale I only; Office Assistants are selected on mains marks)",
+    "Provisional allotment to a Regional Rural Bank"
+  ],
+  "pattern": [
+    {
+      "name": "Preliminary Examination: Office Assistant",
+      "sections": "Reasoning (40 questions, 40 marks) and Numerical Ability (40, 40), composite time.",
+      "questions": "80",
+      "marks": "80",
+      "duration": "45 minutes",
+      "negativeMarking": "0.25 of the marks for the question deducted for each wrong answer"
+    },
+    {
+      "name": "Preliminary Examination: Officer Scale I",
+      "sections": "Reasoning (40 questions, 40 marks) and Quantitative Aptitude (40, 40), composite time.",
+      "questions": "80",
+      "marks": "80",
+      "duration": "45 minutes",
+      "negativeMarking": "0.25 of the marks for the question deducted for each wrong answer"
+    },
+    {
+      "name": "Main Examination: Office Assistant and Officer Scale I",
+      "sections": "Reasoning (40 questions, 50 marks); Computer Knowledge (40, 20); General Awareness (40, 40); English Language or Hindi Language, candidate's choice (40, 40); Numerical Ability for Office Assistant or Quantitative Aptitude for Officer Scale I (40, 50). Composite time. This is the pattern used for many cycles; confirm in the current notification.",
+      "questions": "200",
+      "marks": "200",
+      "duration": "2 hours",
+      "negativeMarking": "0.25 of the marks for the question deducted for each wrong answer"
+    },
+    {
+      "name": "Interview (Officer Scale I)",
+      "sections": "Conducted by the nodal RRBs with NABARD and IBPS. Final merit combines mains and interview marks in the ratio given in the notification."
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Reasoning",
+      "subject": "reasoning",
+      "topics": [
+        "Puzzles: floor, box, day/month/year, category based",
+        "Seating arrangement: linear, circular, square, uncertain number",
+        "Syllogism",
+        "Inequality (direct and coded)",
+        "Coding-decoding",
+        "Blood relations",
+        "Direction and distance",
+        "Order and ranking",
+        "Alphanumeric and symbol series",
+        "Input-output (mains)",
+        "Data sufficiency",
+        "Logical reasoning: statement and assumption, inference, course of action, cause and effect (mains)"
+      ]
+    },
+    {
+      "section": "Numerical Ability / Quantitative Aptitude",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Simplification and approximation",
+        "Number series (missing and wrong term)",
+        "Quadratic equations and quantity comparison",
+        "Percentage, ratio and proportion, average",
+        "Profit and loss, simple and compound interest",
+        "Time and work, pipes and cisterns",
+        "Time, speed and distance, boats and streams",
+        "Mixture and alligation, ages, partnership",
+        "Mensuration, permutation, combination and probability",
+        "Data interpretation: table, bar, line, pie, caselet"
+      ]
+    },
+    {
+      "section": "General Awareness (Mains)",
+      "subject": "general-awareness",
+      "topics": [
+        "Current affairs of the last six months: national, international, appointments, awards, sports",
+        "Banking and financial awareness: RBI functions, monetary policy, types of banks and accounts, NPAs, Basel norms",
+        "Financial inclusion and government schemes",
+        "Union Budget and Economic Survey",
+        "RBI circulars and banking news",
+        "Static GK: headquarters, important days, national parks, currencies and capitals",
+        "Agriculture and rural development basics, NABARD and RRB-related news"
+      ]
+    },
+    {
+      "section": "Computer Knowledge (Mains)",
+      "subject": "computer-awareness",
+      "topics": [
+        "Computer fundamentals: generations, hardware and software",
+        "Operating systems and MS Office",
+        "Networking, internet and email",
+        "Database basics",
+        "Number system and logic gates",
+        "Computer security: viruses, malware and cyber safety",
+        "Abbreviations and keyboard shortcuts"
+      ]
+    },
+    {
+      "section": "English Language (Mains, optional against Hindi)",
+      "subject": "english",
+      "topics": [
+        "Reading comprehension",
+        "Cloze test",
+        "Error detection and sentence improvement",
+        "Para jumbles and sentence rearrangement",
+        "Fill in the blanks (single and double)",
+        "Word swap, word usage and phrase replacement",
+        "Vocabulary: synonyms, antonyms, idioms and phrases",
+        "Sentence connectors and starters (mains)"
+      ]
+    },
+    {
+      "section": "Hindi Language (Mains, optional against English)",
+      "subject": "hindi",
+      "topics": [
+        "Gadyansh (unseen passage)",
+        "Vakya mein truti (error detection)",
+        "Rikt sthan (fill in the blanks)",
+        "Vakyansh ke liye ek shabd, muhavare and lokoktiyan",
+        "Paryayvachi and vilom shabd",
+        "Vartani shuddhi (spelling correction)",
+        "Vakya kram (sentence rearrangement)"
+      ]
+    }
+  ],
+  "subjects": [
+    "reasoning",
+    "quantitative-aptitude",
+    "general-awareness",
+    "banking-awareness",
+    "computer-awareness",
+    "english",
+    "hindi"
+  ],
+  "resources": [
+    {
+      "title": "IBPS official website",
+      "url": "https://www.ibps.in/",
+      "source": "IBPS",
+      "type": "official",
+      "note": "Notifications, call letters, information handouts and results for all Common Recruitment Processes."
+    },
+    {
+      "title": "IBPS Regional Rural Banks (CRP RRBs) page",
+      "url": "https://www.ibps.in/index.php/regional-rural-bank/",
+      "source": "IBPS",
+      "type": "official",
+      "note": "Official page listing each RRB recruitment process."
+    },
+    {
+      "title": "IBPS CRP RRBs-XV notices",
+      "url": "https://www.ibps.in/index.php/rural-bank-xv/",
+      "source": "IBPS",
+      "type": "official",
+      "note": "Notification, call letters and handouts for the 2026 cycle."
+    },
+    {
+      "title": "IBPS CRP updates",
+      "url": "https://www.ibps.in/index.php/crp-updates",
+      "source": "IBPS",
+      "type": "official",
+      "note": "Running list of notices for every CRP: notifications, handouts, score cards and allotment."
+    },
+    {
+      "title": "IBPS RRB notification 2026 summary",
+      "url": "https://www.pw.live/banking/exams/ibps-rrb-notification-2026-out",
+      "source": "Physics Wallah",
+      "type": "website",
+      "note": "Post-wise vacancies, age table and dates as reported for CRP RRBs-XV."
+    },
+    {
+      "title": "IBPS RRB 2026 overview",
+      "url": "https://competition.careers360.com/articles/ibps-rrb-2026",
+      "source": "Careers360",
+      "type": "website",
+      "note": "Overview of eligibility, pattern and schedule."
+    },
+    {
+      "title": "Reserve Bank of India: notifications, press releases and publications",
+      "url": "https://www.rbi.org.in/",
+      "source": "RBI",
+      "type": "official",
+      "note": "Primary source for banking awareness: policy rates, circulars, master directions and reports."
+    },
+    {
+      "title": "Press Information Bureau",
+      "url": "https://www.pib.gov.in/",
+      "source": "Government of India",
+      "type": "website",
+      "note": "Official press releases on government schemes, appointments and economy news for current affairs."
+    }
+  ],
+  "channels": [
+    {
+      "name": "Career Definer (Kaushik Mohanty)",
+      "url": "https://www.youtube.com/@CareerDefiner",
+      "language": "Hinglish",
+      "why": "Quant from basics to mains level; the arithmetic playlist is the one Reddit aspirants recommend most often."
+    },
+    {
+      "name": "Reasoning by Arpit Sir",
+      "url": "https://www.youtube.com/@reasoningbyarpitsir",
+      "language": "Hinglish",
+      "why": "Reasoning sessions aimed at IBPS RRB PO and Clerk level: puzzles, seating arrangement and shortcuts."
+    },
+    {
+      "name": "Adda247 Reasoning (Saurav Singh)",
+      "url": "https://www.youtube.com/@Adda247Reasoning",
+      "language": "Hinglish",
+      "why": "Concept-first reasoning classes ('Zero to Hero' and 'Back to Basics') suited to beginners."
+    },
+    {
+      "name": "Adda247 Bank Exams",
+      "url": "https://www.youtube.com/channel/UC1L2JoMpcY6MRLhFd3gg5Xg",
+      "language": "Hinglish",
+      "why": "Daily live classes in all four sections, exam analyses and computer awareness series."
+    },
+    {
+      "name": "Guidely - Bank & Insurance",
+      "url": "https://www.youtube.com/c/guidelybankinsurance",
+      "language": "Bilingual",
+      "why": "Formerly IBPSGuide; mains-level quant and reasoning, descriptive writing and live mock discussions."
+    },
+    {
+      "name": "Studyniti - Study with Smriti",
+      "url": "https://www.youtube.com/channel/UCx2bCaJoAeRb43M24DYvGfg",
+      "language": "Hinglish",
+      "why": "Banking and financial awareness and current affairs by Kapil Kathpal and Smriti Sethi."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "Complete Arithmetic Playlist",
+      "channel": "Career Definer (Kaushik Mohanty)",
+      "channelUrl": "https://www.youtube.com/@CareerDefiner",
+      "playlistId": "PLAr0hfIonl-E4U1e8cDXOk_WyjoYoeslr",
+      "language": "Hinglish",
+      "subject": "quantitative-aptitude",
+      "note": "Chapter-wise arithmetic from the foundation up; a good first playlist for quant."
+    },
+    {
+      "title": "Complete Quant For Bank Exams",
+      "channel": "Career Definer (Kaushik Mohanty)",
+      "channelUrl": "https://www.youtube.com/@CareerDefiner",
+      "playlistId": "PLAr0hfIonl-GxRd26o0YHhOb6czgvNN9M",
+      "language": "Hinglish",
+      "subject": "quantitative-aptitude",
+      "note": "Basic-to-advanced quant for all major bank exams, including DI and number series."
+    },
+    {
+      "title": "Reasoning for IBPS RRB PO/Clerk",
+      "channel": "Guidely - Bank & Insurance",
+      "channelUrl": "https://www.youtube.com/c/guidelybankinsurance",
+      "playlistId": "PLEUMmAu7SqS-9VpGDzC4o6uWpXOub2OF9",
+      "language": "Bilingual",
+      "subject": "reasoning",
+      "note": "Previous-year puzzles and seating arrangement questions from IBPS RRB papers."
+    },
+    {
+      "title": "Back to Basics (Reasoning)",
+      "channel": "Adda247 Bank Exams",
+      "channelUrl": "https://www.youtube.com/channel/UC1L2JoMpcY6MRLhFd3gg5Xg",
+      "playlistId": "PL4t_secZTPn4zWkKd3SFMB3BmwDkdxlU3",
+      "language": "Hinglish",
+      "subject": "reasoning",
+      "note": "Saurav Singh's beginner series: syllogism, inequality, coding and puzzles from first principles."
+    },
+    {
+      "title": "IBPS RRB PO/Clerk Computer Awareness Classes by Vivek Pandey",
+      "channel": "Adda247 Bank Exams",
+      "channelUrl": "https://www.youtube.com/channel/UC1L2JoMpcY6MRLhFd3gg5Xg",
+      "playlistId": "PL4t_secZTPn5aHuKN_8CZzpHNL8vxNIft",
+      "language": "Hinglish",
+      "subject": "computer-awareness",
+      "note": "Computer knowledge classes built around the IBPS RRB mains section (made for the 2023 cycle)."
+    },
+    {
+      "title": "Computer Awareness",
+      "channel": "Guidely - Bank & Insurance",
+      "channelUrl": "https://www.youtube.com/c/guidelybankinsurance",
+      "playlistId": "PLEUMmAu7SqS8nv0Hlqg9WMftEo5gXcNDx",
+      "language": "Bilingual",
+      "subject": "computer-awareness",
+      "note": "Topic-wise computer awareness explanations with practice questions."
+    },
+    {
+      "title": "Banking Awareness lectures by Kapil Kathpal",
+      "channel": "Studyniti - Study with Smriti",
+      "channelUrl": "https://www.youtube.com/channel/UCx2bCaJoAeRb43M24DYvGfg",
+      "playlistId": "PLmz9BtTzmQg3D6S8J7GRGlKLAr19spo-J",
+      "language": "Hinglish",
+      "subject": "banking-awareness",
+      "videoCount": 14,
+      "note": "Static banking awareness: RBI, monetary policy, types of accounts and banking terms."
+    },
+    {
+      "title": "Perfection Batch by Nimisha Ma'am",
+      "channel": "Nimisha Bansal",
+      "channelUrl": "https://www.youtube.com/@NIMISHABANSAL",
+      "playlistId": "PLQnVQWG46dr0nMn4z_VV5arO6Acvb4O5M",
+      "language": "Hinglish",
+      "subject": "english",
+      "note": "English concept and practice classes for bank exams."
+    }
+  ],
+  "communities": [
+    {
+      "name": "r/bankingexam",
+      "url": "https://www.reddit.com/r/bankingexam/",
+      "platform": "Reddit",
+      "note": "The main subreddit for SBI, IBPS, RRB, RBI and insurance exam aspirants: strategy threads, teacher recommendations and interview experiences."
+    },
+    {
+      "name": "r/beginnertobankerbatch",
+      "url": "https://www.reddit.com/r/beginnertobankerbatch/",
+      "platform": "Reddit",
+      "note": "Smaller subreddit where beginners ask how to start clerk and PO preparation."
+    }
+  ],
+  "tips": [
+    "RRB prelims has only reasoning and quant, 80 questions in 45 minutes, and cut-offs are high. Reddit aspirants advise daily mocks and heavy practice of puzzles, seating arrangement and arithmetic rather than more theory.",
+    "If the exam is weeks away, do not start a long foundation course. A thread on r/bankingexam makes this point about long-term quant courses: switch to previous-year papers, topic one-shots and mocks instead.",
+    "Computer knowledge (40 questions for 20 marks) and general awareness are answered quickly in mains and free time for reasoning and quant. Finish one computer awareness playlist and revise it.",
+    "Choose English or Hindi for the mains language section based on where you score more in mocks. Hindi-medium candidates often gain by choosing Hindi.",
+    "Apply for both Office Assistant and Officer Scale I; the prelims syllabus is the same and many candidates clear the clerk post first.",
+    "Pick the state carefully: you need its local language, and vacancies and cut-offs differ sharply between RRBs."
+  ],
+  "lastVerified": "2026-12-16"
+}

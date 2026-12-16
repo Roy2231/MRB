@@ -1,0 +1,282 @@
+{
+  "slug": "ctet",
+  "number": 95,
+  "name": "CTET",
+  "fullName": "Central Teacher Eligibility Test",
+  "category": "teaching-specialized",
+  "conductingBody": "Central Board of Secondary Education (CBSE)",
+  "officialSite": "https://ctet.nic.in/",
+  "overview": "CTET is the eligibility test for teachers of classes I to VIII. A CTET certificate is required to apply for teaching posts in central government schools such as KVS and NVS, and is accepted by many state and private schools. It is a qualifying test, not a recruitment exam: passing it does not by itself give a job.",
+  "frequency": "Usually twice a year; 2026 had February and September cycles",
+  "mode": "Offline, pen-and-paper OMR test (recent cycles); confirm in the current Information Bulletin",
+  "eligibility": {
+    "education": "Paper I (classes I-V): Senior Secondary with at least 50% marks plus a 2-year Diploma in Elementary Education (passed or appearing), or equivalents such as the 4-year B.El.Ed. Paper II (classes VI-VIII): graduation plus a 2-year D.El.Ed, or graduation with at least 50% marks plus B.Ed (passed or appearing), or equivalents listed in the bulletin as per NCTE norms.",
+    "age": "No upper age limit is prescribed for appearing in CTET.",
+    "other": "Candidates may take Paper I, Paper II or both. For Paper II the subject option (Mathematics and Science, or Social Science) must be chosen in the form. There is no limit on attempts, and qualified candidates may reappear to improve their score."
+  },
+  "stages": [
+    "Paper I (for teaching classes I to V) and/or Paper II (for classes VI to VIII)",
+    "Qualifying score: 60% (90 of 150); appointing bodies may give concessions to reserved categories",
+    "CTET certificate, valid for life, used when applying to recruiting bodies"
+  ],
+  "pattern": [
+    {
+      "name": "Paper I (Primary Stage, classes I-V)",
+      "sections": "Child Development and Pedagogy 30; Language I 30; Language II 30; Mathematics 30; Environmental Studies 30",
+      "questions": "150 MCQs",
+      "marks": "150",
+      "duration": "2 hours 30 minutes",
+      "negativeMarking": "No negative marking"
+    },
+    {
+      "name": "Paper II (Elementary Stage, classes VI-VIII)",
+      "sections": "Child Development and Pedagogy 30; Language I 30; Language II 30; either Mathematics and Science 60 or Social Studies/Social Science 60",
+      "questions": "150 MCQs",
+      "marks": "150",
+      "duration": "2 hours 30 minutes",
+      "negativeMarking": "No negative marking"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Child Development and Pedagogy",
+      "subject": "child-development-pedagogy",
+      "topics": [
+        "Child development (primary or elementary school child): principles, influence of heredity and environment",
+        "Piaget, Kohlberg and Vygotsky",
+        "Child-centred and progressive education",
+        "Intelligence, language and thought, gender",
+        "Assessment for and of learning",
+        "Inclusive education and children with special needs",
+        "Learning and pedagogy: how children think and learn, motivation, emotion"
+      ]
+    },
+    {
+      "section": "Language I (medium of instruction)",
+      "subject": "hindi",
+      "topics": [
+        "Unseen passages (prose and poem)",
+        "Pedagogy of language development: acquisition and learning, principles of language teaching, listening and speaking, grammar, remedial teaching"
+      ]
+    },
+    {
+      "section": "Language II",
+      "subject": "english",
+      "topics": [
+        "Unseen prose passages",
+        "Pedagogy of language development"
+      ]
+    },
+    {
+      "section": "Mathematics",
+      "subject": "mathematics",
+      "topics": [
+        "Paper I: geometry, shapes, numbers, the four operations, measurement, time, data handling, patterns, money",
+        "Paper II: number system, algebra, ratio and proportion, geometry, mensuration, data handling",
+        "Pedagogical issues: nature of mathematics, language of mathematics, error analysis, evaluation"
+      ]
+    },
+    {
+      "section": "Environmental Studies (Paper I)",
+      "subject": "environment",
+      "topics": [
+        "Family and friends",
+        "Food, shelter, water, travel",
+        "Things we make and do",
+        "Pedagogical issues: concept and scope of EVS, activities, experimentation, CCE"
+      ]
+    },
+    {
+      "section": "Science (Paper II, Mathematics and Science option)",
+      "subject": "general-science",
+      "topics": [
+        "Food, materials, the world of the living",
+        "Moving things, people and ideas",
+        "How things work: electric current, magnets",
+        "Natural phenomena and natural resources",
+        "Pedagogical issues in science"
+      ]
+    },
+    {
+      "section": "Social Studies / Social Science (Paper II option)",
+      "subject": "indian-history",
+      "topics": [
+        "History: from the earliest societies to India after independence",
+        "Geography: the planet, resources, agriculture, human environment",
+        "Social and political life: diversity, government, democracy, the Constitution",
+        "Pedagogical issues in social science"
+      ]
+    }
+  ],
+  "subjects": [
+    "child-development-pedagogy",
+    "mathematics",
+    "environment",
+    "hindi",
+    "english",
+    "general-science",
+    "indian-history",
+    "geography",
+    "indian-polity"
+  ],
+  "resources": [
+    {
+      "title": "CTET official website",
+      "url": "https://ctet.nic.in/",
+      "source": "CBSE",
+      "type": "official",
+      "note": "Application, admit card, answer keys, results and notices."
+    },
+    {
+      "title": "CTET Information Bulletins",
+      "url": "https://ctet.nic.in/information-bulletin/",
+      "source": "CBSE",
+      "type": "syllabus",
+      "note": "The bulletin carries eligibility, the paper structure and the full syllabus."
+    },
+    {
+      "title": "Information Bulletin, CTET September 2026",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf",
+      "source": "CBSE",
+      "type": "pdf",
+      "note": "Latest full bulletin seen at the time of checking."
+    },
+    {
+      "title": "CTET Documents: official answer keys",
+      "url": "https://ctet.nic.in/documents/",
+      "source": "CBSE",
+      "type": "previous-papers",
+      "note": "Official answer keys for recent sittings (for example February 2026), useful for checking past papers."
+    },
+    {
+      "title": "CTET Public Notices",
+      "url": "https://ctet.nic.in/document-category/public-notices/",
+      "source": "CBSE",
+      "type": "official",
+      "note": "Correction windows, city intimation and other notices."
+    },
+    {
+      "title": "CTET exam guide: pattern, syllabus and past papers",
+      "url": "https://www.shiksha.com/exams/ctet-exam",
+      "source": "Shiksha",
+      "type": "website",
+      "note": "Free overview page with pattern tables and links to sample papers."
+    }
+  ],
+  "channels": [
+    {
+      "name": "Let's LEARN (Himanshi Singh)",
+      "url": "https://www.youtube.com/channel/UCCUoz5ivpW5fbZIDGUTacbQ",
+      "language": "Hinglish",
+      "why": "Himanshi Singh's channel; the most widely followed source for CDP and pedagogy."
+    },
+    {
+      "name": "Teaching Pariksha",
+      "url": "https://www.youtube.com/channel/UC88s854iaGReKSEJiT5qOeQ",
+      "language": "Hindi",
+      "why": "Live classes in Hindi for CTET and state TETs across all sections."
+    },
+    {
+      "name": "Prateek Shivalik",
+      "url": "https://www.youtube.com/c/PrateekShivalik",
+      "language": "Hinglish",
+      "why": "Concept-based CDP teaching by a repeated high scorer in CTET."
+    },
+    {
+      "name": "Adda247 Teaching Exams",
+      "url": "https://www.youtube.com/channel/UCoiiIMZUxu0LxabtFk6PfVA",
+      "language": "Hinglish",
+      "why": "Daily classes for CDP, languages, maths, EVS and science, plus paper analysis."
+    },
+    {
+      "name": "Sachin With Exam",
+      "url": "https://www.youtube.com/channel/UC5-GQG64hAh6Q4hX6rIg3ZA",
+      "language": "Hindi",
+      "why": "CDP classes, previous-year question analysis and practice sets."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "CTET December 2026 Free Online Classes by Himanshi Singh",
+      "channel": "Let's LEARN (Himanshi Singh)",
+      "channelUrl": "https://www.youtube.com/channel/UCCUoz5ivpW5fbZIDGUTacbQ",
+      "playlistId": "PLydk8qNdwOVSxn4FYQVTgMHg_Dmw63vrP",
+      "language": "Hinglish",
+      "subject": "child-development-pedagogy",
+      "note": "Most recent CTET batch on the channel: CDP plus language and maths pedagogy classes."
+    },
+    {
+      "title": "CTET CDP: Child Development Pedagogy and Subject Pedagogy by Sanjeev Sir",
+      "channel": "Teaching Pariksha",
+      "channelUrl": "https://www.youtube.com/channel/UC88s854iaGReKSEJiT5qOeQ",
+      "playlistId": "PLapuBWGrq2_u-ZhxCNFHvoWR8FCgcjE8U",
+      "language": "Hindi",
+      "subject": "child-development-pedagogy",
+      "note": "Theory with MCQs for CDP and subject pedagogy in Hindi."
+    },
+    {
+      "title": "Child Development & Pedagogy by CTET Topper Prateek Shivalik",
+      "channel": "Prateek Shivalik",
+      "channelUrl": "https://www.youtube.com/c/PrateekShivalik",
+      "playlistId": "PLPOW4yzC55Nnn1l7T5LuCrBAyOzwgjQKe",
+      "language": "Hinglish",
+      "subject": "child-development-pedagogy",
+      "note": "Concept-first CDP series that starts from the basics."
+    },
+    {
+      "title": "CTET Maths Paper 1 + 2 Complete Playlist",
+      "channel": "Teaching Pariksha",
+      "channelUrl": "https://www.youtube.com/channel/UC88s854iaGReKSEJiT5qOeQ",
+      "playlistId": "PLapuBWGrq2_uKHXQ1-dumjmwBHnFGuvVs",
+      "language": "Hindi",
+      "subject": "mathematics",
+      "note": "Maths content for both papers, made for the 2026 CTET cycle."
+    },
+    {
+      "title": "CTET EVS Paper 1 Complete Playlist",
+      "channel": "Teaching Pariksha",
+      "channelUrl": "https://www.youtube.com/channel/UC88s854iaGReKSEJiT5qOeQ",
+      "playlistId": "PLapuBWGrq2_vZhS_PSCtKMqSjMajV8KTL",
+      "language": "Hindi",
+      "subject": "environment",
+      "note": "Environmental Studies for Paper I, made for the 2026 CTET cycle."
+    },
+    {
+      "title": "CTET July 2024 Online Classes by Himanshi Singh",
+      "channel": "Let's LEARN (Himanshi Singh)",
+      "channelUrl": "https://www.youtube.com/channel/UCCUoz5ivpW5fbZIDGUTacbQ",
+      "playlistId": "PLydk8qNdwOVSkOu3o_7UOfI43t_wmoAv1",
+      "language": "Hinglish",
+      "subject": "child-development-pedagogy",
+      "note": "Earlier full batch; useful for extra practice on CDP and pedagogy."
+    },
+    {
+      "title": "CTET July 2023 Online/Live Classes by Himanshi Singh",
+      "channel": "Let's LEARN (Himanshi Singh)",
+      "channelUrl": "https://www.youtube.com/channel/UCCUoz5ivpW5fbZIDGUTacbQ",
+      "playlistId": "PLydk8qNdwOVTWZqup69C_AXKmK5LMuXr_",
+      "language": "Hinglish",
+      "subject": "child-development-pedagogy",
+      "note": "Covers CDP, Hindi pedagogy, English pedagogy and maths pedagogy."
+    },
+    {
+      "title": "Pedagogy Practice Series for CTET, DSSSB, KVS, REET",
+      "channel": "Let's LEARN (Himanshi Singh)",
+      "channelUrl": "https://www.youtube.com/channel/UCCUoz5ivpW5fbZIDGUTacbQ",
+      "playlistId": "PLydk8qNdwOVR_2Tzx6do5wZCjXR3B2hDj",
+      "language": "Hinglish",
+      "subject": "child-development-pedagogy",
+      "note": "MCQ practice on pedagogy; older (2021) but the question style has not changed much."
+    }
+  ],
+  "communities": [],
+  "tips": [
+    "Read the NCERT textbooks for classes I to VIII in your subjects; content questions in maths, EVS, science and social science are drawn from them.",
+    "CDP plus the pedagogy parts of each subject make up a large share of the paper. Learn the theories (Piaget, Vygotsky, Kohlberg) through application-type questions, not definitions.",
+    "Solve at least the last ten sittings of past papers. CTET repeats ideas and often the wording of pedagogy questions.",
+    "There is no negative marking and 150 questions in 150 minutes, so do not leave anything blank; mark the OMR as you go.",
+    "Choose Language I and II carefully. Most candidates score best with the language they read fastest as Language I.",
+    "Aim well above 90. Some state recruitments give weight to the TET score, and a comfortable margin also guards against answer-key changes."
+  ],
+  "lastVerified": "2026-12-16"
+}

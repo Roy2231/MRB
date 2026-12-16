@@ -1,0 +1,185 @@
+{
+  "slug": "gate-psu",
+  "number": 91,
+  "name": "GATE-based PSU Recruitment",
+  "fullName": "Recruitment of Graduate Engineers / Executive Trainees in Public Sector Undertakings through GATE (IOCL, NTPC, ONGC, PGCIL, BHEL and others)",
+  "category": "railways-psu-research",
+  "conductingBody": "GATE is conducted jointly by IISc Bengaluru and the IITs (IIT Madras is the organising institute for GATE 2027); each PSU runs its own recruitment using GATE scores",
+  "officialSite": "https://gate2027.iitm.ac.in/",
+  "overview": "Many central public sector undertakings, including IOCL, NTPC, ONGC, Power Grid, GAIL, BHEL, NPCIL and Grid India, shortlist engineering graduates for Executive Trainee or Graduate Engineer posts using the GATE score of the current year. There is no common PSU exam: a candidate writes GATE, then applies separately to each PSU, which may add a group discussion, group task and interview.",
+  "frequency": "GATE is held once a year in February (GATE 2027: 6, 7, 13, 14, 20 and 21 February 2027). PSU advertisements appear from about December to mid-year and not every PSU recruits every year.",
+  "mode": "GATE: computer-based test. PSU stage: online application with GATE registration number, then GD/GT and/or interview where prescribed.",
+  "eligibility": {
+    "education": "GATE itself is open to candidates in the third or higher year of an undergraduate degree, or who have completed a degree in engineering, technology, science, architecture, commerce, arts or humanities. PSUs usually require a full-time B.E./B.Tech. in the advertised discipline with about 60-65% marks (relaxed for SC/ST/PwBD); the figure varies by PSU and year.",
+    "age": "No age limit for GATE. PSU upper age limits for general candidates mostly fall between 26 and 30 years (Power Grid's recent limit was 28), with relaxation of 3 years for OBC-NCL and 5 years for SC/ST. Always check the individual advertisement.",
+    "other": "Most PSUs accept only the current year's GATE score in the specified paper (for example ME, EE, EC, CE, CS, CH, IN). Service bonds are common."
+  },
+  "stages": [
+    "GATE in the relevant paper",
+    "Separate online application to each PSU",
+    "Shortlisting on GATE score (category-wise)",
+    "Group discussion / group task and personal interview, where the PSU holds them",
+    "Document verification and pre-employment medical examination"
+  ],
+  "pattern": [
+    {
+      "name": "GATE paper",
+      "sections": "General Aptitude (15 marks) plus the subject paper (85 marks, including Engineering Mathematics of about 13 marks in most engineering papers). Question types: MCQ, MSQ and NAT.",
+      "questions": "65",
+      "marks": "100",
+      "duration": "3 hours",
+      "negativeMarking": "MCQ: 1/3 mark for a 1-mark question and 2/3 mark for a 2-mark question. No negative marking for MSQ and NAT."
+    },
+    {
+      "name": "PSU selection stage",
+      "sections": "Weightage differs by PSU. Several give most of the weight to the GATE score (often 75-85%) and the rest to GD and interview; some select on GATE score alone. Varies by notification."
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "General Aptitude",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Verbal aptitude: grammar, vocabulary, reading comprehension",
+        "Quantitative aptitude: data interpretation, ratios, percentages, mensuration, elementary statistics",
+        "Analytical aptitude: logic, deduction and induction, analogy",
+        "Spatial aptitude: transformation of shapes, paper folding, patterns"
+      ]
+    },
+    {
+      "section": "Engineering Mathematics",
+      "subject": "mathematics",
+      "topics": [
+        "Linear algebra",
+        "Calculus",
+        "Differential equations",
+        "Probability and statistics",
+        "Complex variables and numerical methods (paper-dependent)"
+      ]
+    },
+    {
+      "section": "Mechanical Engineering (ME)",
+      "subject": "mechanical-engineering",
+      "topics": [
+        "Applied mechanics and design",
+        "Fluid mechanics and thermal sciences",
+        "Materials, manufacturing and industrial engineering"
+      ]
+    },
+    {
+      "section": "Electrical Engineering (EE)",
+      "subject": "electrical-engineering",
+      "topics": [
+        "Electric circuits, electromagnetic fields, signals and systems",
+        "Electrical machines, power systems, control systems",
+        "Measurements, analog and digital electronics, power electronics"
+      ]
+    },
+    {
+      "section": "Electronics and Communication (EC)",
+      "subject": "electronics-engineering",
+      "topics": [
+        "Networks, signals and systems",
+        "Electronic devices, analog and digital circuits",
+        "Control systems, communications, electromagnetics"
+      ]
+    },
+    {
+      "section": "Civil Engineering (CE)",
+      "subject": "civil-engineering",
+      "topics": [
+        "Structural engineering",
+        "Geotechnical engineering",
+        "Water resources and environmental engineering",
+        "Transportation and geomatics engineering"
+      ]
+    },
+    {
+      "section": "Computer Science and Information Technology (CS)",
+      "subject": "computer-science",
+      "topics": [
+        "Digital logic, computer organisation and architecture",
+        "Programming, data structures, algorithms",
+        "Theory of computation, compiler design",
+        "Operating systems, databases, computer networks"
+      ]
+    }
+  ],
+  "subjects": [
+    "mechanical-engineering",
+    "electrical-engineering",
+    "electronics-engineering",
+    "civil-engineering",
+    "computer-science",
+    "mathematics",
+    "quantitative-aptitude",
+    "english",
+    "reasoning"
+  ],
+  "resources": [
+    {
+      "title": "GATE 2027 information brochure",
+      "url": "https://gate2027.iitm.ac.in/static/doc/IB/GATE2027-IB.pdf",
+      "source": "IIT Madras (GATE 2027)",
+      "type": "official",
+      "note": "Eligibility, papers, pattern, marking scheme and dates."
+    },
+    {
+      "title": "GATE 2027 downloads: question papers with answer keys (2007-2026)",
+      "url": "https://gate2027.iitm.ac.in/download",
+      "source": "IIT Madras (GATE 2027)",
+      "type": "previous-papers",
+      "note": "Year-wise and bulk downloads of official papers and keys."
+    },
+    {
+      "title": "GATE 2026 downloads: question papers 2007-2025 and sample papers",
+      "url": "https://gate2026.iitg.ac.in/download.html",
+      "source": "IIT Guwahati (GATE 2026)",
+      "type": "previous-papers"
+    },
+    {
+      "title": "GATE 2025 master question papers and answer keys",
+      "url": "https://gate2025.iitr.ac.in/question-papers.html",
+      "source": "IIT Roorkee (GATE 2025)",
+      "type": "previous-papers"
+    },
+    {
+      "title": "PSU recruitment through GATE: list of PSUs and process (free page)",
+      "url": "https://www.pw.live/gate/exams/psu-recruitment-through-gate",
+      "source": "Physics Wallah",
+      "type": "website",
+      "note": "Running list of PSU advertisements; confirm details on each PSU's own careers page."
+    },
+    {
+      "title": "How PSU shortlisting through GATE works (free page)",
+      "url": "https://www.pw.live/gate/exams/how-psu-shortlisting-through-gate-actually-works",
+      "source": "Physics Wallah",
+      "type": "website"
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [
+    {
+      "name": "r/GATEtard",
+      "url": "https://www.reddit.com/r/GATEtard/",
+      "platform": "Reddit",
+      "note": "Main GATE subreddit; also hosts threads and AMAs on PSU, ISRO, DRDO and BARC recruitment."
+    },
+    {
+      "name": "r/GATE_EE_ECE_IN",
+      "url": "https://www.reddit.com/r/GATE_EE_ECE_IN/",
+      "platform": "Reddit",
+      "note": "Community for electrical, electronics and instrumentation GATE aspirants covering GATE, PSU recruitment and counselling."
+    }
+  ],
+  "tips": [
+    "PSU cut-offs are far higher than the GATE qualifying mark; for the large PSUs general-category calls usually go only to top few-hundred ranks in ME, EE, EC and CE. Plan for a high score, not just qualification.",
+    "Previous GATE papers are the core resource and are free on the official GATE sites; work through at least the last 15-20 years, and repeat the ones you got wrong.",
+    "General Aptitude and Engineering Mathematics together are about 28 marks and are the most predictable part of the paper; secure them early.",
+    "Free NPTEL lectures from the IITs cover every GATE subject and are widely recommended alongside one set of concise notes; avoid collecting material from many sources.",
+    "Track PSU advertisements yourself from December onwards. Most PSUs open applications before the GATE result and need your GATE registration number; missing the window cannot be fixed later.",
+    "For GD and interview, revise two or three core subjects, your internship and project, and basic facts about the PSU (business, plants, recent projects)."
+  ],
+  "lastVerified": "2026-12-16"
+}

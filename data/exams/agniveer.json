@@ -1,0 +1,240 @@
+{
+  "slug": "agniveer",
+  "number": 65,
+  "name": "Agniveer Recruitment (Army / Navy / Air Force)",
+  "fullName": "Agniveer recruitment under the Agnipath Scheme: Indian Army (CEE), Indian Navy (SSR / MR) and Indian Air Force (Agniveervayu)",
+  "category": "defence",
+  "conductingBody": "Indian Army, Indian Navy and Indian Air Force (each service recruits separately)",
+  "officialSite": "https://joinindianarmy.nic.in/Alpha/Default.aspx/",
+  "overview": "Under the Agnipath scheme, young people are enrolled as Agniveers in the Army, Navy or Air Force for four years, after which a share of each batch may be retained in the regular cadre. Each service runs its own selection: an online test first, then physical and medical tests.",
+  "frequency": "Army: one recruiting year cycle (notifications early in the year, online CEE afterwards, then rallies). Navy and Air Force: normally two intakes a year.",
+  "mode": "Online, computer-based test in all three services; the Army CEE is offered in 13 languages",
+  "eligibility": {
+    "education": "Army: Agniveer General Duty - Class 10; Technical - Class 12 science with Physics, Chemistry, Mathematics and English (or specified ITI/diploma routes); Clerk/Store Keeper Technical - Class 12 in any stream; Tradesman - Class 10 or Class 8. Navy: SSR - Class 12 with Mathematics and Physics and one of Chemistry, Biology or Computer Science; MR - Class 10. Air Force: science subjects - Class 12 with Mathematics, Physics and English, or a three-year engineering diploma or two-year vocational course; other than science - Class 12 in any stream. Minimum percentages are set in each notification.",
+    "age": "17.5 to 21 years in general. Some recent Army notices state an upper limit of 22 for certain categories, and each service fixes its own date-of-birth window, so check the notice.",
+    "other": "Unmarried candidates only. Both men and women can apply to entries opened for them in the relevant notice. Physical standards (height, chest, weight) differ by service, category and region."
+  },
+  "stages": [
+    "Online registration with the service concerned",
+    "Phase I: online written test - Army Common Entrance Exam (CEE), Indian Navy Entrance Test (INET) or Agniveervayu online test",
+    "Phase II: recruitment rally or selection centre - physical fitness test, physical measurement, adaptability test (where applicable) and document verification",
+    "Medical examination",
+    "Merit list and enrolment for four years"
+  ],
+  "pattern": [
+    {
+      "name": "Army CEE: Agniveer General Duty",
+      "sections": "General Knowledge, General Science, Mathematics, Logical Reasoning (question split varies slightly between sources)",
+      "questions": "50",
+      "marks": "100",
+      "duration": "1 hour",
+      "negativeMarking": "Yes. Most sources report 0.5 mark (25% of the question's marks) per wrong answer."
+    },
+    {
+      "name": "Army CEE: Technical, Clerk / Store Keeper Technical and other categories",
+      "sections": "Technical: General Knowledge, Mathematics, Physics, Chemistry. Clerk/SKT: General Knowledge, General Science, Mathematics, Computer Science, English. Clerk/SKT candidates also take a typing test",
+      "questions": "Varies by category; sources disagree",
+      "marks": "Varies by category (up to 200)",
+      "duration": "1 hour or more, by category",
+      "negativeMarking": "Yes; check the notification for the category."
+    },
+    {
+      "name": "Navy INET: Agniveer SSR",
+      "sections": "English, Science, Mathematics and General Awareness at 10+2 level",
+      "questions": "100",
+      "marks": "100",
+      "duration": "1 hour",
+      "negativeMarking": "Yes. 0.25 mark per wrong answer, as per recent notices."
+    },
+    {
+      "name": "Navy INET: Agniveer MR",
+      "sections": "Science and Mathematics, General Awareness at Class 10 level",
+      "questions": "50",
+      "marks": "50",
+      "duration": "30 minutes",
+      "negativeMarking": "Yes. 0.25 mark per wrong answer, as per recent notices."
+    },
+    {
+      "name": "Air Force Agniveervayu online test (Intake 01/2027 advertisement)",
+      "sections": "Science subjects: Physics, Mathematics and English (10+2 CBSE syllabus) in 60 minutes. Other than science: English and Reasoning and General Awareness (RAGA) in 45 minutes. Both: all of these in 85 minutes",
+      "duration": "45, 60 or 85 minutes",
+      "negativeMarking": "Yes. Reported as +1 for a correct answer and -0.25 for a wrong answer."
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "General Knowledge / General Awareness",
+      "subject": "general-awareness",
+      "topics": [
+        "History, geography and culture of India",
+        "Indian Constitution and polity",
+        "Defence awareness, awards, sports, books",
+        "Current affairs"
+      ]
+    },
+    {
+      "section": "General Science",
+      "subject": "general-science",
+      "topics": [
+        "Physics, chemistry and biology at Class 10 level",
+        "Human body, diseases and nutrition",
+        "Everyday applications of science"
+      ]
+    },
+    {
+      "section": "Mathematics (Class 10 level: Army GD, Navy MR)",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Number system, HCF and LCM, fractions",
+        "Percentage, ratio, average, profit and loss, interest",
+        "Time and work, time and distance",
+        "Basic algebra, geometry, mensuration and trigonometry"
+      ]
+    },
+    {
+      "section": "Mathematics (10+2 level: Army Technical, Navy SSR, Air Force science)",
+      "subject": "mathematics",
+      "topics": [
+        "Sets, relations and functions, complex numbers, quadratic equations",
+        "Sequences and series, permutations and combinations, binomial theorem",
+        "Trigonometry, coordinate geometry, vectors and three-dimensional geometry",
+        "Matrices and determinants, calculus, probability and statistics"
+      ]
+    },
+    {
+      "section": "Physics (10+2 level)",
+      "subject": "physics",
+      "topics": [
+        "Units, kinematics, laws of motion, work and energy, gravitation",
+        "Heat and thermodynamics, oscillations and waves",
+        "Electrostatics, current electricity, magnetism, electromagnetic induction",
+        "Optics, atoms and nuclei, electronic devices"
+      ]
+    },
+    {
+      "section": "Chemistry (Army Technical, Navy SSR)",
+      "subject": "chemistry",
+      "topics": [
+        "Atomic structure and chemical bonding",
+        "States of matter, solutions, equilibrium, electrochemistry",
+        "Periodic table, metals and non-metals",
+        "Basic organic chemistry"
+      ]
+    },
+    {
+      "section": "English",
+      "subject": "english",
+      "topics": [
+        "Comprehension",
+        "Tenses, prepositions, voice, narration",
+        "Synonyms, antonyms, one-word substitution",
+        "Sentence correction and jumbled sentences"
+      ]
+    },
+    {
+      "section": "Reasoning",
+      "subject": "reasoning",
+      "topics": [
+        "Number and letter series",
+        "Analogy, classification, coding-decoding",
+        "Blood relations, direction sense, ranking",
+        "Non-verbal reasoning"
+      ]
+    }
+  ],
+  "subjects": [
+    "general-awareness",
+    "general-science",
+    "quantitative-aptitude",
+    "mathematics",
+    "physics",
+    "chemistry",
+    "english",
+    "reasoning",
+    "computer-awareness"
+  ],
+  "resources": [
+    {
+      "title": "Join Indian Army: official website",
+      "url": "https://joinindianarmy.nic.in/Alpha/Default.aspx/",
+      "source": "Indian Army",
+      "type": "official",
+      "note": "Agniveer registration, CEE admit cards, results and rally details."
+    },
+    {
+      "title": "Join Indian Army: JCO/OR and Agniveer notifications",
+      "url": "https://joinindianarmy.nic.in/Bravo/~/~/~/jco-notifications.htm",
+      "source": "Indian Army",
+      "type": "official",
+      "note": "Recruiting-office-wise Agniveer notifications with eligibility, CEE details and physical standards."
+    },
+    {
+      "title": "Indian Navy: Agniveer SSR",
+      "url": "https://www.joinindiannavy.gov.in/en/page/agniveer-ssr.html",
+      "source": "Indian Navy",
+      "type": "official",
+      "note": "Eligibility and selection for SSR; syllabus and sample paper are in the page's download section."
+    },
+    {
+      "title": "Indian Navy: Agniveer MR",
+      "url": "https://www.joinindiannavy.gov.in/en/page/agniveer-mr.html",
+      "source": "Indian Navy",
+      "type": "official",
+      "note": "Eligibility and selection for Matric Recruit entry."
+    },
+    {
+      "title": "Indian Navy: syllabus for Agniveer MR (PDF)",
+      "url": "https://www.joinindiannavy.gov.in/files/agniveers/SYLLABUS_AGNIVEERS_MR.pdf",
+      "source": "Indian Navy",
+      "type": "syllabus",
+      "note": "Official topic list for science, mathematics and general awareness."
+    },
+    {
+      "title": "Indian Navy: instructions for written examination",
+      "url": "https://www.joinindiannavy.gov.in/en/page/instructions-for-written-examination.html",
+      "source": "Indian Navy",
+      "type": "official",
+      "note": "Official instructions for the online test."
+    },
+    {
+      "title": "Agniveervayu: official portal",
+      "url": "https://agnipathvayu.cdac.in/AV/",
+      "source": "Indian Air Force (CASB)",
+      "type": "official",
+      "note": "Registration, admit cards, syllabus, model question papers and select lists for the Air Force intake."
+    },
+    {
+      "title": "Agniveervayu Intake 01/2027 advertisement (PDF)",
+      "url": "https://iafrecruitment.edcil.co.in/agniveervayu/pdffiles/Advt%20Agniveervayu%2001%20of%2027.pdf",
+      "source": "Indian Air Force",
+      "type": "official",
+      "note": "Eligibility, test structure and physical standards for the latest intake."
+    },
+    {
+      "title": "NCERT textbooks (PDF), Classes I-XII",
+      "url": "https://ncert.nic.in/textbook.php?keph1=0-7",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free chapter-wise PDFs of every NCERT textbook; choose class and subject from the drop-downs."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [
+    {
+      "name": "r/NDATards",
+      "url": "https://www.reddit.com/r/NDATards/",
+      "platform": "Reddit",
+      "note": "Active subreddit of NDA, CDS and AFCAT aspirants; frequent threads on free YouTube channels, books and SSB."
+    }
+  ],
+  "tips": [
+    "Decide the service and category first, because the paper differs: the Army GD test is Class 10 level GK, science and maths, while Navy SSR and Air Force science papers are Class 12 physics and maths.",
+    "Take the official syllabus and model or sample papers from the service's own portal; they show the exact level, which is mostly NCERT.",
+    "Physical fitness removes more candidates than the written test. Train for the 1.6 km run, pull-ups, push-ups and squats from the day you register.",
+    "All tests are online with negative marking; practise on a computer, keep moving and do not guess blindly.",
+    "Keep certificates consistent (name, date of birth, domicile, education) and carry them as listed in the notice; rejection at document verification is common.",
+    "The engagement is for four years with only a share of each batch retained, so many aspirants on Reddit suggest continuing studies or preparing for NDA, SSC and similar exams in parallel."
+  ],
+  "lastVerified": "2026-12-16"
+}
