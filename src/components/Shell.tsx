@@ -262,6 +262,47 @@ function Sidebar({
           </ul>
         </nav>
       </div>
+      <SidebarFooter onNavigate={onNavigate} />
+    </div>
+  );
+}
+
+function SidebarFooter({ onNavigate }: { onNavigate?: () => void }) {
+  const gmail = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(site.email)}&su=${encodeURIComponent(`${site.name}: `)}`;
+  const icon = "grid size-9 place-items-center rounded-lg border border-edge bg-surface text-ink-2 hover:bg-hover hover:text-ink";
+  return (
+    <div className="shrink-0 border-t border-edge px-4 py-3">
+      {(site.linkedin || site.x) && (
+        <div className="mb-2.5 flex gap-2">
+          {site.linkedin && (
+            <a href={site.linkedin} target="_blank" rel="noopener noreferrer me" aria-label="LinkedIn profile" className={icon}>
+              <svg viewBox="0 0 24 24" className="size-[17px]" fill="currentColor" aria-hidden>
+                <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.83v1.54h.05c.53-1 1.84-1.79 3.62-1.79 3.87 0 4.5 2.3 4.5 5.3V21h-4v-5.4c0-1.3-.03-2.96-1.9-2.96s-2.1 1.36-2.1 2.86V21h-4V9.75Z" />
+              </svg>
+            </a>
+          )}
+          {site.x && (
+            <a href={site.x} target="_blank" rel="noopener noreferrer me" aria-label="X profile" className={icon}>
+              <svg viewBox="0 0 24 24" className="size-[15px]" fill="currentColor" aria-hidden>
+                <path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23 5.45-6.23Zm-1.16 17.52h1.83L7.08 4.13H5.12l11.96 15.64Z" />
+              </svg>
+            </a>
+          )}
+        </div>
+      )}
+      <p className="flex flex-wrap gap-x-4 gap-y-1 text-[12.5px] font-semibold text-ink-3">
+        {site.email && (
+          <a href={gmail} target="_blank" rel="noopener noreferrer" className="hover:text-ink">
+            Contact
+          </a>
+        )}
+        <Link href="/contribute/" onClick={onNavigate} className="hover:text-ink">
+          Share a resource
+        </Link>
+        <Link href="/about/" onClick={onNavigate} className="hover:text-ink">
+          About
+        </Link>
+      </p>
     </div>
   );
 }

@@ -14,4 +14,9 @@ export const site = {
    */
   formEndpoint: "https://formsubmit.co/ajax/princemrb89@gmail.com",
   contactEmail: "",
+  /** Address the sidebar "Contact" link writes to (opens Gmail's compose window). */
+  email: "princemrb89@gmail.com",
+  /** Profile links shown as icons at the bottom of the sidebar. Leave empty to hide an icon. */
+  linkedin: "",
+  x: "",
 };
