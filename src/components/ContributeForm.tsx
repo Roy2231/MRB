@@ -50,9 +50,15 @@ export default function ContributeForm({ targets }: { targets: string[] }) {
         const res = await fetch(site.formEndpoint, {
           method: "POST",
           headers: { "Content-Type": "application/json", Accept: "application/json" },
-          body: JSON.stringify({ subject: `Resource for ${site.name}: ${fields.Title}`, ...fields }),
+          body: JSON.stringify({
+            _subject: `Resource for ${site.name}: ${fields.Title}`,
+            _template: "table",
+            _captcha: "false",
+            ...fields,
+          }),
         });
-        setStatus(res.ok ? "sent" : "error");
+        const data = (await res.json().catch(() => null)) as { success?: string | boolean } | null;
+        setStatus(res.ok && String(data?.success ?? "true") !== "false" ? "sent" : "error");
       } catch {
         setStatus("error");
       }

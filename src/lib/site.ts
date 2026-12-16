@@ -6,10 +6,12 @@ export const site = {
     "Free syllabus, notes, YouTube playlists, official papers and practice questions for India's top competitive exams, organised exam by exam and subject by subject.",
   author: "Manas Ranjan Bissoyi",
   /**
-   * Where the "Share a resource" form sends submissions.
-   * Set `contactEmail` to open the student's email app with the details filled in,
-   * or set `formEndpoint` to a form service URL (Formspree, Web3Forms, Google Apps Script) to send without email.
+   * Where the "Share a resource" form sends submissions when the student presses Send.
+   * This uses FormSubmit (formsubmit.co), which forwards each submission to the inbox in the URL.
+   * The first submission ever sent makes FormSubmit email that inbox an activation link; press it once.
+   * After activating, FormSubmit gives a random alias you can put here instead of the address to hide it.
+   * `contactEmail` is only a fallback: if set and `formEndpoint` is empty, the form opens the email app.
    */
-  contactEmail: "princemrb89@gmail.com",
-  formEndpoint: "",
+  formEndpoint: "https://formsubmit.co/ajax/princemrb89@gmail.com",
+  contactEmail: "",
 };
