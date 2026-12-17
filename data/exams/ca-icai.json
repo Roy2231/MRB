@@ -182,8 +182,24 @@
       "note": "Published free by the Board of Studies under the Students section / BoS Knowledge Portal for every attempt at all three levels."
     }
   ],
-  "channels": [],
-  "playlists": [],
+  "channels": [
+    {
+      "name": "Kautilya Commerce",
+      "url": "https://www.youtube.com/channel/UCEMyEDYL0CHyGqwUHaeKHsA",
+      "language": "Hinglish",
+      "why": "Free CA Foundation accounts and Class 12 accounts, chapter by chapter."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "Free CA Foundation full course",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLVEE42ag3kS-D6U8zLz-8drcUC4-zv_wz",
+      "playlistId": "PLVEE42ag3kS-D6U8zLz-8drcUC4-zv_wz",
+      "language": "Hinglish",
+      "note": "Accounts, Law, Maths, Statistics, Logical Reasoning and Economics for CA Foundation. Found by search; open it to check it suits the current syllabus."
+    }
+  ],
   "communities": [],
   "tips": [
     "Use the ICAI study material as the base text and do every illustration in it. Exam questions, especially at Intermediate and Final, are drawn closely from the module, RTPs and MTPs.",

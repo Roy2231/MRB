@@ -160,7 +160,32 @@
       ]
     }
   ],
-  "playlists": [],
+  "playlists": [
+    {
+      "title": "Legal Reasoning complete playlist for CLAT UG",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLfvIY9NJzSm9DS-viFH4mCYAMAYvSIVb4",
+      "playlistId": "PLfvIY9NJzSm9DS-viFH4mCYAMAYvSIVb4",
+      "language": "Hinglish",
+      "note": "Legal reasoning series for CLAT UG. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Legal Reasoning (CLAT Nexus)",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLL7UAbmnJDJHj3ZFzZIqqLTYHjrxHJ5gb",
+      "playlistId": "PLL7UAbmnJDJHj3ZFzZIqqLTYHjrxHJ5gb",
+      "language": "Hinglish",
+      "note": "Legal reasoning classes from a 2025 CLAT batch. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "50+ Legal Reasoning passages",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLK1B9QWGI6FiiML2gqQMRZ46Z_cWspBx-",
+      "playlistId": "PLK1B9QWGI6FiiML2gqQMRZ46Z_cWspBx-",
+      "language": "Hinglish",
+      "note": "Passage practice for CLAT legal reasoning; labelled for CLAT 2024. Found by search; open it to check it suits the current syllabus."
+    }
+  ],
   "resources": [
     {
       "title": "India Code: Central and State Acts",

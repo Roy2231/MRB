@@ -225,7 +225,16 @@
       "why": "Maths and reasoning for SSC and railway exams, taught in simple Tamil."
     }
   ],
-  "playlists": [],
+  "playlists": [
+    {
+      "title": "All SSC exams complete course",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLU6aMsIxfhG2Z4t7vN033Rq8pLfrpGOrS",
+      "playlistId": "PLU6aMsIxfhG2Z4t7vN033Rq8pLfrpGOrS",
+      "language": "Hinglish",
+      "note": "Maths, reasoning and GK classes for SSC exams. Found by search; open it to check it suits the current syllabus."
+    }
+  ],
   "communities": [
     {
       "name": "r/ssc",

@@ -158,7 +158,40 @@
       ]
     }
   ],
-  "playlists": [],
+  "playlists": [
+    {
+      "title": "Class 12 Accounts: complete course, theory and numericals",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLfwl6GH_DzV4BtVbnkbp2f-cQxWmah237",
+      "playlistId": "PLfwl6GH_DzV4BtVbnkbp2f-cQxWmah237",
+      "language": "Hinglish",
+      "note": "Full Class 12 accountancy for the new session, about 18 hours. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Class 12 Accounts: complete course",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLwtiQxSjCQsbNA1nslcQyebzW86k0-xih",
+      "playlistId": "PLwtiQxSjCQsbNA1nslcQyebzW86k0-xih",
+      "language": "Hinglish",
+      "note": "Complete Class 12 accountancy by Gaurav Sir, 2024-25 session. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Class 12 Accounts one-shot playlist",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLytYcCwHZt2ycWshDMPS7ivbbGH57lfOK",
+      "playlistId": "PLytYcCwHZt2ycWshDMPS7ivbbGH57lfOK",
+      "language": "Hinglish",
+      "note": "13 one-shot videos, one per chapter, for revision. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "CA Foundation: Accounting complete course",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLVEE42ag3kS8YaIzfBZxJG3jA00hanAZs",
+      "playlistId": "PLVEE42ag3kS8YaIzfBZxJG3jA00hanAZs",
+      "language": "Hinglish",
+      "note": "Accounting paper of CA Foundation, labelled for the 2025 attempts. Found by search; open it to check it suits the current syllabus."
+    }
+  ],
   "resources": [
     {
       "title": "NCERT textbooks: Accountancy, Business Studies and Economics (Class 11-12)",

@@ -158,7 +158,32 @@
       ]
     }
   ],
-  "playlists": [],
+  "playlists": [
+    {
+      "title": "Complete Hindi Grammar for Competitive Exams",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PL_kdARfp3w6gKYmSifFtLa8D-PyQiyotL",
+      "playlistId": "PL_kdARfp3w6gKYmSifFtLa8D-PyQiyotL",
+      "language": "Hindi",
+      "note": "Full Hindi grammar series for competitive exams. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "हिंदी व्याकरण by Raghav Sir",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PL6TVOPSRQK7gbXyKwK49ql6yquCNQroXU",
+      "playlistId": "PL6TVOPSRQK7gbXyKwK49ql6yquCNQroXU",
+      "language": "Hindi",
+      "note": "Hindi grammar for REET, CTET, state TETs and state PSC exams. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "हिंदी व्याकरण: questions and tests",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLhSc3abImDpYWkxmjOnlMP8CkhaNOoFvi",
+      "playlistId": "PLhSc3abImDpYWkxmjOnlMP8CkhaNOoFvi",
+      "language": "Hindi",
+      "note": "Hindi grammar question practice for CTET, SSC and similar exams. Found by search; open it to check it suits the current syllabus."
+    }
+  ],
   "resources": [
     {
       "title": "NCERT Textbooks (official PDF download page)",

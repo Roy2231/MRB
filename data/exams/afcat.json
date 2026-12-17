@@ -155,7 +155,20 @@
       "note": "Free online tests, previous and sample papers and notes, grouped by exam. Pick your exam from the list; saving progress needs a free account."
     }
   ],
-  "channels": [],
+  "channels": [
+    {
+      "name": "Defence Wallah",
+      "url": "https://www.youtube.com/@defencewallahpw/playlists",
+      "language": "Hinglish",
+      "why": "NDA maths and GAT preparation, plus CDS and AFCAT."
+    },
+    {
+      "name": "Unacademy Shaurya",
+      "url": "https://www.youtube.com/c/unacademyshaurya",
+      "language": "Hinglish",
+      "why": "CDS, CAPF and AFCAT preparation."
+    }
+  ],
   "playlists": [],
   "communities": [
     {

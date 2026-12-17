@@ -283,8 +283,67 @@
       "note": "Official question papers of all UPSC examinations, filterable by year and exam."
     }
   ],
-  "channels": [],
-  "playlists": [],
+  "channels": [
+    {
+      "name": "PMF IAS",
+      "url": "https://www.youtube.com/c/PoorMansFriend/playlists",
+      "language": "English",
+      "why": "Geography, environment and economy playlists for UPSC."
+    },
+    {
+      "name": "Mentorium IAS",
+      "url": "https://www.youtube.com/@MENTORIUMIAS/playlists",
+      "language": "Hinglish",
+      "why": "Subject playlists for UPSC prelims and mains."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "Polity for UPSC: free crash course",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLTMMQbU1fDft02DfSoZW9tjbOOKA7yqr7",
+      "playlistId": "PLTMMQbU1fDft02DfSoZW9tjbOOKA7yqr7",
+      "language": "Hinglish",
+      "subject": "indian-polity",
+      "note": "Polity syllabus from the prelims angle. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Complete Indian Polity for UPSC Prelims 2026",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLP9qHpQ71l2A24AuA8DcUlW38-tPOrH2u",
+      "playlistId": "PLP9qHpQ71l2A24AuA8DcUlW38-tPOrH2u",
+      "language": "Hinglish",
+      "subject": "indian-polity",
+      "note": "Polity for prelims by Amit Kilhor. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Complete Indian Polity for UPSC preparation",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLXLsXwBXH6Bnf9lh7JLG4DBzqOQFyy-Qv",
+      "playlistId": "PLXLsXwBXH6Bnf9lh7JLG4DBzqOQFyy-Qv",
+      "language": "Hinglish",
+      "subject": "indian-polity",
+      "note": "Full polity series for UPSC. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Complete Ancient, Medieval and Modern History for UPSC Prelims",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLYSuG-KZy7JBDlzPiljyQ_GObXIyIQY7S",
+      "playlistId": "PLYSuG-KZy7JBDlzPiljyQ_GObXIyIQY7S",
+      "language": "Hinglish",
+      "subject": "indian-history",
+      "note": "History syllabus from the prelims point of view. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Geography mapping for UPSC CSE Prelims",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLtxD6yV9f-v5xBq1-OUaol09ocS5tPMkO",
+      "playlistId": "PLtxD6yV9f-v5xBq1-OUaol09ocS5tPMkO",
+      "language": "Hinglish",
+      "subject": "geography",
+      "note": "Map-based geography for prelims; made for the 2024 exam. Found by search; open it to check it suits the current syllabus."
+    }
+  ],
   "communities": [],
   "studentPicks": {
     "groups": [

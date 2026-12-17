@@ -262,9 +262,59 @@
       "url": "https://www.youtube.com/@ROKOStudyZoneTamil",
       "language": "Tamil",
       "why": "Maths and reasoning for SSC and railway exams, taught in simple Tamil."
+    },
+    {
+      "name": "SSC LAB",
+      "url": "https://www.youtube.com/@sscexamslab/playlists",
+      "language": "Hindi",
+      "why": "Topic-wise maths, reasoning, English, GK and current affairs with previous-year questions."
     }
   ],
-  "playlists": [],
+  "playlists": [
+    {
+      "title": "SSC CGL Tier 1 and Tier 2 complete course free",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLKAVbgb0wpf59WiLRoaljYDGqrsCSwV2f",
+      "playlistId": "PLKAVbgb0wpf59WiLRoaljYDGqrsCSwV2f",
+      "language": "Hinglish",
+      "note": "Full free course for both tiers. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "300 hours complete maths for SSC CGL",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLKAVbgb0wpf7HRdEJfl4-_mVDeuwx1TBr",
+      "playlistId": "PLKAVbgb0wpf7HRdEJfl4-_mVDeuwx1TBr",
+      "language": "Hinglish",
+      "subject": "quantitative-aptitude",
+      "note": "Arithmetic and advanced maths for Tier 1 and 2; an older series. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "SSC CGL 2026 Maths Sankalp series",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLAeePiDQTajdSX3MbpjI26LPCB841MZbc",
+      "playlistId": "PLAeePiDQTajdSX3MbpjI26LPCB841MZbc",
+      "language": "Hinglish",
+      "subject": "quantitative-aptitude",
+      "note": "Chapter-wise maths for SSC CGL 2026. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "SSC Reasoning complete playlist 2026",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PL6iZj5NWyEf7IwXVD6MFaiy8SmHse5Jfu",
+      "playlistId": "PL6iZj5NWyEf7IwXVD6MFaiy8SmHse5Jfu",
+      "language": "Hinglish",
+      "subject": "reasoning",
+      "note": "Chapter-wise reasoning with practice sets by Bharat Sir. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "SSC CGL 2026",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PL53WOhqfIvD572qcpBMQCDSxPDBSl3I99",
+      "playlistId": "PL53WOhqfIvD572qcpBMQCDSxPDBSl3I99",
+      "language": "Hinglish",
+      "note": "SSC CGL 2026 classes with previous-year questions and practice sets. Found by search; open it to check it suits the current syllabus."
+    }
+  ],
   "communities": [
     {
       "name": "r/ssc",

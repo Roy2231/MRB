@@ -151,8 +151,40 @@
       "note": "Free online tests, previous and sample papers and notes, grouped by exam. Pick your exam from the list; saving progress needs a free account."
     }
   ],
-  "channels": [],
-  "playlists": [],
+  "channels": [
+    {
+      "name": "Defence Wallah",
+      "url": "https://www.youtube.com/@defencewallahpw/playlists",
+      "language": "Hinglish",
+      "why": "NDA maths and GAT preparation, plus CDS and AFCAT."
+    },
+    {
+      "name": "Unacademy Shaurya",
+      "url": "https://www.youtube.com/c/unacademyshaurya",
+      "language": "Hinglish",
+      "why": "CDS, CAPF and AFCAT preparation."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "CDS Maths free course by Pankaj Sir",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLyeAQo3fl3XgSKqeaXpjsn84cQlQZkPSb",
+      "playlistId": "PLyeAQo3fl3XgSKqeaXpjsn84cQlQZkPSb",
+      "language": "Hinglish",
+      "subject": "quantitative-aptitude",
+      "note": "Free CDS elementary maths course. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "CDS 1 2026: Maths complete course by Kapil Sir",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PL-mnF33D4O884hbdzK8jGlGVh8a4Rh9xN",
+      "playlistId": "PL-mnF33D4O884hbdzK8jGlGVh8a4Rh9xN",
+      "language": "Hinglish",
+      "subject": "quantitative-aptitude",
+      "note": "Complete CDS maths for the 2026 exam. Found by search; open it to check it suits the current syllabus."
+    }
+  ],
   "communities": [
     {
       "name": "r/CDSTards",

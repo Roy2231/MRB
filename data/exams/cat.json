@@ -153,8 +153,59 @@
       "note": "The convening IIM puts a mock link on the CAT website a few weeks before the test. It is built from a previous year's paper and shows the exact interface and section timing."
     }
   ],
-  "channels": [],
-  "playlists": [],
+  "channels": [
+    {
+      "name": "Anastasis Academy",
+      "url": "https://www.youtube.com/@anastasisacademy/playlists",
+      "language": "English",
+      "why": "CAT playlists by section."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "CAT 2026 preparation videos",
+      "channel": "Cracku",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLSjkMEhzZ_ieDF9QEwQrY9isbZRoH6JSO",
+      "playlistId": "PLSjkMEhzZ_ieDF9QEwQrY9isbZRoH6JSO",
+      "language": "English",
+      "note": "About 145 videos covering Quant, DILR and VARC from fundamentals to previous-year questions. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Free CAT preparation video lectures 2026",
+      "channel": "Cracku",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLSjkMEhzZ_ifmVVqHTEKi18FEtZJ3eDLB",
+      "playlistId": "PLSjkMEhzZ_ifmVVqHTEKi18FEtZJ3eDLB",
+      "language": "English",
+      "note": "Quant, VARC and DILR from scratch. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "CAT Quant preparation complete",
+      "channel": "Cracku",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLSjkMEhzZ_ieOFE8byMg9sCL3RxaApYox",
+      "playlistId": "PLSjkMEhzZ_ieOFE8byMg9sCL3RxaApYox",
+      "language": "English",
+      "subject": "quantitative-aptitude",
+      "note": "Quant series for CAT. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Quantitative Aptitude for CAT 2027",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLG4bwc5fquzgfMh4YFDnv7fttM0RIKiUQ",
+      "playlistId": "PLG4bwc5fquzgfMh4YFDnv7fttM0RIKiUQ",
+      "language": "English",
+      "subject": "quantitative-aptitude",
+      "note": "Free quant course for CAT. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Arithmetic for CAT",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLG4bwc5fquzj0Rkn0DVWZP9FxF9iG7OgB",
+      "playlistId": "PLG4bwc5fquzj0Rkn0DVWZP9FxF9iG7OgB",
+      "language": "English",
+      "subject": "quantitative-aptitude",
+      "note": "About 131 videos on every CAT arithmetic topic. Found by search; open it to check it suits the current syllabus."
+    }
+  ],
   "communities": [],
   "studentPicks": {
     "groups": [

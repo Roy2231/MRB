@@ -259,8 +259,63 @@
       "type": "previous-papers"
     }
   ],
-  "channels": [],
-  "playlists": [],
+  "channels": [
+    {
+      "name": "ALLEN JEE",
+      "url": "https://www.youtube.com/@ALLENJEE/playlists",
+      "language": "Hinglish",
+      "why": "One-shot lectures in physics and chemistry and JEE Main paper analysis."
+    },
+    {
+      "name": "Mohit Tyagi",
+      "url": "https://www.youtube.com/channel/UCpyc1eTpM1cA3P0ZWym4clw",
+      "language": "Hinglish",
+      "why": "Long-running free JEE lectures, best known for maths."
+    },
+    {
+      "name": "IIT JEE Lectures",
+      "url": "https://www.youtube.com/channel/UCooO6qgMRkDVapz4Tql3OHw",
+      "language": "Hinglish",
+      "why": "Free lectures in all three subjects with no sign-up."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "Complete JEE Main 2026 free crash course (Physics, Chemistry, Maths)",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PL2rzO28prWndET4b-ae8lgYo6Ffgy6SDN",
+      "playlistId": "PL2rzO28prWndET4b-ae8lgYo6Ffgy6SDN",
+      "language": "Hinglish",
+      "note": "Crash course across all three subjects, from basics to exam level. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "IIT JEE Mathematics full course",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PL1jqcY3t81SNSyu5biW1MZH2NI5Vgy22u",
+      "playlistId": "PL1jqcY3t81SNSyu5biW1MZH2NI5Vgy22u",
+      "language": "Hinglish",
+      "subject": "mathematics",
+      "note": "Full JEE mathematics course. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Full lectures for IIT-JEE Maths (Main and Advanced)",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLFcidHFGx2VTKQBf7I8ZCt0wCVBEWJDT5",
+      "playlistId": "PLFcidHFGx2VTKQBf7I8ZCt0wCVBEWJDT5",
+      "language": "Hinglish",
+      "subject": "mathematics",
+      "note": "JEE Main and Advanced maths lectures by Vineet Loomba. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Physical Chemistry for JEE",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLxyGaR3hEy3gmAAC3q7jH4W6QMrBsmyzk",
+      "playlistId": "PLxyGaR3hEy3gmAAC3q7jH4W6QMrBsmyzk",
+      "language": "Hinglish",
+      "subject": "chemistry",
+      "note": "Physical chemistry in detail for JEE Main. Found by search; open it to check it suits the current syllabus."
+    }
+  ],
   "communities": [],
   "studentPicks": {
     "groups": [

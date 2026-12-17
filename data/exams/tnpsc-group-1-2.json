@@ -227,6 +227,20 @@
       "source": "Notopedia",
       "type": "mock-test",
       "note": "Free online tests, previous and sample papers and notes, grouped by exam. Pick your exam from the list; saving progress needs a free account."
+    },
+    {
+      "title": "TNPSC question papers (descriptive type)",
+      "url": "https://tnpsc.gov.in/English/descriptive-questions.html",
+      "source": "TNPSC",
+      "type": "previous-papers",
+      "note": "Official page listing main (descriptive) question papers by exam, date and subject."
+    },
+    {
+      "title": "TNPSC previous question papers",
+      "url": "https://tnpsc.gov.in/Tamil/previous-questions.html",
+      "source": "TNPSC",
+      "type": "previous-papers",
+      "note": "Official archive of earlier question papers, including Group I prelims and main. The page is in Tamil."
     }
   ],
   "channels": [

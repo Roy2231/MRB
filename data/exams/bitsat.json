@@ -166,6 +166,13 @@
       "source": "IITs and IISc",
       "type": "course",
       "note": "Free lecture courses for deeper coverage of physics, chemistry and mathematics topics."
+    },
+    {
+      "title": "BITSAT 2025 brochure",
+      "url": "https://admissions.bits-pilani.ac.in/FD/downloads/BITSAT-2025_brochure.pdf",
+      "source": "BITS Pilani",
+      "type": "syllabus",
+      "note": "Official brochure with the test format and full syllabus. It is the 2025 edition; check the admissions site for the current one."
     }
   ],
   "channels": [],

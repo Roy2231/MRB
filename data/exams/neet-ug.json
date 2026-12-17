@@ -210,7 +210,20 @@
       "note": "Choose the exam, year and subject on the NTA downloads page."
     }
   ],
-  "channels": [],
+  "channels": [
+    {
+      "name": "Vedantu Biotonic for NEET",
+      "url": "https://www.youtube.com/channel/UCS1L9B6Swy1WVXOMWgJuMuw",
+      "language": "Hinglish",
+      "why": "Free biology lectures for NEET and Class 11-12 NCERT."
+    },
+    {
+      "name": "NEET Niketan",
+      "url": "https://www.youtube.com/@neetniketan",
+      "language": "Hinglish",
+      "why": "NEET-focused classes."
+    }
+  ],
   "playlists": [],
   "communities": [],
   "studentPicks": {

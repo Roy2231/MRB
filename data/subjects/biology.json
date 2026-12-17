@@ -160,7 +160,40 @@
       ]
     }
   ],
-  "playlists": [],
+  "playlists": [
+    {
+      "title": "NEET Biology (Class 11)",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLJz-qWiTZc9Z1-IaJxAz1MCOY7D9Tzg0l",
+      "playlistId": "PLJz-qWiTZc9Z1-IaJxAz1MCOY7D9Tzg0l",
+      "language": "Hinglish",
+      "note": "Class 11 biology chapters for NEET, taught by Dr. Ritika. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Class 11 Biology syllabus for NEET 2027 in English",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PL4ecibBgUt5B7tlOgWiWhchyIB8Y4oRxo",
+      "playlistId": "PL4ecibBgUt5B7tlOgWiWhchyIB8Y4oRxo",
+      "language": "English",
+      "note": "All 19 NCERT Class 11 biology chapters explained for NEET. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Class 11 Biology",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLtRDaxyYiwImvRR7uOc6aM_kfHmVXgu0J",
+      "playlistId": "PLtRDaxyYiwImvRR7uOc6aM_kfHmVXgu0J",
+      "language": "Hinglish",
+      "note": "Chapter-wise Class 11 biology lectures. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "ALLEN free bridge course: NEET Biology",
+      "channel": "ALLEN",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLru9htpOg_gd5Zyh6w6z_uSRsCsYhW3GZ",
+      "playlistId": "PLru9htpOg_gd5Zyh6w6z_uSRsCsYhW3GZ",
+      "language": "Hinglish",
+      "note": "Short bridge course to start NEET biology. Found by search; open it to check it suits the current syllabus."
+    }
+  ],
   "resources": [
     {
       "title": "NCERT Biology textbooks (Classes 11 and 12)",

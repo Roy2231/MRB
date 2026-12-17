@@ -220,8 +220,31 @@
       "note": "Free online tests, previous and sample papers and notes, grouped by exam. Pick your exam from the list; saving progress needs a free account."
     }
   ],
-  "channels": [],
-  "playlists": [],
+  "channels": [
+    {
+      "name": "Defence Wallah",
+      "url": "https://www.youtube.com/@defencewallahpw/playlists",
+      "language": "Hinglish",
+      "why": "NDA maths and GAT preparation, plus CDS and AFCAT."
+    },
+    {
+      "name": "Unacademy Shaurya",
+      "url": "https://www.youtube.com/c/unacademyshaurya",
+      "language": "Hinglish",
+      "why": "CDS, CAPF and AFCAT preparation."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "NDA Maths full course free",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PL0dzwwN8t4yCVpxNl-HBOt4X_wZMjMDm7",
+      "playlistId": "PL0dzwwN8t4yCVpxNl-HBOt4X_wZMjMDm7",
+      "language": "Hinglish",
+      "subject": "mathematics",
+      "note": "Complete NDA maths by Learn With Sumit. Found by search; open it to check it suits the current syllabus."
+    }
+  ],
   "communities": [
     {
       "name": "r/NDATards",

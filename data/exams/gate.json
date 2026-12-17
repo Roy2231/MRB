@@ -232,7 +232,32 @@
       "note": "Official site's downloads section; previous question papers and keys are published by each year's organising institute."
     }
   ],
-  "channels": [],
+  "channels": [
+    {
+      "name": "NPTEL GATE Portal",
+      "url": "https://www.youtube.com/@NptelGATEPortal",
+      "language": "English",
+      "why": "An NPTEL (IITs and IISc) project: full GATE courses and video solutions of previous-year questions."
+    },
+    {
+      "name": "NPTEL GATE Preparation",
+      "url": "https://www.youtube.com/@NPTELGATEPreparation/playlists",
+      "language": "English",
+      "why": "Solutions to previous-year GATE papers, from NPTEL."
+    },
+    {
+      "name": "GeeksforGeeks GATE English",
+      "url": "https://www.youtube.com/@GeeksforGeeksGATEEnglish",
+      "language": "English",
+      "why": "GATE topics for CSE, mechanical, civil, electrical and electronics."
+    },
+    {
+      "name": "GATE Wallah",
+      "url": "https://www.youtube.com/@GATEWallahbyPW/courses",
+      "language": "Hinglish",
+      "why": "Free courses across GATE branches, including an engineering maths crash course."
+    }
+  ],
   "playlists": [],
   "communities": [],
   "studentPicks": {

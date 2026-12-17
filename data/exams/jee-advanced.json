@@ -195,7 +195,26 @@
       "type": "previous-papers"
     }
   ],
-  "channels": [],
+  "channels": [
+    {
+      "name": "ALLEN JEE",
+      "url": "https://www.youtube.com/@ALLENJEE/playlists",
+      "language": "Hinglish",
+      "why": "One-shot lectures in physics and chemistry and JEE Main paper analysis."
+    },
+    {
+      "name": "Mohit Tyagi",
+      "url": "https://www.youtube.com/channel/UCpyc1eTpM1cA3P0ZWym4clw",
+      "language": "Hinglish",
+      "why": "Long-running free JEE lectures, best known for maths."
+    },
+    {
+      "name": "IIT JEE Lectures",
+      "url": "https://www.youtube.com/channel/UCooO6qgMRkDVapz4Tql3OHw",
+      "language": "Hinglish",
+      "why": "Free lectures in all three subjects with no sign-up."
+    }
+  ],
   "playlists": [],
   "communities": [],
   "studentPicks": {
