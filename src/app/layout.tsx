@@ -16,14 +16,12 @@ export const metadata: Metadata = {
   openGraph: { siteName: site.name, type: "website", locale: "en_IN", url: site.url },
 };
 export const viewport: Viewport = {
-  themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f8f4ea" },
-    { media: "(prefers-color-scheme: dark)", color: "#0a0f0c" },
-  ],
+  themeColor: "#f8f4ea",
 };
 
-// Runs before paint so a saved dark theme never flashes light.
-const themeScript = `try{var t=localStorage.getItem("theme");if(!t&&matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t)document.documentElement.dataset.theme=t}catch(e){}`;
+// Light is the default for everyone. Dark is used only after the reader picks it with the
+// toggle; this runs before paint so their saved dark theme never flashes light.
+const themeScript = `try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}`;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   const categories = getCategories();
