@@ -18,6 +18,12 @@ export const site = {
   contactEmail: "",
   /** Address the sidebar "Contact" link writes to (opens Gmail's compose window). */
   email: "princemrb89@gmail.com",
+  /**
+   * Cloudflare Web Analytics token. Visitor counts only: no cookies, no sign-in, nothing personal.
+   * Get it from Cloudflare: Analytics & Logs > Web Analytics > Add a site > "Manage site" > JS snippet,
+   * and paste the value of "token" here. Leave empty to switch analytics off.
+   */
+  analyticsToken: "",
   /** Profile links shown as icons at the bottom of the sidebar. Leave empty to hide an icon. */
   linkedin: "https://www.linkedin.com/in/manas-ranjan-bissoyi-76a29b202",
   x: "https://x.com/BissoyiMan13159",
