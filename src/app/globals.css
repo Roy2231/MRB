@@ -224,3 +224,10 @@ details[open] .chev { transform: rotate(90deg); }
 .field::placeholder { color: var(--ink-4); }
 .field:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; border-radius: 9px; }
 textarea.field { min-height: 110px; resize: vertical; }
+
+/* A tick on download links for files this reader has already downloaded (set by DownloadTracker). */
+a[data-downloaded]::after {
+  content: "✓";
+  font-weight: 800;
+  color: var(--color-accent-ink, currentColor);
+}

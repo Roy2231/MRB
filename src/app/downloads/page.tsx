@@ -1,8 +1,9 @@
+import { MyDownloads } from "@/components/Downloads";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Download } from "lucide-react";
 import { CategoryIcon, SubjectIcon } from "@/components/icons";
-import { downloadFor, examsIn, getCategories, getSubjects, subjectColor } from "@/lib/data";
+import { downloadFor, downloadTitles, examsIn, getCategories, getSubjects, subjectColor } from "@/lib/data";
 import { T } from "@/components/Lang";
 
 export const metadata: Metadata = {
@@ -18,6 +19,10 @@ function Pdf({ href, name, label, size }: { href: string; name: string; label: s
       <span className="num text-[11px] text-ink-3">{size}</span>
     </a>
   );
+}
+
+function YourDownloads() {
+  return <MyDownloads titles={downloadTitles()} hideWhenEmpty heading="Your downloads" />;
 }
 
 export default function DownloadsPage() {
@@ -55,6 +60,8 @@ export default function DownloadsPage() {
           ) : null,
         )}
       </nav>
+
+      <YourDownloads />
 
       <section aria-labelledby="notes">
         <h2 id="notes" className="mb-4 scroll-mt-24 text-2xl font-extrabold">

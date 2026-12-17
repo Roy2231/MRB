@@ -175,3 +175,19 @@ export function sourceChannels() {
     .map((c) => ({ name: c.name, url: c.url, playlists: c.playlists.size }))
     .sort((a, b) => b.playlists - a.playlists || a.name.localeCompare(b.name));
 }
+
+/** Display name for every downloadable PDF, keyed by its path, for the reader's own downloads list. */
+export function downloadTitles(): Record<string, string> {
+  const out: Record<string, string> = {};
+  for (const s of getSubjects()) {
+    const f = downloadFor("notes", s.slug);
+    if (f) out[f.href] = `${s.name}: notes`;
+  }
+  for (const e of getExams()) {
+    const g = downloadFor("guides", e.slug);
+    if (g) out[g.href] = `${e.name}: exam guide`;
+    const p = downloadFor("papers", e.slug);
+    if (p) out[p.href] = `${e.name}: sample paper`;
+  }
+  return out;
+}
