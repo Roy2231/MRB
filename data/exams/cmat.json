@@ -134,6 +134,13 @@
       "source": "Ministry of Education",
       "type": "course",
       "note": "Free courses, including introductory entrepreneurship and management courses useful for the Innovation and Entrepreneurship section."
+    },
+    {
+      "title": "NDLI: CMAT question papers",
+      "url": "https://www.ndl.gov.in/cd_document/cmat/cmat/00_CMAT",
+      "source": "National Digital Library of India",
+      "type": "previous-papers",
+      "note": "Year-wise question papers hosted by the National Digital Library of India (Ministry of Education, run by IIT Kharagpur). Free to read."
     }
   ],
   "samplePapers": [

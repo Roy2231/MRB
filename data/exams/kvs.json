@@ -177,6 +177,13 @@
       "source": "FreeJobAlert",
       "type": "syllabus",
       "note": "Post-wise summary of the Tier 2 syllabus."
+    },
+    {
+      "title": "Notopedia: teaching and research online tests and papers",
+      "url": "https://www.notopedia.com/sarkari-job-exams/Teaching-Research/5/32/200303",
+      "source": "Notopedia",
+      "type": "mock-test",
+      "note": "Free online tests, previous and sample papers and notes, grouped by exam. Pick your exam from the list; saving progress needs a free account."
     }
   ],
   "channels": [

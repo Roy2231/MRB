@@ -131,6 +131,13 @@
       "source": "IITs and IISc",
       "type": "course",
       "note": "Free lectures for topics where you want more depth than the school texts."
+    },
+    {
+      "title": "NDLI: WBJEE question papers",
+      "url": "https://www.ndl.gov.in/cd_document/wbjee/wbjee/root",
+      "source": "National Digital Library of India",
+      "type": "previous-papers",
+      "note": "Year-wise question papers hosted by the National Digital Library of India (Ministry of Education, run by IIT Kharagpur). Free to read."
     }
   ],
   "channels": [],

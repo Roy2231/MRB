@@ -216,6 +216,27 @@
       "source": "Adda247",
       "type": "previous-papers",
       "note": "Free pages on a coaching site. Some downloads may ask for a free sign-up; papers can be memory-based."
+    },
+    {
+      "title": "NDLI: UGC NET question papers",
+      "url": "https://www.ndl.gov.in/cd_document/ugc_net/ugc_net/root",
+      "source": "National Digital Library of India",
+      "type": "previous-papers",
+      "note": "Year-wise question papers hosted by the National Digital Library of India (Ministry of Education, run by IIT Kharagpur). Free to read."
+    },
+    {
+      "title": "Exam Prep Karo: UGC NET mock tests",
+      "url": "https://examprepkaro.education.gov.in/",
+      "source": "Ministry of Education",
+      "type": "mock-test",
+      "note": "Government portal with UGC NET mock tests for graduates. Free; needs a free account (mobile number or email)."
+    },
+    {
+      "title": "Notopedia: teaching and research online tests and papers",
+      "url": "https://www.notopedia.com/sarkari-job-exams/Teaching-Research/5/32/200303",
+      "source": "Notopedia",
+      "type": "mock-test",
+      "note": "Free online tests, previous and sample papers and notes, grouped by exam. Pick your exam from the list; saving progress needs a free account."
     }
   ],
   "channels": [

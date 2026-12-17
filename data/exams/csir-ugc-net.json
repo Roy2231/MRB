@@ -187,6 +187,13 @@
       "source": "CSIR Human Resource Development Group",
       "type": "syllabus",
       "note": "A draft; check the CSIR HRDG site for which syllabus applies to your cycle."
+    },
+    {
+      "title": "NDLI: CSIR NET solved papers",
+      "url": "https://www.ndl.gov.in/cd_document/csir_net/csirnet/root",
+      "source": "National Digital Library of India",
+      "type": "previous-papers",
+      "note": "Year-wise solved papers hosted by the National Digital Library of India (Ministry of Education, run by IIT Kharagpur). Free to read."
     }
   ],
   "channels": [],

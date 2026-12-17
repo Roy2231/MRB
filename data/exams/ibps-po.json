@@ -211,6 +211,20 @@
       "source": "Bankers Adda",
       "type": "previous-papers",
       "note": "Free pages on a coaching site. Some downloads may ask for a free sign-up; papers can be memory-based."
+    },
+    {
+      "title": "NDLI: IBPS PO solved papers",
+      "url": "https://www.ndl.gov.in/cd_document/ndli_tutor_ibps_po/ndli_career_ibpspo/IBPS_PO_root",
+      "source": "National Digital Library of India",
+      "type": "previous-papers",
+      "note": "Year-wise solved papers hosted by the National Digital Library of India (Ministry of Education, run by IIT Kharagpur). Free to read."
+    },
+    {
+      "title": "Notopedia: banking online tests and papers",
+      "url": "https://www.notopedia.com/sarkari-job-exams/Banking/5/32/200301",
+      "source": "Notopedia",
+      "type": "mock-test",
+      "note": "Free online tests, previous and sample papers and notes, grouped by exam. Pick your exam from the list; saving progress needs a free account."
     }
   ],
   "channels": [

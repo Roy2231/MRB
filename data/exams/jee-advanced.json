@@ -178,6 +178,13 @@
       "source": "IIT Kanpur and Ministry of Education",
       "type": "course",
       "note": "Free government-backed preparation portal with sections for JEE, NEET, SSC, IBPS, RRB, CLAT and CUET."
+    },
+    {
+      "title": "NDLI: JEE Advanced solved papers",
+      "url": "https://www.ndl.gov.in/cd_document/ndli_tutor_jee_advanced_cd/iitjeeadv_career/3838",
+      "source": "National Digital Library of India",
+      "type": "previous-papers",
+      "note": "Year-wise solved papers hosted by the National Digital Library of India (Ministry of Education, run by IIT Kharagpur). Free to read."
     }
   ],
   "samplePapers": [

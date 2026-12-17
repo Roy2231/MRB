@@ -232,6 +232,20 @@
       "source": "Ministry of Finance",
       "type": "pdf",
       "note": "Budget documents and the Economic Survey for the economy portions."
+    },
+    {
+      "title": "NDLI: West Bengal PSC syllabus and question papers",
+      "url": "https://www.ndl.gov.in/cd_document/wbpsc/wbpsc/root",
+      "source": "National Digital Library of India",
+      "type": "previous-papers",
+      "note": "Syllabus and past question papers collected by the National Digital Library of India (Ministry of Education). Free to read."
+    },
+    {
+      "title": "Notopedia: state exam online tests and papers",
+      "url": "https://www.notopedia.com/sarkari-job-exams/State-Exams/5/32/200348",
+      "source": "Notopedia",
+      "type": "mock-test",
+      "note": "Free online tests, previous and sample papers and notes, grouped by exam. Pick your exam from the list; saving progress needs a free account."
     }
   ],
   "channels": [],

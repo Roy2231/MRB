@@ -178,6 +178,27 @@
       "source": "Vedantu",
       "type": "previous-papers",
       "note": "Free pages on a coaching site. Some downloads may ask for a free sign-up; papers can be memory-based."
+    },
+    {
+      "title": "NDLI: NEET-UG solved papers",
+      "url": "https://www.ndl.gov.in/cd_document/ndli_tutor_neet_cd/neet_career/root_neet",
+      "source": "National Digital Library of India",
+      "type": "previous-papers",
+      "note": "Year-wise solved papers hosted by the National Digital Library of India (Ministry of Education, run by IIT Kharagpur). Free to read."
+    },
+    {
+      "title": "NDLI: NEET-UG practice sets 2026",
+      "url": "https://www.ndl.gov.in/cd_document/neet_practice_cd/neet_ug_practice_cd/root",
+      "source": "National Digital Library of India",
+      "type": "previous-papers",
+      "note": "Practice sets prepared by the National Digital Library of India for the 2026 cycle. Free to read."
+    },
+    {
+      "title": "Exam Prep Karo: NEET mock tests",
+      "url": "https://examprepkaro.education.gov.in/",
+      "source": "Ministry of Education",
+      "type": "mock-test",
+      "note": "Government portal with NEET mock tests at exam level; a NEET crash course is announced for later. Free; needs a free account (mobile number or email)."
     }
   ],
   "samplePapers": [

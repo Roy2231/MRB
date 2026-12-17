@@ -184,6 +184,13 @@
       "url": "https://sathee.iitk.ac.in/sathee-cuet/cuet-pg",
       "source": "SATHEE, IIT Kanpur",
       "type": "course"
+    },
+    {
+      "title": "NDLI: CUET (PG) question papers",
+      "url": "https://www.ndl.gov.in/cd_document/cuet_pg/cuetpg/00_root",
+      "source": "National Digital Library of India",
+      "type": "previous-papers",
+      "note": "Year-wise question papers hosted by the National Digital Library of India (Ministry of Education, run by IIT Kharagpur). Free to read."
     }
   ],
   "channels": [],

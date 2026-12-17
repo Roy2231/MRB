@@ -155,6 +155,13 @@
       "url": "https://www.pw.live/gate/exams/how-psu-shortlisting-through-gate-actually-works",
       "source": "Physics Wallah",
       "type": "website"
+    },
+    {
+      "title": "NDLI: GATE question papers, all branches",
+      "url": "https://www.ndl.gov.in/cd_document/gate/gate/root",
+      "source": "National Digital Library of India",
+      "type": "previous-papers",
+      "note": "Year-wise question papers hosted by the National Digital Library of India (Ministry of Education, run by IIT Kharagpur). Free to read."
     }
   ],
   "channels": [],

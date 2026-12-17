@@ -167,6 +167,13 @@
       "source": "Ministry of Education",
       "type": "course",
       "note": "Free online courses on design, drawing and visual arts."
+    },
+    {
+      "title": "NDLI: UCEED question papers",
+      "url": "https://www.ndl.gov.in/cd_document/uceed/uceed/00_root",
+      "source": "National Digital Library of India",
+      "type": "previous-papers",
+      "note": "Year-wise question papers hosted by the National Digital Library of India (Ministry of Education, run by IIT Kharagpur). Free to read."
     }
   ],
   "channels": [],

@@ -212,6 +212,41 @@
       "source": "NCERT",
       "type": "book",
       "note": "Free PDFs of the history, geography, polity, economics and science textbooks that form the base for General Studies."
+    },
+    {
+      "title": "NDLI: Gujarat PSC syllabus and question papers",
+      "url": "https://www.ndl.gov.in/cd_document/gjpsc/gjpsc/GujaratPSCSyllabusQuestionAnswer",
+      "source": "National Digital Library of India",
+      "type": "previous-papers",
+      "note": "Syllabus and past question papers collected by the National Digital Library of India (Ministry of Education). Free to read."
+    },
+    {
+      "title": "NDLI: Haryana PSC syllabus and question papers",
+      "url": "https://www.ndl.gov.in/cd_document/hrpsc/hrpsc/root",
+      "source": "National Digital Library of India",
+      "type": "previous-papers",
+      "note": "Syllabus and past question papers collected by the National Digital Library of India (Ministry of Education). Free to read."
+    },
+    {
+      "title": "NDLI: Jharkhand PSC syllabus and question papers",
+      "url": "https://www.ndl.gov.in/cd_document/jpsc/jpsc/root",
+      "source": "National Digital Library of India",
+      "type": "previous-papers",
+      "note": "Syllabus and past question papers collected by the National Digital Library of India (Ministry of Education). Free to read."
+    },
+    {
+      "title": "NDLI: Uttarakhand PSC syllabus and question papers",
+      "url": "https://www.ndl.gov.in/cd_document/ukpsc/ukpsc/root",
+      "source": "National Digital Library of India",
+      "type": "previous-papers",
+      "note": "Syllabus and past question papers collected by the National Digital Library of India (Ministry of Education). Free to read."
+    },
+    {
+      "title": "Notopedia: state exam online tests and papers",
+      "url": "https://www.notopedia.com/sarkari-job-exams/State-Exams/5/32/200348",
+      "source": "Notopedia",
+      "type": "mock-test",
+      "note": "Free online tests, previous and sample papers and notes, grouped by exam. Pick your exam from the list; saving progress needs a free account."
     }
   ],
   "channels": [],

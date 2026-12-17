@@ -156,6 +156,27 @@
       "source": "Adda247",
       "type": "previous-papers",
       "note": "Free pages on a coaching site. Some downloads may ask for a free sign-up; papers can be memory-based."
+    },
+    {
+      "title": "NDLI: RRB Group D solved papers",
+      "url": "https://www.ndl.gov.in/cd_document/ndli_tutor_rrb_grd/ndli_career_rrbgd/root_rrb_gd",
+      "source": "National Digital Library of India",
+      "type": "previous-papers",
+      "note": "Year-wise solved papers hosted by the National Digital Library of India (Ministry of Education, run by IIT Kharagpur). Free to read."
+    },
+    {
+      "title": "NDLI: RRB Group D practice sets",
+      "url": "https://www.ndl.gov.in/cd_document/rrb_gd_practice/ndli_career_rrbgd_practice/RRB_GD_25_PP_root",
+      "source": "National Digital Library of India",
+      "type": "previous-papers",
+      "note": "Practice sets prepared by the National Digital Library of India. Free to read."
+    },
+    {
+      "title": "Notopedia: railway online tests and papers",
+      "url": "https://www.notopedia.com/sarkari-job-exams/Railways/5/32/200312",
+      "source": "Notopedia",
+      "type": "mock-test",
+      "note": "Free online tests, previous and sample papers and notes, grouped by exam. Pick your exam from the list; saving progress needs a free account."
     }
   ],
   "channels": [

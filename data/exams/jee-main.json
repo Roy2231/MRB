@@ -214,6 +214,34 @@
       "source": "Vedantu",
       "type": "notes",
       "note": "Free pages on a coaching site. Some downloads may ask for a free sign-up; papers can be memory-based."
+    },
+    {
+      "title": "NDLI: JEE Main solved papers",
+      "url": "https://www.ndl.gov.in/cd_document/ndli_tutor_jee_main_cd/iitjeemain_career/3841",
+      "source": "National Digital Library of India",
+      "type": "previous-papers",
+      "note": "Year-wise solved papers hosted by the National Digital Library of India (Ministry of Education, run by IIT Kharagpur). Free to read."
+    },
+    {
+      "title": "NDLI: JEE Main practice sets 2026",
+      "url": "https://www.ndl.gov.in/cd_document/iitjeemain_practice_cd/iitjeemain_practice_cd/root",
+      "source": "National Digital Library of India",
+      "type": "previous-papers",
+      "note": "Practice sets prepared by the National Digital Library of India for the 2026 cycle. Free to read."
+    },
+    {
+      "title": "NDLI: JEE Main topic-wise solved previous-year questions",
+      "url": "https://www.ndl.gov.in/cd_document/jee_ace_it_cd/jee_ace_it_cd/JEE_Main_AceIt_2026_root",
+      "source": "National Digital Library of India",
+      "type": "previous-papers",
+      "note": "Previous-year questions arranged by topic with solutions, from the National Digital Library of India. Free to read."
+    },
+    {
+      "title": "Exam Prep Karo: JEE Main crash course",
+      "url": "https://examprepkaro.education.gov.in/",
+      "source": "Ministry of Education",
+      "type": "course",
+      "note": "Government portal with recorded lectures by instructors from IIT Kanpur and the IISERs, daily live doubt-clearing sessions, topic tests and mock tests. Free; needs a free account (mobile number or email)."
     }
   ],
   "samplePapers": [

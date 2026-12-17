@@ -201,6 +201,13 @@
       "source": "INFLIBNET / UGC",
       "type": "course",
       "note": "Free postgraduate-level e-content in Economics covering micro, macro, public finance and econometrics."
+    },
+    {
+      "title": "Notopedia: UPSC online tests and papers",
+      "url": "https://www.notopedia.com/sarkari-job-exams/UPSC/5/32/200307",
+      "source": "Notopedia",
+      "type": "mock-test",
+      "note": "Free online tests, previous and sample papers and notes, grouped by exam. Pick your exam from the list; saving progress needs a free account."
     }
   ],
   "samplePapers": [
