@@ -1,10 +1,16 @@
-// Cloudflare settings. The site is plain static files: `npm run build` writes them to ./out
-// and Cloudflare serves that folder as-is. No server code runs.
+// Cloudflare settings. The site is static files: `npm run build` writes them to ./out and
+// Cloudflare serves that folder as-is. The one piece of server code is worker/index.js, which
+// stores files students attach on the "Share a resource" page in the private R2 bucket below.
 {
   "name": "ramanujan",
   "compatibility_date": "2026-12-01",
+  "main": "worker/index.js",
   "assets": {
     "directory": "./out",
-    "not_found_handling": "404-page"
-  }
+    "not_found_handling": "404-page",
+    "binding": "ASSETS",
+    // Only /api/* reaches the Worker; every other request is answered from ./out directly.
+    "run_worker_first": ["/api/*"]
+  },
+  "r2_buckets": [{ "binding": "UPLOADS", "bucket_name": "ramanujan-uploads" }]
 }

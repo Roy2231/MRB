@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { useVideoLanguage } from "./Lang";
-import { Check, Copy, Send } from "lucide-react";
+import { Check, Copy, Paperclip, Send, X } from "lucide-react";
 import { site } from "@/lib/site";
 
 const types = [
@@ -19,10 +19,57 @@ const languages = ["English", "Hindi", "Hinglish", "Bilingual", "Odia", "Telugu"
 
 type Status = "idle" | "sending" | "sent" | "error";
 
+// Attachments go to /api/upload (worker/index.js), which stores them privately. Keep these in step with it.
+const MAX_TOTAL = 100 * 1024 * 1024;
+const MAX_FILES = 10;
+const ACCEPT = ["pdf", "doc", "docx", "ppt", "pptx", "xls", "xlsx", "txt", "jpg", "jpeg", "png", "webp", "zip"];
+const mb = (n: number) => (n < 1024 * 1024 ? `${Math.max(1, Math.round(n / 1024))} KB` : `${(n / 1024 / 1024).toFixed(1)} MB`);
+const newId = () => Array.from(crypto.getRandomValues(new Uint8Array(10)), (b) => b.toString(36).padStart(2, "0")).join("");
+
+/** Sends one file, reporting bytes sent so far. Rejects with a message the student can read. */
+function putFile(id: string, file: File, onProgress: (sent: number) => void) {
+  return new Promise<void>((resolve, reject) => {
+    const x = new XMLHttpRequest();
+    x.open("PUT", `/api/upload?id=${id}&name=${encodeURIComponent(file.name)}`);
+    x.upload.onprogress = (e) => onProgress(e.loaded);
+    x.onload = () => {
+      if (x.status >= 200 && x.status < 300) return resolve();
+      let msg = "";
+      try {
+        msg = JSON.parse(x.responseText).error;
+      } catch {}
+      reject(new Error(msg || "The file could not be uploaded."));
+    };
+    x.onerror = () => reject(new Error("The upload was interrupted."));
+    x.send(file);
+  });
+}
+
 export default function ContributeForm({ targets }: { targets: string[] }) {
   const [status, setStatus] = useState<Status>("idle");
   const [summary, setSummary] = useState("");
   const [copied, setCopied] = useState(false);
+  const [files, setFiles] = useState<File[]>([]);
+  const [fileError, setFileError] = useState("");
+  const [progress, setProgress] = useState(0);
+  const [errorText, setErrorText] = useState("");
+  const total = files.reduce((n, f) => n + f.size, 0);
+
+  function addFiles(list: FileList | null) {
+    if (!list) return;
+    const next = [...files];
+    let problem = "";
+    for (const f of Array.from(list)) {
+      const ext = f.name.split(".").pop()?.toLowerCase() ?? "";
+      if (!ACCEPT.includes(ext)) problem = `${f.name}: this file type is not accepted.`;
+      else if (next.some((n) => n.name === f.name && n.size === f.size)) continue;
+      else if (next.length >= MAX_FILES) problem = `You can attach up to ${MAX_FILES} files.`;
+      else if (next.reduce((n, x) => n + x.size, 0) + f.size > MAX_TOTAL) problem = `${f.name} would take this over 100 MB.`;
+      else next.push(f);
+    }
+    setFiles(next);
+    setFileError(problem);
+  }
   // Preselect the language from a "?lang=Telugu" link, or else the student's site language.
   const siteLanguage = useVideoLanguage();
   const [language, setLanguage] = useState("English");
@@ -38,9 +85,17 @@ export default function ContributeForm({ targets }: { targets: string[] }) {
     const get = (k: string) => String(f.get(k) ?? "").trim();
     // Bots fill hidden fields; people do not.
     if (get("website")) return;
+    if (!get("url") && files.length === 0) {
+      setFileError("Add a link or attach a file, so we have something to look at.");
+      return;
+    }
+    setErrorText("");
+    const id = newId();
     const fields = {
       Title: get("title"),
-      Link: get("url"),
+      Link: get("url") || "None (files attached)",
+      Files: files.length ? files.map((x) => `${x.name} (${mb(x.size)})`).join("; ") : "None",
+      "Files folder": files.length ? `R2 bucket ramanujan-uploads, folder ${new Date().toISOString().slice(0, 10)}_${id}` : "None",
       Type: get("type"),
       "For exam or subject": get("target"),
       Language: get("language"),
@@ -52,6 +107,23 @@ export default function ContributeForm({ targets }: { targets: string[] }) {
       .map(([k, v]) => `${k}: ${v}`)
       .join("\n");
     setSummary(text);
+
+    if (files.length) {
+      // Files first: the email is only sent once every file is safely stored.
+      setStatus("sending");
+      setProgress(0);
+      let done = 0;
+      try {
+        for (const file of files) {
+          await putFile(id, file, (sent) => setProgress(Math.round(((done + sent) / total) * 100)));
+          done += file.size;
+        }
+      } catch (err) {
+        setErrorText(err instanceof Error ? err.message : "The file could not be uploaded.");
+        setStatus("error");
+        return;
+      }
+    }
 
     if (site.formEndpoint) {
       setStatus("sending");
@@ -104,7 +176,7 @@ export default function ContributeForm({ targets }: { targets: string[] }) {
         </h2>
         <p className="mt-2 text-ink-2">
           {status === "error"
-            ? "Check your connection and try again, or copy the details below and send them to us another way."
+            ? `${errorText ? errorText + " " : ""}Check your connection and try again, or copy the details below and send them to us another way.`
             : viaEmail && site.contactEmail
               ? "Your email app should have opened with the details filled in. If it did not, copy them below and email them to us."
               : viaEmail
@@ -122,8 +194,15 @@ export default function ContributeForm({ targets }: { targets: string[] }) {
             </button>
           </>
         )}
-        <button type="button" onClick={() => setStatus("idle")} className="btn btn-dark mt-3 ms-2">
-          Share another
+        <button
+          type="button"
+          onClick={() => {
+            if (status === "sent") setFiles([]);
+            setStatus("idle");
+          }}
+          className="btn btn-dark mt-3 ms-2"
+        >
+          {status === "error" ? "Try again" : "Share another"}
         </button>
       </div>
     );
@@ -140,9 +219,56 @@ export default function ContributeForm({ targets }: { targets: string[] }) {
       </div>
       <div>
         <label htmlFor="c-url" className={label}>
-          Link
+          Link <span className="font-normal text-ink-3">(optional if you attach a file)</span>
         </label>
-        <input id="c-url" name="url" type="url" required maxLength={500} className="field" placeholder="https://" inputMode="url" />
+        <input id="c-url" name="url" type="url" maxLength={500} className="field" placeholder="https://" inputMode="url" />
+      </div>
+      <div>
+        <label htmlFor="c-files" className={label}>
+          Attach files <span className="font-normal text-ink-3">(optional, up to 100 MB in total)</span>
+        </label>
+        <label htmlFor="c-files" className="btn cursor-pointer">
+          <Paperclip className="size-4" aria-hidden />
+          Choose files
+        </label>
+        <input
+          id="c-files"
+          type="file"
+          multiple
+          accept={ACCEPT.map((e) => "." + e).join(",")}
+          className="sr-only"
+          onChange={(e) => {
+            addFiles(e.target.files);
+            e.target.value = "";
+          }}
+        />
+        <p className="mt-2 text-[13px] text-ink-3">PDF, Word, PowerPoint, Excel, text, images or ZIP. Up to {MAX_FILES} files.</p>
+        {files.length > 0 && (
+          <ul className="mt-3 divide-y divide-edge rounded-lg border border-edge">
+            {files.map((f) => (
+              <li key={f.name + f.size} className="flex items-center gap-3 px-3 py-2 text-[14px]">
+                <span className="min-w-0 flex-1 truncate font-semibold">{f.name}</span>
+                <span className="num shrink-0 text-[12px] text-ink-3">{mb(f.size)}</span>
+                <button
+                  type="button"
+                  onClick={() => setFiles(files.filter((x) => x !== f))}
+                  className="grid size-7 shrink-0 place-items-center rounded-md text-ink-3 hover:bg-surface-2 hover:text-ink"
+                  aria-label={`Remove ${f.name}`}
+                >
+                  <X className="size-4" aria-hidden />
+                </button>
+              </li>
+            ))}
+            <li className="num px-3 py-2 text-[12px] text-ink-3">
+              {mb(total)} of 100 MB used
+            </li>
+          </ul>
+        )}
+        {fileError && (
+          <p className="mt-2 text-[13px] font-bold text-[var(--rose-ink,#b42318)]" role="alert">
+            {fileError}
+          </p>
+        )}
       </div>
       <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
         <div>
@@ -210,7 +336,7 @@ export default function ContributeForm({ targets }: { targets: string[] }) {
       </label>
       <button type="submit" className="btn btn-dark" disabled={status === "sending"}>
         <Send className="size-4" aria-hidden />
-        {status === "sending" ? "Sending…" : "Send to us"}
+        {status === "sending" ? (files.length && progress < 100 ? `Uploading ${progress}%` : "Sending…") : "Send to us"}
       </button>
     </form>
   );

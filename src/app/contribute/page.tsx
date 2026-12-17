@@ -25,8 +25,8 @@ export default function ContributePage() {
           <strong className="text-ink">Legal only.</strong> No pirated books, leaked papers or paid course material.
         </li>
         <li>
-          <strong className="text-ink">Your own notes are welcome.</strong> Upload them to Google Drive or similar and
-          paste the share link.
+          <strong className="text-ink">Your own notes are welcome.</strong> Attach the files below (up to 100 MB), or
+          paste a share link.
         </li>
       </ul>
       <ContributeForm targets={targets} />
