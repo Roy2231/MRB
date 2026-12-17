@@ -1,0 +1,10 @@
+// Cloudflare settings. The site is plain static files: `npm run build` writes them to ./out
+// and Cloudflare serves that folder as-is. No server code runs.
+{
+  "name": "ramanujan",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  }
+}
