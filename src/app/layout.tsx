@@ -12,6 +12,8 @@ const code = DM_Mono({ variable: "--font-code", subsets: ["latin"], weight: ["40
 export const metadata: Metadata = {
   title: { default: `${site.name}: ${site.tagline}`, template: `%s | ${site.name}` },
   description: site.description,
+  metadataBase: new URL(site.url),
+  openGraph: { siteName: site.name, type: "website", locale: "en_IN", url: site.url },
 };
 export const viewport: Viewport = {
   themeColor: [

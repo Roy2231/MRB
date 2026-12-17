@@ -1,6 +1,8 @@
 // Site-wide settings. Change the name and tagline here; every page reads from this file.
 export const site = {
   name: "Ramanujan",
+  /** The live address, used for the sitemap and for link previews when a page is shared. */
+  url: "https://ramanujan.site",
   tagline: "Free study material for India's top exams",
   description:
     "Free syllabus, notes, YouTube playlists, official papers and practice questions for India's top competitive exams, organised exam by exam and subject by subject.",
