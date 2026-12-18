@@ -156,10 +156,60 @@
       "source": "Examsnet",
       "type": "mock-test",
       "note": "Free to take online with answers. A third-party site, so check against the official key where one exists."
+    },
+    {
+      "title": "RBI Grade B scheme of selection and syllabus (2025 appendix)",
+      "url": "https://website.rbi.org.in/documents/d/rbi/appen09092025_ap2",
+      "source": "Reserve Bank of India",
+      "type": "syllabus",
+      "note": "Official appendix to the 2025 advertisement: the scheme of both phases, the full syllabus and RBI's own suggested reading list of reports, newspapers and bulletins."
+    },
+    {
+      "title": "RBI Grade B advertisement appendix (2024)",
+      "url": "https://website.rbi.org.in/documents/87730/39710850/ADVTGrBDR25072024_AP2.pdf",
+      "source": "Reserve Bank of India",
+      "type": "pdf",
+      "note": "The 2024 version of the scheme and syllabus, useful to see what changed."
     }
   ],
   "channels": [],
-  "playlists": [],
+  "playlists": [
+    {
+      "title": "RBI Grade B Phase 1 and 2: live crash course",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLmKwZ83G-3jVsi5bwd7XqW9gRtrf7DpYY",
+      "playlistId": "PLmKwZ83G-3jVsi5bwd7XqW9gRtrf7DpYY",
+      "language": "Hinglish",
+      "note": "Crash course across both phases; made for the 2024 exam. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "ESI and Finance for RBI, SEBI and NABARD",
+      "channel": "CGBMentors",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLbl9ZO9ICK9efAch_R_D50Mg6QLoQou1i",
+      "playlistId": "PLbl9ZO9ICK9efAch_R_D50Mg6QLoQou1i",
+      "language": "English",
+      "subject": "indian-economy",
+      "note": "Economic and Social Issues and Finance for Phase II. The language was not confirmed. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "ESI crash course",
+      "channel": "CGBMentors",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLbl9ZO9ICK9eN2V9QxGrdhwP0OUSLFkiz",
+      "playlistId": "PLbl9ZO9ICK9eN2V9QxGrdhwP0OUSLFkiz",
+      "language": "English",
+      "subject": "indian-economy",
+      "note": "Concepts, current affairs and previous-year questions in ESI. The language was not confirmed. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "RBI Grade B Management: complete syllabus (2026)",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLBtFp6a9Py-f6PaaFs-nbrDiC6DW2ZePe",
+      "playlistId": "PLBtFp6a9Py-f6PaaFs-nbrDiC6DW2ZePe",
+      "language": "English",
+      "subject": "banking-awareness",
+      "note": "The management half of the Finance and Management paper. The language was not confirmed. Found by search; open it to check it suits the current syllabus."
+    }
+  ],
   "communities": [
     {
       "name": "r/bankingexam",

@@ -143,10 +143,58 @@
       "source": "Examsnet",
       "type": "previous-papers",
       "note": "Free to take online with answers. A third-party site, so check against the official key where one exists."
+    },
+    {
+      "title": "AP EAPCET syllabus: Engineering (2025)",
+      "url": "https://cets.apsche.ap.gov.in/EAPCET/PDF/APEAPCET2025_Syllabus_Engineering.pdf",
+      "source": "APSCHE",
+      "type": "syllabus",
+      "note": "Official topic-wise syllabus for Mathematics, Physics and Chemistry."
+    },
+    {
+      "title": "AP EAPCET instruction booklet: Agriculture and Pharmacy (2025)",
+      "url": "https://cets.apsche.ap.gov.in/EAPCET/PDF/APEAPCET2025_Instruction_Booklet_Agriculture_Pharmacy.pdf",
+      "source": "APSCHE",
+      "type": "pdf",
+      "note": "Official booklet for the agriculture and pharmacy stream."
+    },
+    {
+      "title": "NCERT textbooks (Classes 11 and 12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs of the Class 11 and 12 science and maths textbooks, close to the Intermediate syllabus."
     }
   ],
   "channels": [],
-  "playlists": [],
+  "playlists": [
+    {
+      "title": "EAPCET Maths preparation",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PL0dlAcNFMmJ02GANauS8HoBEUaNLd6J5g",
+      "playlistId": "PL0dlAcNFMmJ02GANauS8HoBEUaNLd6J5g",
+      "language": "English",
+      "subject": "mathematics",
+      "note": "Full maths syllabus with previous-year questions and shortcuts. The language was not confirmed; it may be Telugu. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Class 12 Physics for JEE and EAMCET",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PL0dlAcNFMmJ2_ETELHa6eCTQjWziCEbxq",
+      "playlistId": "PL0dlAcNFMmJ2_ETELHa6eCTQjWziCEbxq",
+      "language": "English",
+      "subject": "physics",
+      "note": "Class 12 physics; made for the 2024 exams. The language was not confirmed. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "AP EAMCET question papers",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLGvYMYiQP_Fz59RwPyiweqAUieoxRqoLd",
+      "playlistId": "PLGvYMYiQP_Fz59RwPyiweqAUieoxRqoLd",
+      "language": "English",
+      "note": "Older AP EAMCET papers with keys, worked through. The language was not confirmed. Found by search; open it to check it suits the current syllabus."
+    }
+  ],
   "communities": [],
   "tips": [
     "There is no negative marking, so attempt all 160 questions.",

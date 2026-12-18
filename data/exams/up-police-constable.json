@@ -122,10 +122,51 @@
       "source": "Examsnet",
       "type": "previous-papers",
       "note": "Free to take online with answers. A third-party site, so check against the official key where one exists."
+    },
+    {
+      "title": "NCERT textbooks (Classes 6 to 12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs of every NCERT textbook. Classes 6 to 10 history, geography, civics and science cover most static general knowledge questions."
     }
   ],
-  "channels": [],
-  "playlists": [],
+  "channels": [
+    {
+      "name": "Shri Hari Academy",
+      "url": "https://www.youtube.com/@Shri.Hari.Academy/playlists",
+      "language": "Hindi",
+      "why": "Separate playlists for Hindi, reasoning, GK and maths, built on UP Police previous-year papers with solutions."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "UP Police Maths playlist",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLDbnpNRdESZkrRm6oev09kpOcjX5P4Bd7",
+      "playlistId": "PLDbnpNRdESZkrRm6oev09kpOcjX5P4Bd7",
+      "language": "Hindi",
+      "subject": "quantitative-aptitude",
+      "note": "Maths for the UP Police constable paper. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "UP Police Constable Maths book solution",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLt5lz5nEjtw5ynmKj_frTVkhK8JJb9SXA",
+      "playlistId": "PLt5lz5nEjtw5ynmKj_frTVkhK8JJb9SXA",
+      "language": "Hindi",
+      "subject": "quantitative-aptitude",
+      "note": "Chapter-wise maths solutions by Ankit Bhati. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "UP Police Assistant Operator classes",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLX5v6MybfhuaxBSGIweFca3qNkmoYusik",
+      "playlistId": "PLX5v6MybfhuaxBSGIweFca3qNkmoYusik",
+      "language": "Hindi",
+      "note": "Hindi, maths, GK, science and reasoning classes and mock tests that also suit the constable paper. Found by search; open it to check it suits the current syllabus."
+    }
+  ],
   "communities": [],
   "tips": [
     "Hindi is a quarter of the paper and the most scoring part. Revise grammar rules and do previous-year Hindi questions.",

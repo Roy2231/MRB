@@ -116,6 +116,13 @@
       "source": "Examsnet",
       "type": "previous-papers",
       "note": "Free to take online with answers. A third-party site, so check against the official key where one exists."
+    },
+    {
+      "title": "NCERT textbooks (Classes 6 to 12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs of every NCERT textbook. Classes 6 to 10 history, geography, civics and science cover most static general knowledge questions."
     }
   ],
   "channels": [
@@ -140,6 +147,23 @@
       "playlistId": "PL-Akxb04JCokzY5E9o0yZ5Zfwb4tuTm9b",
       "language": "Odia",
       "note": "Odia grammar topic by topic for Odisha exams. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Odisha Police SI and Constable (communication) classes",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLl0noA9m8bZid4BGkx_kAn1ab0mNYkbVX",
+      "playlistId": "PLl0noA9m8bZid4BGkx_kAn1ab0mNYkbVX",
+      "language": "Odia",
+      "note": "Classes for Odisha Police SI and constable; made in 2021. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Odisha Police SI: General Studies MCQ discussion",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLfrW2V3E-MrogO6Z7iR1txatELS24yQyf",
+      "playlistId": "PLfrW2V3E-MrogO6Z7iR1txatELS24yQyf",
+      "language": "Odia",
+      "subject": "general-awareness",
+      "note": "General studies questions discussed for the SI exam. Found by search; open it to check it suits the current syllabus."
     }
   ],
   "communities": [],

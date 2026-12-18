@@ -120,10 +120,81 @@
       "source": "Examsnet",
       "type": "mock-test",
       "note": "Free to take online with answers. A third-party site, so check against the official key where one exists."
+    },
+    {
+      "title": "NCERT textbooks (Classes 6 to 12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs of every NCERT textbook. Classes 6 to 10 history, geography, civics and science cover most static general knowledge questions."
     }
   ],
   "channels": [],
-  "playlists": [],
+  "playlists": [
+    {
+      "title": "Delhi Police Constable Maths",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PL22tVRPdgORGBo4s0n_qBXMZ45SZTkGQx",
+      "playlistId": "PL22tVRPdgORGBo4s0n_qBXMZ45SZTkGQx",
+      "language": "Hindi",
+      "subject": "quantitative-aptitude",
+      "note": "Maths for the constable paper by Pramod Sir. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Delhi Police Maths classes by Manoj Sharma",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLQYgCxDYkIszfiZIk3vRr1AF68KRUEVxG",
+      "playlistId": "PLQYgCxDYkIszfiZIk3vRr1AF68KRUEVxG",
+      "language": "Hindi",
+      "subject": "quantitative-aptitude",
+      "note": "Complete maths course; made for the 2023 exam. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Free selection batch for Delhi Police Constable: Reasoning",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLpQEGORqG2Sl31cJDwZH2bIMPmY9hksfG",
+      "playlistId": "PLpQEGORqG2Sl31cJDwZH2bIMPmY9hksfG",
+      "language": "Hindi",
+      "subject": "reasoning",
+      "note": "Reasoning by Abhimanyu Sir. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Delhi Police Constable Reasoning",
+      "channel": "Exampur",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLk93o2oQAL_OEhJ8NEgML8NmkfQcGQO5y",
+      "playlistId": "PLk93o2oQAL_OEhJ8NEgML8NmkfQcGQO5y",
+      "language": "Hindi",
+      "subject": "reasoning",
+      "note": "Reasoning classes by Preeti Ma'am. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Delhi Police Constable GK GS",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLiUTDqck96ipiOhSWSTBQxFY3n36U2eh8",
+      "playlistId": "PLiUTDqck96ipiOhSWSTBQxFY3n36U2eh8",
+      "language": "Hindi",
+      "subject": "general-awareness",
+      "note": "GK and GS through previous-year questions, by Pardeep Pahal Sir. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Delhi Police Constable: Computer",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLOgjh_MIFMiOAT0lSKgrfR94_Cc9j6CAi",
+      "playlistId": "PLOgjh_MIFMiOAT0lSKgrfR94_Cc9j6CAi",
+      "language": "Hindi",
+      "subject": "computer-awareness",
+      "note": "The ten-mark computer section by Gajendra Sir; made for the 2023 exam. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Delhi Police Constable Computer",
+      "channel": "Exampur",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLk93o2oQAL_O6x5_EDX0ZloEBhQ8NFN0Z",
+      "playlistId": "PLk93o2oQAL_O6x5_EDX0ZloEBhQ8NFN0Z",
+      "language": "Hindi",
+      "subject": "computer-awareness",
+      "note": "Computer classes by Preeti Ma'am. Found by search; open it to check it suits the current syllabus."
+    }
+  ],
   "communities": [],
   "tips": [
     "Half the paper is general knowledge and current affairs. Daily current affairs and one static GK book decide the result.",

@@ -101,10 +101,85 @@
       "source": "Examsnet",
       "type": "mock-test",
       "note": "Free to take online with answers. A third-party site, so check against the official key where one exists."
+    },
+    {
+      "title": "CEN RPF 02/2024: Constable notification",
+      "url": "https://rrbcdg.gov.in/uploads/2024/RPF02-CONS/CEN%202024-02%20RPF-Const.pdf",
+      "source": "Railway Recruitment Board",
+      "type": "pdf",
+      "note": "The official notice with eligibility, the test pattern, the syllabus and the physical standards."
+    },
+    {
+      "title": "NCERT textbooks (Classes 6 to 12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs of every NCERT textbook. Classes 6 to 10 history, geography, civics and science cover most static general knowledge questions."
     }
   ],
-  "channels": [],
-  "playlists": [],
+  "channels": [
+    {
+      "name": "Adda247 Railway Exams",
+      "url": "https://www.youtube.com/@railwayadda247",
+      "language": "Hindi",
+      "why": "Free classes for railway exams, including RPF Constable and SI."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "RPF SI and Constable 2024",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLweKkYN43KQhdFLpiz8UQhKk3cGDULeHD",
+      "playlistId": "PLweKkYN43KQhdFLpiz8UQhKk3cGDULeHD",
+      "language": "Hindi",
+      "note": "Classes for the 2024 RPF recruitment. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "RPF Constable and SI Maths playlist",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLDbnpNRdESZlWx6WdhBP6UGFwOxdiqyRZ",
+      "playlistId": "PLDbnpNRdESZlWx6WdhBP6UGFwOxdiqyRZ",
+      "language": "Hindi",
+      "subject": "quantitative-aptitude",
+      "note": "Maths through previous-year RPF papers. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "RPF Maths playlist",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLwVMO6YpEhdYx023zAi-2frLWD2KJjGbQ",
+      "playlistId": "PLwVMO6YpEhdYx023zAi-2frLWD2KJjGbQ",
+      "language": "Hindi",
+      "subject": "quantitative-aptitude",
+      "note": "RPF maths classes. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "RPF Reasoning class 2024",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLYNn1rvJfK5P8QCcM_Xr53QGeoktB-mNU",
+      "playlistId": "PLYNn1rvJfK5P8QCcM_Xr53QGeoktB-mNU",
+      "language": "Hindi",
+      "subject": "reasoning",
+      "note": "Reasoning with previous-year RPF questions. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "RPF Constable and SI GK GS questions",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLDbnpNRdESZmXKK9R9pTYpO_e8hHbea71",
+      "playlistId": "PLDbnpNRdESZmXKK9R9pTYpO_e8hHbea71",
+      "language": "Hindi",
+      "subject": "general-awareness",
+      "note": "GK and GS questions, previous papers and practice sets. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "RPF Constable and SI Static GK",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLDbnpNRdESZk2RcuNUzFWzrtw18NbNQOg",
+      "playlistId": "PLDbnpNRdESZk2RcuNUzFWzrtw18NbNQOg",
+      "language": "Hindi",
+      "subject": "general-awareness",
+      "note": "Static GK topics for RPF. Found by search; open it to check it suits the current syllabus."
+    }
+  ],
   "communities": [],
   "tips": [
     "General Awareness is 50 of 120 marks. Current affairs plus static GK and basic science carry the exam.",

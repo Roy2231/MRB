@@ -115,10 +115,59 @@
       "source": "Examsnet",
       "type": "previous-papers",
       "note": "Free to take online with answers. A third-party site, so check against the official key where one exists."
+    },
+    {
+      "title": "NCERT Mathematics textbooks (Classes 9 to 12)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "source": "NCERT",
+      "type": "book",
+      "note": "Free PDFs. IPMAT Indore's quant draws on Class 11 and 12 topics such as logarithms, progressions and matrices."
     }
   ],
-  "channels": [],
-  "playlists": [],
+  "channels": [
+    {
+      "name": "12 Minutes to IPMAT",
+      "url": "https://www.youtube.com/@12MinutestoIPMAT",
+      "language": "English",
+      "why": "Quant and verbal ability playlists made for IPMAT and JIPMAT."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "IPMAT marathons: Quant, VARC and Logical Reasoning",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLxyv2AaZ_OdsUqIM3b7y7C2i35DjLNLeo",
+      "playlistId": "PLxyv2AaZ_OdsUqIM3b7y7C2i35DjLNLeo",
+      "language": "English",
+      "note": "Free marathon sessions with video solutions for Indore, Rohtak and JIPMAT. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "IPMAT Quantitative Aptitude playlist",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLxyv2AaZ_Odt_ajPQuZz5Zu1ev6SocYuB",
+      "playlistId": "PLxyv2AaZ_Odt_ajPQuZz5Zu1ev6SocYuB",
+      "language": "English",
+      "subject": "mathematics",
+      "note": "Quant for IPMAT, starting with algebra. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "IPMAT VARC playlist",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLxyv2AaZ_OdsJp3snnYPSflDQbW8obvkS",
+      "playlistId": "PLxyv2AaZ_OdsJp3snnYPSflDQbW8obvkS",
+      "language": "English",
+      "subject": "english",
+      "note": "Reading comprehension, vocabulary, grammar and critical reasoning. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "IPMAT Rohtak and JIPMAT: complete rapid revision",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PL4nYT34FRmKpfQqEK68T6wqdsjcfohP1u",
+      "playlistId": "PL4nYT34FRmKpfQqEK68T6wqdsjcfohP1u",
+      "language": "English",
+      "note": "Rapid revision series; made for the 2025 tests. Found by search; open it to check it suits the current syllabus."
+    }
+  ],
   "communities": [],
   "tips": [
     "In IPMAT Indore the short-answer quant section has no negative marking, so attempt every question there.",

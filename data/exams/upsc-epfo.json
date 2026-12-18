@@ -122,10 +122,65 @@
       "source": "Examsnet",
       "type": "previous-papers",
       "note": "Free to take online with answers. A third-party site, so check against the official key where one exists."
+    },
+    {
+      "title": "New labour codes: PIB backgrounder",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2192524",
+      "source": "Press Information Bureau",
+      "type": "notes",
+      "note": "Official summary of the four labour codes, in force from 21 November 2025, which replaced 29 older labour laws. Start here before reading the bare text."
+    },
+    {
+      "title": "Ministry of Labour note on the labour codes",
+      "url": "https://labour.gov.in/sites/default/files/pib2192463.pdf",
+      "source": "Ministry of Labour and Employment",
+      "type": "pdf",
+      "note": "The ministry's own release on the implementation of the labour codes."
+    },
+    {
+      "title": "The Code on Wages, 2019 (Gazette text)",
+      "url": "https://labour.gov.in/sites/default/files/THE%20CODE%20ON%20WAGES%2C%202019%20No.%2029%20of%202019.pdf",
+      "source": "Ministry of Labour and Employment",
+      "type": "pdf",
+      "note": "Bare text of the Code on Wages from the ministry's site. The other three codes are on the same site."
     }
   ],
   "channels": [],
-  "playlists": [],
+  "playlists": [
+    {
+      "title": "UPSC EPFO free classes 2026: practice questions and answers",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PL5Eyazk6CS3Z_Msuwjb-tyZnZGbVo9AlU",
+      "playlistId": "PL5Eyazk6CS3Z_Msuwjb-tyZnZGbVo9AlU",
+      "language": "Hinglish",
+      "note": "A large set of free classes: accountancy, labour codes, social security, schemes, science and MCQs for EO/AO and APFC. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "UPSC EPFO free classes 2025",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PL5Eyazk6CS3YIKQBr-zGRjBCACYGj0e1p",
+      "playlistId": "PL5Eyazk6CS3YIKQBr-zGRjBCACYGj0e1p",
+      "language": "Hinglish",
+      "note": "The previous year's free class series. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Complete Accounts for UPSC EPFO APFC and EO in 10 hours",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PL5Eyazk6CS3afn9DeseuEeQYpco0fzByV",
+      "playlistId": "PL5Eyazk6CS3afn9DeseuEeQYpco0fzByV",
+      "language": "Hinglish",
+      "subject": "accountancy",
+      "note": "The accounting part of the paper in about ten hours. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Free UPSC EPFO course 2023",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLp2A5hKCUNMU778hV8Afe_um30zTj2dIX",
+      "playlistId": "PLp2A5hKCUNMU778hV8Afe_um30zTj2dIX",
+      "language": "Hinglish",
+      "note": "An older full course; labour-law parts predate the new labour codes. Found by search; open it to check it suits the current syllabus."
+    }
+  ],
   "communities": [],
   "tips": [
     "Labour laws, social security and accounting are what set this paper apart. General studies candidates should give these three most of their extra time.",
