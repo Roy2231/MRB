@@ -1,0 +1,215 @@
+{
+  "slug": "opsc-aso",
+  "number": 102,
+  "name": "OPSC Assistant Section Officer (ASO)",
+  "fullName": "OPSC Assistant Section Officer Recruitment Examination",
+  "category": "civil-services",
+  "conductingBody": "Odisha Public Service Commission (OPSC)",
+  "officialSite": "https://www.opsc.gov.in/",
+  "overview": "The ASO exam fills Group B Assistant Section Officer posts in the Odisha Secretariat Service and, in some years, in offices such as the Advocate General's office. It is one of the most popular graduate-level exams in Odisha because any graduate can apply and there is no interview. A 2025 advertisement covered 29 posts in the Advocate General's office, and a 2026 notification for 340 posts has been reported.",
+  "frequency": "Irregular. Large advertisements came in 2018 and 2021-22, a small one in 2025 and another in 2026.",
+  "mode": "Offline, OMR-based objective papers, followed by a computer skill test.",
+  "eligibility": {
+    "education": "Bachelor's degree in any discipline from a recognised university, with adequate knowledge of computer applications.",
+    "age": "21 to 38 years in recent advertisements (one summary of the 2025 advertisement says 32, so check). Relaxation for SC, ST, SEBC, women and persons with disabilities under Odisha rules.",
+    "other": "Must be able to read, write and speak Odia and have passed Odia as a language subject to the level named in the advertisement."
+  },
+  "stages": [
+    "Written examination: objective papers",
+    "Computer skill test (qualifying)",
+    "Certificate verification"
+  ],
+  "pattern": [
+    {
+      "name": "General Awareness",
+      "sections": "Current events, history, geography, polity, economy and general science, with questions on Odisha.",
+      "questions": "100",
+      "marks": "100",
+      "duration": "1.5 to 2 hours",
+      "negativeMarking": "0.25 mark deducted per wrong answer"
+    },
+    {
+      "name": "Reasoning and Mental Ability, and Mathematics",
+      "sections": "Reasoning and mental ability (50 marks) and mathematics of Class 10 standard (50 marks).",
+      "questions": "100",
+      "marks": "100",
+      "duration": "1.5 to 2 hours",
+      "negativeMarking": "0.25 mark deducted per wrong answer"
+    },
+    {
+      "name": "English",
+      "sections": "Grammar, vocabulary, comprehension and usage.",
+      "questions": "100",
+      "marks": "100",
+      "duration": "1.5 to 2 hours",
+      "negativeMarking": "0.25 mark deducted per wrong answer"
+    },
+    {
+      "name": "Odia",
+      "sections": "Odia grammar, vocabulary, comprehension and usage.",
+      "questions": "100",
+      "marks": "100",
+      "duration": "1.5 to 2 hours",
+      "negativeMarking": "0.25 mark deducted per wrong answer"
+    },
+    {
+      "name": "Computer skill test",
+      "sections": "Practical test on basic computer applications. Qualifying only; marks are not added to the merit.",
+      "marks": "50",
+      "duration": "1 hour"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "General Awareness",
+      "subject": "general-awareness",
+      "topics": [
+        "Current events of national and international importance",
+        "History of India and the freedom movement",
+        "Indian and world geography",
+        "Indian polity and the Constitution",
+        "Indian economy and planning",
+        "Everyday science",
+        "Odisha: history, geography, economy, culture and government schemes"
+      ]
+    },
+    {
+      "section": "Reasoning and Mental Ability",
+      "subject": "reasoning",
+      "topics": [
+        "Analogy, classification and series",
+        "Coding-decoding",
+        "Blood relations and direction sense",
+        "Syllogism and statements",
+        "Seating arrangement and puzzles",
+        "Non-verbal reasoning: figures, mirror images, paper folding"
+      ]
+    },
+    {
+      "section": "Mathematics (Class 10 standard)",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Number system, HCF and LCM",
+        "Percentage, ratio and proportion, average",
+        "Profit and loss, simple and compound interest",
+        "Time and work, time and distance",
+        "Algebra, geometry and mensuration",
+        "Trigonometry and statistics basics"
+      ]
+    },
+    {
+      "section": "English",
+      "subject": "english",
+      "topics": [
+        "Reading comprehension",
+        "Error spotting and sentence improvement",
+        "Synonyms, antonyms, idioms and phrases",
+        "Active and passive voice, direct and indirect speech",
+        "Fill in the blanks and cloze test"
+      ]
+    },
+    {
+      "section": "Odia",
+      "topics": [
+        "Odia grammar: sandhi, samasa, karaka, bibhakti, kriya",
+        "Synonyms, antonyms and one-word substitution",
+        "Idioms and proverbs (rudhi and lokabani)",
+        "Error correction and sentence formation",
+        "Comprehension of an Odia passage"
+      ]
+    },
+    {
+      "section": "Computer skill test",
+      "subject": "computer-awareness",
+      "topics": [
+        "Word processing: typing, formatting, tables",
+        "Spreadsheets: formulas, charts",
+        "Presentations",
+        "Internet and email basics"
+      ]
+    }
+  ],
+  "subjects": [
+    "general-awareness",
+    "reasoning",
+    "quantitative-aptitude",
+    "english",
+    "computer-awareness"
+  ],
+  "resources": [
+    {
+      "title": "OPSC official website",
+      "url": "https://www.opsc.gov.in/",
+      "source": "OPSC",
+      "type": "official",
+      "note": "Advertisement with the scheme and syllabus, admit card, answer keys and results."
+    },
+    {
+      "title": "National Digital Library of India",
+      "url": "https://www.ndl.gov.in/",
+      "source": "IIT Kharagpur / Ministry of Education",
+      "type": "website",
+      "note": "Free national library of books, lecture notes and question papers. Search by exam or subject name."
+    }
+  ],
+  "channels": [
+    {
+      "name": "Adda247 Odia",
+      "url": "https://www.youtube.com/c/Adda247Odia/playlists",
+      "language": "Odia",
+      "why": "Free live classes for OSSC, OSSSC, OPSC and Odisha Police exams, sorted into playlists."
+    },
+    {
+      "name": "Odisha Testbook",
+      "url": "https://www.youtube.com/@SuperCoachingOdishabyTestbook/playlists",
+      "language": "Odia",
+      "why": "Classes for OSSC CGL, OSSSC RI, ARI, Amin and Odisha Police SI."
+    },
+    {
+      "name": "Sibanand Pattnaik",
+      "url": "https://www.youtube.com/@007Sib",
+      "language": "Odia",
+      "why": "Quantitative aptitude, reasoning, computer awareness and Odia grammar for OSSC, OSSSC and OPSC ASO."
+    },
+    {
+      "name": "Odia Study Room",
+      "url": "https://www.youtube.com/channel/UCrHTw0gyAOrN0NPPdEaufNw",
+      "language": "Odia",
+      "why": "Reasoning, arithmetic, English, Odia grammar and computer awareness for ASO, RI, Amin and other Odisha exams."
+    },
+    {
+      "name": "Exams Odia",
+      "url": "https://www.youtube.com/c/ExamsOdia",
+      "language": "Odia",
+      "why": "Preparation videos for OSSC, OSSSC and OPSC exams."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "OPSC ASO 2021-22",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PL-1aNb-oUeL8mM9oqSouTaP12-ZycubMK",
+      "playlistId": "PL-1aNb-oUeL8mM9oqSouTaP12-ZycubMK",
+      "language": "Odia",
+      "note": "Odia paper classes, strategy and previous-year Odia questions for ASO. Made for the 2021-22 exam. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Odia Grammar: all topics",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PL-Akxb04JCokzY5E9o0yZ5Zfwb4tuTm9b",
+      "playlistId": "PL-Akxb04JCokzY5E9o0yZ5Zfwb4tuTm9b",
+      "language": "Odia",
+      "note": "Odia grammar topic by topic, made for Odisha exams such as OTET, OSSTET and OSSSC. Found by search; open it to check it suits the current syllabus."
+    }
+  ],
+  "communities": [],
+  "tips": [
+    "Odia and English carry 100 marks each. Many graduates neglect Odia grammar and lose the exam there; do a little of it every day.",
+    "Maths is only Class 10 level. Speed matters more than depth, so practise timed sets.",
+    "Keep a running file of Odisha current affairs and static facts; the General Awareness paper always has a block of state questions.",
+    "With 0.25 negative marking, skip blind guesses in General Awareness.",
+    "The computer skill test only qualifies you, but people do fail it. Practise typing and basic Word and Excel tasks on a real computer before the test.",
+    "The paper pattern has changed between advertisements. Read the scheme in the current advertisement before planning."
+  ],
+  "lastVerified": "2026-12-18"
+}

@@ -1,0 +1,231 @@
+{
+  "slug": "ibps-afo",
+  "number": 103,
+  "name": "IBPS AFO (Agricultural Field Officer)",
+  "fullName": "IBPS Specialist Officer: Agricultural Field Officer (Scale I)",
+  "category": "banking-insurance",
+  "conductingBody": "Institute of Banking Personnel Selection (IBPS)",
+  "officialSite": "https://www.ibps.in/",
+  "overview": "The Agricultural Field Officer is the agriculture post inside the IBPS Specialist Officer recruitment (CRP SPL). AFOs work in public sector banks on farm loans, Kisan Credit Cards and rural lending. It normally has the most vacancies of all the SO posts. The exam has prelims, mains and an interview. IBPS revised the SO pattern for the 2026 cycle (CRP SPL-XVI), so older guides no longer match.",
+  "frequency": "Once a year. In 2026 the prelims were listed for late August and the mains for 1 November.",
+  "mode": "Online computer-based tests for prelims and mains, then an interview arranged by the participating banks.",
+  "eligibility": {
+    "education": "Four-year degree in Agriculture, Horticulture, Animal Husbandry, Veterinary Science, Dairy Science, Fishery Science, Pisciculture, Agricultural Marketing and Cooperation, Cooperation and Banking, Agro-Forestry, Forestry, Agricultural Biotechnology, Food Science, Agriculture Business Management, Food Technology, Dairy Technology, Agricultural Engineering or Sericulture. Take the exact list from the notification.",
+    "age": "20 to 30 years on the cut-off date in the notification, with relaxation for SC/ST (5 years), OBC (3 years) and PwBD (10 years).",
+    "other": "The degree result must be declared on or before the date named in the notification."
+  },
+  "stages": [
+    "Preliminary examination (qualifying)",
+    "Main examination",
+    "Interview",
+    "Final merit on mains and interview in the ratio 80:20, then provisional allotment to a bank"
+  ],
+  "pattern": [
+    {
+      "name": "Preliminary examination: pattern up to 2025",
+      "sections": "English Language (50 questions, 25 marks), Reasoning (50, 50), Quantitative Aptitude (50, 50); 40 minutes per section.",
+      "questions": "150",
+      "marks": "125",
+      "duration": "2 hours",
+      "negativeMarking": "0.25 of the marks for the question deducted per wrong answer"
+    },
+    {
+      "name": "Preliminary examination: revised 2026 pattern (as reported)",
+      "sections": "English, Reasoning and Quantitative Aptitude with 25 questions each, plus Professional Knowledge in agriculture with 25 questions for 50 marks. This comes from coaching-site reports of CRP SPL-XVI; confirm in the notification.",
+      "questions": "100",
+      "marks": "125",
+      "duration": "80 minutes",
+      "negativeMarking": "0.25 of the marks for the question deducted per wrong answer"
+    },
+    {
+      "name": "Main examination",
+      "sections": "Professional Knowledge in agriculture. Up to 2025 this was a single objective paper of 60 questions for 60 marks in 45 minutes. For 2026 a descriptive part (two questions, 25 marks) is reported alongside the objective test.",
+      "questions": "60 objective (older pattern)",
+      "marks": "60 (older pattern)",
+      "duration": "45 minutes (older pattern)",
+      "negativeMarking": "0.25 of the marks for the question deducted per wrong objective answer"
+    },
+    {
+      "name": "Interview",
+      "sections": "Conducted by the participating banks and coordinated by a nodal bank in each state.",
+      "marks": "100"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Professional Knowledge: crops and agronomy",
+      "subject": "agriculture",
+      "topics": [
+        "Basics of crop production: seasons, sowing, seed rate, spacing",
+        "Field crops: cereals, pulses, oilseeds, fibre, sugar and fodder crops",
+        "Cropping systems and farming systems",
+        "Weed science and irrigation management",
+        "Dryland agriculture and agro-meteorology",
+        "Organic and natural farming"
+      ]
+    },
+    {
+      "section": "Professional Knowledge: soil, horticulture and protection",
+      "subject": "agriculture",
+      "topics": [
+        "Soil types of India, soil fertility, fertilisers and nutrient management",
+        "Fruit, vegetable, plantation and spice crops",
+        "Plant breeding, genetics and seed technology",
+        "Insect pests and diseases of major crops and their management",
+        "Post-harvest technology and food processing"
+      ]
+    },
+    {
+      "section": "Professional Knowledge: allied subjects and banking",
+      "subject": "agriculture",
+      "topics": [
+        "Animal husbandry, dairy, poultry and fisheries",
+        "Agricultural engineering: farm machinery, irrigation systems",
+        "Agricultural economics, marketing, e-NAM and minimum support price",
+        "Agricultural finance: Kisan Credit Card, priority sector lending, NABARD, crop insurance",
+        "Government schemes and current affairs in agriculture",
+        "Extension education and rural development"
+      ]
+    },
+    {
+      "section": "Reasoning",
+      "subject": "reasoning",
+      "topics": [
+        "Seating arrangement and puzzles",
+        "Syllogism and inequalities",
+        "Coding-decoding, blood relations, direction sense",
+        "Input-output and data sufficiency"
+      ]
+    },
+    {
+      "section": "Quantitative Aptitude",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Simplification and approximation",
+        "Number series and quadratic equations",
+        "Data interpretation",
+        "Arithmetic: percentage, ratio, profit and loss, interest, time and work, speed"
+      ]
+    },
+    {
+      "section": "English Language",
+      "subject": "english",
+      "topics": [
+        "Reading comprehension",
+        "Cloze test and fill in the blanks",
+        "Error spotting and sentence improvement",
+        "Para jumbles"
+      ]
+    }
+  ],
+  "subjects": [
+    "agriculture",
+    "reasoning",
+    "quantitative-aptitude",
+    "english"
+  ],
+  "resources": [
+    {
+      "title": "IBPS official website",
+      "url": "https://www.ibps.in/",
+      "source": "IBPS",
+      "type": "official",
+      "note": "CRP SPL notification, information handout with the exact pattern, call letters and results."
+    },
+    {
+      "title": "ICAR e-Courses (B.Sc. Agriculture)",
+      "url": "https://ecourses.icar.gov.in",
+      "source": "ICAR",
+      "type": "course",
+      "note": "Free course notes for the whole B.Sc. Agriculture syllabus, written by faculty of the state agricultural universities. Good for agronomy, soil science, horticulture, plant protection and extension."
+    },
+    {
+      "title": "ICAR E-Learning portal",
+      "url": "https://elearning.icar.gov.in",
+      "source": "ICAR",
+      "type": "course",
+      "note": "Newer ICAR portal with undergraduate agriculture courses to read online or download."
+    },
+    {
+      "title": "National Digital Library of India",
+      "url": "https://www.ndl.gov.in/",
+      "source": "IIT Kharagpur / Ministry of Education",
+      "type": "website",
+      "note": "Free national library of books, lecture notes and question papers. Search by exam or subject name."
+    }
+  ],
+  "channels": [],
+  "playlists": [
+    {
+      "title": "General Agriculture for all agriculture exams 2026",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLCT8-CYagFjNiyUE9YO9Pn9g6kPH1zLFe",
+      "playlistId": "PLCT8-CYagFjNiyUE9YO9Pn9g6kPH1zLFe",
+      "language": "Hinglish",
+      "subject": "agriculture",
+      "note": "General agriculture for IBPS AFO and state agriculture exams. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "IBPS SO Agriculture Field Officer preparation videos",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PL4t_secZTPn6X2Pw0qYomboCtcsl1SXfD",
+      "playlistId": "PL4t_secZTPn6X2Pw0qYomboCtcsl1SXfD",
+      "language": "Hinglish",
+      "subject": "agriculture",
+      "note": "Labelled as covering the complete AFO syllabus. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "IBPS AFO: Agriculture Engineering, back to basics",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLCT8-CYagFjP7dqLpv45CoTeNBO-zHtYi",
+      "playlistId": "PLCT8-CYagFjP7dqLpv45CoTeNBO-zHtYi",
+      "language": "Hinglish",
+      "subject": "agriculture",
+      "note": "Agricultural engineering lessons for the professional knowledge paper. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Rapid Objective series for IBPS AFO",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLSRIm2qbtnSPZt00XF-sboly-8FmCD2y2",
+      "playlistId": "PLSRIm2qbtnSPZt00XF-sboly-8FmCD2y2",
+      "language": "Hinglish",
+      "subject": "agriculture",
+      "note": "Objective question practice in general agriculture; made for the 2023-24 exam. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "IBPS SO AFO Maths classes 2025-26",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLatuevRBDC18kZks1oQFTV8yuuIGZkVn4",
+      "playlistId": "PLatuevRBDC18kZks1oQFTV8yuuIGZkVn4",
+      "language": "Hinglish",
+      "subject": "quantitative-aptitude",
+      "note": "Quantitative aptitude for the AFO prelims. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "IBPS AFO Prelims: Reasoning",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLatuevRBDC1_jT9ptEh3Y65cK3F9WOGTp",
+      "playlistId": "PLatuevRBDC1_jT9ptEh3Y65cK3F9WOGTp",
+      "language": "Hinglish",
+      "subject": "reasoning",
+      "note": "Reasoning for the AFO prelims. Found by search; open it to check it suits the current syllabus."
+    }
+  ],
+  "communities": [
+    {
+      "name": "r/bankingexam",
+      "url": "https://www.reddit.com/r/bankingexam/",
+      "platform": "Reddit",
+      "note": "The main subreddit for IBPS, SBI and RBI aspirants; search it for AFO threads."
+    }
+  ],
+  "tips": [
+    "The professional knowledge paper decides selection. Agriculture graduates should start it on day one and treat reasoning, quant and English as daily practice.",
+    "Read the 2026 information handout before planning. The pattern changed, and professional knowledge may now appear in the prelims too.",
+    "Agricultural finance and schemes (Kisan Credit Card, priority sector norms, crop insurance, NABARD functions) are asked every year and are easy to prepare from official sites.",
+    "Use the free ICAR e-course notes for theory and one objective agriculture book for practice questions.",
+    "The same preparation works for NABARD Grade A's agriculture paper and for state agriculture officer exams, so plan them together.",
+    "Sectional timing applies. Practise full mocks so that one slow section does not cost you the cut-off."
+  ],
+  "lastVerified": "2026-12-18"
+}

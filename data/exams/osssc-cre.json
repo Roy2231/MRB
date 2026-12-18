@@ -1,0 +1,216 @@
+{
+  "slug": "osssc-cre",
+  "number": 107,
+  "name": "OSSSC Combined Recruitment (RI, ARI, Amin, ICDS Supervisor, Forest Guard)",
+  "fullName": "OSSSC Combined Recruitment Examination for District Cadre Group C Posts",
+  "category": "civil-services",
+  "conductingBody": "Odisha Sub-ordinate Staff Selection Commission (OSSSC)",
+  "officialSite": "https://www.osssc.gov.in/",
+  "overview": "OSSSC fills district-cadre Group C posts in Odisha through Combined Recruitment Examinations (CRE). One CRE covers Revenue Inspector (RI), Assistant Revenue Inspector (ARI), Amin, ICDS Supervisor and Statistical Field Surveyor (SFS). A separate one covers Forester, Forest Guard and Excise Constable, which also have physical standards. These are the largest recruitments in the state after teaching and police. The RI, ARI, Amin, SFS and ICDS Supervisor prelims of CRE-2023(IV) were held as computer-based tests from 8 October 2025, and Combined Recruitment Examination-2025 followed with a written test notice in March 2026.",
+  "frequency": "Roughly one combined advertisement a year, though dates slip often. Watch the notice board on the OSSSC site.",
+  "mode": "Computer-based recruitment examination (CBRE) in recent cycles; earlier cycles used OMR sheets. Forest and excise posts add a physical test.",
+  "eligibility": {
+    "education": "Differs by post, from Higher Secondary (+2) for some posts to a bachelor's degree for others, usually with basic computer skills. The advertisement has a post-wise table.",
+    "age": "Reported for CRE-2023(IV): 20 to 38 years for Revenue Inspector and Amin, 21 to 38 for ICDS Supervisor (women only). Relaxation of 5 years for SC, ST, SEBC and women in most posts and 10 years for persons with disabilities.",
+    "other": "You must be able to read, write and speak Odia and have passed Odia up to the standard named in the advertisement. Forester, Forest Guard and Excise Constable have height, chest and walking or running standards."
+  },
+  "stages": [
+    "Preliminary examination (objective, screening)",
+    "Main examination (objective)",
+    "Computer or practical skill test for posts that need it; physical test for forest and excise posts",
+    "Document verification"
+  ],
+  "pattern": [
+    {
+      "name": "Preliminary examination",
+      "sections": "General knowledge and current affairs, reasoning, mathematics, English and Odia. One guide to the 2024 cycle lists logical reasoning at 20 marks; the full split is in the advertisement.",
+      "questions": "100",
+      "marks": "100",
+      "duration": "90 minutes",
+      "negativeMarking": "One-third of a mark deducted per wrong answer (2024 cycle)"
+    },
+    {
+      "name": "Main examination",
+      "sections": "General Studies, English, Odia, mathematics and reasoning, and computer knowledge. A published CRE-2023(IV) table shows General Studies 40, English 40, Odia 20 and Computer 40 within a total of 180.",
+      "questions": "180",
+      "marks": "180",
+      "duration": "3 hours",
+      "negativeMarking": "As in the advertisement"
+    },
+    {
+      "name": "Skill and physical tests",
+      "sections": "Computer skill test for revenue posts; physical standards and endurance test for Forester, Forest Guard and Excise Constable. Qualifying in nature."
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "General knowledge and current affairs",
+      "subject": "general-awareness",
+      "topics": [
+        "Current events of Odisha, India and the world",
+        "History, geography, polity and economy of India",
+        "Odisha: history, geography, culture, economy, schemes",
+        "Everyday science",
+        "Sports, awards, books and authors"
+      ]
+    },
+    {
+      "section": "Reasoning",
+      "subject": "reasoning",
+      "topics": [
+        "Series, analogy and classification",
+        "Coding-decoding, blood relations, direction sense",
+        "Syllogism, statements and conclusions",
+        "Puzzles and seating arrangement",
+        "Non-verbal reasoning"
+      ]
+    },
+    {
+      "section": "Mathematics",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Number system, HCF and LCM, simplification",
+        "Percentage, ratio, average, profit and loss",
+        "Simple and compound interest",
+        "Time and work, time and distance",
+        "Mensuration and basic geometry",
+        "Data interpretation"
+      ]
+    },
+    {
+      "section": "English",
+      "subject": "english",
+      "topics": [
+        "Comprehension",
+        "Grammar: tense, voice, narration, articles, prepositions",
+        "Vocabulary: synonyms, antonyms, idioms",
+        "Error spotting and sentence correction"
+      ]
+    },
+    {
+      "section": "Odia",
+      "topics": [
+        "Odia grammar: sandhi, samasa, karaka, bibhakti",
+        "Synonyms, antonyms, one-word substitution",
+        "Idioms and proverbs",
+        "Comprehension and error correction"
+      ]
+    },
+    {
+      "section": "Computer knowledge (mains)",
+      "subject": "computer-awareness",
+      "topics": [
+        "Computer fundamentals: hardware, software, memory",
+        "Operating system basics",
+        "MS Word, Excel and PowerPoint",
+        "Internet, email and cyber safety"
+      ]
+    }
+  ],
+  "subjects": [
+    "general-awareness",
+    "reasoning",
+    "quantitative-aptitude",
+    "english",
+    "computer-awareness"
+  ],
+  "resources": [
+    {
+      "title": "OSSSC official website",
+      "url": "https://www.osssc.gov.in/",
+      "source": "OSSSC",
+      "type": "official",
+      "note": "Advertisements, syllabus, admit cards, answer keys and results for every Combined Recruitment Examination."
+    },
+    {
+      "title": "OSSSC old question papers",
+      "url": "https://www.osssc.gov.in/Public/Pages/Old_Question_Papers.aspx",
+      "source": "OSSSC",
+      "type": "previous-papers",
+      "note": "The commission's own page of question booklets from past exams, including an Excise Constable paper."
+    },
+    {
+      "title": "CRE-IV Main Examination 2023 notice",
+      "url": "https://www.osssc.gov.in/Docs/CRE-IV-Main-Examination-2023.pdf",
+      "source": "OSSSC",
+      "type": "pdf",
+      "note": "Official notice on the main examination of CRE-2023(IV), with the scheme of the papers."
+    },
+    {
+      "title": "National Digital Library of India",
+      "url": "https://www.ndl.gov.in/",
+      "source": "IIT Kharagpur / Ministry of Education",
+      "type": "website",
+      "note": "Free national library of books, lecture notes and question papers. Search by exam or subject name."
+    }
+  ],
+  "channels": [
+    {
+      "name": "Adda247 Odia",
+      "url": "https://www.youtube.com/c/Adda247Odia/playlists",
+      "language": "Odia",
+      "why": "Free live classes for OSSC, OSSSC, OPSC and Odisha Police exams, sorted into playlists."
+    },
+    {
+      "name": "Odisha Testbook",
+      "url": "https://www.youtube.com/@SuperCoachingOdishabyTestbook/playlists",
+      "language": "Odia",
+      "why": "Classes for OSSC CGL, OSSSC RI, ARI, Amin and Odisha Police SI."
+    },
+    {
+      "name": "Sibanand Pattnaik",
+      "url": "https://www.youtube.com/@007Sib",
+      "language": "Odia",
+      "why": "Quantitative aptitude, reasoning, computer awareness and Odia grammar for OSSC, OSSSC and OPSC ASO."
+    },
+    {
+      "name": "Odia Study Room",
+      "url": "https://www.youtube.com/channel/UCrHTw0gyAOrN0NPPdEaufNw",
+      "language": "Odia",
+      "why": "Reasoning, arithmetic, English, Odia grammar and computer awareness for ASO, RI, Amin and other Odisha exams."
+    },
+    {
+      "name": "Exams Odia",
+      "url": "https://www.youtube.com/c/ExamsOdia",
+      "language": "Odia",
+      "why": "Preparation videos for OSSC, OSSSC and OPSC exams."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "RI / ARI / Amin exam preparation",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLwJy7_2E2EXIBbO_QubA8CfPzhcRHdiMP",
+      "playlistId": "PLwJy7_2E2EXIBbO_QubA8CfPzhcRHdiMP",
+      "language": "Odia",
+      "note": "Preparation and practice videos for the Odisha RI, ARI and Amin exam. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "OSSSC English",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PL0G6w44EbjCSbfU-_nFerMGVfl7Hl6dC2",
+      "playlistId": "PL0G6w44EbjCSbfU-_nFerMGVfl7Hl6dC2",
+      "language": "Odia",
+      "subject": "english",
+      "note": "English classes for OSSSC exams, explained in Odia. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Odia Grammar: all topics",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PL-Akxb04JCokzY5E9o0yZ5Zfwb4tuTm9b",
+      "playlistId": "PL-Akxb04JCokzY5E9o0yZ5Zfwb4tuTm9b",
+      "language": "Odia",
+      "note": "Odia grammar topic by topic, made for Odisha exams such as OTET, OSSTET and OSSSC. Found by search; open it to check it suits the current syllabus."
+    }
+  ],
+  "communities": [],
+  "tips": [
+    "Prelims carries one-third negative marking, which is steep. Attempt only what you can narrow down.",
+    "Odia and computer together are a large share of the mains. Both are scoring and both are neglected; give them fixed daily time.",
+    "Odisha general knowledge is asked in both stages. Keep one notebook for state history, geography, schemes and monthly current affairs.",
+    "The test is now computer-based over several shifts. Take a few online mocks so the screen and timer are familiar.",
+    "Forest Guard, Forester and Excise Constable candidates should start walking and running practice early; the physical test only qualifies you, but many fail it.",
+    "Check the post-wise qualification table before applying. The same form covers posts with different education and age limits."
+  ],
+  "lastVerified": "2026-12-18"
+}

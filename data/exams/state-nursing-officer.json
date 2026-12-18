@@ -1,0 +1,194 @@
+{
+  "slug": "state-nursing-officer",
+  "number": 106,
+  "name": "State Nursing Officer / Staff Nurse (OSSSC and others)",
+  "fullName": "State-level Nursing Officer and Staff Nurse Recruitment Examinations",
+  "category": "medical",
+  "conductingBody": "State selection bodies: OSSSC in Odisha, and UPPSC, DSSSB, ESIC, railway boards and state health recruitment boards elsewhere",
+  "officialSite": "https://www.osssc.gov.in/",
+  "overview": "Every state recruits Nursing Officers (earlier called Staff Nurses) for its government hospitals through its own test. The papers are all built on the Indian Nursing Council's GNM and B.Sc. Nursing syllabus, so one preparation serves most of them. This page uses Odisha's OSSSC Nursing Officer exam as the worked example: a single written test of 100 questions with no interview. Recent Odisha advertisements have been large (over 7,400 posts in 2023 and a reported 5,989 in 2026). For other states the pattern, age limit and language rule differ, so read that state's notification.",
+  "frequency": "No fixed calendar. States advertise when posts are sanctioned; Odisha has advertised in 2021, 2023 and 2026.",
+  "mode": "OSSSC Nursing Officer: offline, OMR-based written test. Other states use either OMR or computer-based tests.",
+  "eligibility": {
+    "education": "Diploma in General Nursing and Midwifery (GNM) or B.Sc. Nursing from an institution recognised by the Indian Nursing Council, with registration in the State Nursing Council (the Odisha Nurses and Midwives Council for OSSSC).",
+    "age": "OSSSC: 21 to 42 years in the 2026 cycle (21 to 38 in 2023), with 5 years' relaxation for SC, ST, SEBC and women and 10 years for persons with disabilities. Other states set their own limits.",
+    "other": "Most states require you to read and write the state language. For Odisha this means Odia up to the standard named in the advertisement."
+  },
+  "stages": [
+    "Written examination",
+    "Document verification",
+    "Final merit on written marks; OSSSC has no interview"
+  ],
+  "pattern": [
+    {
+      "name": "OSSSC Nursing Officer written test",
+      "sections": "Nursing subjects 60, practical skills 25, arithmetic of High School Certificate standard 10, English of High School Certificate standard 5. Minimum qualifying marks: 35%, or 30% for SC, ST, PwD, ex-servicemen and sportspersons.",
+      "questions": "100",
+      "marks": "100",
+      "duration": "2 hours",
+      "negativeMarking": "0.25 mark deducted per wrong answer"
+    },
+    {
+      "name": "Other state and central nursing tests",
+      "sections": "UPPSC Staff Nurse, DSSSB, ESIC, railway Nursing Superintendent, JIPMER and state health boards each publish their own scheme. Most are objective tests on the same nursing syllabus plus a short general section; a few add a skill test."
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Foundation subjects",
+      "subject": "nursing",
+      "topics": [
+        "Anatomy and physiology: body systems",
+        "Microbiology: micro-organisms, infection control, sterilisation and disinfection, immunity",
+        "Nutrition: nutrients, therapeutic diets, community nutrition problems",
+        "Psychology and sociology for nurses",
+        "Nursing foundation: nursing process, basic procedures, vital signs, patient safety, documentation",
+        "First aid: wounds, bleeding, fractures, burns, shock, CPR",
+        "Pharmacology: drug classes, calculations, routes, adverse effects"
+      ]
+    },
+    {
+      "section": "Clinical nursing",
+      "subject": "nursing",
+      "topics": [
+        "Medical-surgical (adult health) nursing: respiratory, cardiovascular, gastrointestinal, renal, neurological, endocrine and musculoskeletal disorders",
+        "Perioperative, emergency, critical care and oncology nursing",
+        "Child health nursing: growth and development, common childhood illness, immunisation schedule, newborn care",
+        "Midwifery and gynaecological nursing: antenatal, intranatal and postnatal care, high-risk pregnancy, family planning",
+        "Mental health nursing: psychiatric disorders, therapeutic communication, psychopharmacology"
+      ]
+    },
+    {
+      "section": "Community and professional subjects",
+      "subject": "nursing",
+      "topics": [
+        "Community health nursing: epidemiology, national health programmes, family health, environmental health",
+        "Nursing education: teaching and learning, curriculum, evaluation",
+        "Nursing research and statistics: research design, data collection, basic biostatistics",
+        "Nursing administration and management: leadership, staffing, quality, budgeting",
+        "Professionalism, ethics and legal aspects of nursing"
+      ]
+    },
+    {
+      "section": "Practical skills, arithmetic and English (OSSSC)",
+      "topics": [
+        "Practical nursing skills: procedures, instruments, drug calculation, infection control steps",
+        "Arithmetic of Class 10 standard: percentage, ratio, average, simple interest, unit conversion",
+        "English of Class 10 standard: direct and indirect speech, idioms and phrases, error correction, vocabulary"
+      ]
+    }
+  ],
+  "subjects": [
+    "nursing"
+  ],
+  "resources": [
+    {
+      "title": "OSSSC official website",
+      "url": "https://www.osssc.gov.in/",
+      "source": "OSSSC",
+      "type": "official",
+      "note": "Odisha Nursing Officer advertisements, syllabus, admit card, answer keys and results."
+    },
+    {
+      "title": "OSSSC old question papers",
+      "url": "https://www.osssc.gov.in/Public/Pages/Old_Question_Papers.aspx",
+      "source": "OSSSC",
+      "type": "previous-papers",
+      "note": "The commission's own page of question booklets from past OSSSC exams. The list is short, but it is the official source."
+    },
+    {
+      "title": "UPPSC official website",
+      "url": "https://uppsc.up.nic.in/",
+      "source": "UPPSC",
+      "type": "official",
+      "note": "Uttar Pradesh Staff Nurse advertisements and syllabus."
+    },
+    {
+      "title": "DSSSB official website",
+      "url": "https://dsssb.delhi.gov.in/",
+      "source": "DSSSB",
+      "type": "official",
+      "note": "Delhi Nursing Officer advertisements."
+    },
+    {
+      "title": "ESIC official website",
+      "url": "https://www.esic.gov.in/",
+      "source": "ESIC",
+      "type": "official",
+      "note": "Nursing Officer recruitment in ESIC hospitals."
+    },
+    {
+      "title": "Indian Nursing Council",
+      "url": "https://www.indiannursingcouncil.org/",
+      "source": "Indian Nursing Council",
+      "type": "syllabus",
+      "note": "The GNM and B.Sc. Nursing syllabi that nursing recruitment papers are built on, and the list of recognised institutions."
+    },
+    {
+      "title": "National Digital Library of India",
+      "url": "https://www.ndl.gov.in/",
+      "source": "IIT Kharagpur / Ministry of Education",
+      "type": "website",
+      "note": "Free national library of books, lecture notes and question papers. Search by exam or subject name."
+    }
+  ],
+  "channels": [
+    {
+      "name": "Norcet Navigator",
+      "url": "https://www.youtube.com/@NorcetNavigator10",
+      "language": "Hinglish",
+      "why": "Subject-wise nursing lectures, previous-year questions and MCQ practice for the AIIMS Nursing Officer exam."
+    },
+    {
+      "name": "LNN Academy",
+      "url": "https://www.youtube.com/@LearNextNursing/playlists",
+      "language": "Hinglish",
+      "why": "Playlists of NORCET previous-year questions and nursing classes."
+    },
+    {
+      "name": "Success Prayog Nursing",
+      "url": "https://www.youtube.com/@SuccessPrayog",
+      "language": "Hinglish",
+      "why": "Free recorded nursing classes by Dr. Yogendra Sir; many are from the NORCET 5 cycle and still useful for theory."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "All nursing subjects: free crash course",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLhLQZ1bmU7kZW02DwyWQ_Z_040vG11-e_",
+      "playlistId": "PLhLQZ1bmU7kZW02DwyWQ_Z_040vG11-e_",
+      "language": "Hinglish",
+      "subject": "nursing",
+      "note": "Subject theory and important questions; made for NORCET 5, so check newer pattern changes. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Medical Surgical Nursing",
+      "channel": "Nursing Utkarsh Classes",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLpIz0Dy1wvDxBvJkOw1IVXca_gC4j6MbG",
+      "playlistId": "PLpIz0Dy1wvDxBvJkOw1IVXca_gC4j6MbG",
+      "language": "Hindi",
+      "subject": "nursing",
+      "note": "Medical-surgical nursing classes for Nursing Officer exams. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Nursing Exam",
+      "channel": "Nursing Utkarsh Classes",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLpIz0Dy1wvDxfoyS6iwIhJWY6Zw-7bSmv",
+      "playlistId": "PLpIz0Dy1wvDxfoyS6iwIhJWY6Zw-7bSmv",
+      "language": "Hindi",
+      "subject": "nursing",
+      "note": "Classes for Nursing Officer and other nursing recruitment exams. Found by search; open it to check it suits the current syllabus."
+    }
+  ],
+  "communities": [],
+  "tips": [
+    "Prepare the Indian Nursing Council syllabus once and well. It serves OSSSC, NORCET and the other state exams with small additions.",
+    "In the OSSSC paper 25 marks are for practical skills. Revise procedures step by step, with instruments and drug calculations, the way you learned them in clinical posting.",
+    "The 15 marks of arithmetic and English are at Class 10 level. They are quick to secure and often separate candidates with equal nursing marks.",
+    "Ties in OSSSC are broken first by fewer wrong answers, so avoid blind guesses under 0.25 negative marking.",
+    "Solve the previous OSSSC Nursing Officer papers from 2021 and 2023; the style has stayed close.",
+    "Keep your nursing council registration valid and check the state language condition before applying outside your home state."
+  ],
+  "lastVerified": "2026-12-18"
+}

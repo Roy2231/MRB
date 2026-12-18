@@ -1,0 +1,241 @@
+{
+  "slug": "nursing",
+  "name": "Nursing",
+  "description": "The Indian Nursing Council's GNM and B.Sc. Nursing syllabus as tested in AIIMS NORCET and in state Nursing Officer exams such as OSSSC. Papers mix direct recall with short clinical scenarios, and medical-surgical nursing, fundamentals, obstetrics, paediatrics and community health carry most of the marks.",
+  "topics": [
+    {
+      "name": "Nursing foundation",
+      "points": [
+        "The nursing process has five steps: assessment, nursing diagnosis, planning, implementation and evaluation.",
+        "Normal adult vital signs: temperature about 37 °C (98.6 °F), pulse 60-100 per minute, respiration 12-20 per minute, blood pressure about 120/80 mmHg.",
+        "Hand hygiene is the single most effective way to prevent hospital-acquired infection.",
+        "Positions: Fowler's for breathing difficulty, lithotomy for perineal procedures, Trendelenburg in some cases of shock, left lateral for enema.",
+        "Florence Nightingale is the founder of modern nursing; International Nurses Day is 12 May, her birthday."
+      ]
+    },
+    {
+      "name": "Anatomy, physiology and microbiology",
+      "points": [
+        "The adult human body has 206 bones; the femur is the longest and the stapes the smallest.",
+        "The sinoatrial node is the natural pacemaker of the heart.",
+        "The nephron is the functional unit of the kidney; the neuron is that of the nervous system.",
+        "Sterilisation destroys all micro-organisms including spores; autoclaving uses steam at 121 °C and 15 lb pressure for 15-20 minutes.",
+        "Active immunity follows infection or vaccination; passive immunity comes from ready-made antibodies such as immunoglobulin or maternal antibodies."
+      ]
+    },
+    {
+      "name": "Medical-surgical nursing",
+      "points": [
+        "Classic signs of diabetes mellitus: polyuria, polydipsia and polyphagia. Hypoglycaemia is treated at once with fast-acting glucose.",
+        "Glasgow Coma Scale ranges from 3 to 15, scoring eye opening, verbal response and motor response.",
+        "In burns, the rule of nines estimates body surface area; the Parkland formula (4 ml × kg × % burn) guides fluid in the first 24 hours.",
+        "Myocardial infarction: immediate measures include oxygen if hypoxic, aspirin, nitroglycerin and pain relief as ordered.",
+        "Adult basic life support: 30 chest compressions to 2 breaths, at 100-120 compressions per minute."
+      ]
+    },
+    {
+      "name": "Midwifery and gynaecological nursing",
+      "points": [
+        "Normal pregnancy lasts about 280 days or 40 weeks. Naegele's rule: add 9 months and 7 days to the first day of the last menstrual period.",
+        "Labour has four stages: dilatation, expulsion of the baby, expulsion of the placenta, and the first hours of observation.",
+        "Pre-eclampsia: hypertension with proteinuria after 20 weeks; magnesium sulphate is the drug of choice to prevent and treat eclamptic fits.",
+        "Postpartum haemorrhage is blood loss of 500 ml or more after vaginal birth; uterine atony is the commonest cause.",
+        "Exclusive breastfeeding is advised for the first six months."
+      ]
+    },
+    {
+      "name": "Child health nursing",
+      "points": [
+        "APGAR score is taken at 1 and 5 minutes: appearance, pulse, grimace, activity, respiration; maximum 10.",
+        "Birth weight doubles by about 5 months and triples by 1 year.",
+        "Under the national schedule BCG, oral polio and hepatitis B are given at birth.",
+        "Anterior fontanelle closes by about 18 months; posterior by about 2 months.",
+        "Oral rehydration solution is the first treatment for dehydration from diarrhoea."
+      ]
+    },
+    {
+      "name": "Community health nursing",
+      "points": [
+        "Levels of prevention: primordial, primary (health promotion, immunisation), secondary (early diagnosis and treatment), tertiary (rehabilitation).",
+        "A sub-centre covers about 5,000 people in plains and 3,000 in hilly or tribal areas; a primary health centre about 30,000 and 20,000.",
+        "The cold chain keeps vaccines at +2 °C to +8 °C.",
+        "Incidence counts new cases; prevalence counts all existing cases.",
+        "ASHA is the community health worker under the National Health Mission, one for about 1,000 population."
+      ]
+    },
+    {
+      "name": "Mental health nursing and professional subjects",
+      "points": [
+        "Therapeutic communication uses active listening, open questions and reflection; avoid false reassurance and advice.",
+        "Schizophrenia features delusions, hallucinations and disorganised thought; antipsychotics can cause extrapyramidal side effects.",
+        "Lithium is used in bipolar disorder; watch for toxicity and keep fluid and salt intake steady.",
+        "The Indian Nursing Council was set up under the Indian Nursing Council Act, 1947 to keep uniform standards of nursing education.",
+        "Ethical principles: autonomy, beneficence, non-maleficence, justice, with confidentiality and informed consent."
+      ]
+    }
+  ],
+  "playlists": [
+    {
+      "title": "All nursing subjects: free crash course",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLhLQZ1bmU7kZW02DwyWQ_Z_040vG11-e_",
+      "playlistId": "PLhLQZ1bmU7kZW02DwyWQ_Z_040vG11-e_",
+      "language": "Hinglish",
+      "note": "Subject theory and important questions for the AIIMS Nursing Officer exam; made for NORCET 5. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Medical Surgical Nursing",
+      "channel": "Nursing Utkarsh Classes",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLpIz0Dy1wvDxBvJkOw1IVXca_gC4j6MbG",
+      "playlistId": "PLpIz0Dy1wvDxBvJkOw1IVXca_gC4j6MbG",
+      "language": "Hindi",
+      "note": "Medical-surgical nursing classes for Nursing Officer exams. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Nursing Exam",
+      "channel": "Nursing Utkarsh Classes",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLpIz0Dy1wvDxfoyS6iwIhJWY6Zw-7bSmv",
+      "playlistId": "PLpIz0Dy1wvDxfoyS6iwIhJWY6Zw-7bSmv",
+      "language": "Hindi",
+      "note": "Classes for Nursing Officer and other nursing recruitment exams. Found by search; open it to check it suits the current syllabus."
+    }
+  ],
+  "resources": [
+    {
+      "title": "Indian Nursing Council",
+      "url": "https://www.indiannursingcouncil.org/",
+      "source": "Indian Nursing Council",
+      "type": "syllabus",
+      "note": "The GNM and B.Sc. Nursing syllabi that nursing recruitment papers are built on, and the list of recognised institutions."
+    },
+    {
+      "title": "AIIMS Examinations website",
+      "url": "https://www.aiimsexams.ac.in/",
+      "source": "AIIMS New Delhi",
+      "type": "official",
+      "note": "NORCET notices and the official description of the paper."
+    }
+  ],
+  "questions": [
+    {
+      "q": "What is the correct order of the nursing process?",
+      "options": [
+        "Planning, assessment, diagnosis, implementation, evaluation",
+        "Assessment, diagnosis, planning, implementation, evaluation",
+        "Diagnosis, assessment, planning, evaluation, implementation",
+        "Assessment, planning, diagnosis, implementation, evaluation"
+      ],
+      "answer": 1,
+      "explanation": "The five steps are assessment, nursing diagnosis, planning, implementation and evaluation.",
+      "topic": "Nursing foundation"
+    },
+    {
+      "q": "The natural pacemaker of the heart is the:",
+      "options": [
+        "Atrioventricular node",
+        "Bundle of His",
+        "Sinoatrial node",
+        "Purkinje fibres"
+      ],
+      "answer": 2,
+      "explanation": "The sinoatrial node starts each heartbeat and sets the normal rhythm.",
+      "topic": "Anatomy, physiology and microbiology"
+    },
+    {
+      "q": "The lowest possible score on the Glasgow Coma Scale is:",
+      "options": [
+        "0",
+        "1",
+        "3",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "Each of the three components scores at least 1, so the minimum is 3 and the maximum 15.",
+      "topic": "Medical-surgical nursing"
+    },
+    {
+      "q": "The recommended compression to ventilation ratio in adult CPR is:",
+      "options": [
+        "15:2",
+        "30:2",
+        "5:1",
+        "30:1"
+      ],
+      "answer": 1,
+      "explanation": "Adult basic life support uses 30 compressions to 2 breaths.",
+      "topic": "Medical-surgical nursing"
+    },
+    {
+      "q": "The drug of choice to control convulsions in eclampsia is:",
+      "options": [
+        "Diazepam",
+        "Phenytoin",
+        "Magnesium sulphate",
+        "Oxytocin"
+      ],
+      "answer": 2,
+      "explanation": "Magnesium sulphate prevents and treats eclamptic seizures.",
+      "topic": "Midwifery and gynaecological nursing"
+    },
+    {
+      "q": "APGAR score is assessed at:",
+      "options": [
+        "Birth and 10 minutes",
+        "1 minute and 5 minutes",
+        "5 minutes and 15 minutes",
+        "1 hour and 2 hours"
+      ],
+      "answer": 1,
+      "explanation": "APGAR is scored at 1 and 5 minutes after birth.",
+      "topic": "Child health nursing"
+    },
+    {
+      "q": "Vaccines in the cold chain are stored at:",
+      "options": [
+        "-20 °C to -10 °C",
+        "0 °C to +2 °C",
+        "+2 °C to +8 °C",
+        "+10 °C to +15 °C"
+      ],
+      "answer": 2,
+      "explanation": "Most vaccines are kept at +2 °C to +8 °C at health centres.",
+      "topic": "Community health nursing"
+    },
+    {
+      "q": "Immunisation is an example of which level of prevention?",
+      "options": [
+        "Primordial",
+        "Primary",
+        "Secondary",
+        "Tertiary"
+      ],
+      "answer": 1,
+      "explanation": "Specific protection such as immunisation is primary prevention.",
+      "topic": "Community health nursing"
+    },
+    {
+      "q": "Autoclaving sterilises by:",
+      "options": [
+        "Dry heat",
+        "Steam under pressure",
+        "Ultraviolet rays",
+        "Chemical vapour"
+      ],
+      "answer": 1,
+      "explanation": "An autoclave uses steam under pressure, typically 121 °C at 15 lb for 15-20 minutes.",
+      "topic": "Anatomy, physiology and microbiology"
+    },
+    {
+      "q": "By Naegele's rule, the expected date of delivery for a last menstrual period starting on 1 January is:",
+      "options": [
+        "1 October",
+        "8 October",
+        "15 October",
+        "8 September"
+      ],
+      "answer": 1,
+      "explanation": "Add 9 months and 7 days to the first day of the last period: 1 January becomes 8 October.",
+      "topic": "Midwifery and gynaecological nursing"
+    }
+  ]
+}

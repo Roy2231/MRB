@@ -1,0 +1,205 @@
+{
+  "slug": "ossc-cgl",
+  "number": 108,
+  "name": "OSSC CGL (Odisha Combined Graduate Level)",
+  "fullName": "OSSC Combined Graduate Level Recruitment Examination",
+  "category": "civil-services",
+  "conductingBody": "Odisha Staff Selection Commission (OSSC)",
+  "officialSite": "https://www.ossc.gov.in/",
+  "overview": "OSSC's Combined Graduate Level exam fills Group B and Group C graduate-level posts in Odisha state departments and offices, such as auditors, inspectors and assistants. It is the state's counterpart to SSC CGL, with Odisha-specific general studies added. Selection is by an objective prelims and a two-paper mains, with a computer skill test for some posts and then certificate verification. Recent advertisements offered 495 posts (2023) and 595 posts (2024); the 2024 prelims were held on 20 October 2024 and the mains on 29 and 30 March 2025.",
+  "frequency": "Roughly once a year, subject to delays.",
+  "mode": "Prelims and mains are objective tests (OMR or computer-based, as notified). From 2025 the language paper no longer has descriptive questions.",
+  "eligibility": {
+    "education": "Bachelor's degree in any discipline from a recognised university, with basic computer knowledge. A few posts ask for a specific degree or a computer certificate.",
+    "age": "21 to 38 years in most cycles (one report of the 2025-26 cycle gives 42). Relaxation: 5 years for SC, ST, SEBC and women, 10 years for persons with disabilities.",
+    "other": "Must have passed Odia as a language subject up to Middle English School standard or equivalent, and be able to read, write and speak Odia."
+  },
+  "stages": [
+    "Preliminary examination (objective, screening)",
+    "Main examination: two papers",
+    "Computer skill test for the posts that need it",
+    "Certificate verification"
+  ],
+  "pattern": [
+    {
+      "name": "Preliminary examination",
+      "sections": "Arithmetic and data interpretation, reasoning, English, Odia, computer awareness, current events and general knowledge, with Odisha history, geography, economy, heritage and culture. The split changes by year; the 2024 paper had about 36 reasoning and 18 current-events questions.",
+      "questions": "150",
+      "marks": "150",
+      "duration": "150 minutes",
+      "negativeMarking": "0.25 mark deducted per wrong answer"
+    },
+    {
+      "name": "Main examination: language paper",
+      "sections": "Odia and English. Objective from 2025.",
+      "marks": "100",
+      "duration": "As notified"
+    },
+    {
+      "name": "Main examination: General Studies",
+      "sections": "History, geography, polity, economy, science and current affairs with Odisha-specific content.",
+      "marks": "100",
+      "duration": "2.5 hours"
+    },
+    {
+      "name": "Computer skill test",
+      "sections": "For specific posts only; qualifying."
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Arithmetic and data interpretation",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Number system, simplification, HCF and LCM",
+        "Percentage, ratio, average, profit and loss, interest",
+        "Time and work, time and distance",
+        "Algebra, geometry and mensuration",
+        "Tables, bar graphs, pie charts and line graphs"
+      ]
+    },
+    {
+      "section": "Reasoning",
+      "subject": "reasoning",
+      "topics": [
+        "Analogy, series, classification",
+        "Coding-decoding, blood relations, direction sense",
+        "Syllogism, statement and conclusion",
+        "Puzzles and seating arrangement",
+        "Non-verbal reasoning"
+      ]
+    },
+    {
+      "section": "General studies",
+      "subject": "general-awareness",
+      "topics": [
+        "Current events",
+        "History of India and the freedom movement",
+        "Geography of India and the world",
+        "Indian polity and economy",
+        "General science and environment",
+        "Odisha: history, geography, economy, heritage and culture"
+      ]
+    },
+    {
+      "section": "English",
+      "subject": "english",
+      "topics": [
+        "Comprehension",
+        "Grammar and usage",
+        "Vocabulary, idioms and phrases",
+        "Error spotting and sentence improvement"
+      ]
+    },
+    {
+      "section": "Odia",
+      "topics": [
+        "Odia grammar",
+        "Vocabulary, idioms and proverbs",
+        "Comprehension",
+        "Error correction"
+      ]
+    },
+    {
+      "section": "Computer awareness",
+      "subject": "computer-awareness",
+      "topics": [
+        "Computer fundamentals",
+        "Operating systems and MS Office",
+        "Internet, networking and security basics"
+      ]
+    }
+  ],
+  "subjects": [
+    "quantitative-aptitude",
+    "reasoning",
+    "general-awareness",
+    "english",
+    "computer-awareness"
+  ],
+  "resources": [
+    {
+      "title": "OSSC official website",
+      "url": "https://www.ossc.gov.in/",
+      "source": "OSSC",
+      "type": "official",
+      "note": "CGL advertisement, syllabus, admit card, answer keys and results."
+    },
+    {
+      "title": "National Digital Library of India",
+      "url": "https://www.ndl.gov.in/",
+      "source": "IIT Kharagpur / Ministry of Education",
+      "type": "website",
+      "note": "Free national library of books, lecture notes and question papers. Search by exam or subject name."
+    }
+  ],
+  "channels": [
+    {
+      "name": "Adda247 Odia",
+      "url": "https://www.youtube.com/c/Adda247Odia/playlists",
+      "language": "Odia",
+      "why": "Free live classes for OSSC, OSSSC, OPSC and Odisha Police exams, sorted into playlists."
+    },
+    {
+      "name": "Odisha Testbook",
+      "url": "https://www.youtube.com/@SuperCoachingOdishabyTestbook/playlists",
+      "language": "Odia",
+      "why": "Classes for OSSC CGL, OSSSC RI, ARI, Amin and Odisha Police SI."
+    },
+    {
+      "name": "Sibanand Pattnaik",
+      "url": "https://www.youtube.com/@007Sib",
+      "language": "Odia",
+      "why": "Quantitative aptitude, reasoning, computer awareness and Odia grammar for OSSC, OSSSC and OPSC ASO."
+    },
+    {
+      "name": "Odia Study Room",
+      "url": "https://www.youtube.com/channel/UCrHTw0gyAOrN0NPPdEaufNw",
+      "language": "Odia",
+      "why": "Reasoning, arithmetic, English, Odia grammar and computer awareness for ASO, RI, Amin and other Odisha exams."
+    },
+    {
+      "name": "Exams Odia",
+      "url": "https://www.youtube.com/c/ExamsOdia",
+      "language": "Odia",
+      "why": "Preparation videos for OSSC, OSSSC and OPSC exams."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "OSSC CGL previous-year questions",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLwRyBpSZbhSPkG0bdpHU2njwaNUgD-j3b",
+      "playlistId": "PLwRyBpSZbhSPkG0bdpHU2njwaNUgD-j3b",
+      "language": "Odia",
+      "note": "Previous-year OSSC CGL questions worked through. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "OSSC CGL Computer",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PL0G6w44EbjCRSzvhFUCGg3ryRVATkf6-n",
+      "playlistId": "PL0G6w44EbjCRSzvhFUCGg3ryRVATkf6-n",
+      "language": "Odia",
+      "subject": "computer-awareness",
+      "note": "Computer awareness classes for OSSC CGL; made for the 2022 exam. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Odia Grammar: all topics",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PL-Akxb04JCokzY5E9o0yZ5Zfwb4tuTm9b",
+      "playlistId": "PL-Akxb04JCokzY5E9o0yZ5Zfwb4tuTm9b",
+      "language": "Odia",
+      "note": "Odia grammar topic by topic, made for Odisha exams such as OTET, OSSTET and OSSSC. Found by search; open it to check it suits the current syllabus."
+    }
+  ],
+  "communities": [],
+  "tips": [
+    "The base is the same as SSC CGL: arithmetic, reasoning and English. Free SSC CGL playlists work for these three sections.",
+    "What makes OSSC CGL different is Odisha general studies and Odia. Prepare state history, geography, economy and culture as a separate subject.",
+    "150 questions in 150 minutes leaves a minute a question. Do data interpretation and puzzles last.",
+    "The mains language paper is objective from 2025, so grammar rules and vocabulary matter more than essay practice.",
+    "Solve the last three years' prelims papers to see how the section split moves from year to year.",
+    "Check the Odia pass requirement early; candidates without Odia in school must clear the equivalent test before the closing date."
+  ],
+  "lastVerified": "2026-12-18"
+}

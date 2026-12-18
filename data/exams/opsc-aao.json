@@ -1,0 +1,185 @@
+{
+  "slug": "opsc-aao",
+  "number": 101,
+  "name": "OPSC Assistant Agriculture Officer (AAO)",
+  "fullName": "OPSC Assistant Agriculture Officer Recruitment Examination",
+  "category": "civil-services",
+  "conductingBody": "Odisha Public Service Commission (OPSC)",
+  "officialSite": "https://www.opsc.gov.in/",
+  "overview": "OPSC recruits Assistant Agriculture Officers (Group B, Odisha Agriculture and Food Production Service) for the Department of Agriculture and Farmers' Empowerment. Selection is by a two-paper objective written test at B.Sc. Agriculture level, followed by a short personality test. The same commission holds similar degree-level tests for Assistant Horticulture Officer (AHO) and Assistant Soil Conservation Officer (ASCO); if you are preparing for one, most of the syllabus carries over. Reports of the latest cycle (Advt. No. 06 of 2025-26) mention 118 posts.",
+  "frequency": "Not yearly. OPSC advertises when the department reports vacancies; recent advertisements came in 2022, 2024 and 2025-26.",
+  "mode": "Offline, OMR-based objective papers at centres in Odisha, then a personality test at the OPSC office in Cuttack.",
+  "eligibility": {
+    "education": "B.Sc. (Agriculture) or B.Sc. (Horticulture) from a recognised university. The advertisement gives the exact list of accepted degrees.",
+    "age": "21 to 42 years in the 2025-26 cycle (counted on 1 January 2025), up from 38 in older cycles. Reported relaxation: 5 years for SC, ST, SEBC, women and ex-servicemen, 10 years for persons with disabilities.",
+    "other": "You must be able to read, write and speak Odia and have passed Odia as a language subject up to the level named in the advertisement (usually Middle School standard)."
+  },
+  "stages": [
+    "Written examination: two objective papers (200 marks)",
+    "Personality test (25 marks)",
+    "Final merit on written test plus personality test"
+  ],
+  "pattern": [
+    {
+      "name": "Paper I",
+      "sections": "Agronomy and crop production, farming systems and sustainable and organic agriculture, agro-meteorology and climate change, horticulture, plant protection (entomology, plant pathology, nematology), forestry and sericulture.",
+      "questions": "100",
+      "marks": "100",
+      "duration": "2 hours",
+      "negativeMarking": "0.25 mark deducted per wrong answer"
+    },
+    {
+      "name": "Paper II",
+      "sections": "Soil science and soil fertility, problem soils, genetics, plant breeding and seed technology, agricultural extension, agricultural economics and statistics, geoinformatics, farmer welfare schemes of Odisha and India.",
+      "questions": "100",
+      "marks": "100",
+      "duration": "2 hours",
+      "negativeMarking": "0.25 mark deducted per wrong answer"
+    },
+    {
+      "name": "Personality test",
+      "sections": "Interview by the commission's board. Sources differ on how topics are split between the two papers, so read Annexure A of the advertisement.",
+      "marks": "25"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Agronomy and crop production",
+      "subject": "agriculture",
+      "topics": [
+        "Principles of agronomy: tillage, sowing, plant population, crop geometry",
+        "Field crops of Odisha: rice, pulses, oilseeds, millets, sugarcane, cotton, jute",
+        "Cropping systems, crop rotation, intercropping and farming systems",
+        "Weed management and herbicides",
+        "Irrigation scheduling, water use efficiency, dryland and rainfed farming",
+        "Organic farming and sustainable agriculture",
+        "Agro-meteorology, monsoon, climate change and contingency crop planning",
+        "Agro-climatic zones of Odisha"
+      ]
+    },
+    {
+      "section": "Soil science",
+      "subject": "agriculture",
+      "topics": [
+        "Soil formation, soil profile and soil types of India and Odisha",
+        "Soil physical and chemical properties, pH and cation exchange",
+        "Essential plant nutrients, deficiency symptoms, fertilisers and manures",
+        "Integrated nutrient management and soil health card",
+        "Acid, saline and alkali soils and their reclamation",
+        "Soil and water conservation, watershed management",
+        "Remote sensing, GIS and precision farming basics"
+      ]
+    },
+    {
+      "section": "Horticulture and forestry",
+      "subject": "agriculture",
+      "topics": [
+        "Propagation methods: cutting, layering, grafting, budding",
+        "Fruit crops: mango, banana, citrus, guava, papaya, cashew",
+        "Vegetable crops and protected cultivation",
+        "Spices, plantation crops, flowers and medicinal plants",
+        "Post-harvest handling and value addition",
+        "Agroforestry and social forestry",
+        "Sericulture, apiculture and mushroom cultivation"
+      ]
+    },
+    {
+      "section": "Plant protection",
+      "subject": "agriculture",
+      "topics": [
+        "Insect morphology and classification, major pests of rice, pulses, vegetables and fruits",
+        "Integrated pest management, biological control, pesticides and safe use",
+        "Plant diseases caused by fungi, bacteria and viruses; major diseases of field and horticultural crops",
+        "Nematode pests",
+        "Stored-grain pests"
+      ]
+    },
+    {
+      "section": "Genetics, plant breeding and seed technology",
+      "subject": "agriculture",
+      "topics": [
+        "Mendelian genetics, linkage, mutation, polyploidy",
+        "Breeding methods for self- and cross-pollinated crops, heterosis and hybrids",
+        "Biotechnology basics: tissue culture, transgenic crops",
+        "Seed classes, seed production, certification and testing",
+        "Important varieties released for Odisha"
+      ]
+    },
+    {
+      "section": "Extension, economics and schemes",
+      "subject": "agriculture",
+      "topics": [
+        "Extension teaching methods, training and visit, Krishi Vigyan Kendra, ATMA",
+        "Farm management, cost of cultivation, agricultural marketing, minimum support price",
+        "Agricultural credit, crop insurance and cooperatives",
+        "Statistics: mean, variance, correlation, experimental designs",
+        "Odisha schemes such as KALIA and the state's millet mission; central schemes such as PM-KISAN and PMFBY",
+        "Current affairs in agriculture"
+      ]
+    }
+  ],
+  "subjects": [
+    "agriculture"
+  ],
+  "resources": [
+    {
+      "title": "OPSC official website",
+      "url": "https://www.opsc.gov.in/",
+      "source": "OPSC",
+      "type": "official",
+      "note": "Advertisements with the syllabus annexure, admit cards, answer keys and results. Past question papers appear here when the commission publishes them."
+    },
+    {
+      "title": "ICAR e-Courses (B.Sc. Agriculture)",
+      "url": "https://ecourses.icar.gov.in",
+      "source": "ICAR",
+      "type": "course",
+      "note": "Free course notes for the whole B.Sc. Agriculture syllabus, written by faculty of the state agricultural universities. Good for agronomy, soil science, horticulture, plant protection and extension."
+    },
+    {
+      "title": "ICAR E-Learning portal",
+      "url": "https://elearning.icar.gov.in",
+      "source": "ICAR",
+      "type": "course",
+      "note": "Newer ICAR portal with undergraduate agriculture courses to read online or download."
+    },
+    {
+      "title": "National Digital Library of India",
+      "url": "https://www.ndl.gov.in/",
+      "source": "IIT Kharagpur / Ministry of Education",
+      "type": "website",
+      "note": "Free national library of books, lecture notes and question papers. Search by exam or subject name."
+    }
+  ],
+  "channels": [],
+  "playlists": [
+    {
+      "title": "Odisha Assistant Agriculture Officer (AAO) exam",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLbydWNAK8Ezu4ea76uyi0PtEs4HFT6xLD",
+      "playlistId": "PLbydWNAK8Ezu4ea76uyi0PtEs4HFT6xLD",
+      "language": "Hinglish",
+      "subject": "agriculture",
+      "note": "Classes made for the OPSC AAO exam. The language was not confirmed. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "General Agriculture for all agriculture exams 2026",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLCT8-CYagFjNiyUE9YO9Pn9g6kPH1zLFe",
+      "playlistId": "PLCT8-CYagFjNiyUE9YO9Pn9g6kPH1zLFe",
+      "language": "Hinglish",
+      "subject": "agriculture",
+      "note": "General agriculture from the basics, useful for both papers. Found by search; open it to check it suits the current syllabus."
+    }
+  ],
+  "communities": [],
+  "tips": [
+    "Both papers are at B.Sc. Agriculture level, so your degree notes and the free ICAR e-course notes cover almost everything. Start there before buying anything.",
+    "Make one notebook only for Odisha: agro-climatic zones, soils, major crops and varieties, and state schemes. These questions are easy marks that general agriculture books miss.",
+    "There is negative marking of 0.25, and the personality test is only 25 marks, so the written score decides the rank. Practise leaving out questions you cannot narrow to two options.",
+    "Solve the previous AAO, AHO and ASCO papers. OPSC repeats themes across these three exams.",
+    "Revise varieties, scientific names, causal organisms of diseases and nutrient deficiency symptoms with short tables; they come as direct one-line questions.",
+    "Confirm the Odia language condition and your degree's eligibility in the advertisement before you apply."
+  ],
+  "lastVerified": "2026-12-18"
+}

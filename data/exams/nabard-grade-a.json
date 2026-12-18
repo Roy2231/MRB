@@ -1,0 +1,225 @@
+{
+  "slug": "nabard-grade-a",
+  "number": 104,
+  "name": "NABARD Grade A and B",
+  "fullName": "NABARD Assistant Manager (Grade A) and Manager (Grade B) Recruitment",
+  "category": "banking-insurance",
+  "conductingBody": "National Bank for Agriculture and Rural Development (NABARD)",
+  "officialSite": "https://www.nabard.org/",
+  "overview": "NABARD recruits Assistant Managers in Grade A for its Rural Development Banking Service (RDBS), Legal Service and Protocol and Security Service. It is one of the best-paid officer jobs open to any graduate, and the syllabus leans on agriculture, rural development and economic and social issues. Selection has Phase I (prelims), Phase II (mains), a psychometric test and an interview. The last cycle (Advertisement 05/Grade A/2025-26) came in November 2025 with 91 posts. Grade B (Manager) is advertised only in some years and follows a similar scheme with a higher age band; read that advertisement when it comes.",
+  "frequency": "Usually once a year. The 2025-26 cycle held Phase I on 20 December 2025 and Phase II on 25 January 2026.",
+  "mode": "Online. Phase I is objective. Phase II has an objective part and a descriptive part typed on the keyboard, in English or Hindi.",
+  "eligibility": {
+    "education": "Generalist (RDBS): bachelor's degree in any subject with at least 60% marks (55% for SC/ST/PwBD), or a postgraduate degree, MBA or PGDM with at least 55% (50% for SC/ST/PwBD). Specialist disciplines such as agriculture, finance, IT, engineering, fisheries, horticulture and law need the matching degree named in the advertisement.",
+    "age": "21 to 30 years for RDBS and Legal Service (the 2025-26 cycle counted age on 1 November 2025); 25 to 40 for Protocol and Security Service. Relaxation: 5 years for SC/ST, 3 years for OBC, 10 years or more for PwBD.",
+    "other": "The number of attempts and the cut-off date for the degree are given in each advertisement."
+  },
+  "stages": [
+    "Phase I: preliminary examination (screening)",
+    "Phase II: main examination",
+    "Psychometric test (compulsory, not counted in merit)",
+    "Interview (50 marks)",
+    "Final merit on Phase II plus interview"
+  ],
+  "pattern": [
+    {
+      "name": "Phase I (RDBS and Legal)",
+      "sections": "Reasoning 20, English Language 30, Computer Knowledge 20, Quantitative Aptitude 20, Decision Making 10 (these five only qualify); General Awareness 20, Economic and Social Issues with focus on rural India 40, Agriculture and Rural Development with focus on rural India 40 (these three count for shortlisting).",
+      "questions": "200",
+      "marks": "200",
+      "duration": "2 hours",
+      "negativeMarking": "One-fourth of a mark deducted per wrong answer"
+    },
+    {
+      "name": "Phase II Paper I: General English",
+      "sections": "Descriptive: essay, précis or comprehension and letter or report writing, typed on the keyboard.",
+      "questions": "3",
+      "marks": "100",
+      "duration": "90 minutes",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Phase II Paper II: objective part",
+      "sections": "Generalist: Economic and Social Issues plus Agriculture and Rural Development. Specialist and Legal: the paper of your discipline.",
+      "questions": "30",
+      "marks": "50",
+      "duration": "30 minutes",
+      "negativeMarking": "One-fourth of a mark deducted per wrong answer"
+    },
+    {
+      "name": "Phase II Paper II: descriptive part",
+      "sections": "Six questions, attempt any four: two of 15 marks and two of 10 marks. Answers in English or Hindi.",
+      "questions": "4 of 6",
+      "marks": "50",
+      "duration": "90 minutes",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Psychometric test",
+      "sections": "Multiple-choice test for candidates shortlisted after Phase II. Compulsory, but the score is not added to the merit.",
+      "duration": "90 minutes"
+    },
+    {
+      "name": "Interview",
+      "sections": "In English or Hindi.",
+      "marks": "50"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Economic and Social Issues (ESI)",
+      "subject": "indian-economy",
+      "topics": [
+        "Nature of the Indian economy: structural and institutional features, economic reforms",
+        "Inflation: trends, causes and control",
+        "Poverty alleviation and employment generation in rural and urban India",
+        "Population trends, population policy",
+        "Agriculture: characteristics, technical and institutional changes, agricultural marketing, performance",
+        "Industry: industrial and labour policy, public sector enterprises",
+        "Rural banking and financial institutions, reforms in the banking and financial sector",
+        "Globalisation: opening up of the economy, balance of payments, export-import policy, international institutions",
+        "Social structure in India: multiculturalism, demographic trends, urbanisation and migration, gender issues",
+        "Education: status and system, social and economic problems of illiteracy, education policy",
+        "Social justice: problems of scheduled castes, tribes and other backward classes, positive discrimination",
+        "Government schemes and the Economic Survey and Union Budget of the year"
+      ]
+    },
+    {
+      "section": "Agriculture",
+      "subject": "agriculture",
+      "topics": [
+        "Definition and branches of agriculture; agronomy and classification of field crops",
+        "Factors of crop production, agro-climatic zones, cropping and farming systems",
+        "Seed production and processing, seed village",
+        "Meteorology and weather forecasting, precision farming, organic farming",
+        "Soil and water conservation: major soil types, soil fertility, fertilisers, erosion, watershed management",
+        "Water resources and irrigation: sources, methods, command area development",
+        "Farm and agricultural engineering: power, machinery, storage, bio-energy",
+        "Plantation and horticulture: definition, production technology, post-harvest management",
+        "Animal husbandry: breeds, feeding, poultry, livestock in the Indian economy",
+        "Fisheries: fishery resources, aquaculture, post-harvest technology",
+        "Forestry: agroforestry, social forestry, joint forest management, forest policy",
+        "Agricultural extension: role, methods, Krishi Vigyan Kendras",
+        "Ecology and climate change: sustainable development, causes and impact of climate change on agriculture",
+        "Present scenario of Indian agriculture and allied activities: trends, constraints, schemes, crop insurance"
+      ]
+    },
+    {
+      "section": "Rural Development",
+      "subject": "agriculture",
+      "topics": [
+        "Concept of rural area, structure of the Indian rural economy",
+        "Rural population: occupational structure, farmers, landless labourers, artisans",
+        "Panchayati Raj institutions: functions and working",
+        "Rural development programmes: MGNREGA, NRLM (Aajeevika), rural housing, PURA and others",
+        "Rural credit system and the role of NABARD",
+        "Problems of rural labour, handloom and artisans"
+      ]
+    },
+    {
+      "section": "General Awareness",
+      "subject": "general-awareness",
+      "topics": [
+        "Current affairs of the last six months with stress on agriculture, banking and rural schemes",
+        "Reports and indices",
+        "NABARD in the news: schemes, funds and publications"
+      ]
+    },
+    {
+      "section": "Reasoning, Quantitative Aptitude, English, Computer and Decision Making (qualifying)",
+      "topics": [
+        "Puzzles, seating arrangement, syllogism, inequalities",
+        "Data interpretation, arithmetic, number series",
+        "Reading comprehension, cloze test, error spotting",
+        "Computer hardware, software, networking, MS Office basics",
+        "Decision making: situational judgement questions"
+      ]
+    }
+  ],
+  "subjects": [
+    "agriculture",
+    "indian-economy",
+    "general-awareness",
+    "reasoning",
+    "quantitative-aptitude",
+    "english",
+    "computer-awareness"
+  ],
+  "resources": [
+    {
+      "title": "NABARD official website",
+      "url": "https://www.nabard.org/",
+      "source": "NABARD",
+      "type": "official",
+      "note": "Advertisements under the career notices section, plus annual reports and scheme pages that are themselves exam reading."
+    },
+    {
+      "title": "ICAR e-Courses (B.Sc. Agriculture)",
+      "url": "https://ecourses.icar.gov.in",
+      "source": "ICAR",
+      "type": "course",
+      "note": "Free course notes for the whole B.Sc. Agriculture syllabus, written by faculty of the state agricultural universities. Good for agronomy, soil science, horticulture, plant protection and extension."
+    },
+    {
+      "title": "ICAR E-Learning portal",
+      "url": "https://elearning.icar.gov.in",
+      "source": "ICAR",
+      "type": "course",
+      "note": "Newer ICAR portal with undergraduate agriculture courses to read online or download."
+    },
+    {
+      "title": "National Digital Library of India",
+      "url": "https://www.ndl.gov.in/",
+      "source": "IIT Kharagpur / Ministry of Education",
+      "type": "website",
+      "note": "Free national library of books, lecture notes and question papers. Search by exam or subject name."
+    }
+  ],
+  "channels": [],
+  "playlists": [
+    {
+      "title": "NABARD Grade A: free ARD full syllabus playlist",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PL6UO8P0F6ELUTnrcshRSaA8JufD3fsEju",
+      "playlistId": "PL6UO8P0F6ELUTnrcshRSaA8JufD3fsEju",
+      "language": "Hinglish",
+      "subject": "agriculture",
+      "note": "Agriculture and Rural Development for Grade A from start to end. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "NABARD Grade A ARD classes",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLCT8-CYagFjN4tarb5ie7alQS0tu3l0Io",
+      "playlistId": "PLCT8-CYagFjN4tarb5ie7alQS0tu3l0Io",
+      "language": "Hinglish",
+      "subject": "agriculture",
+      "note": "Agriculture and Rural Development classes for Grade A. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "ESI crash course",
+      "channel": "CGBMentors",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLbl9ZO9ICK9eN2V9QxGrdhwP0OUSLFkiz",
+      "playlistId": "PLbl9ZO9ICK9eN2V9QxGrdhwP0OUSLFkiz",
+      "language": "English",
+      "subject": "indian-economy",
+      "note": "Economic and Social Issues for RBI Grade B and NABARD Grade A: concepts, current affairs and previous-year questions. The language was not confirmed. Found by search; open it to check it suits the current syllabus."
+    }
+  ],
+  "communities": [
+    {
+      "name": "r/bankingexam",
+      "url": "https://www.reddit.com/r/bankingexam/",
+      "platform": "Reddit",
+      "note": "Search for NABARD Grade A threads on strategy and interview experiences."
+    }
+  ],
+  "tips": [
+    "In Phase I only General Awareness, ESI and ARD (100 of 200 marks) decide the shortlist. Clear the cut-off in the other five sections and put the rest of your time into these three.",
+    "ARD is new for non-agriculture graduates but it is static. The free ICAR e-course notes and one round of previous-year questions are enough to start.",
+    "For ESI, read the Economic Survey summary, the Union Budget highlights and the main government schemes. Current-affairs questions on schemes outnumber theory.",
+    "Phase II is typed. Practise writing 15-mark answers on a keyboard within time; many candidates know the content and still run out of time.",
+    "Read NABARD's own annual report highlights and scheme pages. Questions and interview topics come from them.",
+    "The psychometric test is not scored for merit, but missing it removes you from the interview list."
+  ],
+  "lastVerified": "2026-12-18"
+}

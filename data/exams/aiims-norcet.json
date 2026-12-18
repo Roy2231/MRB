@@ -1,0 +1,173 @@
+{
+  "slug": "aiims-norcet",
+  "number": 105,
+  "name": "AIIMS NORCET (Nursing Officer)",
+  "fullName": "Nursing Officer Recruitment Common Eligibility Test",
+  "category": "medical",
+  "conductingBody": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+  "officialSite": "https://www.aiimsexams.ac.in/",
+  "overview": "NORCET is the common test for Nursing Officer (Group B) posts at AIIMS New Delhi, the newer AIIMS across India and several other central government hospitals. It has two stages: a qualifying preliminary test and a main test that alone decides the merit. Seats are then allotted by rank and the choices you fill in. NORCET 11 was held in September 2026 (Stage I on 12 September, Stage II on 30 September).",
+  "frequency": "Normally twice a year. Each edition is numbered (NORCET 10, 11, 12 and so on).",
+  "mode": "Online computer-based tests at centres across India.",
+  "eligibility": {
+    "education": "B.Sc. (Hons.) Nursing, B.Sc. Nursing or Post-Basic B.Sc. Nursing from an institute recognised by the Indian Nursing Council or a State Nursing Council; or a Diploma in General Nursing and Midwifery (GNM) plus two years of experience in a hospital of at least 50 beds, gained after registration.",
+    "age": "18 to 30 years on the closing date of applications. Relaxation: 5 years for SC/ST, 3 years for OBC, 10 years or more for PwBD, as per central government rules.",
+    "other": "You must be registered as a Nurse and Midwife with a State Nursing Council or the Indian Nursing Council."
+  },
+  "stages": [
+    "Stage I: NORCET Preliminary (qualifying only)",
+    "Stage II: NORCET Main (decides the merit)",
+    "Seat allocation by merit and choices, normally in one round",
+    "Document verification at the allotted institute"
+  ],
+  "pattern": [
+    {
+      "name": "Stage I: Preliminary",
+      "sections": "80 questions from the nursing syllabus at the level of the essential qualification and 20 from general knowledge and aptitude. Five sections of 20 questions with 18 minutes each; you cannot go back to a finished section. Qualifying percentile: 50 for UR/EWS, 45 for OBC, 40 for SC/ST, with a further 5 less for PwBD. Up to five times the number of seats in each category are called for Stage II.",
+      "questions": "100",
+      "marks": "100",
+      "duration": "90 minutes",
+      "negativeMarking": "One-third of a mark deducted per wrong answer"
+    },
+    {
+      "name": "Stage II: Main",
+      "sections": "The complete nursing syllabus, with stress on case-scenario questions that test clinical skills. Qualifying marks: 50% for UR/EWS, 45% for OBC, 40% for SC/ST, with 5% less for PwBD.",
+      "questions": "160",
+      "marks": "160",
+      "duration": "180 minutes",
+      "negativeMarking": "One-third of a mark deducted per wrong answer"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Foundation subjects",
+      "subject": "nursing",
+      "topics": [
+        "Anatomy and physiology: body systems",
+        "Microbiology: micro-organisms, infection control, sterilisation and disinfection, immunity",
+        "Nutrition: nutrients, therapeutic diets, community nutrition problems",
+        "Psychology and sociology for nurses",
+        "Nursing foundation: nursing process, basic procedures, vital signs, patient safety, documentation",
+        "First aid: wounds, bleeding, fractures, burns, shock, CPR",
+        "Pharmacology: drug classes, calculations, routes, adverse effects"
+      ]
+    },
+    {
+      "section": "Clinical nursing",
+      "subject": "nursing",
+      "topics": [
+        "Medical-surgical (adult health) nursing: respiratory, cardiovascular, gastrointestinal, renal, neurological, endocrine and musculoskeletal disorders",
+        "Perioperative, emergency, critical care and oncology nursing",
+        "Child health nursing: growth and development, common childhood illness, immunisation schedule, newborn care",
+        "Midwifery and gynaecological nursing: antenatal, intranatal and postnatal care, high-risk pregnancy, family planning",
+        "Mental health nursing: psychiatric disorders, therapeutic communication, psychopharmacology"
+      ]
+    },
+    {
+      "section": "Community and professional subjects",
+      "subject": "nursing",
+      "topics": [
+        "Community health nursing: epidemiology, national health programmes, family health, environmental health",
+        "Nursing education: teaching and learning, curriculum, evaluation",
+        "Nursing research and statistics: research design, data collection, basic biostatistics",
+        "Nursing administration and management: leadership, staffing, quality, budgeting",
+        "Professionalism, ethics and legal aspects of nursing"
+      ]
+    },
+    {
+      "section": "General knowledge and aptitude (Stage I)",
+      "subject": "general-awareness",
+      "topics": [
+        "Current affairs and static general knowledge",
+        "Simple arithmetic and reasoning",
+        "Basic computer and health-related awareness"
+      ]
+    }
+  ],
+  "subjects": [
+    "nursing",
+    "general-awareness"
+  ],
+  "resources": [
+    {
+      "title": "AIIMS Examinations website",
+      "url": "https://www.aiimsexams.ac.in/",
+      "source": "AIIMS New Delhi",
+      "type": "official",
+      "note": "NORCET advertisement, admit card, results, list of participating institutes and seat allocation notices."
+    },
+    {
+      "title": "Indian Nursing Council",
+      "url": "https://www.indiannursingcouncil.org/",
+      "source": "Indian Nursing Council",
+      "type": "syllabus",
+      "note": "The GNM and B.Sc. Nursing syllabi that nursing recruitment papers are built on, and the list of recognised institutions."
+    },
+    {
+      "title": "National Digital Library of India",
+      "url": "https://www.ndl.gov.in/",
+      "source": "IIT Kharagpur / Ministry of Education",
+      "type": "website",
+      "note": "Free national library of books, lecture notes and question papers. Search by exam or subject name."
+    }
+  ],
+  "channels": [
+    {
+      "name": "Norcet Navigator",
+      "url": "https://www.youtube.com/@NorcetNavigator10",
+      "language": "Hinglish",
+      "why": "Subject-wise nursing lectures, previous-year questions and MCQ practice for the AIIMS Nursing Officer exam."
+    },
+    {
+      "name": "LNN Academy",
+      "url": "https://www.youtube.com/@LearNextNursing/playlists",
+      "language": "Hinglish",
+      "why": "Playlists of NORCET previous-year questions and nursing classes."
+    },
+    {
+      "name": "Success Prayog Nursing",
+      "url": "https://www.youtube.com/@SuccessPrayog",
+      "language": "Hinglish",
+      "why": "Free recorded nursing classes by Dr. Yogendra Sir; many are from the NORCET 5 cycle and still useful for theory."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "All nursing subjects: free crash course",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLhLQZ1bmU7kZW02DwyWQ_Z_040vG11-e_",
+      "playlistId": "PLhLQZ1bmU7kZW02DwyWQ_Z_040vG11-e_",
+      "language": "Hinglish",
+      "subject": "nursing",
+      "note": "Subject theory and important questions; made for NORCET 5, so check newer pattern changes. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Medical Surgical Nursing",
+      "channel": "Nursing Utkarsh Classes",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLpIz0Dy1wvDxBvJkOw1IVXca_gC4j6MbG",
+      "playlistId": "PLpIz0Dy1wvDxBvJkOw1IVXca_gC4j6MbG",
+      "language": "Hindi",
+      "subject": "nursing",
+      "note": "Medical-surgical nursing classes for Nursing Officer exams. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Nursing Exam",
+      "channel": "Nursing Utkarsh Classes",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLpIz0Dy1wvDxfoyS6iwIhJWY6Zw-7bSmv",
+      "playlistId": "PLpIz0Dy1wvDxfoyS6iwIhJWY6Zw-7bSmv",
+      "language": "Hindi",
+      "subject": "nursing",
+      "note": "Classes for Nursing Officer and other nursing recruitment exams. Found by search; open it to check it suits the current syllabus."
+    }
+  ],
+  "communities": [],
+  "tips": [
+    "Stage I only qualifies you. Your rank comes from Stage II, so prepare for scenario-based clinical questions from the start, not for one-line recall.",
+    "Negative marking is one-third, heavier than in most exams. In ties the candidate with fewer wrong answers ranks higher, so reckless guessing hurts twice.",
+    "Stage I has locked sections of 18 minutes each. Practise 20 questions in 18 minutes so that you never leave a section unfinished.",
+    "Medical-surgical nursing, fundamentals, obstetrics, paediatrics and community health make up most of the paper. Revise them more than once before touching low-weight subjects.",
+    "GNM candidates should keep the experience certificate (two years in a hospital of 50 beds or more, after registration) ready; it is checked at document verification.",
+    "Fill choices only for institutes where you will actually join. Not joining an allotted seat can cancel your candidature for that NORCET."
+  ],
+  "lastVerified": "2026-12-18"
+}

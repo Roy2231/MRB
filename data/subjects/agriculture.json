@@ -1,0 +1,256 @@
+{
+  "slug": "agriculture",
+  "name": "Agriculture",
+  "description": "General agriculture at B.Sc. level as tested in IBPS AFO, NABARD Grade A (Agriculture and Rural Development), OPSC Assistant Agriculture Officer and other state agriculture officer exams. Questions are mostly direct facts: crops and varieties, soils and nutrients, pests and diseases, schemes and farm credit.",
+  "topics": [
+    {
+      "name": "Agronomy and crop production",
+      "points": [
+        "Crop seasons in India: kharif (sown June-July, harvested September-October: rice, maize, cotton, groundnut, soybean), rabi (sown October-November, harvested March-April: wheat, gram, mustard, barley) and zaid (summer: watermelon, cucumber, moong).",
+        "Rice is the main food crop of India and of Odisha. Methods of establishment include transplanting, direct seeding and the System of Rice Intensification, which uses young single seedlings at wide spacing.",
+        "Intercropping grows two or more crops together in rows; mixed cropping has no row arrangement; relay cropping sows the next crop before the first is harvested.",
+        "Critical stages of irrigation in wheat: crown root initiation (about 21 days after sowing) is the most important.",
+        "Weeds compete for light, water and nutrients. Herbicides are classed as pre-emergence and post-emergence; 2,4-D is a selective herbicide for broad-leaved weeds."
+      ]
+    },
+    {
+      "name": "Soil science and nutrients",
+      "points": [
+        "Major soil groups of India: alluvial (largest area), black (regur, good for cotton), red, laterite, desert and mountain soils.",
+        "Seventeen nutrients are essential for plants. Primary nutrients are nitrogen, phosphorus and potassium; secondary nutrients are calcium, magnesium and sulphur; the rest are micronutrients.",
+        "Urea contains 46% nitrogen. DAP contains 18% nitrogen and 46% P2O5. Muriate of potash contains 60% K2O.",
+        "Acid soils are corrected with lime; alkali (sodic) soils with gypsum. Soil pH of 6.5 to 7.5 suits most crops.",
+        "Rhizobium fixes nitrogen in the root nodules of legumes. Azolla with blue-green algae is used as a biofertiliser in rice."
+      ]
+    },
+    {
+      "name": "Horticulture",
+      "points": [
+        "India is among the largest producers of fruits and vegetables. Mango is called the king of fruits and is the national fruit.",
+        "Propagation: mango by veneer or inarch grafting, guava by air layering, banana by suckers or tissue culture, citrus by budding.",
+        "Vitamin C is richest in aonla, guava and citrus; vitamin A in mango, papaya and carrot.",
+        "Protected cultivation uses polyhouses and shade nets to grow vegetables and flowers out of season.",
+        "The National Horticulture Mission supports area expansion, nurseries and post-harvest infrastructure."
+      ]
+    },
+    {
+      "name": "Plant protection",
+      "points": [
+        "Integrated pest management combines cultural, mechanical, biological and chemical methods, using pesticides only above the economic threshold level.",
+        "Major rice pests: yellow stem borer, brown plant hopper, gall midge, leaf folder. Major rice diseases: blast (fungus), bacterial leaf blight, sheath blight, tungro (virus).",
+        "Biological control agents: Trichogramma (egg parasitoid), Trichoderma (fungal antagonist), NPV for Helicoverpa, neem-based products.",
+        "Late blight of potato (Phytophthora infestans) caused the Irish famine. Khaira disease of rice is due to zinc deficiency.",
+        "Pesticide labels carry a colour triangle: red for extremely toxic, yellow for highly toxic, blue for moderately toxic, green for slightly toxic."
+      ]
+    },
+    {
+      "name": "Genetics, breeding and seed",
+      "points": [
+        "Gregor Mendel is the father of genetics. M. S. Swaminathan led the Green Revolution in India; Norman Borlaug developed the dwarf wheat varieties behind it.",
+        "Seed classes in order: nucleus, breeder (golden yellow tag), foundation (white tag), certified (blue tag). Truthfully labelled seed has no certification tag.",
+        "Heterosis or hybrid vigour is the superiority of the F1 hybrid over its parents.",
+        "Bt cotton is the only genetically modified crop grown commercially in India.",
+        "Tissue culture is widely used for banana, sugarcane and potato planting material."
+      ]
+    },
+    {
+      "name": "Agricultural economics, credit and schemes",
+      "points": [
+        "NABARD was set up on 12 July 1982 on the recommendation of the Sivaraman Committee and is the apex bank for agriculture and rural credit.",
+        "The Kisan Credit Card scheme began in 1998 to give farmers timely short-term credit.",
+        "Minimum Support Prices are recommended by the Commission for Agricultural Costs and Prices and announced by the Government of India.",
+        "PM-KISAN gives eligible farmer families Rs 6,000 a year in three instalments. PMFBY is the crop insurance scheme, launched in 2016.",
+        "e-NAM is the electronic National Agriculture Market linking regulated mandis on one online platform."
+      ]
+    },
+    {
+      "name": "Allied sectors",
+      "points": [
+        "Operation Flood, led by Verghese Kurien, made India the largest milk producer; this is the White Revolution.",
+        "Blue Revolution refers to fish production, Yellow Revolution to oilseeds, Golden Revolution to horticulture and honey.",
+        "Murrah is a high-yielding buffalo breed; Gir and Sahiwal are well-known Indian dairy cattle breeds.",
+        "Indian major carps are catla, rohu and mrigal; composite fish culture stocks them together.",
+        "Agroforestry combines trees with crops or livestock on the same land."
+      ]
+    }
+  ],
+  "playlists": [
+    {
+      "title": "General Agriculture for all agriculture exams 2026",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLCT8-CYagFjNiyUE9YO9Pn9g6kPH1zLFe",
+      "playlistId": "PLCT8-CYagFjNiyUE9YO9Pn9g6kPH1zLFe",
+      "language": "Hinglish",
+      "note": "General agriculture for IBPS AFO, NABARD and state agriculture exams. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "NABARD Grade A: free ARD full syllabus playlist",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PL6UO8P0F6ELUTnrcshRSaA8JufD3fsEju",
+      "playlistId": "PL6UO8P0F6ELUTnrcshRSaA8JufD3fsEju",
+      "language": "Hinglish",
+      "note": "Agriculture and Rural Development for NABARD Grade A. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "IBPS SO Agriculture Field Officer preparation videos",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PL4t_secZTPn6X2Pw0qYomboCtcsl1SXfD",
+      "playlistId": "PL4t_secZTPn6X2Pw0qYomboCtcsl1SXfD",
+      "language": "Hinglish",
+      "note": "Labelled as covering the complete AFO syllabus. Found by search; open it to check it suits the current syllabus."
+    },
+    {
+      "title": "Agriculture: IBPS AFO",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PLY18PYl2ab4VaXk693oJzJ8X35zWQk_nW",
+      "playlistId": "PLY18PYl2ab4VaXk693oJzJ8X35zWQk_nW",
+      "language": "Hinglish",
+      "note": "Agriculture classes for IBPS AFO; made for the 2020-21 exam, so use it for static theory only. Found by search; open it to check it suits the current syllabus."
+    }
+  ],
+  "resources": [
+    {
+      "title": "ICAR e-Courses (B.Sc. Agriculture)",
+      "url": "https://ecourses.icar.gov.in",
+      "source": "ICAR",
+      "type": "course",
+      "note": "Free course notes for the whole B.Sc. Agriculture syllabus, written by faculty of the state agricultural universities. Good for agronomy, soil science, horticulture, plant protection and extension."
+    },
+    {
+      "title": "ICAR E-Learning portal",
+      "url": "https://elearning.icar.gov.in",
+      "source": "ICAR",
+      "type": "course",
+      "note": "Newer ICAR portal with undergraduate agriculture courses to read online or download."
+    },
+    {
+      "title": "NABARD official website",
+      "url": "https://www.nabard.org/",
+      "source": "NABARD",
+      "type": "website",
+      "note": "Scheme pages and annual reports, the best free source for rural credit and development questions."
+    }
+  ],
+  "questions": [
+    {
+      "q": "Which of the following is a rabi crop?",
+      "options": [
+        "Rice",
+        "Cotton",
+        "Wheat",
+        "Soybean"
+      ],
+      "answer": 2,
+      "explanation": "Wheat is sown in October-November and harvested in March-April, which is the rabi season. Rice, cotton and soybean are kharif crops.",
+      "topic": "Agronomy and crop production"
+    },
+    {
+      "q": "What is the nitrogen content of urea?",
+      "options": [
+        "21%",
+        "33%",
+        "46%",
+        "60%"
+      ],
+      "answer": 2,
+      "explanation": "Urea contains 46% nitrogen, the highest among common solid nitrogen fertilisers.",
+      "topic": "Soil science and nutrients"
+    },
+    {
+      "q": "Which amendment is used to reclaim alkali (sodic) soils?",
+      "options": [
+        "Lime",
+        "Gypsum",
+        "Urea",
+        "Rock phosphate"
+      ],
+      "answer": 1,
+      "explanation": "Gypsum supplies calcium that replaces sodium on the soil exchange complex. Lime is used for acid soils.",
+      "topic": "Soil science and nutrients"
+    },
+    {
+      "q": "The colour of the tag on certified seed is:",
+      "options": [
+        "White",
+        "Golden yellow",
+        "Blue",
+        "Green"
+      ],
+      "answer": 2,
+      "explanation": "Certified seed carries a blue tag, foundation seed a white tag and breeder seed a golden yellow tag.",
+      "topic": "Genetics, breeding and seed"
+    },
+    {
+      "q": "Khaira disease of rice is caused by the deficiency of:",
+      "options": [
+        "Iron",
+        "Zinc",
+        "Boron",
+        "Manganese"
+      ],
+      "answer": 1,
+      "explanation": "Khaira disease of rice is a zinc deficiency disorder, corrected with zinc sulphate.",
+      "topic": "Plant protection"
+    },
+    {
+      "q": "NABARD was established in which year?",
+      "options": [
+        "1969",
+        "1975",
+        "1982",
+        "1991"
+      ],
+      "answer": 2,
+      "explanation": "NABARD was set up on 12 July 1982 on the recommendation of the Sivaraman Committee.",
+      "topic": "Agricultural economics, credit and schemes"
+    },
+    {
+      "q": "Which body recommends Minimum Support Prices in India?",
+      "options": [
+        "NABARD",
+        "Commission for Agricultural Costs and Prices",
+        "Food Corporation of India",
+        "NITI Aayog"
+      ],
+      "answer": 1,
+      "explanation": "The Commission for Agricultural Costs and Prices recommends MSPs; the Government of India announces them.",
+      "topic": "Agricultural economics, credit and schemes"
+    },
+    {
+      "q": "The White Revolution in India is related to:",
+      "options": [
+        "Milk",
+        "Fish",
+        "Oilseeds",
+        "Eggs"
+      ],
+      "answer": 0,
+      "explanation": "The White Revolution refers to the growth in milk production under Operation Flood.",
+      "topic": "Allied sectors"
+    },
+    {
+      "q": "Trichogramma is used in biological control as:",
+      "options": [
+        "A fungal antagonist",
+        "An egg parasitoid",
+        "A predatory bird",
+        "A virus"
+      ],
+      "answer": 1,
+      "explanation": "Trichogramma wasps parasitise the eggs of moth pests such as borers.",
+      "topic": "Plant protection"
+    },
+    {
+      "q": "The most critical stage for irrigation in wheat is:",
+      "options": [
+        "Crown root initiation",
+        "Tillering",
+        "Flowering",
+        "Dough stage"
+      ],
+      "answer": 0,
+      "explanation": "Crown root initiation, about 21 days after sowing, is the most critical irrigation stage in wheat.",
+      "topic": "Agronomy and crop production"
+    }
+  ]
+}
