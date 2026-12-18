@@ -173,6 +173,20 @@
       "source": "BITS Pilani",
       "type": "syllabus",
       "note": "Official brochure with the test format and full syllabus. It is the 2025 edition; check the admissions site for the current one."
+    },
+    {
+      "title": "BITSAT previous papers (online)",
+      "url": "https://www.examsnet.com/exams/bitsat-previous-question-papers-online",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Past papers set up as free online tests with answers. A third-party site, so check answers against the official key where one exists."
+    },
+    {
+      "title": "BITSAT chapter-wise previous-year questions",
+      "url": "https://www.examsnet.com/exams/bitsat-previous-year-chapter-wise-questions",
+      "source": "Examsnet",
+      "type": "mock-test",
+      "note": "Previous-year questions sorted by chapter, free to practise online."
     }
   ],
   "channels": [],

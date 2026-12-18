@@ -160,6 +160,55 @@
       "source": "Notopedia",
       "type": "mock-test",
       "note": "Free online tests, previous and sample papers and notes, grouped by exam. Pick your exam from the list; saving progress needs a free account."
+    },
+    {
+      "title": "UPTET Paper 1 previous papers (online)",
+      "url": "https://www.examsnet.com/exams/uptet-paper-1-previous-papers-online",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Past papers set up as free online tests with answers. A third-party site, so check answers against the official key where one exists."
+    },
+    {
+      "title": "REET Level 1 previous papers (online)",
+      "url": "https://www.examsnet.com/exams/reet-level-1-previous-papers-online",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Past papers set up as free online tests with answers. A third-party site, so check answers against the official key where one exists."
+    },
+    {
+      "title": "Odisha TET previous papers (online)",
+      "url": "https://www.examsnet.com/exams/odisha-tet-exam-previous-papers",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Past papers set up as free online tests with answers. A third-party site, so check answers against the official key where one exists."
+    },
+    {
+      "title": "Maharashtra TET previous papers (online)",
+      "url": "https://www.examsnet.com/exams/maharashtra-tet-exam-previous-papers",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Past papers set up as free online tests with answers. A third-party site, so check answers against the official key where one exists."
+    },
+    {
+      "title": "TN TET previous papers (online)",
+      "url": "https://www.examsnet.com/exams/tn-tet-exam-previous-papers",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Past papers set up as free online tests with answers. A third-party site, so check answers against the official key where one exists."
+    },
+    {
+      "title": "AP TET previous papers (online)",
+      "url": "https://www.examsnet.com/exams/ap-tet-exam-previous-papers",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Past papers set up as free online tests with answers. A third-party site, so check answers against the official key where one exists."
+    },
+    {
+      "title": "Telangana TET previous papers (online)",
+      "url": "https://www.examsnet.com/exams/telangana-tet-exam-previous-papers",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Past papers set up as free online tests with answers. A third-party site, so check answers against the official key where one exists."
     }
   ],
   "channels": [

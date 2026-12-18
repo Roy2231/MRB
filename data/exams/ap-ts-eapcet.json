@@ -1,0 +1,160 @@
+{
+  "slug": "ap-ts-eapcet",
+  "number": 114,
+  "name": "AP EAPCET and TG EAPCET (EAMCET)",
+  "fullName": "Engineering, Agriculture and Pharmacy Common Entrance Test of Andhra Pradesh and Telangana",
+  "category": "engineering",
+  "conductingBody": "APSCHE (through a JNTU) for Andhra Pradesh; TGCHE through JNTU Hyderabad for Telangana",
+  "officialSite": "https://cets.apsche.ap.gov.in/",
+  "overview": "EAPCET, earlier called EAMCET, is the state entrance test for engineering, agriculture and pharmacy colleges in Andhra Pradesh and Telangana. The two states hold separate tests with the same structure. Several lakh students take each one every year, which makes it one of the largest state entrance exams in India.",
+  "frequency": "Once a year in each state, usually in May.",
+  "mode": "Online computer-based test in several sessions; scores are normalised.",
+  "eligibility": {
+    "education": "Engineering stream: Intermediate (10+2) with Mathematics, Physics and Chemistry, or a diploma in engineering. Agriculture and pharmacy stream: Intermediate with Biology, Physics and Chemistry.",
+    "age": "At least 16 years by 31 December of the admission year for engineering and pharmacy; 17 to 22 for some agriculture courses. Check the instruction booklet.",
+    "other": "Local-area and domicile rules decide seat eligibility in each state."
+  },
+  "stages": [
+    "Computer-based entrance test",
+    "Rank from the normalised score (Intermediate marks have carried weight in some years)",
+    "Web counselling and seat allotment"
+  ],
+  "pattern": [
+    {
+      "name": "Engineering stream",
+      "sections": "Mathematics 80, Physics 40, Chemistry 40. One mark each.",
+      "questions": "160",
+      "marks": "160",
+      "duration": "3 hours",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Agriculture and pharmacy stream",
+      "sections": "Biology 80 (Botany 40, Zoology 40), Physics 40, Chemistry 40.",
+      "questions": "160",
+      "marks": "160",
+      "duration": "3 hours",
+      "negativeMarking": "None"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Mathematics",
+      "subject": "mathematics",
+      "topics": [
+        "Algebra, complex numbers, matrices",
+        "Trigonometry",
+        "Vector algebra",
+        "Probability and statistics",
+        "Coordinate geometry",
+        "Calculus"
+      ]
+    },
+    {
+      "section": "Physics",
+      "subject": "physics",
+      "topics": [
+        "Mechanics, gravitation, properties of matter",
+        "Thermodynamics and kinetic theory",
+        "Waves and oscillations",
+        "Electrostatics, current electricity, magnetism",
+        "Optics",
+        "Modern physics and semiconductors"
+      ]
+    },
+    {
+      "section": "Chemistry",
+      "subject": "chemistry",
+      "topics": [
+        "Atomic structure, bonding, states of matter",
+        "Thermodynamics, equilibrium, electrochemistry, kinetics",
+        "Periodic table and inorganic chemistry",
+        "Organic chemistry: hydrocarbons, functional groups, biomolecules, polymers"
+      ]
+    },
+    {
+      "section": "Biology (agriculture and pharmacy stream)",
+      "subject": "biology",
+      "topics": [
+        "Botany: diversity, plant structure, physiology, genetics, biotechnology",
+        "Zoology: animal diversity, human anatomy and physiology, genetics, evolution, health"
+      ]
+    }
+  ],
+  "subjects": [
+    "mathematics",
+    "physics",
+    "chemistry",
+    "biology"
+  ],
+  "resources": [
+    {
+      "title": "AP EAPCET official portal",
+      "url": "https://cets.apsche.ap.gov.in/",
+      "source": "APSCHE",
+      "type": "official",
+      "note": "Notification, application, hall ticket, keys and results for AP EAPCET."
+    },
+    {
+      "title": "AP EAPCET 2026 instruction booklet (Engineering)",
+      "url": "https://cets.apsche.ap.gov.in/EAPCET/PDF/APEAPCET2026_Instruction_Booklet_Engineering.pdf",
+      "source": "APSCHE",
+      "type": "pdf",
+      "note": "Official booklet with eligibility, the test pattern and the syllabus."
+    },
+    {
+      "title": "AP EAPCET previous papers (online)",
+      "url": "https://www.examsnet.com/exams/ap-eapcet-previous-question-papers-online",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Free to take online with answers. A third-party site, so check against the official key where one exists."
+    },
+    {
+      "title": "TS EAMCET previous papers (online)",
+      "url": "https://www.examsnet.com/exams/ts-eamcet-previous-question-papers-online",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Free to take online with answers. A third-party site, so check against the official key where one exists."
+    },
+    {
+      "title": "AP EAPCET chapter-wise previous-year questions",
+      "url": "https://www.examsnet.com/exams/ap-eapcet-previous-year-chapters-wise-questions",
+      "source": "Examsnet",
+      "type": "mock-test",
+      "note": "Free to take online with answers. A third-party site, so check against the official key where one exists."
+    },
+    {
+      "title": "TS EAPCET chapter-wise previous-year questions",
+      "url": "https://www.examsnet.com/exams/ts-eapcet-previous-year-chapters-wise-questions",
+      "source": "Examsnet",
+      "type": "mock-test",
+      "note": "Free to take online with answers. A third-party site, so check against the official key where one exists."
+    },
+    {
+      "title": "AP EAMCET agriculture and medical previous papers (online)",
+      "url": "https://www.examsnet.com/exams/ap-eamcet-medical-exam-previous-question-papers-online",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Free to take online with answers. A third-party site, so check against the official key where one exists."
+    },
+    {
+      "title": "TS EAMCET agriculture and medical previous papers (online)",
+      "url": "https://www.examsnet.com/exams/ts-eamcet-medical-exam-previous-question-papers-online",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Free to take online with answers. A third-party site, so check against the official key where one exists."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "There is no negative marking, so attempt all 160 questions.",
+    "Mathematics is half the engineering paper. Speed in maths decides the rank.",
+    "The syllabus is the Intermediate (Telugu Academy) textbooks of both years; questions stay close to them.",
+    "160 questions in 180 minutes leaves about a minute each. Practise full-length timed papers.",
+    "Previous papers repeat question types heavily; solve at least the last five years.",
+    "The Telangana test is run separately by JNTU Hyderabad; apply on that state's own portal."
+  ],
+  "lastVerified": "2026-12-18"
+}

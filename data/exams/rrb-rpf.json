@@ -1,0 +1,118 @@
+{
+  "slug": "rrb-rpf",
+  "number": 113,
+  "name": "RPF Constable and SI",
+  "fullName": "Railway Protection Force Constable (Executive) and Sub-Inspector Recruitment",
+  "category": "railways-psu-research",
+  "conductingBody": "Railway Recruitment Boards (RRBs) for the Railway Protection Force",
+  "officialSite": "https://www.rrbcdg.gov.in/",
+  "overview": "The RRBs recruit Constables and Sub-Inspectors for the Railway Protection Force and the Railway Protection Special Force. The latest notices were CEN RPF 01/2024 (SI) and CEN RPF 02/2024 (Constable). The computer-based test has the same structure for both posts; Constable questions are at Class 10 level and SI questions at graduate level.",
+  "frequency": "Irregular; the 2018 and 2024 recruitments were the last two.",
+  "mode": "Online computer-based test, then physical efficiency and measurement tests and document verification.",
+  "eligibility": {
+    "education": "Constable: Class 10 pass. Sub-Inspector: bachelor's degree.",
+    "age": "Normally 18 to 25 for Constable and 20 to 25 for SI. The 2024 notices allowed 18 to 28 and 20 to 28 through a one-time three-year relaxation. Usual relaxations for SC/ST and OBC apply.",
+    "other": "Height, chest, running, long jump and high jump standards apply."
+  },
+  "stages": [
+    "Computer-based test",
+    "Physical efficiency test and physical measurement test (qualifying)",
+    "Document verification and medical examination"
+  ],
+  "pattern": [
+    {
+      "name": "Computer-based test",
+      "sections": "General Awareness 50, Arithmetic 35, General Intelligence and Reasoning 35.",
+      "questions": "120",
+      "marks": "120",
+      "duration": "90 minutes",
+      "negativeMarking": "One-third of a mark deducted per wrong answer"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "General awareness",
+      "subject": "general-awareness",
+      "topics": [
+        "Current affairs of the last six to twelve months",
+        "History of India and the freedom movement",
+        "Geography of India and the world",
+        "Indian polity and the Constitution",
+        "Indian economy",
+        "General science",
+        "Sports, awards, books, important days"
+      ]
+    },
+    {
+      "section": "Arithmetic and numerical ability",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Number system, HCF and LCM, simplification",
+        "Percentage, ratio and proportion, average",
+        "Profit and loss, simple and compound interest",
+        "Time and work, time and distance",
+        "Mensuration",
+        "Tables and graphs"
+      ]
+    },
+    {
+      "section": "Reasoning",
+      "subject": "reasoning",
+      "topics": [
+        "Analogy, series and classification",
+        "Coding-decoding",
+        "Blood relations and direction sense",
+        "Syllogism and Venn diagrams",
+        "Puzzles and seating arrangement",
+        "Non-verbal reasoning"
+      ]
+    }
+  ],
+  "subjects": [
+    "general-awareness",
+    "quantitative-aptitude",
+    "reasoning"
+  ],
+  "resources": [
+    {
+      "title": "RRB Chandigarh (official RRB site)",
+      "url": "https://www.rrbcdg.gov.in/",
+      "source": "Railway Recruitment Board",
+      "type": "official",
+      "note": "Central employment notices for RPF, with the syllabus, admit card links and results. Each RRB hosts the same notice."
+    },
+    {
+      "title": "RPF Constable previous papers (online)",
+      "url": "https://www.examsnet.com/exams/rrb-rpf-constable-previous-papers-online",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Free to take online with answers. A third-party site, so check against the official key where one exists."
+    },
+    {
+      "title": "RPF Constable and RPSF SI previous papers (online)",
+      "url": "https://www.examsnet.com/exams/rrb-rpf-cons-and-rpsf-si-previous-papers-online",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Free to take online with answers. A third-party site, so check against the official key where one exists."
+    },
+    {
+      "title": "RPF model papers (online)",
+      "url": "https://www.examsnet.com/exams/rrb-rpf-cons-and-rpsf-si-model-papers-online",
+      "source": "Examsnet",
+      "type": "mock-test",
+      "note": "Free to take online with answers. A third-party site, so check against the official key where one exists."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "General Awareness is 50 of 120 marks. Current affairs plus static GK and basic science carry the exam.",
+    "The pattern is close to RRB NTPC and Group D, so those previous papers are useful practice.",
+    "One-third negative marking is heavier than in SSC exams; do not guess blindly.",
+    "Start physical practice early. Constable candidates run 1,600 metres (men) or 800 metres (women) against the clock.",
+    "SI aspirants should practise arithmetic at SSC CGL level; Constable aspirants at Class 10 level.",
+    "Apply to only one RRB and one post group, as the notice requires."
+  ],
+  "lastVerified": "2026-12-18"
+}

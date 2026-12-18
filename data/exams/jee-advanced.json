@@ -185,6 +185,27 @@
       "source": "National Digital Library of India",
       "type": "previous-papers",
       "note": "Year-wise solved papers hosted by the National Digital Library of India (Ministry of Education, run by IIT Kharagpur). Free to read."
+    },
+    {
+      "title": "JEE Advanced previous papers (online)",
+      "url": "https://www.examsnet.com/exams/jee-advanced-previous-question-papers-online",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Past papers set up as free online tests with answers. A third-party site, so check answers against the official key where one exists."
+    },
+    {
+      "title": "JEE Advanced chapter-wise previous-year questions",
+      "url": "https://www.examsnet.com/exams/jee-advanced-chapterwise-previous-year-questions",
+      "source": "Examsnet",
+      "type": "mock-test",
+      "note": "Previous-year questions sorted by chapter, free to practise online."
+    },
+    {
+      "title": "JEE Advanced model papers (online)",
+      "url": "https://www.examsnet.com/exams/jee-advanced-model-papers-online",
+      "source": "Examsnet",
+      "type": "mock-test",
+      "note": "Free model papers to take online. Written by the site, not by the exam body."
     }
   ],
   "samplePapers": [

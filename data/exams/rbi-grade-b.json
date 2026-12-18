@@ -1,0 +1,180 @@
+{
+  "slug": "rbi-grade-b",
+  "number": 109,
+  "name": "RBI Grade B",
+  "fullName": "Reserve Bank of India Officers in Grade B (Direct Recruit)",
+  "category": "banking-insurance",
+  "conductingBody": "Reserve Bank of India Services Board",
+  "officialSite": "https://opportunities.rbi.org.in/",
+  "overview": "RBI Grade B is the officer entry to the Reserve Bank of India and one of the most sought-after jobs for graduates. There are three streams: General, DEPR (economics) and DSIM (statistics). The General stream has an objective Phase I, a Phase II of three papers and an interview. In 2026 Phase I was held on 13 and 14 June and Phase II on 25 and 26 July.",
+  "frequency": "Once a year in most years.",
+  "mode": "Online. Phase I is objective; Phase II mixes objective and descriptive answers typed on the keyboard.",
+  "eligibility": {
+    "education": "General stream: graduation in any discipline with at least 60% marks (50% for SC/ST/PwBD), or post-graduation with at least 55% (pass marks for SC/ST/PwBD). DEPR and DSIM need a master's degree in economics or statistics and related subjects. Take the exact wording from the notification.",
+    "age": "21 to 30 years on the cut-off date, with relaxation for SC/ST (5 years), OBC (3 years) and PwBD, and extra years for M.Phil. and Ph.D. holders.",
+    "other": "General-category candidates get six attempts at Phase I; there is no limit for SC/ST/OBC/PwBD within the age limit."
+  },
+  "stages": [
+    "Phase I: objective test (qualifying)",
+    "Phase II: three papers",
+    "Interview (75 marks)",
+    "Final merit on Phase II plus interview"
+  ],
+  "pattern": [
+    {
+      "name": "Phase I",
+      "sections": "General Awareness 80, Reasoning 60, English Language 30, Quantitative Aptitude 30, each with its own time limit. Sectional and overall cut-offs apply.",
+      "questions": "200",
+      "marks": "200",
+      "duration": "2 hours",
+      "negativeMarking": "0.25 mark deducted per wrong answer"
+    },
+    {
+      "name": "Phase II Paper I: Economic and Social Issues",
+      "sections": "Half objective and half descriptive.",
+      "marks": "100",
+      "duration": "As in the notification",
+      "negativeMarking": "0.25 of the marks for the question in the objective part"
+    },
+    {
+      "name": "Phase II Paper II: English (writing skills)",
+      "sections": "Descriptive: essay, précis and comprehension, typed on the keyboard.",
+      "questions": "3",
+      "marks": "100",
+      "duration": "90 minutes",
+      "negativeMarking": "None"
+    },
+    {
+      "name": "Phase II Paper III: Finance and Management",
+      "sections": "Half objective and half descriptive. You must clear the minimum in each paper and in aggregate.",
+      "marks": "100",
+      "duration": "As in the notification",
+      "negativeMarking": "0.25 of the marks for the question in the objective part"
+    },
+    {
+      "name": "Interview",
+      "sections": "In English or Hindi.",
+      "marks": "75"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Economic and Social Issues",
+      "subject": "indian-economy",
+      "topics": [
+        "Growth and development, national income, poverty and employment",
+        "Monetary and fiscal policy, inflation",
+        "Globalisation, balance of payments, international economic institutions",
+        "Social structure in India, social justice, human development",
+        "Government schemes, Economic Survey and Union Budget"
+      ]
+    },
+    {
+      "section": "Finance and Management",
+      "subject": "banking-awareness",
+      "topics": [
+        "Financial system: RBI, banks, regulators and their functions",
+        "Financial markets: money, bond, equity, forex and derivatives",
+        "Risk management in banking, Basel norms",
+        "Financial inclusion, fintech and recent developments",
+        "Corporate governance and Union Budget concepts",
+        "Management: planning, organising, leadership, motivation, communication, ethics"
+      ]
+    },
+    {
+      "section": "General awareness",
+      "subject": "general-awareness",
+      "topics": [
+        "Current affairs of the last six to twelve months",
+        "History of India and the freedom movement",
+        "Geography of India and the world",
+        "Indian polity and the Constitution",
+        "Indian economy",
+        "General science",
+        "Sports, awards, books, important days"
+      ]
+    },
+    {
+      "section": "Reasoning",
+      "subject": "reasoning",
+      "topics": [
+        "Analogy, series and classification",
+        "Coding-decoding",
+        "Blood relations and direction sense",
+        "Syllogism and Venn diagrams",
+        "Puzzles and seating arrangement",
+        "Non-verbal reasoning"
+      ]
+    },
+    {
+      "section": "Arithmetic and numerical ability",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Number system, HCF and LCM, simplification",
+        "Percentage, ratio and proportion, average",
+        "Profit and loss, simple and compound interest",
+        "Time and work, time and distance",
+        "Mensuration",
+        "Tables and graphs"
+      ]
+    },
+    {
+      "section": "English",
+      "subject": "english",
+      "topics": [
+        "Reading comprehension, cloze test, error spotting",
+        "Essay, précis and comprehension writing for Phase II"
+      ]
+    }
+  ],
+  "subjects": [
+    "indian-economy",
+    "banking-awareness",
+    "general-awareness",
+    "reasoning",
+    "quantitative-aptitude",
+    "english"
+  ],
+  "resources": [
+    {
+      "title": "RBI Opportunities",
+      "url": "https://opportunities.rbi.org.in/",
+      "source": "Reserve Bank of India",
+      "type": "official",
+      "note": "Notification, scheme of selection, syllabus, admit card and results."
+    },
+    {
+      "title": "RBI Grade B previous papers (online)",
+      "url": "https://www.examsnet.com/exams/rbi-grade-b-previous-papers-online",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Free to take online with answers. A third-party site, so check against the official key where one exists."
+    },
+    {
+      "title": "RBI model papers (online)",
+      "url": "https://www.examsnet.com/exams/rbi-model-papers-online",
+      "source": "Examsnet",
+      "type": "mock-test",
+      "note": "Free to take online with answers. A third-party site, so check against the official key where one exists."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [
+    {
+      "name": "r/bankingexam",
+      "url": "https://www.reddit.com/r/bankingexam/",
+      "platform": "Reddit",
+      "note": "Search for RBI Grade B strategy and interview threads."
+    }
+  ],
+  "tips": [
+    "General Awareness is 80 of the 200 marks in Phase I and is what clears the cut-off. Read financial and economic current affairs every day.",
+    "Phase II decides the rank. Start Economic and Social Issues and Finance and Management along with Phase I, not after it.",
+    "RBI's own publications (annual report summary, monetary policy statements, Financial Stability Report) are the source of many Phase II questions.",
+    "Practise typing descriptive answers and essays within time; the English paper is all typing.",
+    "The ESI syllabus overlaps heavily with NABARD Grade A, so one preparation serves both.",
+    "Attempts are limited for the general category. Apply when you are ready for Phase II as well."
+  ],
+  "lastVerified": "2026-12-18"
+}

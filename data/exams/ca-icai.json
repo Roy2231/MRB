@@ -171,6 +171,20 @@
       "source": "Ministry of Education",
       "type": "course",
       "note": "Free university courses in accounting, business law, statistics and economics for extra explanation of basics."
+    },
+    {
+      "title": "CA Foundation previous papers (online)",
+      "url": "https://www.examsnet.com/exams/icai-ca-foundation-previous-year-question-papers-online",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Past papers set up as free online tests with answers. A third-party site, so check answers against the official key where one exists."
+    },
+    {
+      "title": "CA Foundation chapter-wise previous-year questions",
+      "url": "https://www.examsnet.com/exams/icai-ca-foundation-chapters-wise-practice-tests-online",
+      "source": "Examsnet",
+      "type": "mock-test",
+      "note": "Previous-year questions sorted by chapter, free to practise online."
     }
   ],
   "samplePapers": [

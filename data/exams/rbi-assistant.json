@@ -175,6 +175,20 @@
       "source": "Notopedia",
       "type": "mock-test",
       "note": "Free online tests, previous and sample papers and notes, grouped by exam. Pick your exam from the list; saving progress needs a free account."
+    },
+    {
+      "title": "RBI Assistant prelims and mains previous papers (online)",
+      "url": "https://www.examsnet.com/exams/rbi-assistant-prelims-mains-previous-papers-online",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Past papers set up as free online tests with answers. A third-party site, so check answers against the official key where one exists."
+    },
+    {
+      "title": "RBI model papers (online)",
+      "url": "https://www.examsnet.com/exams/rbi-model-papers-online",
+      "source": "Examsnet",
+      "type": "mock-test",
+      "note": "Free model papers to take online. Written by the site, not by the exam body."
     }
   ],
   "channels": [

@@ -150,6 +150,13 @@
       "source": "IIT Kharagpur / Ministry of Education",
       "type": "website",
       "note": "Free national library of books, lecture notes and question papers. Search by exam or subject name."
+    },
+    {
+      "title": "OPSC previous papers (online)",
+      "url": "https://www.examsnet.com/exams/opsc-exam-previous-papers-online",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Past papers set up as free online tests with answers. A third-party site, so check answers against the official key where one exists."
     }
   ],
   "channels": [

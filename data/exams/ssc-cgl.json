@@ -216,6 +216,27 @@
       "source": "Notopedia",
       "type": "mock-test",
       "note": "Free online tests, previous and sample papers and notes, grouped by exam. Pick your exam from the list; saving progress needs a free account."
+    },
+    {
+      "title": "SSC CGL Tier 1 previous papers (online)",
+      "url": "https://www.examsnet.com/exams/ssc-cgl-previous-papers-online",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Past papers set up as free online tests with answers. A third-party site, so check answers against the official key where one exists."
+    },
+    {
+      "title": "SSC CGL Tier 2 previous papers (online)",
+      "url": "https://www.examsnet.com/exams/ssc-cgl-tier-2-previous-papers-online",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Past papers set up as free online tests with answers. A third-party site, so check answers against the official key where one exists."
+    },
+    {
+      "title": "SSC CGL model papers (online)",
+      "url": "https://www.examsnet.com/exams/ssc-cgl-model-papers-online",
+      "source": "Examsnet",
+      "type": "mock-test",
+      "note": "Free model papers to take online. Written by the site, not by the exam body."
     }
   ],
   "samplePapers": [

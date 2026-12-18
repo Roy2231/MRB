@@ -131,6 +131,13 @@
       "source": "Testbook",
       "type": "previous-papers",
       "note": "Free pages on a coaching site. Some downloads may ask for a free sign-up; papers can be memory-based."
+    },
+    {
+      "title": "XAT previous papers (online)",
+      "url": "https://www.examsnet.com/exams/xat-previous-year-question-papers-online",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Past papers set up as free online tests with answers. A third-party site, so check answers against the official key where one exists."
     }
   ],
   "samplePapers": [

@@ -1,0 +1,139 @@
+{
+  "slug": "upsc-epfo",
+  "number": 110,
+  "name": "UPSC EPFO (EO/AO and APFC)",
+  "fullName": "UPSC Recruitment Test for Enforcement Officer/Accounts Officer and Assistant Provident Fund Commissioner in EPFO",
+  "category": "ssc-central",
+  "conductingBody": "Union Public Service Commission (UPSC)",
+  "officialSite": "https://upsc.gov.in/",
+  "overview": "UPSC recruits Enforcement Officers/Accounts Officers (EO/AO) and Assistant Provident Fund Commissioners (APFC) for the Employees' Provident Fund Organisation through a single objective paper and an interview. Many civil services aspirants take it because the general studies portion overlaps, with labour law, social security and accounting added.",
+  "frequency": "Irregular. UPSC advertises when EPFO reports vacancies, every two to four years.",
+  "mode": "Offline, pen-and-paper objective test (OMR), then an interview at UPSC.",
+  "eligibility": {
+    "education": "Bachelor's degree in any discipline. A degree or diploma in law, management, company law or accountancy is listed as desirable for some posts.",
+    "age": "Up to 30 years for EO/AO and up to 35 for APFC for unreserved candidates, with 3 years more for OBC and 5 for SC/ST.",
+    "other": "Check the post-wise conditions in the advertisement."
+  },
+  "stages": [
+    "Recruitment test (objective)",
+    "Interview (100 marks)",
+    "Final merit with written test and interview weighted 75:25"
+  ],
+  "pattern": [
+    {
+      "name": "Recruitment test",
+      "sections": "General English, Indian freedom struggle, current events and developmental issues, Indian polity and economy, general accounting principles, industrial relations and labour laws, general science and computer applications, general mental ability and quantitative aptitude, social security in India. Each question carries 2.5 marks.",
+      "questions": "120",
+      "marks": "300",
+      "duration": "2 hours",
+      "negativeMarking": "One-third of the marks for the question deducted per wrong answer"
+    },
+    {
+      "name": "Interview",
+      "sections": "Minimum 50 marks for unreserved, 45 for OBC and 40 for SC/ST/PwBD candidates.",
+      "marks": "100"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Labour laws, industrial relations and social security",
+      "topics": [
+        "Labour codes and the major labour laws: wages, industrial disputes, factories, trade unions",
+        "Employees' Provident Funds and Miscellaneous Provisions Act, EPF, EPS and EDLI schemes",
+        "Employees' State Insurance, gratuity, maternity benefit",
+        "International Labour Organisation",
+        "Social security schemes for organised and unorganised workers"
+      ]
+    },
+    {
+      "section": "General accounting principles",
+      "subject": "accountancy",
+      "topics": [
+        "Accounting concepts and conventions",
+        "Journal, ledger, trial balance",
+        "Final accounts, depreciation, rectification of errors",
+        "Bank reconciliation",
+        "Basics of auditing"
+      ]
+    },
+    {
+      "section": "Polity and economy",
+      "subject": "indian-polity",
+      "topics": [
+        "Constitution, fundamental rights, Parliament, judiciary",
+        "Economic reforms, budget, banking, inflation",
+        "Development issues and government schemes"
+      ]
+    },
+    {
+      "section": "Freedom struggle and current events",
+      "subject": "indian-history",
+      "topics": [
+        "Indian national movement from 1857 to 1947",
+        "Current events of national and international importance"
+      ]
+    },
+    {
+      "section": "Science and computer applications",
+      "subject": "general-science",
+      "topics": [
+        "Everyday physics, chemistry and biology",
+        "Computer basics, MS Office, internet, networking"
+      ]
+    },
+    {
+      "section": "English, mental ability and quantitative aptitude",
+      "subject": "english",
+      "topics": [
+        "Grammar, vocabulary and comprehension",
+        "Reasoning",
+        "Arithmetic and data interpretation"
+      ]
+    }
+  ],
+  "subjects": [
+    "indian-polity",
+    "indian-history",
+    "indian-economy",
+    "accountancy",
+    "general-science",
+    "english",
+    "quantitative-aptitude",
+    "reasoning"
+  ],
+  "resources": [
+    {
+      "title": "UPSC official website",
+      "url": "https://upsc.gov.in/",
+      "source": "UPSC",
+      "type": "official",
+      "note": "Advertisement, syllabus, admit card and results."
+    },
+    {
+      "title": "UPSC previous year question papers",
+      "url": "https://upsc.gov.in/examinations/previous-question-papers",
+      "source": "UPSC",
+      "type": "previous-papers",
+      "note": "Official question papers of UPSC examinations and recruitment tests."
+    },
+    {
+      "title": "UPSC EPFO previous papers (online)",
+      "url": "https://www.examsnet.com/exams/upsc-epfo-exam-previous-question-papers-online",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Free to take online with answers. A third-party site, so check against the official key where one exists."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "Labour laws, social security and accounting are what set this paper apart. General studies candidates should give these three most of their extra time.",
+    "Read the four labour codes and the EPF Act from the bare text or official summaries; questions quote provisions directly.",
+    "Negative marking is one-third and each question is worth 2.5 marks, so one wrong answer costs 0.83 marks.",
+    "Previous EPFO papers repeat themes. Solve all the available ones.",
+    "The interview carries a quarter of the final weight, more than in most recruitment tests.",
+    "EO/AO and APFC are separate advertisements with different age limits; check which one you are applying to."
+  ],
+  "lastVerified": "2026-12-18"
+}

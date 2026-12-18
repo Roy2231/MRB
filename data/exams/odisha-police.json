@@ -1,0 +1,155 @@
+{
+  "slug": "odisha-police",
+  "number": 116,
+  "name": "Odisha Police Constable and SI",
+  "fullName": "Odisha Police Constable and Sub-Inspector Recruitment",
+  "category": "defence",
+  "conductingBody": "Odisha Police State Selection Board / Odisha Police Recruitment Board (a 2026 report says recruitment has moved to OUSSSC)",
+  "officialSite": "https://odishapolice.gov.in/",
+  "overview": "Odisha recruits Constables (civil, battalions and OISF) and Sub-Inspectors through a written test followed by physical tests. The recruiting body has changed more than once; a 2026 report says the Home Department has handed constable and SI recruitment to the Odisha Uniformed Services Staff Selection Commission (OUSSSC). Always follow the latest notice on the Odisha Police site.",
+  "frequency": "Irregular; constable recruitments were notified in 2024 and 2026.",
+  "mode": "Written test (computer-based in recent cycles), then physical measurement and efficiency tests.",
+  "eligibility": {
+    "education": "Constable: Class 10 or Class 12 pass depending on the post. Sub-Inspector: bachelor's degree.",
+    "age": "Reported as 18 to 27 years for a recent constable cycle; SI limits are in that advertisement. Relaxation for SC, ST, SEBC and women under Odisha rules.",
+    "other": "Must read, write and speak Odia. Height, chest and weight standards differ by category and gender."
+  },
+  "stages": [
+    "Written examination",
+    "Physical measurement and physical efficiency test",
+    "Medical examination and document verification"
+  ],
+  "pattern": [
+    {
+      "name": "Constable written test",
+      "sections": "Reported split for 2026: Odia 15, English 15, Arithmetic 20, General Knowledge 25, with the rest of the 100 marks on aptitude and reasoning. An earlier cycle used a different scheme, so follow the advertisement.",
+      "questions": "100",
+      "marks": "100",
+      "duration": "2 hours",
+      "negativeMarking": "0.25 mark deducted per wrong answer"
+    },
+    {
+      "name": "Physical efficiency test",
+      "sections": "For men, a 1.6 km run within about 7 to 8 minutes plus long jump and other events; separate standards for women. Qualifying."
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Odia",
+      "topics": [
+        "Odia grammar",
+        "Vocabulary, idioms and proverbs",
+        "Comprehension"
+      ]
+    },
+    {
+      "section": "English",
+      "subject": "english",
+      "topics": [
+        "Grammar",
+        "Vocabulary",
+        "Comprehension"
+      ]
+    },
+    {
+      "section": "Arithmetic and numerical ability",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Number system, HCF and LCM, simplification",
+        "Percentage, ratio and proportion, average",
+        "Profit and loss, simple and compound interest",
+        "Time and work, time and distance",
+        "Mensuration",
+        "Tables and graphs"
+      ]
+    },
+    {
+      "section": "General awareness",
+      "subject": "general-awareness",
+      "topics": [
+        "Current affairs of the last six to twelve months",
+        "History of India and the freedom movement",
+        "Geography of India and the world",
+        "Indian polity and the Constitution",
+        "Indian economy",
+        "General science",
+        "Sports, awards, books, important days"
+      ]
+    },
+    {
+      "section": "Reasoning",
+      "subject": "reasoning",
+      "topics": [
+        "Analogy, series and classification",
+        "Coding-decoding",
+        "Blood relations and direction sense",
+        "Syllogism and Venn diagrams",
+        "Puzzles and seating arrangement",
+        "Non-verbal reasoning"
+      ]
+    },
+    {
+      "section": "Odisha",
+      "topics": [
+        "History, geography, culture and economy of Odisha",
+        "State schemes and current events"
+      ]
+    }
+  ],
+  "subjects": [
+    "english",
+    "quantitative-aptitude",
+    "general-awareness",
+    "reasoning"
+  ],
+  "resources": [
+    {
+      "title": "Odisha Police official website",
+      "url": "https://odishapolice.gov.in/",
+      "source": "Odisha Police",
+      "type": "official",
+      "note": "Recruitment advertisements, admit cards and results."
+    },
+    {
+      "title": "Odisha Police SI and Constable papers (online)",
+      "url": "https://www.examsnet.com/exams/odisha-police-exam-si-and-constable-exam-papers",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Free to take online with answers. A third-party site, so check against the official key where one exists."
+    }
+  ],
+  "channels": [
+    {
+      "name": "Adda247 Odia",
+      "url": "https://www.youtube.com/c/Adda247Odia/playlists",
+      "language": "Odia",
+      "why": "Free live classes for Odisha Police, OSSC and OSSSC exams, sorted into playlists."
+    },
+    {
+      "name": "Odisha Testbook",
+      "url": "https://www.youtube.com/@SuperCoachingOdishabyTestbook/playlists",
+      "language": "Odia",
+      "why": "Classes for Odisha Police SI and other Odisha government exams."
+    }
+  ],
+  "playlists": [
+    {
+      "title": "Odia Grammar: all topics",
+      "channel": "Channel shown on YouTube",
+      "channelUrl": "https://www.youtube.com/playlist?list=PL-Akxb04JCokzY5E9o0yZ5Zfwb4tuTm9b",
+      "playlistId": "PL-Akxb04JCokzY5E9o0yZ5Zfwb4tuTm9b",
+      "language": "Odia",
+      "note": "Odia grammar topic by topic for Odisha exams. Found by search; open it to check it suits the current syllabus."
+    }
+  ],
+  "communities": [],
+  "tips": [
+    "Odia and English together are a large block of easy marks. Revise school-level grammar in both.",
+    "Keep a notebook of Odisha general knowledge and monthly state current affairs.",
+    "Start running and long-jump practice with the written preparation; the physical test removes many candidates.",
+    "Read the advertisement for the exact scheme. It has changed between cycles and between recruiting bodies.",
+    "Arithmetic is at school level; practise for speed.",
+    "Watch the Odisha Police site, not social media, for dates. Fake notices circulate often."
+  ],
+  "lastVerified": "2026-12-18"
+}

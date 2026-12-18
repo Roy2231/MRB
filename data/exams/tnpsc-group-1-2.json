@@ -241,6 +241,13 @@
       "source": "TNPSC",
       "type": "previous-papers",
       "note": "Official archive of earlier question papers, including Group I prelims and main. The page is in Tamil."
+    },
+    {
+      "title": "TNPSC model papers (online)",
+      "url": "https://www.examsnet.com/exams/tamilnadu-psc-exam-practice-tests",
+      "source": "Examsnet",
+      "type": "mock-test",
+      "note": "Free model papers to take online. Written by the site, not by the exam body."
     }
   ],
   "channels": [

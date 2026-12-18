@@ -179,6 +179,20 @@
       "source": "Collegedunia",
       "type": "website",
       "note": "Dates, seat matrix and cut-off summaries."
+    },
+    {
+      "title": "AIIMS Nursing previous papers (online)",
+      "url": "https://www.examsnet.com/exams/aiims-nursing-exam-question-papers-online",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Past papers set up as free online tests with answers. A third-party site, so check answers against the official key where one exists."
+    },
+    {
+      "title": "B.Sc. Nursing and General Nursing previous papers (online)",
+      "url": "https://www.examsnet.com/exams/bsc-nursing-general-nursing-exam-previous-papers-online",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Past papers set up as free online tests with answers. A third-party site, so check answers against the official key where one exists."
     }
   ],
   "channels": [],

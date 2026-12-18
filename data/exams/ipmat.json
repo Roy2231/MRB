@@ -1,0 +1,132 @@
+{
+  "slug": "ipmat",
+  "number": 115,
+  "name": "IPMAT and JIPMAT",
+  "fullName": "Integrated Programme in Management Aptitude Test (IIM Indore, IIM Rohtak) and JIPMAT",
+  "category": "management-commerce",
+  "conductingBody": "IIM Indore and IIM Rohtak (separate tests); NTA for JIPMAT (IIM Jammu and IIM Bodh Gaya)",
+  "officialSite": "https://www.iimidr.ac.in/",
+  "overview": "These tests admit Class 12 students to the five-year integrated management programmes of the IIMs. IIM Indore's IPMAT is the best known; IIM Rohtak runs its own IPMAT, and NTA runs JIPMAT for IIM Jammu and IIM Bodh Gaya. Several other institutes accept the Indore score. In 2026 the Indore test was on 4 May and the Rohtak test on 10 May.",
+  "frequency": "Once a year, in May and June.",
+  "mode": "Online computer-based tests.",
+  "eligibility": {
+    "education": "Class 12 pass or appearing. Minimum marks differ by institute and category (a 60% floor is commonly reported); take them from each institute's admission notice.",
+    "age": "Each institute sets a birth-date cut-off, roughly 20 years or younger at admission, with relaxation for SC/ST/PwD.",
+    "other": "Indore and Rohtak follow the test with a personal interview; JIPMAT has no interview."
+  },
+  "stages": [
+    "Aptitude test",
+    "Personal interview (Indore and Rohtak)",
+    "Final merit as per each institute's weightage"
+  ],
+  "pattern": [
+    {
+      "name": "IPMAT Indore",
+      "sections": "Quantitative Ability multiple choice 30, Quantitative Ability short answer 15, Verbal Ability 45; 40 minutes for each section, no switching. Four marks per question.",
+      "questions": "90",
+      "marks": "360",
+      "duration": "2 hours",
+      "negativeMarking": "One mark deducted per wrong multiple-choice answer; none for short-answer questions"
+    },
+    {
+      "name": "IPMAT Rohtak",
+      "sections": "Quantitative Ability, Logical Reasoning and Verbal Ability with 40 questions each and no sectional time limit.",
+      "questions": "120",
+      "marks": "480",
+      "duration": "2 hours",
+      "negativeMarking": "One mark deducted per wrong answer"
+    },
+    {
+      "name": "JIPMAT",
+      "sections": "Quantitative Aptitude 33, Data Interpretation and Logical Reasoning 33, Verbal Ability and Reading Comprehension 34.",
+      "questions": "100",
+      "marks": "400",
+      "duration": "150 minutes",
+      "negativeMarking": "One mark deducted per wrong answer"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "Quantitative ability",
+      "subject": "mathematics",
+      "topics": [
+        "Number system, percentages, ratios, time-speed-work",
+        "Algebra, logarithms, progressions",
+        "Geometry and mensuration",
+        "Permutation, combination and probability",
+        "Matrices and determinants (Indore)",
+        "Data interpretation"
+      ]
+    },
+    {
+      "section": "Verbal ability",
+      "subject": "english",
+      "topics": [
+        "Reading comprehension",
+        "Para jumbles and sentence completion",
+        "Grammar and usage",
+        "Vocabulary"
+      ]
+    },
+    {
+      "section": "Reasoning",
+      "subject": "reasoning",
+      "topics": [
+        "Analogy, series and classification",
+        "Coding-decoding",
+        "Blood relations and direction sense",
+        "Syllogism and Venn diagrams",
+        "Puzzles and seating arrangement",
+        "Non-verbal reasoning"
+      ]
+    }
+  ],
+  "subjects": [
+    "mathematics",
+    "quantitative-aptitude",
+    "english",
+    "reasoning"
+  ],
+  "resources": [
+    {
+      "title": "IIM Indore official website",
+      "url": "https://www.iimidr.ac.in/",
+      "source": "IIM Indore",
+      "type": "official",
+      "note": "IPM admission notice, test pattern, sample questions and results."
+    },
+    {
+      "title": "IIM Rohtak official website",
+      "url": "https://www.iimrohtak.ac.in/",
+      "source": "IIM Rohtak",
+      "type": "official",
+      "note": "IPM admission notice and test details for IIM Rohtak."
+    },
+    {
+      "title": "IPMAT previous papers (online)",
+      "url": "https://www.examsnet.com/exams/ipmat-exam-previous-papers",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Free to take online with answers. A third-party site, so check against the official key where one exists."
+    },
+    {
+      "title": "JIPMAT previous papers (online)",
+      "url": "https://www.examsnet.com/exams/jipmat-exam-previous-papers",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Free to take online with answers. A third-party site, so check against the official key where one exists."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "In IPMAT Indore the short-answer quant section has no negative marking, so attempt every question there.",
+    "Indore's quant goes up to Class 11 and 12 topics such as matrices and logarithms; Rohtak and JIPMAT stay closer to Class 10 arithmetic.",
+    "Sections are timed separately at Indore. You cannot use spare verbal time for quant.",
+    "Reading comprehension is the largest verbal block. Read an editorial a day.",
+    "Apply to all three tests; preparation is shared and the dates differ.",
+    "Prepare for the interview with your Class 11 and 12 subjects and current affairs."
+  ],
+  "lastVerified": "2026-12-18"
+}

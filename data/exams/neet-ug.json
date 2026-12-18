@@ -199,6 +199,27 @@
       "source": "Ministry of Education",
       "type": "mock-test",
       "note": "Government portal with NEET mock tests at exam level; a NEET crash course is announced for later. Free; needs a free account (mobile number or email)."
+    },
+    {
+      "title": "NEET previous papers (online)",
+      "url": "https://www.examsnet.com/exams/neet-exam-previous-question-papers-online",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Past papers set up as free online tests with answers. A third-party site, so check answers against the official key where one exists."
+    },
+    {
+      "title": "NEET chapter-wise previous-year questions",
+      "url": "https://www.examsnet.com/exams/neet-chapterwise-previous-question-papers-online",
+      "source": "Examsnet",
+      "type": "mock-test",
+      "note": "Previous-year questions sorted by chapter, free to practise online."
+    },
+    {
+      "title": "NEET model papers (online)",
+      "url": "https://www.examsnet.com/exams/neet-model-papers-online",
+      "source": "Examsnet",
+      "type": "mock-test",
+      "note": "Free model papers to take online. Written by the site, not by the exam body."
     }
   ],
   "samplePapers": [

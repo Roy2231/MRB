@@ -221,6 +221,41 @@
       "source": "National Digital Library of India",
       "type": "previous-papers",
       "note": "Year-wise question papers hosted by the National Digital Library of India (Ministry of Education, run by IIT Kharagpur). Free to read."
+    },
+    {
+      "title": "GATE Computer Science previous papers (online)",
+      "url": "https://www.examsnet.com/exams/gate-computer-science-previous-papers",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Past papers set up as free online tests with answers. A third-party site, so check answers against the official key where one exists."
+    },
+    {
+      "title": "GATE Civil previous papers (online)",
+      "url": "https://www.examsnet.com/exams/gate-civil-engineering-previous-papers",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Past papers set up as free online tests with answers. A third-party site, so check answers against the official key where one exists."
+    },
+    {
+      "title": "GATE Electrical previous papers (online)",
+      "url": "https://www.examsnet.com/exams/gate-electrical-engineering-previous-papers",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Past papers set up as free online tests with answers. A third-party site, so check answers against the official key where one exists."
+    },
+    {
+      "title": "GATE Electronics and Communication previous papers (online)",
+      "url": "https://www.examsnet.com/exams/gate-electronics-communications-previous-papers",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Past papers set up as free online tests with answers. A third-party site, so check answers against the official key where one exists."
+    },
+    {
+      "title": "GATE Mechanical previous papers (online)",
+      "url": "https://www.examsnet.com/exams/gate-mechanical-engineering-previous-papers",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Past papers set up as free online tests with answers. A third-party site, so check answers against the official key where one exists."
     }
   ],
   "samplePapers": [

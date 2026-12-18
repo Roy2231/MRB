@@ -1,0 +1,139 @@
+{
+  "slug": "up-police-constable",
+  "number": 112,
+  "name": "UP Police Constable",
+  "fullName": "Uttar Pradesh Police Constable (Civil Police) Direct Recruitment",
+  "category": "defence",
+  "conductingBody": "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB)",
+  "officialSite": "https://uppbpb.gov.in/",
+  "overview": "This is the largest police recruitment in India by number of applicants; the 2023-24 cycle had over 60,000 posts and the 2026 recruitment 32,679. Selection is by a written test, document verification with physical measurement, and a physical efficiency test.",
+  "frequency": "Irregular; large recruitments every two to three years.",
+  "mode": "Written test (OMR in past cycles; some reports list online for the new cycle), then physical tests.",
+  "eligibility": {
+    "education": "Class 12 (Intermediate) pass from a recognised board.",
+    "age": "For the 2026 recruitment: 18 to 22 years for men and 18 to 25 for women, with 5 years' relaxation for SC, ST and OBC candidates domiciled in Uttar Pradesh. Earlier cycles gave a one-time three-year extension.",
+    "other": "Height, chest and running standards apply and differ by category and gender."
+  },
+  "stages": [
+    "Written examination",
+    "Document verification and physical standard test",
+    "Physical efficiency test (qualifying)",
+    "Medical examination"
+  ],
+  "pattern": [
+    {
+      "name": "Written examination",
+      "sections": "General Knowledge 38 questions, General Hindi 37, Numerical and Mental Ability 38, Mental Aptitude, IQ and Reasoning 37. Each question carries 2 marks.",
+      "questions": "150",
+      "marks": "300",
+      "duration": "2 hours",
+      "negativeMarking": "0.5 mark per wrong answer in earlier cycles; one report says it was removed for 2026, so check the notice"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "General awareness",
+      "subject": "general-awareness",
+      "topics": [
+        "Current affairs of the last six to twelve months",
+        "History of India and the freedom movement",
+        "Geography of India and the world",
+        "Indian polity and the Constitution",
+        "Indian economy",
+        "General science",
+        "Sports, awards, books, important days"
+      ]
+    },
+    {
+      "section": "General Hindi",
+      "subject": "hindi",
+      "topics": [
+        "संधि, समास, उपसर्ग, प्रत्यय",
+        "पर्यायवाची, विलोम, अनेकार्थी शब्द",
+        "मुहावरे और लोकोक्तियाँ",
+        "वाक्य शुद्धि, वर्तनी",
+        "रस, छंद, अलंकार",
+        "अपठित गद्यांश; हिंदी के प्रमुख कवि और रचनाएँ"
+      ]
+    },
+    {
+      "section": "Arithmetic and numerical ability",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Number system, HCF and LCM, simplification",
+        "Percentage, ratio and proportion, average",
+        "Profit and loss, simple and compound interest",
+        "Time and work, time and distance",
+        "Mensuration",
+        "Tables and graphs"
+      ]
+    },
+    {
+      "section": "Reasoning",
+      "subject": "reasoning",
+      "topics": [
+        "Analogy, series and classification",
+        "Coding-decoding",
+        "Blood relations and direction sense",
+        "Syllogism and Venn diagrams",
+        "Puzzles and seating arrangement",
+        "Non-verbal reasoning"
+      ]
+    },
+    {
+      "section": "Uttar Pradesh",
+      "topics": [
+        "History, geography, culture and economy of Uttar Pradesh",
+        "State schemes and current events"
+      ]
+    }
+  ],
+  "subjects": [
+    "general-awareness",
+    "hindi",
+    "quantitative-aptitude",
+    "reasoning"
+  ],
+  "resources": [
+    {
+      "title": "UPPRPB official website",
+      "url": "https://uppbpb.gov.in/",
+      "source": "UPPRPB",
+      "type": "official",
+      "note": "Notification, admit card, answer keys and results."
+    },
+    {
+      "title": "UP Police Constable previous papers (online)",
+      "url": "https://www.examsnet.com/exams/uttar-pradesh-police-constable-exam-previous-papers",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Free to take online with answers. A third-party site, so check against the official key where one exists."
+    },
+    {
+      "title": "UP Police Constable model papers (online)",
+      "url": "https://www.examsnet.com/exams/uttar-pradesh-police-constable-exam-model-papers",
+      "source": "Examsnet",
+      "type": "mock-test",
+      "note": "Free to take online with answers. A third-party site, so check against the official key where one exists."
+    },
+    {
+      "title": "UP Police SI previous papers (online)",
+      "url": "https://www.examsnet.com/exams/uttar-pradesh-police-si-exam-previous-papers",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Free to take online with answers. A third-party site, so check against the official key where one exists."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "Hindi is a quarter of the paper and the most scoring part. Revise grammar rules and do previous-year Hindi questions.",
+    "Keep a separate list of Uttar Pradesh facts and current affairs for the GK section.",
+    "The four sections are almost equal, so a weak section cannot be hidden. Practise all four each week.",
+    "Check whether negative marking applies in your cycle before deciding how many to attempt.",
+    "Begin running practice early: the physical test asks men to run 4.8 km and women 2.4 km within set times in past cycles.",
+    "Use the board's own answer keys from the last exam as mock papers."
+  ],
+  "lastVerified": "2026-12-18"
+}

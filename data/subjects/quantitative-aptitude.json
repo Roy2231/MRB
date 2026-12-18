@@ -311,6 +311,76 @@
       "source": "Khan Academy",
       "type": "course",
       "note": "Free video lessons and exercises, no sign-up needed to watch."
+    },
+    {
+      "title": "Percentage practice tests",
+      "url": "https://www.examsnet.com/aptitude/aptitude-percentage-practice-tests",
+      "source": "Examsnet",
+      "type": "mock-test",
+      "note": "Free topic-wise practice tests to take online."
+    },
+    {
+      "title": "Profit and loss practice tests",
+      "url": "https://www.examsnet.com/aptitude/aptitude-profit-and-loss-practice-tests",
+      "source": "Examsnet",
+      "type": "mock-test",
+      "note": "Free topic-wise practice tests to take online."
+    },
+    {
+      "title": "Time and work practice tests",
+      "url": "https://www.examsnet.com/aptitude/aptitude-time-and-work-practice-tests",
+      "source": "Examsnet",
+      "type": "mock-test",
+      "note": "Free topic-wise practice tests to take online."
+    },
+    {
+      "title": "Time and distance practice tests",
+      "url": "https://www.examsnet.com/aptitude/aptitude-time-and-distance-practice-tests",
+      "source": "Examsnet",
+      "type": "mock-test",
+      "note": "Free topic-wise practice tests to take online."
+    },
+    {
+      "title": "Data interpretation practice tests",
+      "url": "https://www.examsnet.com/aptitude/aptitude-data-interpretation-practice-tests",
+      "source": "Examsnet",
+      "type": "mock-test",
+      "note": "Free topic-wise practice tests to take online."
+    },
+    {
+      "title": "Simple interest practice tests",
+      "url": "https://www.examsnet.com/aptitude/aptitude-simple-interest-practice-tests",
+      "source": "Examsnet",
+      "type": "mock-test",
+      "note": "Free topic-wise practice tests to take online."
+    },
+    {
+      "title": "Compound interest practice tests",
+      "url": "https://www.examsnet.com/aptitude/aptitude-compound-interest-practice-tests",
+      "source": "Examsnet",
+      "type": "mock-test",
+      "note": "Free topic-wise practice tests to take online."
+    },
+    {
+      "title": "Ratio and proportion practice tests",
+      "url": "https://www.examsnet.com/aptitude/aptitude-ratio-and-proportion-practice-tests",
+      "source": "Examsnet",
+      "type": "mock-test",
+      "note": "Free topic-wise practice tests to take online."
+    },
+    {
+      "title": "Number system practice tests",
+      "url": "https://www.examsnet.com/aptitude/aptitude-number-system-practice-tests",
+      "source": "Examsnet",
+      "type": "mock-test",
+      "note": "Free topic-wise practice tests to take online."
+    },
+    {
+      "title": "Mensuration practice tests",
+      "url": "https://www.examsnet.com/aptitude/aptitude-mensuration-practice-tests",
+      "source": "Examsnet",
+      "type": "mock-test",
+      "note": "Free topic-wise practice tests to take online."
     }
   ],
   "questions": [

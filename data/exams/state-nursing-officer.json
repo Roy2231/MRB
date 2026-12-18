@@ -130,6 +130,20 @@
       "source": "IIT Kharagpur / Ministry of Education",
       "type": "website",
       "note": "Free national library of books, lecture notes and question papers. Search by exam or subject name."
+    },
+    {
+      "title": "ESIC Staff Nurse previous papers (online)",
+      "url": "https://www.examsnet.com/exams/esic-staff-nurse-exam-previous-papers",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Past papers set up as free online tests with answers. A third-party site, so check answers against the official key where one exists."
+    },
+    {
+      "title": "RRB Staff Nurse model papers (online)",
+      "url": "https://www.examsnet.com/exams/rrb-paramedical-staff-nurse-exam-model-papers-online",
+      "source": "Examsnet",
+      "type": "mock-test",
+      "note": "Free model papers to take online. Written by the site, not by the exam body."
     }
   ],
   "channels": [

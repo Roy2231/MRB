@@ -1,0 +1,137 @@
+{
+  "slug": "delhi-police-constable",
+  "number": 111,
+  "name": "Delhi Police Constable",
+  "fullName": "Constable (Executive) Male and Female in Delhi Police Examination",
+  "category": "defence",
+  "conductingBody": "Staff Selection Commission (SSC) for Delhi Police",
+  "officialSite": "https://ssc.gov.in/",
+  "overview": "SSC conducts the computer-based test for Constable (Executive) in Delhi Police; Delhi Police then holds the physical tests. It is open to candidates from all states who have passed Class 12. The 2025 cycle's test ran from 18 December 2025 into January 2026.",
+  "frequency": "Roughly every one to two years.",
+  "mode": "Online computer-based test, then physical endurance and measurement tests in Delhi.",
+  "eligibility": {
+    "education": "Class 12 (10+2) pass from a recognised board. Male candidates need a valid light motor vehicle driving licence by the date named in the notice.",
+    "age": "18 to 25 years, with relaxation of 5 years for SC/ST and 3 years for OBC.",
+    "other": "Height and chest standards apply; reported minimum height for women is 157 cm (155 cm for ST). Take the male standards and race timings from the notice."
+  },
+  "stages": [
+    "Computer-based examination",
+    "Physical endurance and measurement test (qualifying)",
+    "Medical examination",
+    "Document verification"
+  ],
+  "pattern": [
+    {
+      "name": "Computer-based examination",
+      "sections": "General knowledge and current affairs 50, reasoning 25, numerical ability 15, computer fundamentals (MS Word, Excel, internet, communication) 10. This is the long-standing split; confirm in the current notice.",
+      "questions": "100",
+      "marks": "100",
+      "duration": "90 minutes",
+      "negativeMarking": "0.25 mark deducted per wrong answer"
+    }
+  ],
+  "syllabus": [
+    {
+      "section": "General awareness",
+      "subject": "general-awareness",
+      "topics": [
+        "Current affairs of the last six to twelve months",
+        "History of India and the freedom movement",
+        "Geography of India and the world",
+        "Indian polity and the Constitution",
+        "Indian economy",
+        "General science",
+        "Sports, awards, books, important days"
+      ]
+    },
+    {
+      "section": "Reasoning",
+      "subject": "reasoning",
+      "topics": [
+        "Analogy, series and classification",
+        "Coding-decoding",
+        "Blood relations and direction sense",
+        "Syllogism and Venn diagrams",
+        "Puzzles and seating arrangement",
+        "Non-verbal reasoning"
+      ]
+    },
+    {
+      "section": "Arithmetic and numerical ability",
+      "subject": "quantitative-aptitude",
+      "topics": [
+        "Number system, HCF and LCM, simplification",
+        "Percentage, ratio and proportion, average",
+        "Profit and loss, simple and compound interest",
+        "Time and work, time and distance",
+        "Mensuration",
+        "Tables and graphs"
+      ]
+    },
+    {
+      "section": "Computer fundamentals",
+      "subject": "computer-awareness",
+      "topics": [
+        "Word processing basics",
+        "Spreadsheets: cells, formulas",
+        "Email and internet, websites and browsers",
+        "Communication and networking basics"
+      ]
+    }
+  ],
+  "subjects": [
+    "general-awareness",
+    "reasoning",
+    "quantitative-aptitude",
+    "computer-awareness"
+  ],
+  "resources": [
+    {
+      "title": "SSC official website",
+      "url": "https://ssc.gov.in/",
+      "source": "SSC",
+      "type": "official",
+      "note": "Notice, admit card, answer keys and results for the Delhi Police Constable examination."
+    },
+    {
+      "title": "Delhi Police official website",
+      "url": "https://delhipolice.gov.in/",
+      "source": "Delhi Police",
+      "type": "official",
+      "note": "Recruitment notices and physical test schedules."
+    },
+    {
+      "title": "Delhi Police Constable previous papers (online)",
+      "url": "https://www.examsnet.com/exams/delhi-police-constable-exams-previous-papers",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Free to take online with answers. A third-party site, so check against the official key where one exists."
+    },
+    {
+      "title": "Delhi Police Head Constable previous papers (online)",
+      "url": "https://www.examsnet.com/exams/delhi-police-head-constable-exams-previous-papers",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Free to take online with answers. A third-party site, so check against the official key where one exists."
+    },
+    {
+      "title": "Delhi Police practice papers (online)",
+      "url": "https://www.examsnet.com/exams/delhi-police-entrance-exam-practice-papers",
+      "source": "Examsnet",
+      "type": "mock-test",
+      "note": "Free to take online with answers. A third-party site, so check against the official key where one exists."
+    }
+  ],
+  "channels": [],
+  "playlists": [],
+  "communities": [],
+  "tips": [
+    "Half the paper is general knowledge and current affairs. Daily current affairs and one static GK book decide the result.",
+    "The 10 computer questions are easy marks; do not skip that section.",
+    "Start running practice with the written preparation. Many candidates clear the test and fail the race.",
+    "SSC publishes answer keys and response sheets; use the earlier ones as mock papers.",
+    "The physical test only qualifies you, so the written score is your rank.",
+    "Male candidates should get the driving licence sorted early."
+  ],
+  "lastVerified": "2026-12-18"
+}

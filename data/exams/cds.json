@@ -149,6 +149,27 @@
       "source": "Notopedia",
       "type": "mock-test",
       "note": "Free online tests, previous and sample papers and notes, grouped by exam. Pick your exam from the list; saving progress needs a free account."
+    },
+    {
+      "title": "CDS previous papers (online)",
+      "url": "https://www.examsnet.com/exams/upsc-cds-previous-year-solved-papers",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Past papers set up as free online tests with answers. A third-party site, so check answers against the official key where one exists."
+    },
+    {
+      "title": "CDS chapter-wise previous-year questions",
+      "url": "https://www.examsnet.com/exams/upsc-cds-exam-chapters-wise-questions-online",
+      "source": "Examsnet",
+      "type": "mock-test",
+      "note": "Previous-year questions sorted by chapter, free to practise online."
+    },
+    {
+      "title": "CDS model papers (online)",
+      "url": "https://www.examsnet.com/exams/upsc-cds-model-question-papers-online",
+      "source": "Examsnet",
+      "type": "mock-test",
+      "note": "Free model papers to take online. Written by the site, not by the exam body."
     }
   ],
   "channels": [

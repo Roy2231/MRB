@@ -147,6 +147,20 @@
       "source": "NCERT",
       "type": "book",
       "note": "Free PDFs of the Physics, Chemistry, Mathematics and Biology textbooks that the syllabus is built on."
+    },
+    {
+      "title": "VITEEE previous papers (online)",
+      "url": "https://www.examsnet.com/exams/viteee-previous-question-papers-online",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Past papers set up as free online tests with answers. A third-party site, so check answers against the official key where one exists."
+    },
+    {
+      "title": "VITEEE chapter-wise previous-year questions",
+      "url": "https://www.examsnet.com/exams/viteee-previous-year-chapter-wise-questions",
+      "source": "Examsnet",
+      "type": "mock-test",
+      "note": "Previous-year questions sorted by chapter, free to practise online."
     }
   ],
   "channels": [],

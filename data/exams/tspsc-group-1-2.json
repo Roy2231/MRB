@@ -217,6 +217,13 @@
       "source": "Notopedia",
       "type": "mock-test",
       "note": "Free online tests, previous and sample papers and notes, grouped by exam. Pick your exam from the list; saving progress needs a free account."
+    },
+    {
+      "title": "TSPSC model papers (online)",
+      "url": "https://www.examsnet.com/exams/telangana-psc-exam-practice-tests",
+      "source": "Examsnet",
+      "type": "mock-test",
+      "note": "Free model papers to take online. Written by the site, not by the exam body."
     }
   ],
   "channels": [],

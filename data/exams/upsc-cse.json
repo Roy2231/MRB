@@ -272,6 +272,27 @@
       "source": "Notopedia",
       "type": "mock-test",
       "note": "Free online tests, previous and sample papers and notes, grouped by exam. Pick your exam from the list; saving progress needs a free account."
+    },
+    {
+      "title": "UPSC Civil Services prelims previous papers (online)",
+      "url": "https://www.examsnet.com/exams/upsc-civils-previous-question-papers",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Past papers set up as free online tests with answers. A third-party site, so check answers against the official key where one exists."
+    },
+    {
+      "title": "UPSC prelims chapter-wise previous-year questions",
+      "url": "https://www.examsnet.com/exams/upsc-civils-prelims-chapter-wise-questions",
+      "source": "Examsnet",
+      "type": "mock-test",
+      "note": "Previous-year questions sorted by chapter, free to practise online."
+    },
+    {
+      "title": "UPSC Civil Services model papers (online)",
+      "url": "https://www.examsnet.com/exams/upsc-civils-model-question-papers-online",
+      "source": "Examsnet",
+      "type": "mock-test",
+      "note": "Free model papers to take online. Written by the site, not by the exam body."
     }
   ],
   "samplePapers": [

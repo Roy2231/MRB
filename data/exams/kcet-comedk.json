@@ -141,6 +141,20 @@
       "source": "NCERT",
       "type": "book",
       "note": "Free PDFs of the Physics, Chemistry, Mathematics and Biology textbooks that the syllabus is built on."
+    },
+    {
+      "title": "KCET previous papers (online)",
+      "url": "https://www.examsnet.com/exams/kcet-previous-question-papers-online",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Past papers set up as free online tests with answers. A third-party site, so check answers against the official key where one exists."
+    },
+    {
+      "title": "COMEDK previous papers (online)",
+      "url": "https://www.examsnet.com/exams/comedk-exam-previous-question-papers-online",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Past papers set up as free online tests with answers. A third-party site, so check answers against the official key where one exists."
     }
   ],
   "channels": [],

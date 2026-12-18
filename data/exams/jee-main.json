@@ -242,6 +242,27 @@
       "source": "Ministry of Education",
       "type": "course",
       "note": "Government portal with recorded lectures by instructors from IIT Kanpur and the IISERs, daily live doubt-clearing sessions, topic tests and mock tests. Free; needs a free account (mobile number or email)."
+    },
+    {
+      "title": "JEE Main previous papers (online)",
+      "url": "https://www.examsnet.com/exams/jee-mains-previous-question-papers-online",
+      "source": "Examsnet",
+      "type": "previous-papers",
+      "note": "Past papers set up as free online tests with answers. A third-party site, so check answers against the official key where one exists."
+    },
+    {
+      "title": "JEE Main chapter-wise previous-year questions",
+      "url": "https://www.examsnet.com/exams/jee-mains-chapterwise-previous-year-questions-online",
+      "source": "Examsnet",
+      "type": "mock-test",
+      "note": "Previous-year questions sorted by chapter, free to practise online."
+    },
+    {
+      "title": "JEE Main model papers (online)",
+      "url": "https://www.examsnet.com/exams/jee-mains-model-papers-online",
+      "source": "Examsnet",
+      "type": "mock-test",
+      "note": "Free model papers to take online. Written by the site, not by the exam body."
     }
   ],
   "samplePapers": [
